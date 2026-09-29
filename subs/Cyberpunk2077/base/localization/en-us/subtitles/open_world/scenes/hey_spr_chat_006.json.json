@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9278909Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No! No fuckin\u0027 way! The words \u0022Us Cracks\u0022 and \u0022good music\u0022 don\u0027t even belong in the same sentence!",
+              "maleVariant": "",
+              "stringId": "1831688887566196736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, says the guy who likes fuckin\u0027 hipster trash!",
+              "maleVariant": "",
+              "stringId": "1831690776093515776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nobody appreciates geniuses while they\u0027re alive.",
+              "maleVariant": "",
+              "stringId": "1831690922961264640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How can you listen to gonks who encourage terrorism?",
+              "maleVariant": "",
+              "stringId": "1831691087344427008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You want some crazy rando to take them seriously, blow himself up on the street?",
+              "maleVariant": "",
+              "stringId": "1831691298368249856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wouldn\u0027t be against it, actually. The revolution demands sacrifice.",
+              "maleVariant": "",
+              "stringId": "1831691528115445760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ara SUCKER are the messiahs of rock!",
+              "maleVariant": "",
+              "stringId": "1831691759137710080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fucking fanatic!",
+              "maleVariant": "",
+              "stringId": "1831692085202903040"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

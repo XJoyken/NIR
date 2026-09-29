@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9189356Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_std_rcr_01_holocall_prebrief.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know, I don\u0027t typically see strong-arming as the best way to get results. Still, sometimes you\u0027re left with no choice but force.",
+              "maleVariant": "",
+              "stringId": "2328596370291085312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u0027s this scuzzbag needs to be... reined in. A sadist on a corporate leash \u2013 a real hemorrhoid on Night City\u0027s ass.",
+              "maleVariant": "",
+              "stringId": "2342006299783696384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Do us all a favor and handle this contract. Details are attached.",
+              "maleVariant": "",
+              "stringId": "2342006345149288448"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

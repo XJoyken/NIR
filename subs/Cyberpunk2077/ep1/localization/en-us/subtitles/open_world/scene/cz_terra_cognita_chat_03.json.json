@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5724774Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_terra_cognita_chat_03.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, got some place to crash tonight?",
+              "maleVariant": "",
+              "stringId": "3264896522320904192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I do, but you\u2019re not invited.",
+              "maleVariant": "",
+              "stringId": "3347567912319098880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Come on, girl! The more, the merrier, right? We can change guard every few hours...",
+              "maleVariant": "",
+              "stringId": "3347568026118955008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can\u2019t sleep next to you. You reek like a fucking month-old corpse at the Rocky Ridge landfill.",
+              "maleVariant": "",
+              "stringId": "3347571141010432000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u2019s what I\u2019m aiming at. No one bothers a dead body at night.",
+              "maleVariant": "",
+              "stringId": "3347574765476290560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just... back off, choom. Last thing I need is fucking lice on my body.",
+              "maleVariant": "",
+              "stringId": "3347578121087262720"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

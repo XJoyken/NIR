@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.4639476Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\q005_03_saburo_documentary_part_2.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The injury sustained by Saburo Arasaka in 1942 ultimately proved serious enough to disqualify him from further combat missions.",
+              "maleVariant": "",
+              "stringId": "1792118441823346688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He could now only watch as the Empire he defended began to suffer more and more losses, until their eventual and unconditional surrender in 1945.",
+              "maleVariant": "",
+              "stringId": "1795325168675700736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "According to family accounts, Saburo \u2013 gripped by despair and shame \u2013 had resolved to commit seppuku, but then changed his mind at the very last moment... Why? No one knows.",
+              "maleVariant": "",
+              "stringId": "1795326051677356032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "From the day he nearly took his own life, Saburo Arasaka has refused to speak about his wartime experience with anyone. He devoted his complete attention to one thing alone \u2013 his work.",
+              "maleVariant": "",
+              "stringId": "1795327321662275584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Following the death of his father, Sasai Arasaka, in 1960, Saburo assumed control of the family business.",
+              "maleVariant": "",
+              "stringId": "1795327568606117888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Under his direction, their humble company began on its path to becoming a world-leading corporate giant.",
+              "maleVariant": "",
+              "stringId": "1795330305037156352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It was in 1990 when Arasaka Corp. first emerged on the Global 500 list. Then in 1996, after the collapse of the United States, it rose to number two in the rankings.",
+              "maleVariant": "",
+              "stringId": "1795330698714529792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "At the most trying time in our history, Saburo Arasaka provided thousands of Americans with reliable work, and helped us regain a sense of our former prosperity.",
+              "maleVariant": "",
+              "stringId": "1795332706745958400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022jpn\u0022 m=\u0022Arigatou-gozaimasu, Saburo-san\u0022 b=\u0022For that, we will always owe him a debt of gratitude. \u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1795332972362842112"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

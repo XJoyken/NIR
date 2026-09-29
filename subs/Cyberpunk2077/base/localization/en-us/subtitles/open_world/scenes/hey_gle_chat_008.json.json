@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9696290Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_008.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You have charisma, choom. Can\u0027t teach that, but we can use it\u2026 and reward it.",
+              "maleVariant": "",
+              "stringId": "1832753109528076304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You think a few nice words\u0027re gonna win me over?",
+              "maleVariant": "",
+              "stringId": "1832755699074588672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hoping your common sense will do it for me.",
+              "maleVariant": "",
+              "stringId": "1832755849683656704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No.",
+              "maleVariant": "",
+              "stringId": "1832756025760538624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Because?",
+              "maleVariant": "",
+              "stringId": "1832756224956424192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Loyalty. Only thing that counts in this biz.",
+              "maleVariant": "",
+              "stringId": "1832756370163228672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now those are some nice words. But you\u0027re still here talking to me. Why\u0027s that?",
+              "maleVariant": "",
+              "stringId": "1832756758069239808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You tell me.",
+              "maleVariant": "",
+              "stringId": "1832756954849206272"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

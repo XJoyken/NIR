@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.4729544Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q004\\q004_chicken_test.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lizzie\u0027s Entrance",
+              "maleVariant": "",
+              "stringId": "1155940882272104448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Arasaka Hotel 3rd Floor (BD)",
+              "maleVariant": "",
+              "stringId": "1155943120503713792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Braindance Tutorial",
+              "maleVariant": "",
+              "stringId": "1250384715486998528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bartender/Evelyn Scene",
+              "maleVariant": "",
+              "stringId": "1487822562727440384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Judy Scene",
+              "maleVariant": "",
+              "stringId": "1487823089515245568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Final Scene",
+              "maleVariant": "",
+              "stringId": "1490969555880521728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[pl_pl]Start with FPP braindance.",
+              "maleVariant": "",
+              "stringId": "1653454461872254980"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[pl_pl]Skip FPP braindance.",
+              "maleVariant": "",
+              "stringId": "1653458584755646464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[pl_pl]Walk from VIP to Judy",
+              "maleVariant": "",
+              "stringId": "1719889458522632192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[pl_pl]Tutorial done",
+              "maleVariant": "",
+              "stringId": "1719890269600362496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[pl_pl]Club Opened [18:00-6:00]",
+              "maleVariant": "",
+              "stringId": "2079563354070753284"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[db_db]Club Closed [06:00-18:00]",
+              "maleVariant": "",
+              "stringId": "2079565289758826496"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

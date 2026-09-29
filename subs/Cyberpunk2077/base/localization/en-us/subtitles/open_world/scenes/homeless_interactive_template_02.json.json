@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9150951Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\homeless_interactive_template_02.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, just this once.",
+              "maleVariant": "",
+              "stringId": "2444842312082001924"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Spare a veteran some change?",
+              "maleVariant": "",
+              "stringId": "2444848248364339220"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here, all yours.",
+              "maleVariant": "",
+              "stringId": "2444849036121739292"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Knew I saw good in you. God bless.",
+              "maleVariant": "",
+              "stringId": "2444849036138516480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Course, here you go.",
+              "maleVariant": "",
+              "stringId": "2444925756753448960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, why not?",
+              "maleVariant": "",
+              "stringId": "2444926906126962688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here, all yours.",
+              "maleVariant": "",
+              "stringId": "2444927452661551104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s your lucky day. Here.",
+              "maleVariant": "",
+              "stringId": "2444932501982810112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here, no need to thank me.",
+              "maleVariant": "",
+              "stringId": "2444946329495801856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here you go.",
+              "maleVariant": "",
+              "stringId": "3231806875005165568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here. Take it..",
+              "maleVariant": "",
+              "stringId": "3485411265939902464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You sure\u2026? Looks like it\u0027s worth\u2026 well, a ton\u2026",
+              "maleVariant": "",
+              "stringId": "3485413274759860224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Meh, not worth a damn to me anymore. Do what you will with it.",
+              "maleVariant": "",
+              "stringId": "3485413793880477696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Give medal] How about this instead?",
+              "maleVariant": "",
+              "stringId": "3485414980683960320"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

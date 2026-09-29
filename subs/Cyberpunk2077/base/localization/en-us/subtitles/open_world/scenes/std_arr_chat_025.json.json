@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0569498Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_025.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Entonces me dice: \u00ABUn desayuno, por favor\u00BB. Y yo le respondo: \u00ABLo siento, pero ya no estamos sirviendo el desayuno\u00BB.\u0022 t=\u0022So he goes, \\\u0022One breakfast, please,\\\u0022 and I say, \\\u0022Sorry, but we\u0027ve already stopped serving breakfast.\\\u0022 \u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2167996713300054016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And? What he say then?",
+              "maleVariant": "",
+              "stringId": "2214523272200294400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Que la otra chica, Sheila, ya se lo hab\u00EDa dicho. As\u00ED que, le dije que lo sent\u00EDa y se lo repet\u00ED: \u00ABYa no estamos sirviendo el desayuno\u00BB.\u0022 t=\u0022He said the waitress, Sheila, already told him that. So I said I was sorry and told him again, we\u0027ve stopped serving breakfast.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2222912404488294400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Le dije que era pol\u00EDtica de la empresa y que no podemos hacer excepciones.\u0022 t=\u0022I said it\u0027s company policy and we can\u0027t make exceptions.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2222912973722456064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good. That\u0027s good. So what then? He whip out his iron?",
+              "maleVariant": "",
+              "stringId": "2222913825166168064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022S\u00ED, empez\u00F3 a gritar y dec\u00EDa \u00ABEl cliente siempre tiene la raz\u00F3n\u00BB, mientras zarandeaba el arma.\u0022 t=\u0022Yeah, started shouting that, \\\u0022The customer\u0027s always right\\\u0022 and waving his piece around.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2222922523632570368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good thing nobody tried to play the hero. So d\u0027you give him the breakfast in the end?",
+              "maleVariant": "",
+              "stringId": "2222925137908699136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022No, cambi\u00F3 de opini\u00F3n. Opt\u00F3 por el almuerzo y se fue. Un ciberpsic\u00F3pata de pies a cabeza, la verdad.\u0022 t=\u0022No, he changed his mind. Took the lunch and just walked out. Total cyberpsycho, I\u0027m tellin\u0027 ya.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2222925273485381632"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

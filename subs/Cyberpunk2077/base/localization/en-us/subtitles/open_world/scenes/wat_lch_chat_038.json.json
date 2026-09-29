@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7004907Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_lch_chat_038.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30C9\u30F3\u306F\u3082\u3046\u3001\u4ECA\u67082\u56DE\u3082\u6255\u308F\u3055\u308C\u3066\u308B\u0022 t=\u0022Deng already paid up twice this month.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2157379732266840064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, the Tygers forgot they already klepped him once?",
+              "maleVariant": "",
+              "stringId": "2179492276446248960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3046\u3046\u3093\u3002\u58F2\u308A\u4E0A\u3052\u304C\u3044\u3044\u304B\u3089\u3001\u305D\u306E\u5206\u3092\u53D6\u308B\u3093\u3060\u3063\u3066\u0022 t=\u0022Nah, \u0027parently things are going too well for him.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2182447304307982336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The fuck is this? A progressive racket?",
+              "maleVariant": "",
+              "stringId": "2182477611123949568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shhh. See that merc, pretendin\u0027 not to listen?",
+              "maleVariant": "",
+              "stringId": "2182482297067487232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could be workin for \u0027em.",
+              "maleVariant": "",
+              "stringId": "2182484365446561792"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0629269Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_019.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Go back where you came from! Quit ruining Night City!",
+              "maleVariant": "",
+              "stringId": "2167932130531135488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You come in here, with your boosters, your murderers, your rapists, all your shit!",
+              "maleVariant": "",
+              "stringId": "2221664624063123456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Had enough of you scopsuckers takin\u0027 jobs from honest citizens! Just you wait, Holt\u0027ll clean up this city!",
+              "maleVariant": "",
+              "stringId": "2221665065622671360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s right! Go back to your shithole NUSA!",
+              "maleVariant": "",
+              "stringId": "2221665562261819392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Should just build a wall, lock you all out. Like a whole Combat Zone!",
+              "maleVariant": "",
+              "stringId": "2221665780231409664"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

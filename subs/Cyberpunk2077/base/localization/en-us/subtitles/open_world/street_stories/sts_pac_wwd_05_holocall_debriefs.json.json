@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9414663Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_pac_wwd_05_holocall_debriefs.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, just got intel that Logan Garcia\u0027s on his way to me now.",
+              "maleVariant": "",
+              "stringId": "2328531507121479680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, just got intel that Logan Garcia\u0027s knockin\u0027 at the pearly gates. Client\u0027s very happy, and so am I.",
+              "maleVariant": "",
+              "stringId": "2328535053858496516"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Preemest of the preem. Tied this gig up real nice, V.",
+              "maleVariant": "",
+              "stringId": "2334617013399044096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Closing the contract and sending the green your way.",
+              "maleVariant": "",
+              "stringId": "2334617911080763392"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

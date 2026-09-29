@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9482696Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Better change your line of work, or you\u0027ll turn into a cynic.",
+              "maleVariant": "",
+              "stringId": "1833104914376155136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Like you?",
+              "maleVariant": "",
+              "stringId": "1833107372691283968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes, like me, for fuck\u0027s sake! You\u0027re young. Move animals up in North Oak, become a fuckin\u0027 priest or somethin\u0027.",
+              "maleVariant": "",
+              "stringId": "1833107564756852736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just get off the street.",
+              "maleVariant": "",
+              "stringId": "1833107694411177984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How long you know they was watchin\u0027 Lilly?",
+              "maleVariant": "",
+              "stringId": "1833107915635548160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Told her soon as I found out.",
+              "maleVariant": "",
+              "stringId": "1833108077820895232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not what I fuckin\u0027 asked!",
+              "maleVariant": "",
+              "stringId": "1833108228530626560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She wanted to do it alone. Didn\u0027t want to put you in danger. She knew it was outta our league!",
+              "maleVariant": "",
+              "stringId": "1833108499080011776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You ballless fucking coward!",
+              "maleVariant": "",
+              "stringId": "1833108772582187008"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

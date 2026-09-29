@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.2245191Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\sq004_01_nomads_clash.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welcome to N54. It\u0027s time for your local news. Violence continues to plague the Badlands.",
+              "maleVariant": "",
+              "stringId": "1745844929275944960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shootings have been reported along the 1, 166, and 101.",
+              "maleVariant": "",
+              "stringId": "1745845552264306688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eyewitness accounts point to inter-clan disputes. Attacks on unaffiliated persons has not exceeded the average.",
+              "maleVariant": "",
+              "stringId": "1745845801103974400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "However, in an abundance of caution, the NCPD has raised the threat level to 2, advising travelers to avoid side roads.",
+              "maleVariant": "",
+              "stringId": "1745846559148924928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ll continue to keep you informed as the situation develops.",
+              "maleVariant": "",
+              "stringId": "1745847155578953728"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

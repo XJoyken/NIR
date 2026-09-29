@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9626296Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Little sis is real upset the neighbors are leaving. Likes their kid, what\u0027s-his-name... Bart.",
+              "maleVariant": "",
+              "stringId": "2161749616877449216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How you gonna \u0027splain it to her?",
+              "maleVariant": "",
+              "stringId": "2176632322600452096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh, that it\u0027s better for them. That otherwise the Tinos\u0027ll get \u0027em.",
+              "maleVariant": "",
+              "stringId": "2176632676633264128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know, sometimes think they could do a little more for us, considerin\u0027 all those eds we\u0027re givin\u0027 \u0027em.",
+              "maleVariant": "",
+              "stringId": "2176632899988340736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Know what they did?",
+              "maleVariant": "",
+              "stringId": "2176633055966117888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah. Li\u0027l sis said Bart\u0027s older sister \u0022went to 6th Street or something.\u0022",
+              "maleVariant": "",
+              "stringId": "2176633258903322624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An\u0027 then get this \u2013 she asks me, \u0022Where\u0027s 6th Street? Are we not allowed to go there?\u0022 I mean, for real.",
+              "maleVariant": "",
+              "stringId": "2176633846760194048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh shit.",
+              "maleVariant": "",
+              "stringId": "2218431679167184896"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

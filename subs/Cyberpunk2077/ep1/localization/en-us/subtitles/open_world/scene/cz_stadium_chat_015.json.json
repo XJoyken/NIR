@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5872468Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFUn rifle sovi\u00E9tico? A huevo. Lo mismo atraviesa cemento armado que un chaleco de kevlar.\u0022 t=\u0022A Soviet rifle? Great choice. It will go through reinforced concrete like butter, not to mention a kevlar jacket.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3265124318360182784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Los servicios profesionales valen extra.\u0022 t=\u0022Professional services cost extra.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3288297879030374400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All you need to do now is find me someone who knows how to use it.",
+              "maleVariant": "",
+              "stringId": "3385554126338695168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thirty percent and my gratitude in advance. The rest after the job\u2019s done. I will send the target deets using an encrypted connection 24 hours before the op.",
+              "maleVariant": "",
+              "stringId": "3386797673956155392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Tu gratitud es lo \u00FAnico que me importa.\u0022 t=\u0022Your gratitude is what really matters to me.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3386804945906212864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFCu\u00E1ntas balas para el rifle?\u0022 t=\u0022How many bullets for the rifle?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3386812113032224768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One.",
+              "maleVariant": "",
+              "stringId": "3386813375349956608"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6539061Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_north_007.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What do you think? Should we take it?",
+              "maleVariant": "",
+              "stringId": "1973566015613739008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We will have to discuss it. Me, I don\u0027t see a problem. Money is money.",
+              "maleVariant": "",
+              "stringId": "1974940029184360448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I heard they could be here a while. Starting up some modified hydroponics.",
+              "maleVariant": "",
+              "stringId": "1974940111912812544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So why are we standing here, talking what-ifs? We should make a deal.",
+              "maleVariant": "",
+              "stringId": "1974940146742312960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Screw yourself. You sure have a lot to say for someone who wasn\u0027t there.",
+              "maleVariant": "",
+              "stringId": "1974940175582347264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, how much they offer? If it\u0027s not much, I say screw them. I never liked Biotechnica.",
+              "maleVariant": "",
+              "stringId": "1974940203432525824"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

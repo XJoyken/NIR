@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4553455Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_m_63_mex_20.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Disculpa.\u0022 b=\u0022\u0022 a=\u0022 Not in the mood.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1922903187683549188"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not now, ok?",
+              "maleVariant": "",
+              "stringId": "1922903187700326404"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Watch it, all right?",
+              "maleVariant": "",
+              "stringId": "1922903187767435268"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You insane?!",
+              "maleVariant": "",
+              "stringId": "1922903187784212484"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Hola.\u0022 b=\u0022\u0022 a=\u0022 It\u0027s me.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1922903187851321348"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen man\u2026 no\u2026 Can\u0027t today\u2026 Got a funeral\u2026 What? Yeah, I\u0027d love to\u2026 No. My brother.",
+              "maleVariant": "",
+              "stringId": "1922903187901652996"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Gracias...\u0022 b=\u0022Fuck\u2026 I mean I just can\u0027t\u2026 \u0022 a=\u0022 No\u2026 You don\u0027t have to.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1922903187935207428"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Later.",
+              "maleVariant": "",
+              "stringId": "1922903187968761860"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Argh! Not again!",
+              "maleVariant": "",
+              "stringId": "1922903188153311236"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why is this happening?!",
+              "maleVariant": "",
+              "stringId": "1922903188170088452"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can\u0027t die today!",
+              "maleVariant": "",
+              "stringId": "1922903188287528964"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My sister\u2026 She only got me!",
+              "maleVariant": "",
+              "stringId": "1922903188304306180"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I want to be alone.",
+              "maleVariant": "",
+              "stringId": "1922903188438523908"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Leave me alone.",
+              "maleVariant": "",
+              "stringId": "1922903188455301124"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

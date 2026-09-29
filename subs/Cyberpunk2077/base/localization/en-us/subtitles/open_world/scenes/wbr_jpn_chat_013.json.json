@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6456993Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, baby\u2026 listen. I\u0027d do anything... for you. Let\u0027s kick all this in the ass, huh? Fuck off to the Caymans or some--",
+              "maleVariant": "",
+              "stringId": "2159534937545416704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh-huh. An\u0027 what would the missus say?",
+              "maleVariant": "",
+              "stringId": "2167899423378821120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t worry your head about that, hotbuns... that\u0027s my thing. Get a quickie divorce... an\u0027 if she wants to battle it out, there are ways\u2026 Get my meaning?",
+              "maleVariant": "",
+              "stringId": "2167900172062085120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. Perfectly. An\u0027 I don\u0027t mean to rush you or nothin\u0027, but you just ran out your hour.",
+              "maleVariant": "",
+              "stringId": "2167901599081746432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No problem, I\u0027ll just pay you for another\u2026What\u0027d you say your name was? Candy? Mandy? Oh, what\u0027s it fuckin\u0027 matter\u2026?",
+              "maleVariant": "",
+              "stringId": "2167902374608556032"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

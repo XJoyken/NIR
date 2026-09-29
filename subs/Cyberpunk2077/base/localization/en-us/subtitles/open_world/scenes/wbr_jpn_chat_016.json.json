@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6452031Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_016.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the hell\u0027s got you so amused?",
+              "maleVariant": "",
+              "stringId": "2160297699208896512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, saw some funny-ass shit go down\u0027s all. Some juvees sportin\u0027 fake IDs tried to slink past all cool, \u0027n\u0027 like it was nobody\u0027s biz.",
+              "maleVariant": "",
+              "stringId": "2167946895585234944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I told \u0027em to spin and delta, but they was tenacious... Made their way \u0027round back \u2013 bathroom window, popped in through that.",
+              "maleVariant": "",
+              "stringId": "2167947903543595008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Guess they were itchy in heat\u2026",
+              "maleVariant": "",
+              "stringId": "2167948294788272128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027d say so. Just\u2026 once they\u0027s inside, one of those kids bumped into his mama. She\u0027d told the fam she worked at a hotel... Rough stuff, huh?",
+              "maleVariant": "",
+              "stringId": "2167948434106273792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Rough\u0027s not the word. Try disaster, sad sich.",
+              "maleVariant": "",
+              "stringId": "2167949307343589376"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

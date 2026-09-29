@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9235766Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_020.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You want her to fall in love? Choom, gotta take her somewhere dangerous.",
+              "maleVariant": "",
+              "stringId": "2162120453613400064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Really? Any suggestions? Dunno what\u0027s more her flavor \u2013 armed robbery in Kabuki or kidnapping in Vista\u2026",
+              "maleVariant": "",
+              "stringId": "2213035903114645504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, I read all about it. Take her there, shit\u0027s gonna get intense, right? Got that stress, adrenaline pumping. So, like, she connects that feeling with you and \u2013 bam! \u2013 head over heels.",
+              "maleVariant": "",
+              "stringId": "2218727353139695616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, I know! Take \u0027er up to the top floor. Catch the Pacifica glow from there, even hear some gunshots. Danger\u0027s there, but it\u0027s far away... plus it\u0027s romantic as fuck.",
+              "maleVariant": "",
+              "stringId": "2218734175393255424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tellin\u0027 ya. Human nature, choom. Hormones. Can\u0027t fight \u0027em.",
+              "maleVariant": "",
+              "stringId": "2218734365160345600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh-huh. So, uh, how\u0027s your output doin\u0027?",
+              "maleVariant": "",
+              "stringId": "2218740819791548416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Output? Nahh. Waitin\u0027 on the right girl.",
+              "maleVariant": "",
+              "stringId": "2218740956408418304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, sure....",
+              "maleVariant": "",
+              "stringId": "2218743124544819200"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

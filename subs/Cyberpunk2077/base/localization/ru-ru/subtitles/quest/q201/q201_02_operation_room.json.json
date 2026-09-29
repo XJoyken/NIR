@@ -1,0 +1,405 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.0519084Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\quest\\q201\\q201_02_operation_room.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0423 \u043C\u0435\u043D\u044F \u0447\u0442\u043E-\u0442\u043E \u0441 \u043F\u0430\u043C\u044F\u0442\u044C\u044E\u2026 \u041A\u0430\u043A \u044F \u0442\u0443\u0442 \u043E\u043A\u0430\u0437\u0430\u043B\u0430\u0441\u044C?",
+              "maleVariant": "\u0423 \u043C\u0435\u043D\u044F \u0447\u0442\u043E-\u0442\u043E \u0441 \u043F\u0430\u043C\u044F\u0442\u044C\u044E\u2026 \u041A\u0430\u043A \u044F \u0442\u0443\u0442 \u043E\u043A\u0430\u0437\u0430\u043B\u0441\u044F?",
+              "stringId": "1670478966470238208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0421\u0435\u0441\u0442\u044C.] \u0413\u0434\u0435 \u044F?",
+              "maleVariant": "",
+              "stringId": "1670479108187381764"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0423 \u043C\u0435\u043D\u044F \u043A\u0430\u043A\u043E\u0439-\u0442\u043E \u0445\u0430\u043E\u0441 \u0432 \u0433\u043E\u043B\u043E\u0432\u0435.",
+              "maleVariant": "",
+              "stringId": "1670479412526080000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0432\u0441\u0451 \u0435\u0449\u0451 \u0412\u0438?",
+              "maleVariant": "\u042F\u2026 \u042F \u0432\u0441\u0451 \u0435\u0449\u0451 \u044F?",
+              "stringId": "1670479527299014656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F\u2026 \u042F \u0441\u043B\u044B\u0448\u0443\u2026 \u043A\u0440\u0430\u0441\u043D\u044B\u0439? \u0427\u0442\u043E?..",
+              "maleVariant": "",
+              "stringId": "1670479706982998016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A \u0442\u043E\u043C\u0443 \u0436\u0435 \u043C\u043D\u043E\u0433\u0438\u0435 \u0444\u0443\u043D\u043A\u0446\u0438\u0438 \u043C\u043E\u0437\u0433\u0430 \u0435\u0449\u0451 \u043D\u0435 \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u043B\u0438\u0441\u044C.",
+              "maleVariant": "",
+              "stringId": "1670481109524701184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435\u0440\u0432\u043D\u044B\u0435 \u0438\u043C\u043F\u0443\u043B\u044C\u0441\u044B \u043F\u0435\u0440\u0435\u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u044B \u043D\u0430 \u043D\u0435\u0439\u0440\u043E\u043F\u0440\u043E\u0446\u0435\u0441\u0441\u043E\u0440. \u042D\u0442\u043E \u0432\u0440\u0435\u043C\u0435\u043D\u043D\u0430\u044F \u043C\u0435\u0440\u0430.",
+              "maleVariant": "",
+              "stringId": "1673886514619637760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u043E\u0433\u0434\u0430 \u043C\u043D\u0435 \u0436\u0434\u0430\u0442\u044C \u043F\u043E\u043B\u043D\u044B\u0439 \u043E\u0442\u0447\u0451\u0442?",
+              "maleVariant": "",
+              "stringId": "1673888667572658176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0432\u044B\u0448\u043B\u044E \u0435\u0433\u043E \u0432 \u043A\u043E\u043D\u0446\u0435 \u044D\u0442\u043E\u0439 \u043D\u0435\u0434\u0435\u043B\u0438.",
+              "maleVariant": "",
+              "stringId": "1673890973751992320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0415\u0449\u0451 \u0440\u0430\u0437 \u043F\u043E\u0437\u0434\u0440\u0430\u0432\u043B\u044F\u044E \u0441 \u0443\u0441\u043F\u0435\u0448\u043D\u043E\u0439 \u043E\u043F\u0435\u0440\u0430\u0446\u0438\u0435\u0439. \u0414\u043E \u0441\u0432\u0438\u0434\u0430\u043D\u0438\u044F.",
+              "maleVariant": "",
+              "stringId": "1673891663262015488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0435 \u0432\u043E\u0441\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F \u0443\u0442\u0440\u0430\u0447\u0435\u043D\u044B. \u041A\u0430\u043A\u0438\u0435-\u0442\u043E \u043F\u043E\u0442\u043E\u043C \u0432\u0435\u0440\u043D\u0443\u0442\u0441\u044F.",
+              "maleVariant": "",
+              "stringId": "1673901794854985728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0427\u0442\u043E \u0441 \u0414\u0436\u043E\u043D\u043D\u0438?",
+              "maleVariant": "",
+              "stringId": "1673909158744186880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410 \u0433\u0434\u0435?.. \u042D\u0442\u043E\u2026 \u0413\u0434\u0435 \u0414\u0436\u043E\u043D\u043D\u0438?",
+              "maleVariant": "",
+              "stringId": "1673909872212074496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0412\u0430\u043C \u0431\u043E\u043B\u044C\u0448\u0435 \u043D\u0438\u0447\u0435\u0433\u043E \u043D\u0435 \u0443\u0433\u0440\u043E\u0436\u0430\u0435\u0442. \u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442 \u0431\u044B\u043B \u0443\u0434\u0430\u043B\u0451\u043D \u0438\u0437 \u0432\u0441\u0435\u0445 \u0432\u0430\u0448\u0438\u0445 \u044D\u043D\u0433\u0440\u0430\u043C\u043C.",
+              "maleVariant": "",
+              "stringId": "1673910422773194752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u043E \u0435\u0441\u0442\u044C?",
+              "maleVariant": "",
+              "stringId": "1673911404022226944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u043E \u0435\u0441\u0442\u044C \u043C\u044B \u0435\u0433\u043E \u0441\u0442\u0451\u0440\u043B\u0438.",
+              "maleVariant": "",
+              "stringId": "1673911526898556928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042D\u0442\u043E \u043F\u0435\u0440\u0435\u0445\u043E\u0434\u043D\u0430\u044F \u0441\u0438\u043D\u0435\u0441\u0442\u0435\u0437\u0438\u044F. \u041F\u0440\u0438\u0448\u043B\u043E\u0441\u044C \u0441\u043E\u0437\u0434\u0430\u0442\u044C \u043D\u043E\u0432\u044B\u0435 \u0441\u0432\u044F\u0437\u0438 \u0432 \u0432\u0430\u0448\u0435\u043C \u043C\u043E\u0437\u0433\u0435.",
+              "maleVariant": "",
+              "stringId": "1673913484648669184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0421\u0435\u0441\u0442\u044C.] \u042F \u0432\u0441\u0451 \u0435\u0449\u0451 \u0412\u0438?",
+              "maleVariant": "",
+              "stringId": "1673914904672231428"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0421\u0435\u0441\u0442\u044C.] \u041E\u0447\u0435\u043D\u044C \u0445\u043E\u0447\u0435\u0442\u0441\u044F \u0441\u043F\u0430\u0442\u044C.",
+              "maleVariant": "",
+              "stringId": "1673915143076470784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0421\u0435\u0441\u0442\u044C.] \u0413\u043B\u0430\u0432\u043D\u043E\u0435, \u0447\u0442\u043E \u044F \u0436\u0438\u0432\u0430.",
+              "maleVariant": "[\u0421\u0435\u0441\u0442\u044C.] \u0413\u043B\u0430\u0432\u043D\u043E\u0435, \u0447\u0442\u043E \u044F \u0436\u0438\u0432.",
+              "stringId": "1673915618727321600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u0442\u043E \u044F?",
+              "maleVariant": "",
+              "stringId": "1673915880720326656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F\u2026 \u0436\u0438\u0432\u0430. \u042F \u0440\u0435\u0430\u043B\u044C\u043D\u043E \u0436\u0438\u0432\u0430!",
+              "maleVariant": "\u042F \u0436\u0438\u0432. \u042F \u0440\u0435\u0430\u043B\u044C\u043D\u043E \u0436\u0438\u0432!",
+              "stringId": "1673916067635290112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0427\u0442\u043E-\u0442\u043E\u2026 \u0422\u0430\u043A \u0445\u043E\u0447\u0435\u0442\u0441\u044F \u0441\u043F\u0430\u0442\u044C\u2026",
+              "maleVariant": "",
+              "stringId": "1673916161034051584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F\u2026 \u042F \u0443\u043C\u0435\u0440\u043B\u0430. \u0414\u0432\u0430\u0436\u0434\u044B.",
+              "maleVariant": "\u042F \u0443\u043C\u0435\u0440. \u0414\u0432\u0430\u0436\u0434\u044B.",
+              "stringId": "1673920486904979456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0447\u0443\u0432\u0441\u0442\u0432\u0443\u044E \u043F\u0443\u0441\u0442\u043E\u0442\u0443.",
+              "maleVariant": "",
+              "stringId": "1673926714859216896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F\u2026",
+              "maleVariant": "",
+              "stringId": "1673927155647012864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u043D\u0435 \u0442\u0430\u043A\u2026 \u043F\u0443\u0441\u0442\u043E.",
+              "maleVariant": "\u042F \u0447\u0443\u0432\u0441\u0442\u0432\u0443\u044E\u2026 \u043F\u0443\u0441\u0442\u043E\u0442\u0443.",
+              "stringId": "1673927238560014336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u0442\u043E \u044F?",
+              "maleVariant": "",
+              "stringId": "1673927661798842368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u0440\u0438\u0433\u043E\u0442\u043E\u0432\u044C\u0442\u0435 \u043A\u043E\u043C\u043D\u0430\u0442\u0443 \u043F\u0430\u0446\u0438\u0435\u043D\u0442\u0430.",
+              "maleVariant": "",
+              "stringId": "1673929914811179008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u0430\u043A \u0431\u0443\u0434\u0442\u043E \u0431\u044B \u043C\u0435\u043D\u044F\u2026 \u0420\u0430\u0441\u0442\u044F\u043D\u0443\u043B\u0438. \u0420\u0430\u0437\u043C\u0430\u0437\u0430\u043B\u0438\u2026",
+              "maleVariant": "\u0421\u043B\u043E\u0432\u043D\u043E \u043C\u0435\u043D\u044F \u043A\u0442\u043E-\u0442\u043E\u2026 \u0440\u0430\u0441\u0442\u044F\u043D\u0443\u043B.",
+              "stringId": "1673932169182470144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u043B\u0443\u0447\u0438\u043B\u043E\u0441\u044C\u2026",
+              "maleVariant": "",
+              "stringId": "1673949106570551296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0441\u043F\u0438\u0442\u0435. \u041E\u0440\u0433\u0430\u043D\u0438\u0437\u043C \u0434\u043E\u043B\u0436\u0435\u043D \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C\u0441\u044F.",
+              "maleVariant": "",
+              "stringId": "1673953917353353216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0447\u0443\u0432\u0441\u0442\u0432\u0443\u044E \u043F\u0443\u0441\u0442\u043E\u0442\u0443.",
+              "maleVariant": "",
+              "stringId": "1673954880298442756"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0445\u043E\u0447\u0443 \u0432\u044B\u0439\u0442\u0438.",
+              "maleVariant": "",
+              "stringId": "1673955156803739648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0412\u044B\u043F\u0443\u0441\u0442\u0438\u0442\u0435 \u043C\u0435\u043D\u044F.",
+              "maleVariant": "",
+              "stringId": "1673957337875374080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u043E\u043D\u0435\u0446.",
+              "maleVariant": "",
+              "stringId": "1673974453387157504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0439\u0434\u0451\u043C\u0442\u0435.",
+              "maleVariant": "",
+              "stringId": "1675197501008273408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0412\u0430\u043C \u043D\u0435\u043B\u044C\u0437\u044F \u043D\u0435\u0440\u0432\u043D\u0438\u0447\u0430\u0442\u044C. \u041D\u0435\u0439\u0440\u043E\u043F\u0440\u043E\u0446\u0435\u0441\u0441\u043E\u0440 \u0438 \u0442\u0430\u043A \u043F\u0435\u0440\u0435\u0433\u0440\u0443\u0436\u0435\u043D. \u041B\u044E\u0431\u044B\u0435 \u0441\u0442\u0440\u0435\u0441\u0441\u043E\u0432\u044B\u0435 \u0440\u0435\u0430\u043A\u0446\u0438\u0438 \u0443\u0445\u0443\u0434\u0448\u0430\u0442 \u0432\u0430\u0448\u0435 \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u0435.",
+              "maleVariant": "",
+              "stringId": "1699828269021945856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u044B \u043D\u0435 \u0437\u043D\u0430\u0435\u043C, \u043A\u043E\u0433\u0434\u0430 \u0438 \u043A\u0430\u043A \u043D\u0430\u0447\u043D\u0451\u0442\u0441\u044F \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435. \u0423\u0434\u0430\u043B\u0435\u043D\u0438\u0435 \u043E\u043F\u0443\u0445\u043E\u043B\u0435\u0439 \u043F\u0440\u043E\u0445\u043E\u0434\u0438\u043B\u043E \u0441\u043B\u043E\u0436\u043D\u043E.",
+              "maleVariant": "",
+              "stringId": "1699842694776905728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u0440\u0443\u0434\u043D\u0435\u0435 \u0432\u0441\u0435\u0433\u043E \u0434\u0430\u043B\u0430\u0441\u044C \u043E\u043F\u0435\u0440\u0430\u0446\u0438\u044F \u043D\u0430 \u044D\u043D\u0433\u0440\u0430\u043C\u043C\u0435.",
+              "maleVariant": "",
+              "stringId": "1699853927425007616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u044B \u043F\u0435\u0440\u0432\u044B\u0435, \u043A\u043E\u043C\u0443 \u0443\u0434\u0430\u043B\u043E\u0441\u044C \u0440\u0430\u0437\u0434\u0435\u043B\u0438\u0442\u044C \u043F\u0441\u0438\u0445\u0438\u0447\u0435\u0441\u043A\u0438 \u0432\u0437\u0430\u0438\u043C\u043E\u0441\u0432\u044F\u0437\u0430\u043D\u043D\u044B\u0445 \u0431\u043B\u0438\u0437\u043D\u0435\u0446\u043E\u0432.",
+              "maleVariant": "",
+              "stringId": "1699922543839305728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0445\u043E\u0436\u0435, \u0434\u0430\u0436\u0435 \u0447\u0435\u043B\u043E\u0432\u0435\u0447\u0435\u0441\u043A\u0430\u044F \u0434\u0443\u0448\u0430 \u043F\u043E\u0434\u0434\u0430\u0451\u0442\u0441\u044F \u0441\u043A\u0430\u043B\u044C\u043F\u0435\u043B\u044E.",
+              "maleVariant": "",
+              "stringId": "1699926226740207616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430, \u0432\u044B\u0432\u0435\u0434\u0438\u0442\u0435 \u043F\u0430\u0446\u0438\u0435\u043D\u0442\u043A\u0443.",
+              "maleVariant": "\u041F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430, \u0432\u044B\u0432\u0435\u0434\u0438\u0442\u0435 \u043F\u0430\u0446\u0438\u0435\u043D\u0442\u0430.",
+              "stringId": "1699937392631767040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0416\u0443\u0440\u043D\u0430\u043B.",
+              "maleVariant": "",
+              "stringId": "1699938451995516928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0411\u0443\u0434\u0435\u0442 \u043B\u0438 \u043A\u043E\u0440\u0430\u0431\u043B\u044C \u0422\u0435\u0441\u0435\u044F, \u0440\u0430\u0437\u0431\u0438\u0442\u044B\u0439 \u0438 \u0441\u043E\u0431\u0440\u0430\u043D\u043D\u044B\u0439 \u0437\u0430\u043D\u043E\u0432\u043E, \u0442\u0435\u043C \u0436\u0435 \u0441\u0430\u043C\u044B\u043C \u043A\u043E\u0440\u0430\u0431\u043B\u0451\u043C?",
+              "maleVariant": "",
+              "stringId": "1699939262536376320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u044B \u0441\u043C\u043E\u0436\u0435\u043C \u0443\u0431\u0435\u0434\u0438\u0442\u044C\u0441\u044F \u043B\u0438\u0448\u044C \u043F\u043E \u043E\u043A\u043E\u043D\u0447\u0430\u043D\u0438\u0438 \u043E\u0431\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u044F.",
+              "maleVariant": "",
+              "stringId": "1700840523825700864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u041B\u0435\u0447\u044C \u0441\u043F\u0430\u0442\u044C.]",
+              "maleVariant": "",
+              "stringId": "1711435477583630336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430, \u043E\u0442\u0434\u043E\u0445\u043D\u0438\u0442\u0435. \u0421\u043A\u043E\u0440\u043E \u043A \u0432\u0430\u043C \u043F\u0440\u0438\u0434\u0451\u0442 \u0434\u043E\u043A\u0442\u043E\u0440.",
+              "maleVariant": "",
+              "stringId": "1711435477650739248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0412\u0441\u0442\u0430\u0442\u044C.]",
+              "maleVariant": "",
+              "stringId": "1721727371584430084"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0412\u0441\u0442\u0430\u0442\u044C.]",
+              "maleVariant": "",
+              "stringId": "1721857132998647812"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u0435\u043D\u044F \u0441\u0435\u0439\u0447\u0430\u0441 \u0432\u044B\u0440\u0432\u0435\u0442\u2026",
+              "maleVariant": "",
+              "stringId": "1723124201096241152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0412\u0441\u0451 \u0432 \u043F\u043E\u0440\u044F\u0434\u043A\u0435.",
+              "maleVariant": "",
+              "stringId": "1723163488202285056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435\u0442\u2026",
+              "maleVariant": "",
+              "stringId": "1732979375323242496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0418\u0434\u0438 \u0441\u044E\u0434\u0430.",
+              "maleVariant": "",
+              "stringId": "1741397325216702464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u044B \u0438\u0434\u0451\u0448\u044C?",
+              "maleVariant": "",
+              "stringId": "1741405516960849920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0414\u0430\u0436\u0435 \u0432 \u041A\u0438\u043E\u0442\u043E\u2026",
+              "maleVariant": "",
+              "stringId": "1741789036015857664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0441\u043B\u0435 \u043F\u0435\u0441\u043D\u0438 \u043A\u0443\u043A\u0443\u0448\u043A\u0438\u2026",
+              "maleVariant": "",
+              "stringId": "1741789036032634880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u043E\u0441\u043A\u0430 \u043F\u043E \u041A\u0438\u043E\u0442\u043E.",
+              "maleVariant": "",
+              "stringId": "1741789036032634896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410?",
+              "maleVariant": "",
+              "stringId": "1741789036032634912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0442\u0435\u0431\u044F \u0436\u0434\u0443.",
+              "maleVariant": "",
+              "stringId": "1864913765634105344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042D-\u044D-\u044D\u2026",
+              "maleVariant": "",
+              "stringId": "2231674270346350596"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u041F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0432 \u0437\u0435\u0440\u043A\u0430\u043B\u043E.]",
+              "maleVariant": "",
+              "stringId": "2329149310134202368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u041E\u0442\u043E\u0439\u0442\u0438 \u043E\u0442 \u0437\u0435\u0440\u043A\u0430\u043B\u0430.]",
+              "maleVariant": "",
+              "stringId": "2329149310301974528"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

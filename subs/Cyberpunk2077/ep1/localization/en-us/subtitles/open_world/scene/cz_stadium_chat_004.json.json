@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5950411Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_004.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So I\u2019s having a drink, eating locust pepperoni pizza, watching Watson Whore re-runs... maxin\u2019 relaxin\u2019.",
+              "maleVariant": "",
+              "stringId": "3263623723627388928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When suddenly... BAM! Huge explosion, smoke, shattered glass everywhere... I jump up, thinking BARGHEST finally came for my old man...",
+              "maleVariant": "",
+              "stringId": "3276823300621639680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Buuut turns out, it was that presidential shuttle that done crashed.",
+              "maleVariant": "",
+              "stringId": "3276827254759792640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mmm... sounds nova.",
+              "maleVariant": "",
+              "stringId": "3276830019292667904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh. Right. Fucking chaos, that was.",
+              "maleVariant": "",
+              "stringId": "3276837285639135232"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

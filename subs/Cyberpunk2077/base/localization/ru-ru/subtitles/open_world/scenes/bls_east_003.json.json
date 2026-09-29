@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:17.3436678Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\bls_east_003.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u0430, \u0434\u0430 \u043E\u043D \u043D\u0438\u043A\u043E\u0433\u0434\u0430 \u0438 \u043D\u0435 \u0432\u044B\u0441\u0435\u043B\u044F\u043B\u0441\u044F.",
+              "maleVariant": "",
+              "stringId": "1973539759203590144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410 \u044F \u0442\u0430\u043A \u0441\u043A\u0430\u0436\u0443: \u0445\u0432\u0430\u0442\u0438\u0442 \u043F\u0440\u0438\u043D\u0438\u043C\u0430\u0442\u044C \u043A \u0441\u0435\u0431\u0435 \u0433\u043E\u0440\u043E\u0434\u0441\u043A\u0438\u0445.",
+              "maleVariant": "",
+              "stringId": "1976260875323723776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E\u043D\u0438 \u043D\u0435 \u0432\u043F\u0438\u0441\u044B\u0432\u0430\u044E\u0442\u0441\u044F. \u041D\u0430\u0440\u0443\u0448\u0430\u044E\u0442 \u043F\u0440\u0430\u0432\u0438\u043B\u0430.",
+              "maleVariant": "",
+              "stringId": "1976282677701791744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0414\u0443\u043C\u0430\u044E\u0442 \u0442\u043E\u043B\u044C\u043A\u043E \u043E \u0441\u0435\u0431\u0435. \u041D\u0438\u043A\u0430\u043A\u043E\u0433\u043E \u0443\u0432\u0430\u0436\u0435\u043D\u0438\u044F \u043A\u2026",
+              "maleVariant": "",
+              "stringId": "1976282701894537216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u0430-\u0445\u0430-\u0445\u0430, \u0442\u044B \u043A\u043E\u0433\u0434\u0430 \u0441\u0442\u0430\u043B \u0442\u0430\u043A\u0438\u043C \u0437\u0430\u043D\u0443\u0434\u043E\u0439? \u0412 \u0442\u0435\u0431\u044F \u043A\u0430\u043A \u0441\u0442\u0430\u0440\u044B\u0439 \u0434\u0435\u0434 \u0432\u0441\u0435\u043B\u0438\u043B\u0441\u044F.",
+              "maleVariant": "",
+              "stringId": "1976282743216820224"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

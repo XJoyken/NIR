@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6368623Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_031.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ooo, preem spot, this! Let\u0027s go \u2013 quick throwie and we delta!",
+              "maleVariant": "",
+              "stringId": "2160393552460292096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You fuckin\u0027 daffy?! Way too out front, dawg.",
+              "maleVariant": "",
+              "stringId": "2196958980709130240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s the fuckin\u0027 idea, man, tags should be seen.",
+              "maleVariant": "",
+              "stringId": "2196989899557937152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t want everyone seein\u0027 yours. This here\u0027s Tyger terrain.",
+              "maleVariant": "",
+              "stringId": "2196992136816467968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, and?",
+              "maleVariant": "",
+              "stringId": "2197022855345315840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Slim Cindy thought she was clever, too. Tygers grabbed her, broke her arms, left their own tag on her forehead... with a shiv.",
+              "maleVariant": "",
+              "stringId": "2197025141274550272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, whatever. But know what? You\u0027re a pussy.",
+              "maleVariant": "",
+              "stringId": "2197025634289819648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Rather be a pussy now than be a pussy in a bucket hat the rest of my days.",
+              "maleVariant": "",
+              "stringId": "2197025747821240320"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

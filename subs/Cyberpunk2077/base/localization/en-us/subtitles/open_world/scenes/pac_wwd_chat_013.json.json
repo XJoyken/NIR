@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6222211Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ooh, we\u0027re lookin\u0027 pale today. Hangover?",
+              "maleVariant": "",
+              "stringId": "2179584123720032256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, just couldn\u0027t sleep. Again with the screaming, the shouting, the fighting...",
+              "maleVariant": "",
+              "stringId": "2211154351943802880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, typical. Listen, get me some more of those stones, will ya? Pay by the piece.",
+              "maleVariant": "",
+              "stringId": "2212954295210041344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, but... The hell you need all those rocks for?",
+              "maleVariant": "",
+              "stringId": "2212958778333814784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Soak up the bad energy.",
+              "maleVariant": "",
+              "stringId": "2212959325958922240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hah, wow. Maybe you should shove \u0027em up your ass, grab the bad vibes there, too.",
+              "maleVariant": "",
+              "stringId": "2212959522856329216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, relax. Look, I got a regular client. Corpo in a stiff suit.",
+              "maleVariant": "",
+              "stringId": "2212960260533739520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh heh, what a gonk. Guess he earned it though. Anyway, see if you can get me somethin\u0027 off him too.",
+              "maleVariant": "",
+              "stringId": "2212961167543590912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Find your own rich gonk. Can grab one at random. Guarantee they\u0027re all fucked in the head in some way.",
+              "maleVariant": "",
+              "stringId": "2212963454110359552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gonna live to see tomorrow only thanks to my magic stones and his sealed windows. Faith works miracles, tellin\u0027 ya.",
+              "maleVariant": "",
+              "stringId": "2212966842738892800"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

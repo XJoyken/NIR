@@ -1,0 +1,117 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.7210588Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\mq028\\mq028_04_idle.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, no, no... I don\u0027t fucking believe it...",
+              "maleVariant": "",
+              "stringId": "1915688183927054336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Get the fuck away from me!",
+              "maleVariant": "",
+              "stringId": "1915692687300927488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Smiiiile! You\u0027re a star!",
+              "maleVariant": "",
+              "stringId": "1915705332120854528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where the muthafuckin\u0027 po-lice at, huh?!",
+              "maleVariant": "",
+              "stringId": "1915714490551410688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I knew you\u0027d come through. You\u0027re amazing!",
+              "maleVariant": "",
+              "stringId": "1925597937138835456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good work, V. You deserve a medal.",
+              "maleVariant": "",
+              "stringId": "1925599830749650944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Back to our convo.",
+              "maleVariant": "",
+              "stringId": "1927405704006770692"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Approach]",
+              "maleVariant": "",
+              "stringId": "1927406878093123588"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Talk]",
+              "maleVariant": "",
+              "stringId": "1927407948563390468"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where were we?",
+              "maleVariant": "",
+              "stringId": "1927408873390645252"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Talk]",
+              "maleVariant": "",
+              "stringId": "1927409917386465280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Looks like Kerry was totally wrong about you.",
+              "maleVariant": "",
+              "stringId": "1957666377512951808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Talk]",
+              "maleVariant": "",
+              "stringId": "1957666407997153280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey. You all right?",
+              "maleVariant": "Hey. Are you all right?",
+              "stringId": "2472205548823683072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now that that\u0027s over, you OK?",
+              "maleVariant": "",
+              "stringId": "2472206575018876928"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

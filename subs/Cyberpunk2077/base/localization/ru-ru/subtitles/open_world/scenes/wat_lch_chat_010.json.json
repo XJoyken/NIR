@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.3979476Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\wat_lch_chat_010.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E\u0433\u043E! \u0421\u043C\u043E\u0442\u0440\u0438! 308-\u0439 \u043A\u0430\u043B\u0438\u0431\u0440!",
+              "maleVariant": "",
+              "stringId": "1827244266865942528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0414\u0430\u043C \u0437\u0430 \u043D\u0435\u0433\u043E \u043F\u044F\u0442\u044C \u0448\u0442\u0443\u043A \u0434\u0435\u0432\u044F\u0442\u043E\u0433\u043E.",
+              "maleVariant": "",
+              "stringId": "1827247383133151232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435, \u043D\u0435 \u0433\u043E\u0434\u0438\u0442\u0441\u044F! \u041F\u043E\u043C\u0435\u043D\u044F\u044E \u0442\u043E\u043B\u044C\u043A\u043E \u043D\u0430 \u043C\u0430\u0433\u043D\u0438\u0442\u043A\u0443 \u00AB\u0410\u0440\u0430\u0441\u0430\u043A\u0438\u00BB.",
+              "maleVariant": "",
+              "stringId": "1827247555737149440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0438\u043A\u043E\u0433\u0434\u0430!",
+              "maleVariant": "",
+              "stringId": "1827247770753949696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0420\u0435\u0431\u0437\u044F, \u044F \u0433\u0440\u0430\u043D\u0430\u0442\u0443 \u043D\u0430\u0448\u0451\u043B!",
+              "maleVariant": "",
+              "stringId": "1827247953826930688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410 \u043D\u0443 \u0434\u0430\u0439 \u043F\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C!",
+              "maleVariant": "",
+              "stringId": "1827248352201924608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435 \u043F\u043E\u043A\u0430\u0436\u0443!",
+              "maleVariant": "",
+              "stringId": "1827248553276858368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0442\u043E\u043C\u0443 \u0447\u0442\u043E \u0432\u0440\u0451\u0448\u044C, \u043D\u0438\u0447\u0435\u0433\u043E \u0442\u044B \u043D\u0435 \u043D\u0430\u0448\u0451\u043B!",
+              "maleVariant": "",
+              "stringId": "1827248776598380544"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

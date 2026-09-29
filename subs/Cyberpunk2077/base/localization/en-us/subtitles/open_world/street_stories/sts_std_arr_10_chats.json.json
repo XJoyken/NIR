@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9294071Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_std_arr_10_chats.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You know what your problem is, Diaz?",
+              "maleVariant": "",
+              "stringId": "1562039153359024128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes, sir.",
+              "maleVariant": "",
+              "stringId": "1562044224289337344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I understand, sir.",
+              "maleVariant": "",
+              "stringId": "1562046089630543872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One more screw-up like last week and you\u0027ll be pounding the pavement.",
+              "maleVariant": "",
+              "stringId": "1832938095933419520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One word from me and you\u0027re gone from the system. Poof! And nobody\u0027d even realize it, \u0027cause someone just like you\u0027ll take your place. Heh, probably even look the same.",
+              "maleVariant": "",
+              "stringId": "1832939049634263040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Today wasn\u0027t too bad, though. Now back to work.",
+              "maleVariant": "",
+              "stringId": "1832939448227360768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You, your family\u0027s insurance, your rent relief \u2013 all of it. All swirling down the toilet bowl of your pathetic life.",
+              "maleVariant": "",
+              "stringId": "1923069242860236800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This city\u0027s swarming with people like you. Streetscum by the thousands, ready to follow the most basic of instructions.",
+              "maleVariant": "",
+              "stringId": "1923073173610950656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Right away, sir. Thank you.",
+              "maleVariant": "",
+              "stringId": "1923076514860625920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Another inspection? But-- But I\u0027m supposed to be gone in an hour! I... I\u0027m gonna lose my job!",
+              "maleVariant": "",
+              "stringId": "1996765512871145472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Find someone who gives a shit.",
+              "maleVariant": "",
+              "stringId": "1996765961946886144"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

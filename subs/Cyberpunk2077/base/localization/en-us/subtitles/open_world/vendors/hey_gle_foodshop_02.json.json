@@ -1,0 +1,141 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9495067Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\hey_gle_foodshop_02.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What do you have that\u0027s good?",
+              "maleVariant": "",
+              "stringId": "1563353594227560452"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who\u0027s bar is this?",
+              "maleVariant": "",
+              "stringId": "1563354641998254080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Does Alvarado come here?",
+              "maleVariant": "",
+              "stringId": "1563354741638139904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You servin\u0027 decent drinks here?",
+              "maleVariant": "",
+              "stringId": "1567899730927439872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who\u0027s bar is this?",
+              "maleVariant": "",
+              "stringId": "1567899978039054336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Javier Alvarado. He come here often?",
+              "maleVariant": "",
+              "stringId": "1567900029108899840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Always.",
+              "maleVariant": "",
+              "stringId": "1567902269085339648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why, you wanna complain about the selection? Decoration? Maybe the barkeep?",
+              "maleVariant": "",
+              "stringId": "1567903222433861632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, what \u2013 \u0027cause I tend a Mexican bar, I\u0027m supposed to know every single Javier in the whole goddamn city, huh?",
+              "maleVariant": "",
+              "stringId": "1567904140701224960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No problem.",
+              "maleVariant": "",
+              "stringId": "1922661415300636676"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could use a drink.",
+              "maleVariant": "",
+              "stringId": "1935648808663166980"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You might know this particular Javier.",
+              "maleVariant": "",
+              "stringId": "1984898259925725184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When you work here as long as I have, you learn that it\u0027s better not to remember last names. Or faces.",
+              "maleVariant": "",
+              "stringId": "1984899080482582528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just curious, is all.",
+              "maleVariant": "",
+              "stringId": "1984908922215591936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t look like the type to ask about throwing a Quincea\u00F1era for her daughter.",
+              "maleVariant": "Don\u0027t look like the type to ask about throwing a Quincea\u00F1era for his daughter.",
+              "stringId": "1984909421287436288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Besides, trust me, there are a lot of reasons you don\u0027t wanna meet the boss.",
+              "maleVariant": "",
+              "stringId": "1984910843441704960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Drink]",
+              "maleVariant": "",
+              "stringId": "4108571656794812416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Step away from bar]",
+              "maleVariant": "",
+              "stringId": "4108572562814808064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Sit at bar] Could use a drink.",
+              "maleVariant": "",
+              "stringId": "4115800971752124416"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

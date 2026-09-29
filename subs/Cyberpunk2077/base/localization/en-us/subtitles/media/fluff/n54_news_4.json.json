@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6654336Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\n54_news_4.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, I\u0027m Gillean Jordan. Welcome to the world report on N54 News.",
+              "maleVariant": "",
+              "stringId": "1771917816745598976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The Western Corporate States recently announced a new visa program.",
+              "maleVariant": "",
+              "stringId": "1791021670769938432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Persons intending to relocate there must first find a sponsor from among WCS-affiliated companies.",
+              "maleVariant": "",
+              "stringId": "1791021843659149312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Following a twenty-year employment period within the WCS, visa-holders can earn the right to permanent residence, a marriage license, and a single-child permit.",
+              "maleVariant": "",
+              "stringId": "1791022022403608576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In Northern Europe, the humanitarian crisis has worsened. Refugees from flooded regions in Belgium and the Netherlands continue to pour into Scandinavia.",
+              "maleVariant": "",
+              "stringId": "1791022178767261696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sweden has responded with force, sinking over a dozen refugee vessels in recent weeks. Despite humanitarian efforts, nearly sixty people have been killed.",
+              "maleVariant": "",
+              "stringId": "1791022343066537984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Have we found Heaven on Earth? Permanent human settlement on Antarctica is celebrating ten years today.",
+              "maleVariant": "",
+              "stringId": "1791022506526953472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A wealth of natural resources hidden under the ice has spurred on the continent\u0027s rapid economic development.",
+              "maleVariant": "",
+              "stringId": "1791022717265563648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Though some environmental degradation has occurred as a result, inhabitants of the South Pole are still enjoying life as Antarctica\u0027s first dollhouse was recently opened.",
+              "maleVariant": "",
+              "stringId": "1791022873092345856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But perhaps most appealing to locals and newcomers alike is the astonishingly low crime level. Antarcticans enjoy a murder rate of only 70 per 100,000 residents.",
+              "maleVariant": "",
+              "stringId": "1791023145000685568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thank you for watching N54 News. We\u0027ll see you next time.",
+              "maleVariant": "",
+              "stringId": "1791023342904725504"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

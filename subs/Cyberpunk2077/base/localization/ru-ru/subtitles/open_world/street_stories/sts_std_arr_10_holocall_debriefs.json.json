@@ -1,0 +1,33 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.6353804Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\street_stories\\sts_std_arr_10_holocall_debriefs.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0417\u043D\u0430\u0435\u0448\u044C, \u0432\u043E\u0442 \u043F\u043E\u0441\u043B\u0435 \u0442\u0430\u043A\u0438\u0445 \u0437\u0430\u043A\u0430\u0437\u043E\u0432 \u044F \u0433\u043E\u0432\u043E\u0440\u044E \u0441\u0435\u0431\u0435: \u00AB\u041A\u0430\u043A \u0445\u043E\u0440\u043E\u0448\u043E, \u0447\u0442\u043E \u0443 \u043C\u0435\u043D\u044F \u0435\u0441\u0442\u044C \u0412\u0438\u00BB. \u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0439 \u0432 \u0442\u043E\u043C \u0436\u0435 \u0434\u0443\u0445\u0435. \u0417\u0430\u043A\u0440\u044B\u0432\u0430\u044E \u0437\u0430\u043A\u0430\u0437.",
+              "maleVariant": "",
+              "stringId": "2328774455438831620"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

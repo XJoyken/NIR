@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5849867Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_018.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u2019ve been selling wares from the back of my van for the better part of the year and then suddenly... bam! Vacant stand! Paid the deposit immediately.",
+              "maleVariant": "",
+              "stringId": "3265265640702287872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Right.",
+              "maleVariant": "",
+              "stringId": "3288473906117517312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who rented this place before? I guess they didn\u2019t do a good job, ha, ha...",
+              "maleVariant": "",
+              "stringId": "3288477684078125056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022carnala\u0022 b=\u0022Ask questions like that and your stand will be vacant in no time, \u0022 a=\u0022.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3288478540789882880"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

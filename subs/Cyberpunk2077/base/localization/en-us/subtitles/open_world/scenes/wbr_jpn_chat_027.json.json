@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6378437Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_027.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You replace your eyes, yet know not how to see.",
+              "maleVariant": "",
+              "stringId": "2160361409076043776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You replace your legs, yet have nowhere to run.",
+              "maleVariant": "",
+              "stringId": "2179730189113987072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You replace your hearts, yet you feel nothing.",
+              "maleVariant": "",
+              "stringId": "2179730455133523968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ve come to believe in coin as the ultimate solution to any problem.",
+              "maleVariant": "",
+              "stringId": "2179733249563398144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But the void within you billions of eurodollars could not fill. Good folk, this is not the path.",
+              "maleVariant": "",
+              "stringId": "2179744788227919872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Succumb not to the baseness of flesh. Abandon the superficial and delve into your minds. Converse. Love one another.",
+              "maleVariant": "",
+              "stringId": "2179745037872893952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The one opposite is not your foe but a wellspring of joy. The one beside you completes you.",
+              "maleVariant": "",
+              "stringId": "2179745209671585792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "To engage with him, with her, is to be happy. For happy are we who have the good fortune to care for another.",
+              "maleVariant": "",
+              "stringId": "2179754241434161152"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

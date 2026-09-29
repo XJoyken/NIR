@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.7914541Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\std_arr_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3053\u3053\u3088\u3001\u3053\u3053\uFF01 \u3042\u306E\u4EBA\u305F\u3061\u304C\u30E9\u30A4\u30D6\u3092\u3057\u305F\u5E97\u306B\u81EA\u5206\u304C\u3044\u308B\u306A\u3093\u3066\uFF01\u0022 t=\u0022\u0417\u0434\u0435\u0441\u044C! \u041F\u0440\u044F\u043C\u043E \u0437\u0434\u0435\u0441\u044C \u0443 \u043D\u0438\u0445 \u0431\u044B\u043B \u043A\u043E\u043D\u0446\u0435\u0440\u0442!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2167890254985875456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C-\u043C-\u043C, \u0441\u0443\u043F\u0435\u0440\u2026 \u041C\u043E\u0436\u0435\u0442, \u043F\u043E\u0439\u0434\u0451\u043C \u0443\u0436\u0435?",
+              "maleVariant": "",
+              "stringId": "2214431610316886016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3082\u3046\u3001\u51B7\u305F\u3044\u306A\u0022 t=\u0022\u0411\u043B\u0438\u043D, \u0441\u043A\u0443\u0447\u043D\u043E \u0441 \u0442\u043E\u0431\u043E\u0439.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221584187127074816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0431\u044B\u043B\u0430 \u043D\u0430 \u043A\u043E\u043D\u0446\u0435\u0440\u0442\u0430\u0445 \u043C\u0438\u043B\u043B\u0438\u043E\u043D \u0440\u0430\u0437, \u044F \u043B\u044E\u0431\u043B\u044E \u043A\u043E\u043D\u0446\u0435\u0440\u0442\u044B. \u041C\u043E\u0436\u0435\u0442, \u0435\u0441\u043B\u0438 \u0431\u044B \u044F \u0431\u044B\u043B\u0430 \u043D\u0430\u0438\u0432\u043D\u043E\u0439 \u0434\u0443\u0440\u043E\u0447\u043A\u043E\u0439, \u044F \u0431\u044B \u0442\u043E\u0436\u0435 \u043E\u0445\u0440\u0435\u043D\u0435\u0432\u0430\u043B\u0430.",
+              "maleVariant": "",
+              "stringId": "2221584597598441472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u043E \u044D\u0442\u043E \u043C\u0435\u0441\u0442\u043E \u0443 \u043D\u0430\u0441 \u0443\u0436\u0435 \u0437\u0430\u043D\u044F\u0442\u043E.",
+              "maleVariant": "",
+              "stringId": "2221594023155830784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30B8\u30E7\u30CB\u30FC\u304C\u6F14\u3063\u305F\u306E\u3088\u3002\u3008Samurai\u3009\u3068\u0022 t=\u0022\u0417\u0434\u0435\u0441\u044C \u0438\u0433\u0440\u0430\u043B \u0414\u0436\u043E\u043D\u043D\u0438. \u0421 \u00AB\u0421\u0430\u043C\u0443\u0440\u0430\u0435\u043C\u00BB.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221594210775437312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0418 \u0447\u0442\u043E?",
+              "maleVariant": "",
+              "stringId": "2221594701509005312"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

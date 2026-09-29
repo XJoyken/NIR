@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9310751Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_001.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yo! I got an idea!",
+              "maleVariant": "",
+              "stringId": "1831638961926823936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Braindance, but for colorblind chooms: \u0022Live in real color!\u0022 Hella preem, right?",
+              "maleVariant": "",
+              "stringId": "1831644584793989120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, there\u0027s implants that\u0027ll let you see fuckin\u0027 UV if you want\u2026",
+              "maleVariant": "",
+              "stringId": "1831645526666895360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right \u2013 you\u0027re watching a movie, but through someone else\u0027s eyes. Like, didn\u0027t get it? Try our critic\u0027s sensory data!",
+              "maleVariant": "",
+              "stringId": "1831646206177697792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why the hell would I want some intellectual shit like that?",
+              "maleVariant": "",
+              "stringId": "1831646424768045056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s like, analysis, choom, truth in art...",
+              "maleVariant": "",
+              "stringId": "1831646946422022144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027d rather get some chick\u0027s orgasm or be, like, a suicide bomber \u2013 John said it\u0027s fuckin\u0027 awesome, by the way\u2026 or\u2026",
+              "maleVariant": "",
+              "stringId": "1831647088407601152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know! Lions! When they go in for the kill!",
+              "maleVariant": "",
+              "stringId": "1831647274735362048"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

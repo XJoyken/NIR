@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.8680600Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\community\\e3_q110_butchery_balcony_chat.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Y\u00E8 li te Gunther Street. Koulye a, yo ap limen isit la, tou.\u0022 t=\u0022\u0412\u0447\u0435\u0440\u0430 \u043D\u0430 \u0413\u044E\u043D\u0442\u0435\u0440-\u0441\u0442\u0440\u0438\u0442 \u043F\u043E\u0434\u0436\u0438\u0433\u0430\u043B\u0438, \u0430 \u0441\u0435\u0433\u043E\u0434\u043D\u044F \u043A \u043D\u0430\u043C \u043F\u0440\u0438\u0448\u043B\u0438.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1734468125457960960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Nou ta dwe vide gaz sou yo. Boule yo tankou bal\u00E8n.\u0022 t=\u0022\u042F \u0431\u044B \u044D\u0442\u0438\u0445 \u0437\u0430\u0441\u0440\u0430\u043D\u0446\u0435\u0432 \u0441\u0430\u043C\u0438\u0445 \u043F\u043E\u0434\u043E\u0436\u0433\u043B\u0430, \u043A\u0430\u043A \u0441\u0432\u0435\u0447\u043A\u0438.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1734476013651939328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Ou panse li jis k\u00E8k timoun estipid?\u0022 t=\u0022\u0422\u044B \u0434\u0443\u043C\u0430\u0435\u0448\u044C, \u044D\u0442\u043E \u0434\u0435\u0442\u0438 \u0431\u0430\u043B\u0443\u044E\u0442\u0441\u044F?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1734542113836158976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Li evidan. Ou pa?\u0022 t=\u0022\u0421\u0430\u043C\u043E \u0441\u043E\u0431\u043E\u0439. \u0410 \u0442\u044B?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1734543305337262080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Pet\u00E8t yon moun vle f\u00E8 nou p\u00E8.\u0022 t=\u0022\u042F \u0434\u0443\u043C\u0430\u044E, \u043A\u0442\u043E-\u0442\u043E \u0445\u043E\u0447\u0435\u0442 \u043D\u0430\u0441 \u0432\u044B\u043A\u0443\u0440\u0438\u0442\u044C.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1734543618299449344"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6179620Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_ferronia_downes_chat_016.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No fair! You were BARGHEST yesterday! It\u0027s my turn now!",
+              "maleVariant": "",
+              "stringId": "3547750704200892416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine, then I get the hotel.",
+              "maleVariant": "",
+              "stringId": "3547834309262524416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No! BARGHEST is in the hotel! You\u0027re a scav! Scavs go somewhere else!",
+              "maleVariant": "",
+              "stringId": "3561060738389905408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But that\u0027s no fair... If you get the hotel, then I don\u0027t stand a chance.",
+              "maleVariant": "",
+              "stringId": "3561061838622953472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good, \u0027cause you\u0027ll be a scav and I\u0027ll be BARGHEST and kill you all! Kah kah ka-kah!",
+              "maleVariant": "",
+              "stringId": "3561063818351218688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stupid! Ugh. Whatever.",
+              "maleVariant": "",
+              "stringId": "3561064562554966016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Imma call Hansen... pssht \u0022Hey! We\u0027re gonna zero those gonks and then delta back to base! Copy! Ten four! Over!\u0022",
+              "maleVariant": "",
+              "stringId": "3561067647499112448"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

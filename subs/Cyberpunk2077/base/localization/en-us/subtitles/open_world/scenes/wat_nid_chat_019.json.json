@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6788008Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_019.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Michelle! Michelle, you here...? Michelle, say something! Please!",
+              "maleVariant": "",
+              "stringId": "2156413510719365120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They didn\u0027t do a thing. They couldn\u0027t have. Your kidneys are acting up... Whatta they need sick kidneys for?",
+              "maleVariant": "",
+              "stringId": "2170759751522828288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t... This isn\u0027t a joke, all right? Say something... Anything.",
+              "maleVariant": "",
+              "stringId": "2170760212694941696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can find you that way... And we\u0027ll go home.",
+              "maleVariant": "",
+              "stringId": "2170760391472955392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll take ya to the movies like you wanted. Your choice! Just please... say something!",
+              "maleVariant": "",
+              "stringId": "2170760449723449344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Michelle, please!",
+              "maleVariant": "",
+              "stringId": "2170760503158882304"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

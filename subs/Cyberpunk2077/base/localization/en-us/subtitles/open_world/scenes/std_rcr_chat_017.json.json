@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0390447Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So... Militech made me an offer.",
+              "maleVariant": "",
+              "stringId": "2167595004638023680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Pipe the fuck down...",
+              "maleVariant": "",
+              "stringId": "2214549718478196736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think I should take it? Should I tell Tom? Feel like I kinda owe it to him \u2013 after all, he hired me\u2026",
+              "maleVariant": "",
+              "stringId": "2229135248905834496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What? Don\u0027t be gonk. How much more they offer you?",
+              "maleVariant": "",
+              "stringId": "2229137906702061568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sixty percent.",
+              "maleVariant": "",
+              "stringId": "2229139635845828608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sixty?! All right, here\u0027s what\u0027s gonna happen. You get them to make me the same offer, or I\u0027ll tell everyone you contacted Militech. I don\u0027t have to remind you what Arasaka does to spies, do I?",
+              "maleVariant": "",
+              "stringId": "2229139870458417152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait... what? You\u0027re joking, right?",
+              "maleVariant": "",
+              "stringId": "2229143487072538624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What can I say... shoulda kept your mouth shut.",
+              "maleVariant": "",
+              "stringId": "2229144870169448448"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

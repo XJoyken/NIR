@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.9518627Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\conversation_street_new_tcl_08.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30D5\u30A1\u30D2\u30FC\u30BF\u5E97\u306E\u524D\u3067\u4EF2\u9593\u304C\u6483\u305F\u308C\u305F\u3089\u3057\u3044\u3002\u304D\u3063\u3068\u30F4\u30A1\u30EC\u30F3\u30C6\u30A3\u30FC\u30CE\u30BA\u306E\u4ED5\u696D\u3060\u0022 t=\u0022\u0421\u043B\u044B\u0448\u0430\u043B, \u043E\u0434\u043D\u043E\u0433\u043E \u043D\u0430\u0448\u0435\u0433\u043E \u0437\u0430\u0432\u0430\u043B\u0438\u043B\u0438? \u041D\u0430\u043F\u0440\u043E\u0442\u0438\u0432 \u044D\u0442\u043E\u0439 \u0437\u0430\u0431\u0435\u0433\u0430\u043B\u043E\u0432\u043A\u0438 \u0441 \u0444\u0430\u0445\u0438\u0442\u0430\u0441. \u0417\u043D\u0430\u0447\u0438\u0442, \u00AB\u0412\u0430\u043B\u0435\u043D\u0442\u0438\u043D\u043E\u00BB.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276540097515134984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u76F8\u5909\u308F\u3089\u305A\u306E\u5358\u7D30\u80DE\u3076\u308A\u3060\u306A\u3002\u3042\u308A\u3083\u7C9B\u6E05\u3060\u3002\u3042\u3044\u3064\u306FNCPD\u306E\u30B9\u30D1\u30A4\u3060\u3063\u305F\u3093\u3060\u3088\u0022 t=\u0022\u0414\u043B\u044F \u0442\u0435\u0431\u044F \u0435\u0441\u043B\u0438 \u0444\u0430\u0445\u0438\u0442\u0430\u0441, \u0442\u043E \u043E\u0431\u044F\u0437\u0430\u0442\u0435\u043B\u044C\u043D\u043E \u00AB\u0412\u0430\u043B\u0435\u043D\u0442\u0438\u043D\u043E\u00BB? \u042D\u0442\u043E \u043C\u044B \u0435\u0433\u043E \u0443\u0431\u0440\u0430\u043B\u0438. \u0427\u0443\u0432\u0430\u043A \u043A\u043E\u043F\u0430\u043C \u0441\u0442\u0443\u0447\u0430\u043B.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276540097515134996"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

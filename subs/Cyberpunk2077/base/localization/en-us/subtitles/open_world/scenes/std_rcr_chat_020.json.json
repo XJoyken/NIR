@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0378042Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_020.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Of course we love kids, but let\u0027s put our feelings to the side for a second and think \u2013 logically, pragmatically \u2013 about profit potential.",
+              "maleVariant": "",
+              "stringId": "2167629246113796096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Children are the future, right? And you have to invest in that future. Those are just facts.",
+              "maleVariant": "",
+              "stringId": "2214568800497799168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s your point?",
+              "maleVariant": "",
+              "stringId": "2214568827878215680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m offering you the unique opportunity to join the \u0022Power to the Pupil\u0022 program. We\u0027ll equip your students with the latest Militech implants. Arms, optics, high-speed neural pathways. I could go on.",
+              "maleVariant": "",
+              "stringId": "2229048097526616064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And what do teachers get out of it?",
+              "maleVariant": "",
+              "stringId": "2229049106726490112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m so glad you asked. Pride, for starters. Seeing your students reach beyond their potential is every teacher\u0027s dream, am I right?",
+              "maleVariant": "",
+              "stringId": "2229053210316083200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And besides that?",
+              "maleVariant": "",
+              "stringId": "2229053518748422144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You have a thirst for knowledge \u2013 I admire that. I can tell I\u0027m talking to the right people. So out of respect for what you do, I\u0027ll cut to the chase \u2013 persuade the parents to sign their kids up to the \u0022Power to the Pupil\u0022 program, and you\u0027ll get paid.",
+              "maleVariant": "",
+              "stringId": "2229053618337976320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now we\u0027re talking.",
+              "maleVariant": "",
+              "stringId": "2229054117376266240"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.1286690Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\sq027\\sq027_07_nomad_camp_attack.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027re almost there.",
+              "maleVariant": "",
+              "stringId": "1359321531762626560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes!",
+              "maleVariant": "",
+              "stringId": "1359339065765285888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bastards!",
+              "maleVariant": "",
+              "stringId": "1359339517928034304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Die! Die already!",
+              "maleVariant": "",
+              "stringId": "1359339563226517504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, I see Panam. Those bastards are in for a surprise.",
+              "maleVariant": "",
+              "stringId": "1760400043564355584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, V. Let\u0027s get to work.",
+              "maleVariant": "",
+              "stringId": "1760400043614687232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the fuck are you doing?",
+              "maleVariant": "",
+              "stringId": "1885320108200185856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Either go back now, or I take the wheel.",
+              "maleVariant": "",
+              "stringId": "1885322806026850304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh fuck!",
+              "maleVariant": "",
+              "stringId": "1886612928521326592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not even a scratch!",
+              "maleVariant": "",
+              "stringId": "1886617677295538176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Get in!",
+              "maleVariant": "",
+              "stringId": "1886617846292434944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, we have to smash them!",
+              "maleVariant": "",
+              "stringId": "2227452102828441600"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

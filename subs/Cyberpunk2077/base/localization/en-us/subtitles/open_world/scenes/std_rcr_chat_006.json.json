@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0456878Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, help a choom out! Just a couple eurobucks! Just want somethin\u0027 to eat!",
+              "maleVariant": "",
+              "stringId": "1963293836653404160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Go back to the factory, ya bum! Get a job!",
+              "maleVariant": "",
+              "stringId": "1969331705147539456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can\u0027t! Worked with those antennas way too long.",
+              "maleVariant": "",
+              "stringId": "1969332172124569600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Neural processor went kaput. Can\u0027t even get close to \u0027em \u2013 I get seizures, man!",
+              "maleVariant": "",
+              "stringId": "1969332485640404992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Scopsucker... Could be spendin\u0027 that time gettin\u0027 a job, \u0027stead of dreamin\u0027 up sob stories.",
+              "maleVariant": "",
+              "stringId": "1969332745066496000"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

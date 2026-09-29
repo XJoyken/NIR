@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6170961Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You catch the new \u0022Bullshit Bulletin\u0022?",
+              "maleVariant": "",
+              "stringId": "1963275213759094784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The one with the bus accident?",
+              "maleVariant": "",
+              "stringId": "2008574623494160384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know, used to watch that show when I needed a good laugh. Now, it just makes me wanna... Man, I dunno.",
+              "maleVariant": "",
+              "stringId": "2008574715617853440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It just stopped bein\u0027 funny.",
+              "maleVariant": "",
+              "stringId": "2008574889262039040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, someone flatlines in Wats every day, and hey, I can handle it...",
+              "maleVariant": "",
+              "stringId": "2008575142396674048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But then suddenly I get a handful of dead kids hittin\u0027 me right in the gut. Not why I watch TV, y\u0027know?",
+              "maleVariant": "",
+              "stringId": "2008575510170025984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Send a complaint to WNS. Maybe they\u0027ll do something about it.",
+              "maleVariant": "",
+              "stringId": "2008575722485694464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, I dunno.",
+              "maleVariant": "",
+              "stringId": "2008575861015166976"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

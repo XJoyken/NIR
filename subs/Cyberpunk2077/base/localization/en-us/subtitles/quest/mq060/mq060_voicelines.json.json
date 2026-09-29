@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6717962Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\mq060\\mq060_voicelines.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please vacate the area.",
+              "maleVariant": "",
+              "stringId": "4885937432890863624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, well, impressive...",
+              "maleVariant": "",
+              "stringId": "4885937498003238924"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotta say I\u0027m intrigued...",
+              "maleVariant": "Gotta say I am intrigued...",
+              "stringId": "4885963297888563200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, now I\u0027m just flat interested.",
+              "maleVariant": "Now I\u0027m just flat interested.",
+              "stringId": "4886989726872924160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure is pretty...",
+              "maleVariant": "",
+              "stringId": "4886993918610010112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Keep your distance. Hanare-nasai. Mantenga la distancia. Bao chi ju li.",
+              "maleVariant": "",
+              "stringId": "4886996808619683840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thank you for your cooperation. Gokyouryoku-ni-kansha-shimasu. Gracias por su cooperaci\u00F3n. Gan xie ni de he zuo.",
+              "maleVariant": "",
+              "stringId": "4887001122813669376"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

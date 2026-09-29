@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5836300Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_024.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, listen, I thought about it. They all wear these geometric patterns.",
+              "maleVariant": "",
+              "stringId": "2172219423136133120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Subtle accessories, not too many. Usually monochrome, or like, two, three colors max.",
+              "maleVariant": "",
+              "stringId": "2178118965853405184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Less is more,\u0022 right? That\u0027s what neomilitarism is all about.",
+              "maleVariant": "",
+              "stringId": "2178119142483935232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mm, exactly. Like Jinguji. Clean lines, pencil skirts, asymmetrical jackets...",
+              "maleVariant": "",
+              "stringId": "2178119469689978880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got some preem knock-offs down at the market. Saw them myself.",
+              "maleVariant": "",
+              "stringId": "2178119730609242112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, so did I, but the quality! Girl! Nothing like the originals. They practically glow.",
+              "maleVariant": "",
+              "stringId": "2178119931398963200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "True, true. But if you can\u0027t have what you want, better start wantin\u0027 what you have.",
+              "maleVariant": "",
+              "stringId": "2178120083887079424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Took the words right out of my mouth, girl. Besides, a real woman can look preem on any budget.",
+              "maleVariant": "",
+              "stringId": "2178120308835991552"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

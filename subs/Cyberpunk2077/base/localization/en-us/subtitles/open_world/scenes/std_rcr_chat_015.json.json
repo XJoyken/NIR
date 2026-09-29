@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0414206Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tellin\u0027 ya, you\u0027re just a shitter bowl away from finding the love of your life.",
+              "maleVariant": "",
+              "stringId": "2167588077006770176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hold on, lemme get this straight. So you got sentenced, spent a little vacation behind bars\u2026",
+              "maleVariant": "",
+              "stringId": "2214545649533554688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yup, served time in that big ol\u0027 skyscraper.",
+              "maleVariant": "",
+              "stringId": "2228855633280864256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The one with the mall just under it, right?",
+              "maleVariant": "",
+              "stringId": "2228856599799500800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. Slammer\u0027s got a couple floors of its own. First and second\u0027s for girls, third and fourth\u0027s for guys. But between every floor you got sewage pipes, right?",
+              "maleVariant": "",
+              "stringId": "2228857840390737920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait, so...? You talked through them pipes?",
+              "maleVariant": "",
+              "stringId": "2228859566296502272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And you didn\u0027t, like, get dirty? Y\u0027know, with your face so close...?",
+              "maleVariant": "",
+              "stringId": "2228859806428794880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No no no no, listen, if you wanna talk through a shitter, you gotta scoop all the water out into the sink, then you stick your head in, yell as hard as you can, and wait for an answer.",
+              "maleVariant": "",
+              "stringId": "2228861464537829376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No no, man. You\u0027re getting hung up on details, man. What matters is that Eva was one floor below and that\u0027s how we met. We stayed up nights talking. Her voice... I just fell in love, y\u0027know?",
+              "maleVariant": "",
+              "stringId": "2228866408095518720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And then, when our sentences were up, we met and it turned out she was smokin\u0027 hot too! Guess I lucked out, huh?",
+              "maleVariant": "",
+              "stringId": "2228870601174781952"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

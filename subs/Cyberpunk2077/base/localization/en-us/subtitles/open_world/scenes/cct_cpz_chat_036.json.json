@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5995951Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_036.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An\u0027 he fuckin\u0027 calls and asks how everything\u0027s going, how I\u0027m doin\u0027, how I like the new team.",
+              "maleVariant": "",
+              "stringId": "2172163827136323584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Motherfucker.",
+              "maleVariant": "",
+              "stringId": "2208696430578995200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, like suddenly we\u0027re chooms or something. Just cause my leg gonked on me, \u0027cause they dumped me where nobody else wanted to work.",
+              "maleVariant": "",
+              "stringId": "2208696499264917504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck \u0027im. One of those assholes, gets off on other people\u0027s misery.",
+              "maleVariant": "",
+              "stringId": "2208696962852950016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, I sorta knew the job\u0027d be full of pricks just like him, no surprise there...",
+              "maleVariant": "",
+              "stringId": "2208697941283409920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But all the fuckin\u0027 games, y\u0027know? Like we chooms... I can\u0027t! Rather have some gonk just say it to my face so I could fuckin\u0027 punch his.",
+              "maleVariant": "",
+              "stringId": "2208704577309872128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could always send a few mercs after \u0027im.",
+              "maleVariant": "",
+              "stringId": "2208706762408038400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Haha, know what? Not a bad idea, that.",
+              "maleVariant": "",
+              "stringId": "2208709559505489920"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

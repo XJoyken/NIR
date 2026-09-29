@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6182609Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_022.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "HoloBites or Karlsson\u0027s...",
+              "maleVariant": "",
+              "stringId": "2179621399120437248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Ey.",
+              "maleVariant": "",
+              "stringId": "2211185798939369472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What?",
+              "maleVariant": "",
+              "stringId": "2217210366544011264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027ever wonder who refills these things? An\u0027 why?",
+              "maleVariant": "",
+              "stringId": "2217210439692673024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Err, whaddaya mean, why? So we got somethin\u0027 to eat.",
+              "maleVariant": "",
+              "stringId": "2217210855985733632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, but who\u0027s collectin\u0027 all those eds I scrape off the sidewalk and toss in there?",
+              "maleVariant": "",
+              "stringId": "2217212734782267392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, long as you keep puttin\u0027 \u0027em in, someone\u0027s makin\u0027 somethin\u0027.",
+              "maleVariant": "",
+              "stringId": "2217213387617296384"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

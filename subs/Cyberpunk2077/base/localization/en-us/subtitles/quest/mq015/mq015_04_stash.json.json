@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.7366366Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\mq015\\mq015_04_stash.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh. What\u0027s this? Looks like trash\u2026",
+              "maleVariant": "Ugh. What\u0027s this? It looks like trash\u2026",
+              "stringId": "1816999226980081664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aww, the Zetatech XPR... Top-of-the-line back in the day\u2026",
+              "maleVariant": "",
+              "stringId": "1817076610177605632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The Afterlife, there\u0027s this little netrat \u2013 Nix\u2026 Kinda specializes in legacy Net artefacts.",
+              "maleVariant": "",
+              "stringId": "1843072635970572288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Least that. Had one, y\u0027know. Top-of-the-line back in the day\u2026",
+              "maleVariant": "",
+              "stringId": "1843074024754958336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, fuck\u2026 a Zetatech XPR! Gotta be, like, fifty years old\u2026",
+              "maleVariant": "",
+              "stringId": "1843075924070027264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You wanna skim any data off this heap o\u0027 junk, he\u0027s your guy.",
+              "maleVariant": "",
+              "stringId": "1843084489425997824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Take it to Nix.",
+              "maleVariant": "",
+              "stringId": "1892462086408425472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Open]",
+              "maleVariant": "",
+              "stringId": "2146297219442974724"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take]",
+              "maleVariant": "",
+              "stringId": "2148997357420584960"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

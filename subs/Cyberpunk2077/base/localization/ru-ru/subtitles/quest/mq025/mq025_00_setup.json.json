@@ -1,0 +1,141 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.4611283Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\quest\\mq025\\mq025_00_setup.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Start of Quest",
+              "maleVariant": "",
+              "stringId": "1821482221316358148"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Choose Fight",
+              "maleVariant": "",
+              "stringId": "1821482642374148096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Kabuki (Prologue)",
+              "maleVariant": "",
+              "stringId": "1821485926782615556"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Arroyo",
+              "maleVariant": "",
+              "stringId": "1821487008845938688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Glen",
+              "maleVariant": "",
+              "stringId": "1821487238173704192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]More",
+              "maleVariant": "",
+              "stringId": "1821487394453471232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Pacifica",
+              "maleVariant": "",
+              "stringId": "1821487569842487300"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Animals Club",
+              "maleVariant": "",
+              "stringId": "1821487956456652800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Finale",
+              "maleVariant": "",
+              "stringId": "1821488194961555456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Back",
+              "maleVariant": "",
+              "stringId": "1821488554295967744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Yes (C\u00E9sar will appear in the finale)",
+              "maleVariant": "",
+              "stringId": "1862191224752979972"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]No (C\u00E9sar won\u0027t appear)",
+              "maleVariant": "",
+              "stringId": "1862192491835441152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Yes (Rhino will appear in the finale)",
+              "maleVariant": "",
+              "stringId": "1862193165977534468"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]No (Rhino won\u0027t appear in the finale)",
+              "maleVariant": "",
+              "stringId": "1862193727007637504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Corpo",
+              "maleVariant": "",
+              "stringId": "1904150285366870020"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Streetkid",
+              "maleVariant": "",
+              "stringId": "1904150614904946688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Nomad",
+              "maleVariant": "",
+              "stringId": "1904150699478892544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]Yes, I want to start in the prologue (play tutorial)",
+              "maleVariant": "",
+              "stringId": "2078233917290201092"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[en_us][db_db]No, I want to start after the prologue (skip tutorial)",
+              "maleVariant": "",
+              "stringId": "2078234875336343552"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

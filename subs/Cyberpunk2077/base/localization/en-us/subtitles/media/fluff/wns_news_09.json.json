@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6139771Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\wns_news_09.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello and welcome to WNS News. I\u0027m Arif Iqbal.",
+              "maleVariant": "",
+              "stringId": "1793567491194003456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Today, we have several important public service announcements. In Arroyo, a terrorist group dubbing itself a \u0022trade union\u0022 has been eradicated.",
+              "maleVariant": "",
+              "stringId": "1796691793429643264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "These self-proclaimed representatives of Night City\u0027s working class attempted to organize a strike which could have led to financial losses in the millions.",
+              "maleVariant": "",
+              "stringId": "1796691954490916864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Remember \u2013 if you come across these so-called union representatives, immediately contact the NCPD or the appropriate corporate security forces.",
+              "maleVariant": "",
+              "stringId": "1796692438731702272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "More and more patients have been filing into hospitals throughout Night City with injuries caused by malfunctions in illegally purchased cyberware.",
+              "maleVariant": "",
+              "stringId": "1796693248987348992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Unauthenticated implants have caused several fatal short-circuits already.",
+              "maleVariant": "",
+              "stringId": "1796693536381059072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The NCPD urges all cyberware users to buy only from licensed manufacturers. It\u0027s worth the investment.",
+              "maleVariant": "",
+              "stringId": "1796693701854740480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Numerous nomad caravans have appeared near city limits in North Oak and Charter Hill.",
+              "maleVariant": "",
+              "stringId": "1796694007468507136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Some reports suggest some of the violent vagrants may have entered Night City despite the NCPD\u0027s best efforts.",
+              "maleVariant": "",
+              "stringId": "1796694229481406464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you spot a nomad, remember that you have the right to self-defense. With such dangerous criminals, warning shots alone are not considered an effective deterrent.",
+              "maleVariant": "",
+              "stringId": "1796694433106477056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now, today\u0027s final story \u2013 an NCART station is stunned by a bloody massacre.",
+              "maleVariant": "",
+              "stringId": "1796694740179861504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The unidentified assailant opened fire on passengers waiting for the train on platform 2 at Med Center. Ten people are confirmed dead and 16 injured.",
+              "maleVariant": "",
+              "stringId": "1796695033831473152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We advise Night Citizens to thoroughly consider all transport options to find the safest solution.",
+              "maleVariant": "",
+              "stringId": "1796695242674257920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks for tuning in to WNS News. Stay safe out there, Night City.",
+              "maleVariant": "",
+              "stringId": "1796695515387904000"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

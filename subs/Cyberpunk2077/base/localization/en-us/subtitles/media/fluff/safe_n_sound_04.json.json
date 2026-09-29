@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.2488202Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\safe_n_sound_04.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welcome to \u0022Safe and Sound.\u0022 My name is Sergeant Dobs. Have plans to leave town? Then don\u0027t miss this episode!",
+              "maleVariant": "",
+              "stringId": "1805369553240965120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Poor Mr. Puggins has to make a trip outside the city. What should he know beforehand?",
+              "maleVariant": "",
+              "stringId": "1805369907458326528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "First and foremost, never leave city limits without at least a week\u0027s supply of food, water and CHOOH2 canisters. Better to be safe than sorry!",
+              "maleVariant": "",
+              "stringId": "1805370037079097344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Second, whenever you can, share the road with someone.",
+              "maleVariant": "",
+              "stringId": "1805370428860645376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And make sure they\u0027re well armed. Because sometimes bullets can be more valuable than water.",
+              "maleVariant": "",
+              "stringId": "1805370678119743488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Third, remember to check the day\u0027s weather forecast for any sandstorm warnings.",
+              "maleVariant": "",
+              "stringId": "1805370925650788352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And last but not least, always be sure to have a valid border pass when you reach city limits. As you can see, the border defense watchtowers made swiss cheese of our dear, innocent friend instead of the nomad outlaws trying to invade our city.",
+              "maleVariant": "",
+              "stringId": "1805371826486624256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Speaking of nomads, Mr. Puggins will have to keep a sharp eye out once he enters the Badlands. Out there, he won\u0027t have the brave men and women of the NCPD at his back.",
+              "maleVariant": "",
+              "stringId": "1805373340361932800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "At the first sign of any nomad activity, Mr. Puggins should head straight back to the safety of the city, or risk becoming vulture kibble in a roadside ditch.",
+              "maleVariant": "",
+              "stringId": "1805373503419695104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Remember \u2013 leaving the confines of Night City is not a matter to be taken lightly. If given the chance, always travel by air.",
+              "maleVariant": "",
+              "stringId": "1805374402292596736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s all for this episode of \u0022Safe and Sound.\u0022 Stay alive out there!",
+              "maleVariant": "",
+              "stringId": "1805374561609039872"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

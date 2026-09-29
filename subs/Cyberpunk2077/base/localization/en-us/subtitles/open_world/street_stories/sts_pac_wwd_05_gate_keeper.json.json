@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9417473Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_pac_wwd_05_gate_keeper.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hold it, worm. You think you can just get in for free?",
+              "maleVariant": "",
+              "stringId": "1654898876169560064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Pay] Here you go.",
+              "maleVariant": "",
+              "stringId": "1654898876186337280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Out of my way.",
+              "maleVariant": "",
+              "stringId": "1654898876186337296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What is this place?",
+              "maleVariant": "",
+              "stringId": "1654898876203114524"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Figured. Here you go.",
+              "maleVariant": "",
+              "stringId": "1654898876219891712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You gonna keep standing there? Start crawling, worm!",
+              "maleVariant": "",
+              "stringId": "1654898876219891724"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Outta my fuckin\u0027 way.",
+              "maleVariant": "",
+              "stringId": "1654898876253446156"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What?! You think you\u0027re some kinda hot shit, you can get in anywhere?",
+              "maleVariant": "",
+              "stringId": "1654898876253446164"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nothin\u0027 to think about. I know it. So step the fuck aside.",
+              "maleVariant": "",
+              "stringId": "1654898876253446172"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What is this place?",
+              "maleVariant": "",
+              "stringId": "1654898876270223360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you don\u0027t know, then you sure as hell don\u0027t belong.",
+              "maleVariant": "",
+              "stringId": "1654898876270223372"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, fucking go...",
+              "maleVariant": "",
+              "stringId": "1934578947258109952"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9023228Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\loading_screens\\loading_screen_9_after_q104.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, hey, everyone, welcome to Infoflash. Say, did y\u0027all lose power yesterday too?",
+              "maleVariant": "",
+              "stringId": "1672047694468521984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, when the lights went out there I was cooking dinner... Well, if we\u0027re gettin\u0027 specific, I was nukin\u0027 a half-eaten burrito I found wedged in my couch cushions.",
+              "maleVariant": "",
+              "stringId": "1680691461559209984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, yeah, I know I shouldn\u0027t have... After all, I heard microwaves zap out all the nutrients. But hey, it kills the cockroaches too, so ya know... You win some, you lose some.",
+              "maleVariant": "",
+              "stringId": "1680692055623651328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyway, what was I... Right, the power outage. Apparently, some plant out in Santo short circ\u0027d. Heard the EMPs were knockin\u0027 AVs outta the sky.",
+              "maleVariant": "",
+              "stringId": "1680693622414299136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The NCPD says the blackout led to a hundred and twenty mill in damages all in all. The real tragedy though? I can\u0027t stomach a cold burrito...",
+              "maleVariant": "",
+              "stringId": "1680695570618175488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "120 million eddies?! Hot damn. And just to get your hands on one dude.",
+              "maleVariant": "",
+              "stringId": "1680696063297900544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You got some cojones, V.",
+              "maleVariant": "",
+              "stringId": "1680696815756038144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh Ruth, it coulda been worse... so, so much worse.",
+              "maleVariant": "",
+              "stringId": "1902232742490591232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That was big-time, V.",
+              "maleVariant": "",
+              "stringId": "1902233813933936640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The NCPD claims losses were minimal considering the scale of the incident. I dunno... depends on perspective, man. I had to stomach an ice-cold burrito...",
+              "maleVariant": "",
+              "stringId": "1902234390348746752"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

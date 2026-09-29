@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3662788Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\q113_02_comedy_show_about_yorinobu.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, everyone! Welcome to Infoflash! So, did y\u0027all hear Arasaka\u0027s got a new top dog? Yorinobu Arasaka.",
+              "maleVariant": "",
+              "stringId": "1792189662581661696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s a pretty amazing coincidence, really. Four billion people and the best candidate for CEO is the son of the last one. What\u0027re the odds...",
+              "maleVariant": "",
+              "stringId": "1795434432190726144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But seriously, this Yorinobu is one colorful character. When he was a kid, he ran away from home, joined a gang, extorted, robbed, abuducted...",
+              "maleVariant": "",
+              "stringId": "1795434813805281280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey! I guess he really was the most qualified for the job!",
+              "maleVariant": "",
+              "stringId": "1795435214025768960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyway, guess a few years on the streets was enough so apologized to the fam. Saburo said he didn\u0027t hold any hard feelings in his heart. Hard to do that when you don\u0027t have one, after all.",
+              "maleVariant": "",
+              "stringId": "1795435800959893504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Once back in the Arasaka fold, Yorinobu was named VP of Process Optimization. I think that was daddy\u0027s way of telling him to go stand in the corner.",
+              "maleVariant": "",
+              "stringId": "1795436672049725440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And hey, now he\u0027s CEO. But did ya hear he didn\u0027t pay any income tax last year? Had no idea bein\u0027 Arasaka CEO paid so bad. You folks ever see him on the street, don\u0027t forget to flip a coin in his cup.",
+              "maleVariant": "",
+              "stringId": "1795437269603827712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks for the listen, Night City. See ya \u0027round!",
+              "maleVariant": "",
+              "stringId": "1795437842294095872"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

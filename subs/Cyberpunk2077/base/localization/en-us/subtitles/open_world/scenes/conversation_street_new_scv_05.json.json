@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.2329749Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\conversation_street_new_scv_05.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Feel like somethin\u0027s bustin\u0027 up my insides. Ever since I chipped that cortisol blocker. Fuckin\u0027 Kabuki quacks.",
+              "maleVariant": "",
+              "stringId": "2276536375305216016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So return it. Even those underground chop docs do warranties, don\u0027t they?",
+              "maleVariant": "",
+              "stringId": "2276536375305216028"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Warranty? On what planet? Besides, what\u0027ll I say? That when I think about my ex I stop getting pissed, but then I can\u0027t take a shit? Bet that\u0027d just fuckin\u0027 make their day.",
+              "maleVariant": "",
+              "stringId": "2276536375305216040"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

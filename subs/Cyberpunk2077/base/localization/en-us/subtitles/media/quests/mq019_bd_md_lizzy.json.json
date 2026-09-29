@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.7252013Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\mq019_bd_md_lizzy.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hi! How is everybody! Got some news with some spice. Lizzy Wizzy has just released her first BD. Yes, THAT Lizzy Wizzy!",
+              "maleVariant": "",
+              "stringId": "1796438639871172608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s called \u0022Frac-sure Enough\u0022 and in it she lays bare her heartbreaking split with Liam Northom.",
+              "maleVariant": "",
+              "stringId": "1810993286412484608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "At first, Lizzy and Northom looked like the perfect pair... But then their little slice of heaven started to grow mold.",
+              "maleVariant": "",
+              "stringId": "1810993532534243328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Frac-sure Enough\u0022 is a tumultuous journey through the superstar\u0027s sadness, disappointment, pain... and then the ecstasy when she exacts her revenge.",
+              "maleVariant": "",
+              "stringId": "1810994026069606400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When you feel Northom\u0027s body fall limp in your hands, with his hot blood streaking down your chrome skin... I mean, wow! Preem catharsis!",
+              "maleVariant": "",
+              "stringId": "1810994179463692288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Frac-sure enough\u0022 is a braindance masterpiece and proof that Lizzy Wizzy\u0027s genius extends far, far beyond her music.",
+              "maleVariant": "",
+              "stringId": "1810994584532795392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I cannot recommend it enough! \u0022Frac-sure Enough\u0022 by the one and only Lizzy Wizzy is available on feeders now! Check it out!",
+              "maleVariant": "",
+              "stringId": "1810994766800470016"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

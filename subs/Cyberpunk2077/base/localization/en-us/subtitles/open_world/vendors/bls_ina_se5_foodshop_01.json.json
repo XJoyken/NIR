@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6389857Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\bls_ina_se5_foodshop_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can I get any good grub here?",
+              "maleVariant": "",
+              "stringId": "1935695189159358464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Smells delicious. Mouth\u0027s practically watering.",
+              "maleVariant": "",
+              "stringId": "1935695189159358480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can I get any good grub here?",
+              "maleVariant": "",
+              "stringId": "1935695189209690116"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You sure can, miss.",
+              "maleVariant": "You sure can, friend.",
+              "stringId": "1935695189209690124"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Smells delicious. Mouth\u0027s practically watering.",
+              "maleVariant": "Ooh, smells delicious. Mouth\u0027s practically watering.",
+              "stringId": "1935695189243244548"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Garlic saut\u00E9ed in butter. Mm-mmm! Best smell in the whole wide world.",
+              "maleVariant": "",
+              "stringId": "1935695189243244556"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

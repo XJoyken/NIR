@@ -1,0 +1,123 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3155976Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q203\\q203_02_shower.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take shower]",
+              "maleVariant": "",
+              "stringId": "1702732625716301828"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Make coffee]",
+              "maleVariant": "",
+              "stringId": "1709696470758313988"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Drink]",
+              "maleVariant": "",
+              "stringId": "1709696902100537348"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good morning, V. I trust you had a restful night.",
+              "maleVariant": "",
+              "stringId": "1882102667686825984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You have one meeting planned today. At the Afterlife. Delamain has confirmed a vehicle arrival at the arranged time.",
+              "maleVariant": "",
+              "stringId": "1882117069232263168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ve noticed your calendar is empty for what remains of the month. Would you like me to begin planning?",
+              "maleVariant": "",
+              "stringId": "1882117639909265408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Perfect. Have a nice day.",
+              "maleVariant": "",
+              "stringId": "1882118223454392320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, thanks. That\u0027s as it should be.",
+              "maleVariant": "",
+              "stringId": "1885049031708241920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm.",
+              "maleVariant": "",
+              "stringId": "1885052556098007040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Stand]",
+              "maleVariant": "",
+              "stringId": "1934245361814958080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck...",
+              "maleVariant": "",
+              "stringId": "1934252475790749700"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Wash off blood]",
+              "maleVariant": "",
+              "stringId": "1934252475807526912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You have no new messages.",
+              "maleVariant": "",
+              "stringId": "2008257392427003904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Lean]",
+              "maleVariant": "",
+              "stringId": "2145992401823199236"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Step away]",
+              "maleVariant": "",
+              "stringId": "2146003350500143108"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take amulet]",
+              "maleVariant": "",
+              "stringId": "2405863029898735616"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

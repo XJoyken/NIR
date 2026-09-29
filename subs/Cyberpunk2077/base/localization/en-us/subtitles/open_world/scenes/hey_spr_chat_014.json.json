@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9249882Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ekh, ekh, ekh.",
+              "maleVariant": "",
+              "stringId": "2162076589666054144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ooh, doesn\u0027t sound good. You using those smog filters?",
+              "maleVariant": "",
+              "stringId": "2209932055038758912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, not the smog. Drank some... ekh, ekh, ekh...",
+              "maleVariant": "",
+              "stringId": "2217586485489930240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sorry... Drank some water from the tap yesterday, something got caught in my throat, ekhh, ekhh... Like I can\u0027t get rid of it.",
+              "maleVariant": "",
+              "stringId": "2217587775070638080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tap water?!",
+              "maleVariant": "",
+              "stringId": "2217589334126989312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Said on the radio you could.",
+              "maleVariant": "",
+              "stringId": "2217590374045945856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, maybe in North Oak, but here in Wellsprings? Better go to a ripper, choom \u2013 get that throat swapped stat.",
+              "maleVariant": "",
+              "stringId": "2217591236529065984"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

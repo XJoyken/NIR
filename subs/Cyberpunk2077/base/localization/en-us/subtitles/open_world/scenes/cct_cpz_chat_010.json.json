@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6299236Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_010.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can you believe it\u0027s been three months?",
+              "maleVariant": "",
+              "stringId": "1963277194359775232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Poor Ayumi.",
+              "maleVariant": "",
+              "stringId": "1967938254815436800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Three months, and they still haven\u0027t scrubbed her out!",
+              "maleVariant": "",
+              "stringId": "1967938538820149248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ayumi was stubborn. Maybe this is her way of... well, you know, staying with us?",
+              "maleVariant": "",
+              "stringId": "1967939301730492416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Poor Ayumi...",
+              "maleVariant": "",
+              "stringId": "1967942759565041664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Forever in our hearts.",
+              "maleVariant": "",
+              "stringId": "1967943042378571776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Or they left it there on purpose. Little reminder of what happens when you start shit.",
+              "maleVariant": "",
+              "stringId": "1967950199673135104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So? Next month, same time?",
+              "maleVariant": "",
+              "stringId": "1967957033117097984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Rest in peace, my friend.",
+              "maleVariant": "",
+              "stringId": "1967958134222561280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Burn in hell, bitch.",
+              "maleVariant": "",
+              "stringId": "1967960400472121344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. If it\u0027s still here.",
+              "maleVariant": "",
+              "stringId": "1967961162040287232"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

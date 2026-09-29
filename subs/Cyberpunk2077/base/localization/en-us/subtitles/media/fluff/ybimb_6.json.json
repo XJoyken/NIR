@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6222553Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\ybimb_6.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "1",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s dive straight into today\u0027s big story, folks. Arasaka has announced the sale of its unprofitable facilities in Kitakyushu and Fukuoka.",
+              "maleVariant": "",
+              "stringId": "1752986579169239040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This is just the next step in the bold restructuring plan spearheaded by new CEO Yorinobu Arasaka which he announced at last week\u0027s shareholders\u0027 meeting.",
+              "maleVariant": "",
+              "stringId": "1752986687667494912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Some analysts have estimated the savings from these cuts could amount to upwards of 20 billion eurodollars.",
+              "maleVariant": "",
+              "stringId": "1752986873894592512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "According to sources close to the CEO, the sale\u0027s initial boon will be used to fund new research and development centers.",
+              "maleVariant": "",
+              "stringId": "1752987013128708096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Though long considered a black sheep in the Arasaka dynasty, Yorinobu has apparently erased investors\u0027 doubts. After a shaky start, Arasaka Corp. has jumped by 3 percent.",
+              "maleVariant": "",
+              "stringId": "1752987174458417152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But what\u0027s next for the Japanese colossus? Tune in to the next \u0022Your Business is My Business\u0022 to find out!",
+              "maleVariant": "",
+              "stringId": "1752987273175556096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, Night City! As always, Your Business is My Business!",
+              "maleVariant": "",
+              "stringId": "1753252642981212160"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

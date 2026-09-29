@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.1256057Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\sq028\\sq028_09_back_to_marina.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, see ya, I guess.",
+              "maleVariant": "",
+              "stringId": "1742944464745426944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Take care of yourself.",
+              "maleVariant": "",
+              "stringId": "1742945444031524864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Take care of yourself... Ker.",
+              "maleVariant": "",
+              "stringId": "1742945918608633856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "See ya soon?",
+              "maleVariant": "",
+              "stringId": "1837119685870088192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You too. Good luck \u0027n\u0027 all.",
+              "maleVariant": "",
+              "stringId": "1837120317079285760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "See ya soon, maybe?",
+              "maleVariant": "Uh, see ya soon, maybe?",
+              "stringId": "1837120889769553920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure. Maybe. We\u0027ll see how it goes, kid.",
+              "maleVariant": "",
+              "stringId": "1837122539758415872"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

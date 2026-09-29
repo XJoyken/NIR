@@ -1,0 +1,105 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9324113Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\hey_rey_netrunner_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What sorta hacks you got?",
+              "maleVariant": "",
+              "stringId": "1865009152964050944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Cyberspace \u2013 tell me about it?",
+              "maleVariant": "",
+              "stringId": "1865009152980828168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can I see whatcha got?",
+              "maleVariant": "",
+              "stringId": "1865009153031159812"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got any advice about cyberspace?",
+              "maleVariant": "",
+              "stringId": "1865009153081491460"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Venture out as often as you can. If you know where to look, it can be beautiful.",
+              "maleVariant": "",
+              "stringId": "1978118305738375168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How can cyberspace be beautiful?",
+              "maleVariant": "",
+              "stringId": "2237226232179310592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Been to cyberspace. What you say\u0027s bunk.",
+              "maleVariant": "",
+              "stringId": "2237226730043195392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Cyberspace \u0022beautiful\u0022? It\u0027s a collection of data.",
+              "maleVariant": "",
+              "stringId": "2237227426985525248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I dunno, seems like bunk. Been to cyberspace. Nothin\u0027 special. Minor pixelated nightmare, really.",
+              "maleVariant": "",
+              "stringId": "2237231037509517312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "With many varied and wonderful isles \u2013 jungles, mountain valleys, coral reefs...",
+              "maleVariant": "",
+              "stringId": "2237233328354476032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Old simulacra nestled on uberpowerful servers. One gets a glimpse of what the world once looked like.",
+              "maleVariant": "",
+              "stringId": "2237233436517187584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you an\u0027 me were to enter the Net right now, it\u0027d tune into our mindsets, offer two different visuals.",
+              "maleVariant": "",
+              "stringId": "2237235287413211136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But some sites out there, fantastic corners, look the same to us all. Finding those... that\u0027s my thing.",
+              "maleVariant": "",
+              "stringId": "2237236079834677248"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9837580Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_hey_gle_01_holocall_debriefs.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the spirit of the Lord came upon him, and he went down to Ashkelon and slew thirty men... plus Tucker Albach.",
+              "maleVariant": "",
+              "stringId": "2329133280679469056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So, don\u0027t want to dirty your hands, trouble your conscience? Understood, V.",
+              "maleVariant": "",
+              "stringId": "2329150486167461888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It is not up to you, V, to decide a sinner\u0027s fate.",
+              "maleVariant": "",
+              "stringId": "2329150808357117956"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well played, V. Bloody but efficient. Closing the contract.",
+              "maleVariant": "",
+              "stringId": "2334299771494973440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tucker Albach will have her Judgement Day yet. I\u0027ll see to it. Contract closed.",
+              "maleVariant": "",
+              "stringId": "2334300826429538304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ll have to tell the client that Tucker disappeared. Then we can only hope she never returns to the city. Contract closed.",
+              "maleVariant": "",
+              "stringId": "2338904833250398208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In trust and secrecy lies our strength. Trust and secrecy.",
+              "maleVariant": "",
+              "stringId": "2358841616626655232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And here you simply show up at Tucker\u0027s, then leave? For what? For her to patiently await your return, hm?",
+              "maleVariant": "",
+              "stringId": "2361913944741089280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No. Now Tucker knows she\u0027s being hunted. No more secrecy\u2026 no more trust. Next time, realize your actions carry consequences.",
+              "maleVariant": "",
+              "stringId": "2361917980550729728"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

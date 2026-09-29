@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.4138966Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\quest\\mq057\\mq057_voicelines.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u0430, \u043E\u0444\u0438\u0433\u0435\u0442\u044C.",
+              "maleVariant": "",
+              "stringId": "4890214179442421760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0421 \u044D\u0442\u0438\u043C\u0438 \u0440\u0430\u0437\u043E\u0431\u0440\u0430\u043B\u0438\u0441\u044C.",
+              "maleVariant": "",
+              "stringId": "4890215446810095616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u0440\u043E\u0449\u0430\u0439\u0441\u044F \u0441 \u0436\u0438\u0437\u043D\u044C\u044E, \u043C\u0440\u0430\u0437\u044C!",
+              "maleVariant": "",
+              "stringId": "4890219351321243648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410\u0445 \u0442\u044B \u0442\u0432\u0430\u0440\u044C!",
+              "maleVariant": "",
+              "stringId": "4890220039354871808"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

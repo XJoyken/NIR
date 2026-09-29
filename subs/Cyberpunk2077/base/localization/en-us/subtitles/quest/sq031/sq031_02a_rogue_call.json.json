@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0795357Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\sq031\\sq031_02a_rogue_call.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Found something. Section of the docks that\u0027s Maelstrom turf.",
+              "maleVariant": "",
+              "stringId": "1566661465850208256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V? Got to the bottom of \u0022Ebunike.\u0022",
+              "maleVariant": "",
+              "stringId": "1728851306850508800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you found Grayson. He really got an in with Smasher?",
+              "maleVariant": "Meanin\u0027 you found Grayson? He really got an in with Smasher?",
+              "stringId": "1728854736096681984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Come see me \u2013 Afterlife. We\u0027ll talk.",
+              "maleVariant": "",
+              "stringId": "1728854923212972032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK.",
+              "maleVariant": "",
+              "stringId": "1796625088074027008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So why\u0027re these docks called \u0022Ebunike\u0022? Pretty sure it\u0027s got nothin\u0027 to do with some long-dead mayor.",
+              "maleVariant": "",
+              "stringId": "1912908436864782336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dead wrong, actually. It\u0027s not the docks, it\u0027s an old container ship named after the guy.",
+              "maleVariant": "",
+              "stringId": "1912908436864782348"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Flicked pings to some contacts. Grayson buzzed familiar for a friend from the olden days. He did some digging.",
+              "maleVariant": "",
+              "stringId": "2238797561786351616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Ebunike\u0022 \u2013 where\u0027s the name come from?",
+              "maleVariant": "",
+              "stringId": "2238804504399659012"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you\u0027ve found Grayson. Any leads on Smasher?",
+              "maleVariant": "",
+              "stringId": "2238816356512907264"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3911993Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q110\\q110_09a_lookout_intercept.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022creo\u0022 m=\u0022Li vivan.\u0022 b=\u0022Oh fuck! \u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1537210499962261504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lead the way.",
+              "maleVariant": "",
+              "stringId": "1537221144149512192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll find him.",
+              "maleVariant": "",
+              "stringId": "1537221773295112192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure. Yes.",
+              "maleVariant": "",
+              "stringId": "1537222439602245632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll find him myself.",
+              "maleVariant": "",
+              "stringId": "1599616870304256000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Placide? Nou gon pwobl\u00E8m.\u0022 t=\u0022Placide? We have a problem.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1599621569736675328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Li toujou vivan. M \u0027pa kon koman. Li kankou zonbi.\u0022 t=\u0022She survived... I dunno. Like a fuckin\u0027 zombie.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Li toujou vivan. M \u0027pa kon koman. Li kankou zonbi.\u0022 t=\u0022He survived... I dunno. Like a fuckin\u0027 zombie.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1599622118854955008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Li ap vini pou ou kounye a.\u0022 t=\u0022She\u0027s headed your way.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Li ap vini pou ou kounye a.\u0022 t=\u0022He\u0027s headed your way.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1599623438483656704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We are to take you to Placide.",
+              "maleVariant": "",
+              "stringId": "1624186312661684224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s go.",
+              "maleVariant": "",
+              "stringId": "1624186312695238656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll find him.",
+              "maleVariant": "I\u0027ll find \u0027im.",
+              "stringId": "1624186312712015872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure. Yes.",
+              "maleVariant": "",
+              "stringId": "1624186312712015884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022L\u0027ap vin sou ou kounye a.\u0022 t=\u0022She\u0027s headed your way.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022L\u0027ap vin sou ou kounye a.\u0022 t=\u0022He\u0027s headed your way.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1624186312728793116"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Il est ta miy\u00F2 si nou touye l \u0027kounye a?\u0022 t=\u0022Ain\u0027t it better to kill her here and now?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Il est ta miy\u00F2 si nou touye l \u0027kounye a?\u0022 t=\u0022Ain\u0027t it better to kill him here and now?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1643211308855742464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lead the way.",
+              "maleVariant": "",
+              "stringId": "1643227357101707264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll find him myself.",
+              "maleVariant": "",
+              "stringId": "1643227780374089728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s go.",
+              "maleVariant": "",
+              "stringId": "1643227780374089744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Rantre.\u0022 t=\u0022Get in.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1643235998139699200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Non, yo vle tande ou.\u0022 t=\u0022No, they wanna hear her out.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Non, yo vle tande ou.\u0022 t=\u0022No, they wanna hear him out.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1648863460483682304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022E nou sipoze pran fin ranyon sa?\u0022 t=\u0022We supposed to deal with the rag?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1666251122131619840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Non, Placide deja okipe li.\u0022 t=\u0022No, Placide already handled it.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1666251122131619848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022A bien \u0027sa nap f\u00E8 ak kadav la?\u0022 t=\u0022What about the body?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1671900358616879104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Li se jis yon vakabon lari.\u0022 t=\u0022She\u0027s just a street junkie.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Li se jis yon vakabon lari.\u0022 t=\u0022He\u0027s just a street junkie.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1671900651177971712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Pa gen moun ki pral gade pou li.\u0022 t=\u0022No one\u0027s going to come looking for her.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Pa gen moun ki pral chache li.\u0022 t=\u0022No one\u0027s going to come looking for him.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1671900882804215808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Kiy\u00E8s? Depi Placide w\u00E8 li. Lap fut bule\u0027l.\u0022 t=\u0022Who? If Placide see\u0027s her, he\u0027ll fucking burn her.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Kiy\u00E8s? Depi Placide w\u00E8 li. Lap fut bule\u0027l.\u0022 t=\u0022Who? If Placide see\u0027s him, he\u0027ll fucking burn him.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1671907732891176960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Dwe vle di Brigitte rey\u00E8lman tounen.\u0022 t=\u0022Must mean Brigitte\u0027s really back.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1671909154072367104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You wish to talk with Placide? Is that what you want?",
+              "maleVariant": "",
+              "stringId": "1699551586426134552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Be-because I can take you.",
+              "maleVariant": "",
+              "stringId": "1699551586426134564"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Animal yo ap pake. Li fini.\u0022 t=\u0022The Animals are packing up. It\u0027s over.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1770663921073852416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Get in]",
+              "maleVariant": "",
+              "stringId": "2505343847431774208"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

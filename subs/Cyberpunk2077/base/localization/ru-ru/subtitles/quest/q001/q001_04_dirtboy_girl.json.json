@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.2699333Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\quest\\q001\\q001_04_dirtboy_girl.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u0430\u043A \u0447\u0435\u0433\u043E \u0442\u044B, \u0441\u0442\u0435\u0441\u043D\u044F\u0435\u0448\u044C\u0441\u044F?",
+              "maleVariant": "",
+              "stringId": "1193912124003819520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E\u0445, \u0434\u0430 \u043D\u0435 \u0432 \u044D\u0442\u043E\u043C \u0434\u0435\u043B\u043E.",
+              "maleVariant": "",
+              "stringId": "1195111791146356736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410 \u0432 \u0447\u0451\u043C?",
+              "maleVariant": "",
+              "stringId": "1195112868864380928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u0440\u043E\u0441\u0442\u043E\u2026 \u0434\u0430\u0432\u0430\u0439 \u043F\u043E\u0442\u043E\u043C? \u0423 \u043C\u0435\u043D\u044F \u0438 \u0442\u0430\u043A \u043F\u0440\u043E\u0431\u043B\u0435\u043C \u043F\u043E \u0433\u043E\u0440\u043B\u043E.",
+              "maleVariant": "",
+              "stringId": "1195112989677113344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u043E \u0435\u0441\u0442\u044C \u0442\u044B \u0441\u0442\u0435\u0441\u043D\u044F\u0435\u0448\u044C\u0441\u044F.",
+              "maleVariant": "",
+              "stringId": "1195113467290898432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E\u0445, \u0435\u0431\u0430\u0442\u044C \u0442\u044B \u0442\u0443\u043F\u043E\u0439\u2026",
+              "maleVariant": "",
+              "stringId": "1195119155354324992"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

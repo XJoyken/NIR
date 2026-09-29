@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4291940Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_mid_f_55_jap_25.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nice weather today.",
+              "maleVariant": "",
+              "stringId": "1954542411492401156"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Are you lost?",
+              "maleVariant": "",
+              "stringId": "1954542411525955584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m sorry.",
+              "maleVariant": "",
+              "stringId": "1954542411576287236"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, no problem.",
+              "maleVariant": "",
+              "stringId": "1954542411609841668"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3082\u3057\u3082\u3057\u0022 t=\u0022Hello!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1954542411643396100"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Of course\u2026 I remember\u2026 Everything is taken care of\u2026 Just how you wanted\u2026 Yes\u2026 Yes.",
+              "maleVariant": "",
+              "stringId": "1954542411693727748"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He won\u0027t be causing any more problems\u2026 Of course\u2026 I will make sure he tells us everything\u2026 Yes.",
+              "maleVariant": "",
+              "stringId": "1954542411710504964"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3042\u308A\u304C\u3068\u3046\u3054\u3056\u3044\u307E\u3059\u0022 t=\u0022Thank you.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1954542411744059396"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Police!",
+              "maleVariant": "",
+              "stringId": "1954542411895054340"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please do something!",
+              "maleVariant": "",
+              "stringId": "1954542411911831556"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please! Don\u2019t!",
+              "maleVariant": "",
+              "stringId": "1954542411995717636"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Woah! Just stay calm!",
+              "maleVariant": "",
+              "stringId": "1954542412012494852"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Everything all right? May I help you?",
+              "maleVariant": "",
+              "stringId": "1954542412163489796"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please do not follow me.",
+              "maleVariant": "",
+              "stringId": "1954542412197044228"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

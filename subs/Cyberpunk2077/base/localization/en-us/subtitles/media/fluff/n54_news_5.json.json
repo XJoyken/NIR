@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6641836Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\n54_news_5.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The NCPD has urged caution when using dataterms. A routine inspection has shown many have been corrupted with malware.",
+              "maleVariant": "",
+              "stringId": "1751824693207818240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Police experts have confirmed the identified virus can lead to cyberware failure and, in extreme cases, even death.",
+              "maleVariant": "",
+              "stringId": "1751829785428418560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In response to increased gang activity, the Mayor\u0027s Office has raised the public threat level to \u0022RED.\u0022",
+              "maleVariant": "",
+              "stringId": "1751830368168239104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Residents of Arroyo and Watson are advised not to leave their homes after dark and always ensure easy access to protective firearms. Schools and hospitals have been closed until further notice.",
+              "maleVariant": "",
+              "stringId": "1751830422962626560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s next for Pacifica? The district formerly designed as an oasis of luxury has become a den for violent gangs and drug addicts.",
+              "maleVariant": "",
+              "stringId": "1751830668748840960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Kang Tao recently expressed interest in the purchase of Pacifica property with the aim of constructing a new server and logistics center.",
+              "maleVariant": "",
+              "stringId": "1751830838198722560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The city government has openly considered selling the land for a single eurodollar in a symbolic gesture provided that Kang Tao demonstrates commitment to eradicating the district\u0027s criminal presence.",
+              "maleVariant": "",
+              "stringId": "1751830999830421504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Today\u0027s final story is an unwelcome one for pet owners. The Canine Ownership Tax will increase to 1,000 eurodollars per dog per month. Similarly, the fine for possessing an undocumented animal will increase to 40,000 eurodollars.",
+              "maleVariant": "",
+              "stringId": "1751831197516357632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thank you for tuning in to the N54 local news. Have a pleasant day.",
+              "maleVariant": "",
+              "stringId": "1751831404446539776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, Night City. I\u0027m Gillean Jordan with N54 News, and this is your local latest.",
+              "maleVariant": "",
+              "stringId": "1753026219905445888"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

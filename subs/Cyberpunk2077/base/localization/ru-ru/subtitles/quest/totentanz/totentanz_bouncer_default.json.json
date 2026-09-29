@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.4980603Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\quest\\totentanz\\totentanz_bouncer_default.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0413\u043B\u0430\u0437\u0430 \u0440\u0430\u0437\u0443\u0439. \u041C\u044B \u0437\u0430\u043A\u0440\u044B\u0442\u044B!",
+              "maleVariant": "",
+              "stringId": "1802342029536960512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0413\u043E\u0432\u043E\u0440\u044F\u0442, \u043A\u0442\u043E-\u0442\u043E \u0437\u0430\u0441\u0442\u0440\u0435\u043B\u0438\u043B \u0420\u043E\u0439\u0441\u0430.",
+              "maleVariant": "",
+              "stringId": "1802342295388725252"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0412\u0435\u0434\u0438 \u0441\u0435\u0431\u044F \u0445\u043E\u0440\u043E\u0448\u043E \u0438\u043B\u0438 \u043C\u043E\u0440\u0434\u043E\u0439 \u0432 \u0430\u0441\u0444\u0430\u043B\u044C\u0442.",
+              "maleVariant": "",
+              "stringId": "1802342721513234436"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u0442\u043E-\u0442\u043E \u0437\u0430\u0441\u0442\u0440\u0435\u043B\u0438\u043B \u0420\u043E\u0439\u0441\u0430.",
+              "maleVariant": "",
+              "stringId": "1802355493135360000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0427\u0442\u043E \u0438\u043D\u0442\u0435\u0440\u0435\u0441\u043D\u043E\u0433\u043E \u0432 \u00AB\u0422\u043E\u0442\u0435\u043D\u0442\u0430\u043D\u0446\u0435\u00BB?",
+              "maleVariant": "",
+              "stringId": "1802357723968217088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0412 \u00AB\u0422\u043E\u0442\u0435\u043D\u0442\u0430\u043D\u0446\u0435\u00BB \u0431\u044B\u0432\u0430\u0435\u0442 \u0447\u0442\u043E-\u043D\u0438\u0431\u0443\u0434\u044C \u0438\u043D\u0442\u0435\u0440\u0435\u0441\u043D\u043E\u0435?",
+              "maleVariant": "",
+              "stringId": "1802357972170350596"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0418\u0437\u0432\u0435\u0441\u0442\u043D\u043E \u043A\u0442\u043E. \u0425\u0443\u0435\u0441\u043E\u0441\u044B \u043C\u0438\u043B\u0438\u0442\u0435\u0445\u043E\u0432\u0441\u043A\u0438\u0435.",
+              "maleVariant": "",
+              "stringId": "1802359046952361984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435 \u0441\u0435\u0433\u043E\u0434\u043D\u044F. \u0412\u0430\u043B\u0438 \u043E\u0442\u0441\u044E\u0434\u0430.",
+              "maleVariant": "",
+              "stringId": "1956146762027442180"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042F \u0442\u0435 \u0447\u0451, \u043F\u0443\u0442\u0435\u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C? \u0423 \u043D\u0430\u0441 \u0442\u0443\u0442 \u0432\u0441\u0435\u0433\u0434\u0430 \u0431\u044B\u0432\u0430\u0435\u0442 \u00AB\u0438\u043D\u0442\u0435\u0440\u0435\u0441\u043D\u043E\u0435\u00BB.",
+              "maleVariant": "",
+              "stringId": "1956163220526669824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u043E\u043B\u044C\u043A\u043E \u044D\u0442\u043E \u043D\u0435 \u0442\u0432\u043E\u0451 \u0434\u0435\u043B\u043E.",
+              "maleVariant": "",
+              "stringId": "1975272928558522368"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

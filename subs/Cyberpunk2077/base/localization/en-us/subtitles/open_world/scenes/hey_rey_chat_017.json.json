@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9425051Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u00AB\u041C\u0438\u043B\u0438\u0442\u0435\u0445\u00BB \u0438 \u00AB\u0410\u0440\u0430\u0441\u0430\u043A\u0430\u00BB \u0441\u043A\u0443\u043F\u0430\u044E\u0442 \u0441\u044B\u0440\u044C\u0451. \u0421\u043A\u043E\u0440\u043E \u0431\u0443\u0434\u0435\u0442 \u0436\u0430\u0440\u043A\u043E.\u0022 t=\u0022Militech and Arasaka are stockpiling. Could heat up soon.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2161819760690753536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u0417\u043D\u0430\u0447\u0438\u0442, \u0432\u043E\u0439\u043D\u0430.\u0022 t=\u0022So war.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221445345011142656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u0418\u043B\u0438 \u0435\u0449\u0451 \u043A\u0430\u043A\u0430\u044F-\u0442\u043E \u043A\u043E\u0440\u043F\u043E\u0440\u0430\u0442\u0441\u043A\u0430\u044F \u0447\u043B\u0435\u043D\u043E\u043C\u0435\u0440\u043A\u0430.\u0022 t=\u0022Or some other corporate pissing contest.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221446370954678272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u0412\u0441\u0451 \u0440\u0430\u0432\u043D\u043E \u0440\u044B\u043D\u043A\u0438 \u043C\u043E\u0433\u0443\u0442 \u043E\u0442\u0440\u0435\u0430\u0433\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043D\u0435\u043F\u0440\u0435\u0434\u0441\u043A\u0430\u0437\u0443\u0435\u043C\u043E.\u0022 t=\u0022Either way, the markets\u0027ll be a roller-coaster.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221446567180996608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u041D\u0443 \u0438 \u0447\u0442\u043E? \u042F \u0431\u044B \u0432\u043B\u043E\u0436\u0438\u043B\u0430\u0441\u044C \u0432 CHOOH2 \u0438 \u043D\u0435\u0444\u0442\u044C-\u043C\u0430\u0442\u0443\u0448\u043A\u0443.\u0022 t=\u0022Well? I\u0027d go for CHOOH2 and good old fashioned crude.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221447448454598656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u0412 \u0441\u0435\u0440\u0435\u0431\u0440\u043E \u0438 \u043C\u0435\u0434\u044C, \u043A\u0430\u043A \u0432\u0430\u0440\u0438\u0430\u043D\u0442.\u0022 t=\u0022Silver and copper might be worth a look, too.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221452027929923584"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

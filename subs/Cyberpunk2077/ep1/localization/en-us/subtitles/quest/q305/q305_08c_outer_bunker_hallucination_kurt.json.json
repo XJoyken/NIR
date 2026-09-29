@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3275368Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q305\\q305_08c_outer_bunker_hallucination_kurt.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You fired a fucking missile at us! Innocent people, dead! A miracle Myers even survived. Wasn\u0027t the deal \u2013 not even close!",
+              "maleVariant": "",
+              "stringId": "3075138947496566784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Chalk it up to historical necessity. Your plan lacked grit. Mine produced results.",
+              "maleVariant": "",
+              "stringId": "3233432568078405636"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You used me.",
+              "maleVariant": "",
+              "stringId": "3233432629063585824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gimme a break.",
+              "maleVariant": "",
+              "stringId": "3233432666493554700"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re backed into a corner, nowhere to run. And until I get what I want, in that corner you\u0027ll stay.",
+              "maleVariant": "",
+              "stringId": "3233432706423328792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ll let me go.",
+              "maleVariant": "",
+              "stringId": "3233438189133631544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Songbird...?",
+              "maleVariant": "",
+              "stringId": "3233547104739528704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the\u2026?",
+              "maleVariant": "",
+              "stringId": "3328961765919559680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The data from the Cynosure mainframe \u2013 bring me that. Then, and only then\u2026",
+              "maleVariant": "",
+              "stringId": "3540252261085278208"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

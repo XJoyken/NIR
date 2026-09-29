@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7323186Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_26.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This could be the start o\u0027 somethin\u0027 major...",
+              "maleVariant": "",
+              "stringId": "2156551775866822656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, shit... what if someone\u0027s huntin\u0027 fixers in Night City?",
+              "maleVariant": "",
+              "stringId": "2211541806263672832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Like, a serial killer that targets fixers? Gimme a break...",
+              "maleVariant": "",
+              "stringId": "2211541864933597184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dex DeShawn was offed in cold blood, broad daylight...",
+              "maleVariant": "",
+              "stringId": "2211542658311364608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gonk\u0027s past finally caught up with him. All three hundred pounds of the bastard.",
+              "maleVariant": "",
+              "stringId": "2211543118795612160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All\u0027s I\u0027m sayin\u0027s that we oughta keep an eye out.",
+              "maleVariant": "",
+              "stringId": "2211543484002050048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, in this line a biz? No shit.",
+              "maleVariant": "",
+              "stringId": "2211544031878815744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You thinkin\u0027 about you know what?",
+              "maleVariant": "",
+              "stringId": "2211545415411933184"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

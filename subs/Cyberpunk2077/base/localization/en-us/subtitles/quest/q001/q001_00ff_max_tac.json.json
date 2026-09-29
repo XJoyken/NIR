@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.5120287Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q001\\q001_00ff_max_tac.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Joder\u0022 t=\u0022... Check it out, V. Shit\u0027s goin\u0027 down.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2302765878827323392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Those guys are fucked...",
+              "maleVariant": "",
+              "stringId": "2304051954604752900"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Doesn\u0027t look like your average bust...",
+              "maleVariant": "",
+              "stringId": "2304051970056568832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welp, show\u0027s over. Poor bastards... but they had it comin\u0027.",
+              "maleVariant": "",
+              "stringId": "2304051973110022144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Cause they ain\u0027t your average badges. That\u0027s MaxTac \u2013 NCPD\u0027s apex predators.",
+              "maleVariant": "",
+              "stringId": "2304055012436918272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "MTac rolls in when things fly outta hand. Gonks out there, though, just a midday snack for \u0027em.",
+              "maleVariant": "",
+              "stringId": "2304055484128346112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Outta the car! Now!",
+              "maleVariant": "",
+              "stringId": "2304151246296236032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon! Ain\u0027t got all day!",
+              "maleVariant": "",
+              "stringId": "2304152437445017600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aa, shit, they\u0027re here!",
+              "maleVariant": "",
+              "stringId": "2304152714034200576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuckin\u0027 shoot!",
+              "maleVariant": "",
+              "stringId": "2304153266910576640"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

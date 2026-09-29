@@ -1,0 +1,33 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.7371188Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\goons_chat_011.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0417\u0430\u0432\u0430\u043B\u0438\u043C\u0441\u044F \u0432 \u00AB\u0422\u043E\u0442\u0435\u043D\u0442\u0430\u043D\u0446\u00BB \u0438 \u0443\u0441\u0442\u0440\u043E\u0438\u043C \u043C\u0430\u0445\u0430\u0447! \u0414\u0430\u0432\u0430\u0439! \u0414\u0430\u0432\u0430\u0439! \u0414\u0430\u0432\u0430\u0439!",
+              "maleVariant": "",
+              "stringId": "2182387088832847872"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

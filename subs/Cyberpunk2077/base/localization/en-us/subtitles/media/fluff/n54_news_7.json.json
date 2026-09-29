@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6632777Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\n54_news_7.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welcome to today\u0027s local news on N54. I\u0027m Gillean Jordan.",
+              "maleVariant": "",
+              "stringId": "1751863081508069376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "For the third consecutive year, Militech has been touted as Night City\u0027s best corporation to work for.",
+              "maleVariant": "",
+              "stringId": "1751866441950879744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This prestigious award can be attributed to the numerous employee benefits they offer, such as five paid vacation days a year, unlimited access to stimulant pharmaceuticals, and implant-acquisition assistance.",
+              "maleVariant": "",
+              "stringId": "1751866551287996416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Were that not impressive enough, 34 percent of Militech employees have also been promised a retirement package.",
+              "maleVariant": "",
+              "stringId": "1751866673459683328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In other news, the NCPD welcomes a boost to its authority. As of today, the police may detain criminal suspects for up to one year without formal prosecution.",
+              "maleVariant": "",
+              "stringId": "1751866849083580416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The NCPD scored another victory with the adoption of a policy allowing the shooting of a limb to be considered a warning shot \u2013 a change that should keep officers safer.",
+              "maleVariant": "",
+              "stringId": "1751867082001670144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The Night City Office of Cybernetic Technology has been formally dissolved as a result of budget cuts.",
+              "maleVariant": "",
+              "stringId": "1751867227393024000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The office formerly responsible for implant certification will shutter its doors next Tuesday.",
+              "maleVariant": "",
+              "stringId": "1751867368338415616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The administrators of implant authorization are now the manufacturers, guided by the standards they themselves have established.",
+              "maleVariant": "",
+              "stringId": "1751867510374326272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thank you for joining all of us here at N54 News. We\u0027ll see you next time.",
+              "maleVariant": "",
+              "stringId": "1751867615517138944"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

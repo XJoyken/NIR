@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5770144Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\vendors\\cz_stadium_medic_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got anything that\u0027ll give me an edge?",
+              "maleVariant": "",
+              "stringId": "2949150222046703620"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What are those people taking?",
+              "maleVariant": "",
+              "stringId": "2949150434916020224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got anything that\u0027ll put some pep in my step?",
+              "maleVariant": "",
+              "stringId": "2949154518238736384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You sell to these people? What kinda wave you got \u0027em ridin\u0027?",
+              "maleVariant": "",
+              "stringId": "2949155110491238400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "For pep, for step, for fight or flight. Now I have a little question for you. Little shits running around here \u2013 did they steal from you?",
+              "maleVariant": "",
+              "stringId": "3227586356705308672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Something that allows them to get away and witness what they are capable of. Self-tested. Many years.",
+              "maleVariant": "",
+              "stringId": "3227587030998396928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not that I know of.",
+              "maleVariant": "",
+              "stringId": "3334825720434495488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then be warned. The little gremlins collect their shiny trinkets and hide them in the stadium\u0027s many nooks and crannies.",
+              "maleVariant": "",
+              "stringId": "3334828221430861824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Any, uh... side effects?",
+              "maleVariant": "",
+              "stringId": "3334843022693470208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ve already wasted hours of my time. Buy something or leave.",
+              "maleVariant": "",
+              "stringId": "3334843164746158080"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

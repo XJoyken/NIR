@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4865731Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_f_80_mex_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who are you?",
+              "maleVariant": "",
+              "stringId": "1949096904615387140"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh\u2026 I  thought you were someone else.",
+              "maleVariant": "",
+              "stringId": "1949096904632164356"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey!",
+              "maleVariant": "",
+              "stringId": "1949096904682496004"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the\u2026?",
+              "maleVariant": "",
+              "stringId": "1949096904699273220"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello?",
+              "maleVariant": "",
+              "stringId": "1949096904732827652"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey\u2026  Another break-in\u2026 Yes\u2026 It\u0027s her for sure\u2026 She\u0027s obsessed!",
+              "maleVariant": "",
+              "stringId": "1949096904783159300"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why\u2026? They won\u0027t lift a finger without a bribe\u2026 But\u2026 I\u0027m scared\u2026 Yes\u2026 Maybe.",
+              "maleVariant": "",
+              "stringId": "1949096904816713728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Call you later.",
+              "maleVariant": "",
+              "stringId": "1949096904850268164"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She\u0027s got a gun! I saw!",
+              "maleVariant": "He\u0027s got a gun! I saw!",
+              "stringId": "1949096904984485892"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Attack! Another attack!",
+              "maleVariant": "",
+              "stringId": "1949096905018040324"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let me be!",
+              "maleVariant": "",
+              "stringId": "1949096905085149188"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please! I\u0027m nobody!",
+              "maleVariant": "",
+              "stringId": "1949096905101926404"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Did she send you? Go away!",
+              "maleVariant": "",
+              "stringId": "1949096905219366916"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re stalking me? Just like her?",
+              "maleVariant": "",
+              "stringId": "1949096905236144132"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

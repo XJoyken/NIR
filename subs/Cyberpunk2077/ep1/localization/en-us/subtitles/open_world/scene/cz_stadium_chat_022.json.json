@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5838824Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_022.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mom. Mom! When will you buy me a drone?",
+              "maleVariant": "",
+              "stringId": "3266455052454797312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But look at this, sweetie! Kerry Eurodyne\u2019s version of \u201CChippin\u2019 In!\u201D First print, almost mint condition! How \u2018bout I buy that for you instead?",
+              "maleVariant": "",
+              "stringId": "3292760870882811904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I want a drone, mom! You promised!",
+              "maleVariant": "",
+              "stringId": "3292771969749393408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh... Fine. I\u2019ll take it, but I\u2019m a little short on eddies right now... Perhaps we could work something out?",
+              "maleVariant": "",
+              "stringId": "3292782330301030400"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

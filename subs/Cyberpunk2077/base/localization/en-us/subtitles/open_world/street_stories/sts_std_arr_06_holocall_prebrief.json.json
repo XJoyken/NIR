@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9299508Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_std_arr_06_holocall_prebrief.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u0027s one thing I\u0027ll never get about the corpo psyche.",
+              "maleVariant": "",
+              "stringId": "2328615815182626816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They got it all \u2013 power, prestige, Scrooge levels of eddies... and they still act like complete gonks.",
+              "maleVariant": "",
+              "stringId": "2334647299411263488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Take my client, for instance, some hotshot from Kang Tao \u2013 went and got wasted in Arroyo. Then, well, Arroyo wasted him back.",
+              "maleVariant": "",
+              "stringId": "2334647422908350464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He\u0027s alive, but lost something valuable, whatever that means to these people. I need to find it before his overlords catch wind of it. Get to work. Details attached.",
+              "maleVariant": "",
+              "stringId": "2334647575396466688"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

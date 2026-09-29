@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.2261007Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\conversation_street_new_tcl_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u9023\u4E2D\u306F\u4F55\u304B\u4F01\u3093\u3067\u308B\u3002\u3053\u3063\u3061\u3082\u624B\u3092\u6253\u3063\u3066\u304A\u304B\u306D\u3048\u3068\u0022 t=\u0022Heard they\u0027re planning something big. Gotta make sure we\u0027re prepped.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276538543491948560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u79C1\u306B3\u4EBA\u307B\u3069\u3064\u3051\u3066\u3088\u3002\u3053\u3063\u3061\u304B\u3089\u4ED5\u639B\u3051\u3066\u3084\u308B\u0022 t=\u0022Give me three people. I\u0027ll handle it \u2013 they won\u0027t know what hit \u0027em.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276538543508725760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u4ECA4\u4EBA\u3082\u5931\u3046\u30EA\u30B9\u30AF\u306F\u8CA0\u3048\u306D\u3048\u3088\u3002\u666E\u6BB5\u306A\u3089\u304A\u524D\u304C\u3069\u3053\u3067\u6B7B\u306E\u3046\u304C\u77E5\u3063\u305F\u3053\u3063\u3061\u3083\u306D\u3048\u304C\u306A\u0022 t=\u0022Believe me, I\u0027d love to get rid of four gonks. But sadly, that\u0027s a luxury I can\u0027t afford.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276538543508725772"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

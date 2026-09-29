@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7693188Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\vset_ron_chi_won.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Go, I don\u0027t need a nanny.",
+              "maleVariant": "",
+              "stringId": "1895364174687911940"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Last time my faceplate was this banged up was that time I went up against Moore in sixty-six.",
+              "maleVariant": "",
+              "stringId": "1895364174721466372"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s finish what we started.",
+              "maleVariant": "",
+              "stringId": "1895364174838906880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where are you going?",
+              "maleVariant": "",
+              "stringId": "1895364174855684100"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s put this whole thing to rest.",
+              "maleVariant": "",
+              "stringId": "1895364174906015748"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good. You\u0027re here.",
+              "maleVariant": "",
+              "stringId": "1895364174939570180"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Decide \u2013 but do it now.",
+              "maleVariant": "",
+              "stringId": "1895364174973124612"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can\u0027t just keep standing around.",
+              "maleVariant": "",
+              "stringId": "1895364175006679044"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Quit dicking around.",
+              "maleVariant": "",
+              "stringId": "1895364175258337284"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That an invitation to spar?",
+              "maleVariant": "",
+              "stringId": "1895364175291891716"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

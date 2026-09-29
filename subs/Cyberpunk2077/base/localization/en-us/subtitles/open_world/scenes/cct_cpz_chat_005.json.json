@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6173428Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_005.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My mother fought in the war. Never talked about it \u2013 not even once.",
+              "maleVariant": "",
+              "stringId": "1963274831959990272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who was leading Arasaka? Was it Yorinobu?",
+              "maleVariant": "",
+              "stringId": "1966168316728557568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You joking? Back then, Yorinobu didn\u0027t want anything to do with his father\u0027s empire.",
+              "maleVariant": "",
+              "stringId": "1966169661153984512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Orders trickled down from Kei Arasaka. At least \u2013 officially.",
+              "maleVariant": "",
+              "stringId": "1966169943061544960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not a lot of people these days remember \u2013 Saburo had two sons.",
+              "maleVariant": "",
+              "stringId": "1966170574371405824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And so the world keeps turning.",
+              "maleVariant": "",
+              "stringId": "1966170758920781824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Progressing.",
+              "maleVariant": "",
+              "stringId": "1966171010042150912"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

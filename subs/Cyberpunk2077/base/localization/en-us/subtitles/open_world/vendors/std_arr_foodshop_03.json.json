@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0524762Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\std_arr_foodshop_03.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lookin\u0027 for an energy boost.",
+              "maleVariant": "",
+              "stringId": "1783744180071976960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s that I smell?",
+              "maleVariant": "",
+              "stringId": "1783744180088754176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lookin\u0027 for a pick-me-up. Got any ChroManticore?",
+              "maleVariant": "",
+              "stringId": "1783744180105531396"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Boy, do I, chief! What don\u0027t I have? Wouldn\u0027t touch that stuff myself, but hey, hey, customer is king, am I right?",
+              "maleVariant": "",
+              "stringId": "1783744180105531404"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What is that smell? Is that fruit...? Or wait... dish soap?",
+              "maleVariant": "What\u0027s that smell? Is that fruit...? Or wait... dish soap?",
+              "stringId": "1783744180122308612"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, speciality of the house! My little apricot surprise! When she ferments right, she\u0027s actually a local favorite.",
+              "maleVariant": "",
+              "stringId": "1783744180122308620"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

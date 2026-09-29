@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6712820Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_east_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022La carcelera de mi mujer me pidi\u00F3 que gorroneara un filtro de aire, como si tuviera edis de sobra tirados por ah\u00ED.\u0022 t=\u0022The ol\u0027 ball and chain told me to scrounge up an air filter. Like I got the eds just lyin\u0027 around somewhere.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2178197413232451584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Adem\u00E1s, \u00BFpara qu\u00E9 chingados necesito un filtro? Se va a tapar a la primera tormenta que azote.\u0022 t=\u0022Besides... What in the hell do I need a filter for? First good storm and it\u0027ll clog right up.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2188375757337354240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I could give you one. For free, too. Bulldozers razed my trailer yesterday... But goddamn, if that filter didn\u0027t make it through in one piece.",
+              "maleVariant": "",
+              "stringId": "2188376222099791872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Ah, chingao. \u00BFQu\u00E9 pas\u00F3?\u0022 t=\u0022Oh, shit. What happened?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2189428516987822080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh, got up to my ears in debt, ended up losing the house. But then they said the ground might actually be worth more.",
+              "maleVariant": "",
+              "stringId": "2189432968436211712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022G\u00FCey, eso... es una pinche mierda.\u0022 t=\u0022Man, that is... That is fucked up.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2189434094204182528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, I dunno. First time for months I\u0027m not worried about another eviction notice, at least.",
+              "maleVariant": "",
+              "stringId": "2189434306150752256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I haven\u0027t felt this free in... I dunno how long.",
+              "maleVariant": "",
+              "stringId": "2189437641041862656"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

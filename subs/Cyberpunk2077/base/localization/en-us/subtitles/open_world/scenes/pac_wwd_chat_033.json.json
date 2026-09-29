@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6121297Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_033.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, everything\u0027s all right. Can\u0027t complain.",
+              "maleVariant": "",
+              "stringId": "2179674277432385536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lots of space, ocean breeze...",
+              "maleVariant": "",
+              "stringId": "2212748366746677248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, yeah, there\u0027s firefights. Mostly at night though. You get used to it.",
+              "maleVariant": "",
+              "stringId": "2212748807500918784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Food ain\u0027t half bad. Found a decent spot. Haitian, cheap, plenty of it.",
+              "maleVariant": "",
+              "stringId": "2212749202923122688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, no, no \u2013 don\u0027t come visit. Waste of time, waste of money. I\u0027ll come to you.",
+              "maleVariant": "",
+              "stringId": "2212749665185755136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Soon, soon. Soon\u0027s I get back on my feet.",
+              "maleVariant": "",
+              "stringId": "2212750366070730752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I promise... Miss you too... But tell me how you\u0027re doing...",
+              "maleVariant": "",
+              "stringId": "2212750842812100608"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

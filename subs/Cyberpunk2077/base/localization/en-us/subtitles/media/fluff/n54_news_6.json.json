@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6639069Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\n54_news_6.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, Night City. I\u0027m Gillean Jordan with N54 News, and this is your world news update.",
+              "maleVariant": "",
+              "stringId": "1751847222072893440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "At this year\u0027s Federalist Party national convention, NUS President Rosalind Myers announced her intent to run for another term.",
+              "maleVariant": "",
+              "stringId": "1751847468949626880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Her campaign slogan, \u0022A Return to Unity,\u0022 sends a clear message of the president\u0027s desire to, quote, \u0022strive for unification on every possible front.\u0022",
+              "maleVariant": "",
+              "stringId": "1751847588067860480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "According to an N54 News poll, approximately 78 percent of Night City residents would like their city to join the Union.",
+              "maleVariant": "",
+              "stringId": "1751847704669511680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Time will tell if the hopes of these many people will be realized.",
+              "maleVariant": "",
+              "stringId": "1751847907388612608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "At a press conference earlier today, scientists from Kierling University demonstrated the extraordinary capability of a next-gen 3-D printer they have dubbed Artifex.",
+              "maleVariant": "",
+              "stringId": "1751848076268068864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Artifex is capable of interpreting the user\u0027s brain activity to then produce the object they have visualized in their mind.",
+              "maleVariant": "",
+              "stringId": "1751848255801057280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The printer, which has been engineered in cooperation with Swiss giant Moore Technologies, is expected to be commercially available as early as next year.",
+              "maleVariant": "",
+              "stringId": "1751848390572433408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Australia says farewell to the last koala living in the wild, affectionately dubbed \u0022Omega.\u0022",
+              "maleVariant": "",
+              "stringId": "1751848566733201408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Though technically a wild animal living on the outskirts of Sydney, the city government supported the fluffy marsupial with 11 pounds of eucalyptus leaves and fresh water from the municipal botanical garden every day.",
+              "maleVariant": "",
+              "stringId": "1751848704792911872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Omega garnered huge media attention a few years ago when Sydney residents organized a protest in response to the planned euthanasia by Blue Mountain Disease Control of nature\u0027s last surviving real-life teddy bear.",
+              "maleVariant": "",
+              "stringId": "1751848827048484864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s all for today\u0027s world report. Thank you for choosing N54 News.",
+              "maleVariant": "",
+              "stringId": "1751849094661857280"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5892904Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, man. I\u2019m so tired. Didn\u2019t sleep a wink.",
+              "maleVariant": "",
+              "stringId": "3265095195730452480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, yeah? A lot going on? Animals went crazy with the juice again?",
+              "maleVariant": "",
+              "stringId": "3288199881650774016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah. Some \u2018runner took over our drone. He reprogrammed its route and drew dicks on the sky over the stadium all night long.",
+              "maleVariant": "",
+              "stringId": "3288218341638316032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u2019s fresh. Did you manage to track him?",
+              "maleVariant": "",
+              "stringId": "3288219508896342016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eventually. But we couldn\u2019t even kick his ass since it turned out our \u0022master hacker\u0022 is a fucking ten-year old.",
+              "maleVariant": "",
+              "stringId": "3288220219193335808"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6205642Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_016.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re not going to that whore of yours out in the Badlands! No way!",
+              "maleVariant": "",
+              "stringId": "2179595008911990784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hon, you don\u0027t even know her. Never saw her. How d\u0027you know she\u0027s a whore?",
+              "maleVariant": "",
+              "stringId": "2211172308849745920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Those sandeating sluts are all the same.",
+              "maleVariant": "",
+              "stringId": "2217133497853370368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aaah, you mean Jolie... But she worked in a bakery. Jill\u0027s a ripper. Nothing to do with each other.",
+              "maleVariant": "",
+              "stringId": "2217135485651476480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look, she\u0027ll adjust my joints, half-price.",
+              "maleVariant": "",
+              "stringId": "2217136677622341632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine, go! Just make sure you take all your shit with you, \u0027cause you won\u0027t be coming back here! What do you even see in her?",
+              "maleVariant": "",
+              "stringId": "2217137229760520192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehhh, nothing. She\u0027s not even pretty... sure got less of a mouth on her, though.",
+              "maleVariant": "",
+              "stringId": "2217138792474304512"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

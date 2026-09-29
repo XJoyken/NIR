@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:25:38.3992064Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\ru-ru\\subtitles\\open_world\\scene\\ep1_combat_zone_voodoo_boys_conversation_003.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Zanmi nou yo nan Pacifica voye bonjou. Ak kredi a pou rap\u00F2 sa.\u0022 t=\u0022\u041D\u0430\u0448\u0438 \u0434\u0440\u0443\u0437\u044C\u044F \u0438\u0437 \u041F\u0430\u0441\u0438\u0444\u0438\u043A\u0438 \u043F\u0435\u0440\u0435\u0434\u0430\u044E\u0442 \u043F\u0440\u0438\u0432\u0435\u0442. \u0418 \u0434\u0435\u043D\u044C\u0433\u0438 \u0437\u0430 \u0438\u043D\u0444\u0443.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3373608791128649728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Ugh, mesye, fout kredi a. Konbyen tan mwen oblije rete chita nan kaka sa a?\u0022 t=\u0022\u0427\u0451\u0440\u0442 \u0441 \u043D\u0438\u043C\u0438, \u0441 \u0434\u0435\u043D\u044C\u0433\u0430\u043C\u0438. \u0421\u043A\u043E\u043B\u044C\u043A\u043E \u043C\u043D\u0435 \u0435\u0449\u0451 \u0441\u0438\u0434\u0435\u0442\u044C \u0432 \u044D\u0442\u043E\u0439 \u0434\u044B\u0440\u0435?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3395564677820141568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Ou ka kite l\u00E8 ou jwenn yon bagay sou s\u00E8k entery\u00E8 Slider la. Yon bagay itil fwa sa a\u0022 t=\u0022\u041F\u043E\u043A\u0430 \u043D\u0435 \u043D\u0430\u0440\u043E\u0435\u0448\u044C \u0447\u0442\u043E-\u043D\u0438\u0431\u0443\u0434\u044C \u043D\u0430 \u0431\u043B\u0438\u0436\u043D\u0438\u0439 \u043A\u0440\u0443\u0433 \u0424\u0438\u0433\u0443\u0440\u0438\u0441\u0442\u0430. \u0427\u0442\u043E-\u043D\u0438\u0431\u0443\u0434\u044C \u043F\u043E\u043B\u0435\u0437\u043D\u043E\u0435.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3395564874918875136"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

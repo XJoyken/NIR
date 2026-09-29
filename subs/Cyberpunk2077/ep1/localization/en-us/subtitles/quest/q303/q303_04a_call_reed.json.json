@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3657798Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q303\\q303_04a_call_reed.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Reed, got the datashard from Hands \u2013 our golden ticket into the Black Sapphire.",
+              "maleVariant": "",
+              "stringId": "3337879606245875712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Perfect. Send it through. And no worries, this connection\u0027s secure.",
+              "maleVariant": "",
+              "stringId": "3338786955919777792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Transfer data] Zippin\u0027 now.",
+              "maleVariant": "",
+              "stringId": "3338787147381366788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Catch. \u0027S on its way.",
+              "maleVariant": "",
+              "stringId": "3338807179310161920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aaaand reception complete. I\u0027ll pass it on to Alex.",
+              "maleVariant": "",
+              "stringId": "3338807435766685696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "As soon as you\u0027re ready, join us at The Moth.",
+              "maleVariant": "",
+              "stringId": "3338807900982108160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If I\u0027m not there when you arrive, just wait. Till then.",
+              "maleVariant": "",
+              "stringId": "3338810398555922432"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

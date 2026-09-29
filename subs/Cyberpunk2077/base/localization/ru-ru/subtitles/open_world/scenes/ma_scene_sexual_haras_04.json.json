@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.5713401Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\ma_scene_sexual_haras_04.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042D\u0439, \u043C\u0430\u043B\u044B\u0448\u043A\u0430, \u0445\u043E\u0447\u0435\u0448\u044C \u0431\u0435\u043B\u043A\u043E\u0432\u0443\u044E \u043C\u0430\u0441\u043E\u0447\u043A\u0443 \u043D\u0430 \u043B\u0438\u0446\u043E? \u0425\u0435-\u0445\u0435-\u0445\u0435!",
+              "maleVariant": "",
+              "stringId": "2007140333815726080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0443, \u0447\u0435\u0433\u043E \u043C\u043D\u0451\u0448\u044C\u0441\u044F, \u0441\u0443\u0447\u043A\u0430? \u042F \u0436\u0435 \u0432\u0438\u0436\u0443, \u0447\u0442\u043E \u0441\u0430\u043C\u0430 \u0445\u043E\u0447\u0435\u0448\u044C!",
+              "maleVariant": "",
+              "stringId": "2007140384315146240"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6046851Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_luxor_heights_chat_06.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u2019ve had everything, choom. Eddies, degrees, connections... How in the fuck did we end up here?",
+              "maleVariant": "",
+              "stringId": "3266512584799977472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Simple. We didn\u2019t have a solid plan.",
+              "maleVariant": "",
+              "stringId": "3348989791273656320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Guess they were right, after all.",
+              "maleVariant": "",
+              "stringId": "3349035632231358464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh, blood\u2019s hurting my veins. Wanna get a re-up and fly?",
+              "maleVariant": "",
+              "stringId": "3349058686609170432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom! Who says we don\u2019t have a solid plan?",
+              "maleVariant": "",
+              "stringId": "3349070218361479168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "BS. It\u2019s because of our folks. They never believed we\u2019d amount to anything in life.",
+              "maleVariant": "",
+              "stringId": "3349103076371243008"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

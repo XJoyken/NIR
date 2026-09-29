@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5778705Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_030.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck, to fuck up a gig that bad... Man, really thought we\u0027d get him outta there.",
+              "maleVariant": "",
+              "stringId": "2172268298303680512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All that blood...! We\u0027re fucked. We were supposed to bring him in alive!",
+              "maleVariant": "",
+              "stringId": "2180750530634825728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, we didn\u0027t. Not the first time, won\u0027t be the last. Might be a merc, but you\u0027re still human.",
+              "maleVariant": "",
+              "stringId": "2180750733857243136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027ll zero us, just wait. Maybe in an hour, maybe in a week...",
+              "maleVariant": "",
+              "stringId": "2180750875289174016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, chill. Long as we\u0027re here, they can\u0027t touch us.",
+              "maleVariant": "",
+              "stringId": "2180750987545526272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hate to ruin your fuckin\u0027 airtight plan, there, but we can\u0027t just sit here forever!",
+              "maleVariant": "",
+              "stringId": "2180751121998135296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And we won\u0027t. But first, need to calm down and think.",
+              "maleVariant": "",
+              "stringId": "2180751226687963136"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

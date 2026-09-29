@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5414698Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_high_m_12_mex_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh, are you looking for someone?",
+              "maleVariant": "",
+              "stringId": "1878045380341932036"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I don\u0027t know you. So let\u0027s keep it that way.",
+              "maleVariant": "",
+              "stringId": "1878045380358709252"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ey! Did I do something to you?",
+              "maleVariant": "",
+              "stringId": "1878045380425818116"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022\u00A1Cuidado!\u0022 b=\u0022Argh! \u0022 a=\u0022 Watch out!\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1878045380459372548"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes? Speaking.",
+              "maleVariant": "",
+              "stringId": "1878045380492926980"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes, but right now I can\u0027t... I\u0027m in a public-- of course. Incognito... Mhm...",
+              "maleVariant": "",
+              "stringId": "1878045380543258628"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s just say that, eh... he won\u0027t be making any formal complaints, hehe. Eh, no problema. No problem.",
+              "maleVariant": "",
+              "stringId": "1878045380576813060"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Hasta luego.\u0022 t=\u0022Stay in touch!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1878045380610367492"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lord, protect us!",
+              "maleVariant": "",
+              "stringId": "1878045380811694084"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Someone shoot her before it\u0027s too late!",
+              "maleVariant": "Someone shoot him before it\u0027s too late!",
+              "stringId": "1878045380828471300"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Put that away! I\u0027m warning you!",
+              "maleVariant": "",
+              "stringId": "1878045380912357380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027ll come after you!",
+              "maleVariant": "",
+              "stringId": "1878045380945911812"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Are you trying to scare me, or something?",
+              "maleVariant": "",
+              "stringId": "1878045381046575108"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, fuck man... If it\u0027s money you want, I don\u0027t have any.",
+              "maleVariant": "",
+              "stringId": "1878045381063352324"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

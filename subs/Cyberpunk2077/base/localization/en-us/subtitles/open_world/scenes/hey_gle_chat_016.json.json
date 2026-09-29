@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9629428Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_016.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Some weird peeps hangin\u0027 around here lately.",
+              "maleVariant": "",
+              "stringId": "2161744896507064320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heard they lookin\u0027 for chooms like us. Some fancy-ass BD, made to order.",
+              "maleVariant": "",
+              "stringId": "2176610830584102912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lucas said some \u0027ganic fuck from North Oak got \u0022bored\u0022 \u2013 ya feel me?",
+              "maleVariant": "",
+              "stringId": "2176610973391765504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Decided he wanted to relive the \u0022simple life of the street.\u0022",
+              "maleVariant": "",
+              "stringId": "2176611459830366208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh... why don\u0027t he come here himself? I\u0027ll put on a whole fuckin\u0027 street musical.",
+              "maleVariant": "",
+              "stringId": "2176611668136280064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bet you would. \u0027Ganic wants to live the life from his leather sofa, sippin\u0027 on a fuckin\u0027 pina colada.",
+              "maleVariant": "",
+              "stringId": "2176611813628297216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Geez, I know. Let a choom dream.",
+              "maleVariant": "",
+              "stringId": "2176612010894802944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh... Like to punch that street-huggin\u0027 ganic right in his fuckin\u0027 face....",
+              "maleVariant": "",
+              "stringId": "2176612482804334592"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

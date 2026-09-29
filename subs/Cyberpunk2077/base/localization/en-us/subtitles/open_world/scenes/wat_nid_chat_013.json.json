@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6807890Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Ey, \u00BFhas visto a Chuckie? \u00BFD\u00F3nde andar\u00E1 metido?\u0022 t=\u0022Ey, you seen Chuckie? Where\u0027s he been?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2156371184353533952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You didn\u0027t hear? Scavs got \u0027im.",
+              "maleVariant": "",
+              "stringId": "2167881766734712832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00BFQu\u00E9?! \u00A1\u00BFC\u00F3mo?!\u0022 t=\u0022What?! How?!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2167883624693944320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh... He found a Kiroshi. New model, barely used, a real find. Told \u0027im to sell it... but no. Gonk had to have those peepers for himself.",
+              "maleVariant": "",
+              "stringId": "2167883700459851776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyways, we was just walkin\u0027... Suddenly this black van zooms over. They brain me, Chuck gets a bag over his head, in he goes.",
+              "maleVariant": "",
+              "stringId": "2167885388751097856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Million eds say it was those optics. You know how it goes \u2013 cut \u0027em outta him, tossed the meat.",
+              "maleVariant": "",
+              "stringId": "2167886900864798720"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

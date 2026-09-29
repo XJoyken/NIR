@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7337967Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_24.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ain\u0027t easy findin\u0027 nova virtus these days... Know what I got last week?",
+              "maleVariant": "",
+              "stringId": "2156512890524770304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, you won\u0027t believe what I had...",
+              "maleVariant": "",
+              "stringId": "2212713329812938752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Scroll of some pasty white boy from the Revere Courier Complaints Department... Twelve fuckin\u0027 hours of my life \u2013 wasted.",
+              "maleVariant": "",
+              "stringId": "2212742802734161920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Complaints department, huh? Yeah, sounds like an XBD, all right.",
+              "maleVariant": "",
+              "stringId": "2212744719715639296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I was a cow, trippin\u0027 on some serious psychedelic shit, and then... they were takin\u0027 me to get slaughtered.",
+              "maleVariant": "",
+              "stringId": "2212746357289361408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yo, you ever wonder who comes up with this shit?",
+              "maleVariant": "",
+              "stringId": "2212746954390478848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuckin\u0027 artists, that\u0027s who.",
+              "maleVariant": "",
+              "stringId": "2212749059998195712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dawg, that\u0027s sick\u2026!",
+              "maleVariant": "",
+              "stringId": "2212754745008168960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Some real messed up shit. Had to disconnect after, like, two minutes.",
+              "maleVariant": "",
+              "stringId": "2212754986348421120"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

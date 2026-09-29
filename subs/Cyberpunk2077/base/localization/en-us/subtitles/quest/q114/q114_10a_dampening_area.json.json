@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3476712Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q114\\q114_10a_dampening_area.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We have some kind of maintenance shaft.",
+              "maleVariant": "",
+              "stringId": "1703162972194230272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you stop to think, it\u0027s incredible we happen to be standing right where the AHQ bomb left a huge crater.",
+              "maleVariant": "",
+              "stringId": "1703163314902421504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s this?",
+              "maleVariant": "",
+              "stringId": "1703164897983746048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Seismic dampers.",
+              "maleVariant": "",
+              "stringId": "1703165488491417600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It looks like it leads upwards.",
+              "maleVariant": "",
+              "stringId": "1703166483095113728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then... isn\u0027t this place positively saturated with radiation?",
+              "maleVariant": "",
+              "stringId": "1703166932858720256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Means we\u0027re still below the basement.",
+              "maleVariant": "",
+              "stringId": "1794269083009306624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027re designed to protect buildings against earthquakes.",
+              "maleVariant": "",
+              "stringId": "1802216666871681024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Right. We have to find a way to a level higher up.",
+              "maleVariant": "",
+              "stringId": "1802219193470078976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who knows.",
+              "maleVariant": "",
+              "stringId": "1998342903946670080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Great.",
+              "maleVariant": "",
+              "stringId": "1998343528344317952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shoot! Shoot the bastards!",
+              "maleVariant": "",
+              "stringId": "2238875491870371840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We have to down the drones!",
+              "maleVariant": "",
+              "stringId": "2238876102108049408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whaddaya think I\u0027m doin\u0027?!",
+              "maleVariant": "",
+              "stringId": "2238876718217752576"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

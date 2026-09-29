@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6076983Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_golden_pacific_chat_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hansen was one brave motherfucker, balls big as grapefruits. Didn\u0027t kneel for anyone. \u0027S what got \u0027im in the end.",
+              "maleVariant": "",
+              "stringId": "3578054024984109056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can\u0027t say what got \u0027im, but he sure as shit wasn\u0027t \u0022brave.\u0022",
+              "maleVariant": "",
+              "stringId": "3579492338261925888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good boxers keep their guard up high. If they expose themselves, it\u0027s to provoke their opponents.",
+              "maleVariant": "",
+              "stringId": "3588180751152418816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotta admit, he was tough.",
+              "maleVariant": "",
+              "stringId": "3588206854923456512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, and usually end up getting socked in the face.",
+              "maleVariant": "",
+              "stringId": "3588208691776950272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, you gotta take a few to land a few. Otherwise it\u0027s hardly a fight.",
+              "maleVariant": "",
+              "stringId": "3588208941723914240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Try full-blown psychopath. Hard to talk about bravery when the guy felt zero fear, not to mention empathy.",
+              "maleVariant": "",
+              "stringId": "3588217636079898624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027S what I mean. A true professional. The man for his time and place.",
+              "maleVariant": "",
+              "stringId": "3588221446420533248"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

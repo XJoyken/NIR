@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.1447292Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\community\\e3_q110_butchery_tv_chat.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, Cindy. \u0022Little Big Corporats\u0022 was a bold concept from the get-go.",
+              "maleVariant": "",
+              "stringId": "1709780551488057344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe too bold for more... delicate tastes?",
+              "maleVariant": "",
+              "stringId": "1711091977101561856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Delicate\u0022 tastes? Wha-what is that supposed to mean, Carl?",
+              "maleVariant": "",
+              "stringId": "1711092948619808768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, target audience is clearly male.",
+              "maleVariant": "",
+              "stringId": "1711093556961660928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Because it degrades women?",
+              "maleVariant": "",
+              "stringId": "1711093928711213056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Degrades.\u0022 Yeah. Good one. That\u0027s gotta be the draw.",
+              "maleVariant": "",
+              "stringId": "1711094320241102848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not what I meant. You know what I meant. I am not the oppressor here.",
+              "maleVariant": "",
+              "stringId": "1711094670381600768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Cindy, the show degrades all of us equally. It drags us down, right into the gutter.",
+              "maleVariant": "",
+              "stringId": "1711094993326231552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And THAT\u0027S the big, I mean, little lesson \u0022Little Big Corporats\u0022 has to offer us.",
+              "maleVariant": "",
+              "stringId": "1711095309677416448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But even there, one can find dignity, one can stand, ahem... tall.",
+              "maleVariant": "",
+              "stringId": "1796514410258313216"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

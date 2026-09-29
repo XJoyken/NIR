@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7351756Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_21.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So whass good? Got any plans this weekend?",
+              "maleVariant": "",
+              "stringId": "2156497932395192320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, just chillin\u0027 at home. Gettin\u0027 some new anti-burglary shutters put in.",
+              "maleVariant": "",
+              "stringId": "2169272921204510720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No shit. How much they set you back? Was thinkin\u0027 of gettin\u0027 some myself.",
+              "maleVariant": "",
+              "stringId": "2169273763034877952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "More than you\u0027d think. But if I was countin\u0027 every enny, I\u0027d end up like my next-door neighbor. Chowin\u0027 down worms.",
+              "maleVariant": "",
+              "stringId": "2169273871164035072"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

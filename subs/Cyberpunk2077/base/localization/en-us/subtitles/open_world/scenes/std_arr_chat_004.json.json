@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0702345Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_004.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Traitor...",
+              "maleVariant": "",
+              "stringId": "1963261042296397824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, save it... If Zetatech offered you a job right now, you\u0027d take it in a heartbeat.",
+              "maleVariant": "",
+              "stringId": "1966240424145960960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who\u0027s gonna keep watch in this shitstorm of a city if everyone starts signin\u0027 on with the corps?",
+              "maleVariant": "",
+              "stringId": "1966240587723816960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon, stay. Reconsider.",
+              "maleVariant": "",
+              "stringId": "1966241348285349888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Reconsider what? My paid vacation and health insurance?",
+              "maleVariant": "",
+              "stringId": "1966241582210072576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "D\u0027you even know the last time I took my little girl to the park?",
+              "maleVariant": "",
+              "stringId": "1966241902420017152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sorry, you fellas\u0027ll have to find a new martyr.",
+              "maleVariant": "",
+              "stringId": "1966242133190623232"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

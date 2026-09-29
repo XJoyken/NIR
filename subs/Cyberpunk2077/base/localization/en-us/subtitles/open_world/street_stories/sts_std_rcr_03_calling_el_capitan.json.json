@@ -1,0 +1,117 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9146984Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_std_rcr_03_calling_el_capitan.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey. What\u0027s up?",
+              "maleVariant": "",
+              "stringId": "1622762812727427072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "6th Street\u0027s already here.",
+              "maleVariant": "",
+              "stringId": "1622763486248763396"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bad news. 6th Street got here first.",
+              "maleVariant": "",
+              "stringId": "1622763984716627968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "6th Street\u0027s already killed everybody.",
+              "maleVariant": "",
+              "stringId": "1622764036725997568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Found Flavio. He\u0027s hurt.",
+              "maleVariant": "",
+              "stringId": "1622764339504414720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Later.",
+              "maleVariant": "",
+              "stringId": "1622777912993579008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh? Ah shit, somebody leaked. Fuck!",
+              "maleVariant": "",
+              "stringId": "1622778936101765120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The 6th Street crew already did their work. Blood and guts everywhere.",
+              "maleVariant": "",
+              "stringId": "1622779382610591744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Cool, cool, just gimme a read on the client.",
+              "maleVariant": "",
+              "stringId": "1622779690237624320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Found Flavio. Hurt, but still breathin\u0027.",
+              "maleVariant": "",
+              "stringId": "1622780072053506048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmm. Shit. Complicates things. Can we transport him?",
+              "maleVariant": "",
+              "stringId": "1895119800242712576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Later.",
+              "maleVariant": "",
+              "stringId": "1895120997431291904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dunno. Maybe.",
+              "maleVariant": "",
+              "stringId": "1943038452400705536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then stick to the plan. Take him to the spot, they\u0027ll stitch him up there.",
+              "maleVariant": "",
+              "stringId": "1943038634416721920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, go in. Client might still be alive.",
+              "maleVariant": "",
+              "stringId": "1943041565077590016"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

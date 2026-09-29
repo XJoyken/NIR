@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.4686210Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\overlay_media\\finalboards\\fb_hanako_refused.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, V.",
+              "maleVariant": "",
+              "stringId": "1790692327141842948"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "From what I understand, you have less than six months to live.",
+              "maleVariant": "",
+              "stringId": "1800966060728107008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I do not know how you plan to spend this time.",
+              "maleVariant": "",
+              "stringId": "1800966255226372096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Perhaps you have chosen to put your feet up, rest, ponder life\u0027s meaning\u2026",
+              "maleVariant": "",
+              "stringId": "1800966538291560448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Or perhaps you continue to do what you are good at.",
+              "maleVariant": "",
+              "stringId": "1800966693732466688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If that is the case... my father and I would gladly retain your services. You would be compensated generously.",
+              "maleVariant": "",
+              "stringId": "1800967466658807808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Six months will pass faster than you imagine. It would be a shame to let this time go to waste.",
+              "maleVariant": "",
+              "stringId": "1800967908251910144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[db_db]Hanako tells V that she needs to deal with a complicated work situation",
+              "maleVariant": "",
+              "stringId": "3191385222111469568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[db_db]Hanako mentions other people that are currenlty not available or indisposed for various reasons (hint that implant V ousted them)",
+              "maleVariant": "",
+              "stringId": "3191391105847566336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[db_db]Hanako mentions something about V being the only capable person",
+              "maleVariant": "",
+              "stringId": "3191391720044666880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[db_db]Hanako says she saw Vs request to high level access to some super database and will grant it temporarily",
+              "maleVariant": "",
+              "stringId": "3191392433713881088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[db_db]Hanako says something about not betraying her trust before hanging up",
+              "maleVariant": "",
+              "stringId": "3191392922182524928"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

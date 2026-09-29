@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6139314Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_028.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could even klep this store.",
+              "maleVariant": "",
+              "stringId": "2179639140237828096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Said I knew \u0027em. Won\u0027t ever sit like we are right now, spewin\u0027 gonk ideas again.",
+              "maleVariant": "",
+              "stringId": "2211506859070910464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, suuure.",
+              "maleVariant": "",
+              "stringId": "2212614971085484032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, come on. In quick, toss some shit in a bag, hop out. Then we sell it down on the block. Or in Kabuki.",
+              "maleVariant": "",
+              "stringId": "2212615102333644800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. Knew some chooms who had the same gonk idea once.",
+              "maleVariant": "",
+              "stringId": "2212615823099621376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah? What happened?",
+              "maleVariant": "",
+              "stringId": "2212616599129747456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, whatevs. We won\u0027t get nowhere with that attitude.",
+              "maleVariant": "",
+              "stringId": "2212617759341342720"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

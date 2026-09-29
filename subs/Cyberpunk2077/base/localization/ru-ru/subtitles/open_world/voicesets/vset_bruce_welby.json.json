@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.4900227Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\voicesets\\vset_bruce_welby.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u0440\u0438\u0432\u0435\u0442.",
+              "maleVariant": "",
+              "stringId": "1895210266365554692"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u0430\u043A \u0434\u0435\u043B\u0430?",
+              "maleVariant": "",
+              "stringId": "1895210266382331908"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042D\u0439, \u043D\u0435 \u0431\u0440\u043E\u0441\u0430\u0439 \u043C\u0435\u043D\u044F!",
+              "maleVariant": "",
+              "stringId": "1895210266449440772"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0421\u0442\u043E\u0439, \u0442\u044B \u043A\u0443\u0434\u0430 \u044D\u0442\u043E?",
+              "maleVariant": "",
+              "stringId": "1895210266466217988"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410 \u044F \u0443\u0436 \u0438\u0441\u043F\u0443\u0433\u0430\u043B\u0441\u044F!",
+              "maleVariant": "",
+              "stringId": "1895210266516549632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u0435\u043D\u044F \u043C\u043E\u0433\u043B\u0438 \u0443\u0431\u0438\u0442\u044C!",
+              "maleVariant": "",
+              "stringId": "1895210266533326852"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0418\u0437-\u0437\u0430 \u0442\u0435\u0431\u044F \u043D\u0430\u0441 \u0443\u0431\u044C\u044E\u0442!",
+              "maleVariant": "",
+              "stringId": "1895210266550104068"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u044B \u0437\u0434\u0435\u0441\u044C, \u0447\u0442\u043E\u0431\u044B \u043C\u0435\u043D\u044F \u0432\u044B\u0442\u0430\u0449\u0438\u0442\u044C? \u0422\u0430\u043A \u0432\u044B\u0442\u0430\u0441\u043A\u0438\u0432\u0430\u0439!",
+              "maleVariant": "",
+              "stringId": "1895210266566881284"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042D\u0439!",
+              "maleVariant": "",
+              "stringId": "1895210266784985092"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E\u0441\u0442\u043E\u0440\u043E\u0436\u043D\u043E!",
+              "maleVariant": "",
+              "stringId": "1895210266801762308"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

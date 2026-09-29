@@ -1,0 +1,729 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3548845Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q304\\q304_02b_car_rental.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, no pressure, but wanted to know how you\u0027re doin\u0027 on those stations.",
+              "maleVariant": "",
+              "stringId": "3217500205360369664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can\u0027t gain access.",
+              "maleVariant": "",
+              "stringId": "3217507498315501572"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Awful sunny disposition. Where\u0027d this come from?",
+              "maleVariant": "",
+              "stringId": "3217507581547270144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My, don\u0027t you seem chipper for someone who wanted no part of this mission.",
+              "maleVariant": "",
+              "stringId": "3217507964470448128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK. Got another station for you to try.",
+              "maleVariant": "",
+              "stringId": "3217509281129582592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s get it done.",
+              "maleVariant": "",
+              "stringId": "3217513495515910148"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One more\u0027ll be enough?",
+              "maleVariant": "",
+              "stringId": "3217513656761733120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think we\u0027re good with just one more?",
+              "maleVariant": "",
+              "stringId": "3217514489498849280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s get to it.",
+              "maleVariant": "",
+              "stringId": "3217515043197308928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "G\u0027luck out there. And raise Reed soon as you grab that encryption key.",
+              "maleVariant": "",
+              "stringId": "3217515944888782848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can\u0027t get access from here... Ideas beyond that?",
+              "maleVariant": "",
+              "stringId": "3217516779018407936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, any progress? Need to track before we can hack the \u0027runners\u0027 car.",
+              "maleVariant": "",
+              "stringId": "3246055427498070016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u0027s a station not far. Near Pacifica Serenity Bible Church. Check it out.",
+              "maleVariant": "",
+              "stringId": "3246056280351068160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We trace the car\u2026 and then what?",
+              "maleVariant": "",
+              "stringId": "3246060947822891012"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How do these tracking stations work?",
+              "maleVariant": "",
+              "stringId": "3246061318918131712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stations \u2013 how do they work, exactly?",
+              "maleVariant": "The stations \u2013 how do they work, exactly?",
+              "stringId": "3246061659596279808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So breach the station, trace the car. Good. What then?",
+              "maleVariant": "",
+              "stringId": "3246062069698547712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When you think you\u0027re near a station, scan your surroundings.",
+              "maleVariant": "",
+              "stringId": "3246063001756782592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027re not concealed, shouldn\u0027t be tough to spot.",
+              "maleVariant": "",
+              "stringId": "3246066352401698816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They ping vehicle IDs across the network, monitor location, tire pressure, all that.",
+              "maleVariant": "",
+              "stringId": "3281133275288092672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hack them, and it\u0027ll be open season on the \u0027runners.",
+              "maleVariant": "",
+              "stringId": "3281133662539792384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The dirty politics, injustice \u0027n\u0027 manipulative bullshit can eat my ass.",
+              "maleVariant": "",
+              "stringId": "3281145547603492864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But at the end of the day, it\u0027s hard not to have fun doin\u0027 what you\u0027re good at.",
+              "maleVariant": "",
+              "stringId": "3281151617180811264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyway\u2026 so why was it you called?",
+              "maleVariant": "",
+              "stringId": "3281152067514843136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s a car rental company, for chrissake. How sophisticated a system can they have?",
+              "maleVariant": "",
+              "stringId": "3281156623434956800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One station might not be enough.",
+              "maleVariant": "",
+              "stringId": "3282612918046183424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Find it hard to believe takin\u0027 one station\u0027ll be enough. Rental agency\u0027s got rare rides to protect.",
+              "maleVariant": "",
+              "stringId": "3282615749704699904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmm\u2026 see if can find more info. If the one\u0027s not enough, we\u0027ll improvise.",
+              "maleVariant": "",
+              "stringId": "3282616813648629760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got a problem, Alex... Gonna take more than breachin\u0027 one station to recreate the encryption key.",
+              "maleVariant": "",
+              "stringId": "3282621218909343744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmm, looks that way... Luckily, shouldn\u0027t be a big problem.",
+              "maleVariant": "",
+              "stringId": "3282625109663174656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lemme try a remote link.",
+              "maleVariant": "",
+              "stringId": "3282707900878835712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hold on... Lemme ping the station remotely, try to save us some time.",
+              "maleVariant": "",
+              "stringId": "3283736966989893632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Clever.",
+              "maleVariant": "",
+              "stringId": "3283756523620159488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No response.",
+              "maleVariant": "",
+              "stringId": "3283758646508408832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think standin\u0027 around\u0027s gonna help?",
+              "maleVariant": "",
+              "stringId": "3283762317312937984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Wait]",
+              "maleVariant": "",
+              "stringId": "3298481682092412928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, now I\u0027m gonna need you to confirm a visual for me.",
+              "maleVariant": "",
+              "stringId": "3298515346582949888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Scan the vehicles in your area. One\u0027s bound to be them.",
+              "maleVariant": "",
+              "stringId": "3298518789133455360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Clean so far.",
+              "maleVariant": "",
+              "stringId": "3298666320320548864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Still nothin\u0027.",
+              "maleVariant": "",
+              "stringId": "3298666896685027336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No sign of their ride.",
+              "maleVariant": "",
+              "stringId": "3298666931917180936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No visual on our targets.",
+              "maleVariant": "",
+              "stringId": "3298666966125924360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There they are! No question \u2013 both \u0027runners are inside. Got the signal?",
+              "maleVariant": "",
+              "stringId": "3298668353098371072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got it. Not gonna slip off our radar anymore. Good work.",
+              "maleVariant": "",
+              "stringId": "3298669052641169408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Still early for the meet with Hansen. They\u0027ll stop, kill time somewhere.",
+              "maleVariant": "",
+              "stringId": "3298670447633125396"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, they\u0027re stationary. And out of the car.",
+              "maleVariant": "",
+              "stringId": "3298673606984224780"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Walkin\u0027 towards a club now.",
+              "maleVariant": "",
+              "stringId": "3298673606984224788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, you\u0027re clear to head for the car. Get to it.",
+              "maleVariant": "",
+              "stringId": "3298676882483990528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V! Why\u0027d you leave your post?",
+              "maleVariant": "",
+              "stringId": "3298677742735740928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit, somethin\u0027 feels off. They musta got by us.",
+              "maleVariant": "",
+              "stringId": "3298678551011676160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That means we move to plan C.",
+              "maleVariant": "",
+              "stringId": "3298679368934510592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We have a shortlist of possible parking locations before the Hansen meet.",
+              "maleVariant": "",
+              "stringId": "3298680205966594048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look for the car at these coordinates, V.",
+              "maleVariant": "",
+              "stringId": "3298681998545014784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, are you at the Dogtown perimeter?",
+              "maleVariant": "",
+              "stringId": "3298682788282126336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Find a good vantage point. We\u0027ll need you to confirm when they pull in.",
+              "maleVariant": "",
+              "stringId": "3298685227337011200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuuuuck... Gimme a sec.",
+              "maleVariant": "",
+              "stringId": "3299824467479543808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Get up]",
+              "maleVariant": "",
+              "stringId": "3302952079324106752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Use this little doodad. It\u0027ll pop the locks on the doors, let you take complete control from the trunk.",
+              "maleVariant": "",
+              "stringId": "3303932891595034624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Carjacking \u2013 let\u0027s talk.",
+              "maleVariant": "",
+              "stringId": "3303933869874499588"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Enny for your thoughts?",
+              "maleVariant": "",
+              "stringId": "3303934752792268800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Myers doesn\u0027t know the detes of this op, does she?",
+              "maleVariant": "",
+              "stringId": "3303934885248389120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Interceptin\u0027 the \u0027runners \u2013 how do we do that?",
+              "maleVariant": "",
+              "stringId": "3303935236915613696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027re drivin\u0027 a rental. Plan\u0027s to break into the rental service system.",
+              "maleVariant": "",
+              "stringId": "3303936096697602048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An enny for your thoughts, Alex? \u0027Bout all this?",
+              "maleVariant": "",
+              "stringId": "3303939593472069632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Myers doe\u0027n\u0027t know the detes of this op, does she? Never will, is that right?",
+              "maleVariant": "Myers doesn\u0027t know the detes of this op, does she? Never will, \u0027s that right?",
+              "stringId": "3303939686719836164"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take gizmo] Sounds easy enough.",
+              "maleVariant": "",
+              "stringId": "3303944871533891588"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take gizmo] Never trusted tech like this.",
+              "maleVariant": "",
+              "stringId": "3303947074885668864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sounds simple enough.",
+              "maleVariant": "",
+              "stringId": "3303950131023335424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know, Kabuki\u0027s tech wizards sell similar stuff under the counter. Wouldn\u0027t ever call it reliable.",
+              "maleVariant": "",
+              "stringId": "3303950360787308548"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, fed tech wizards are just more skilled than Kabuki\u0027s.",
+              "maleVariant": "",
+              "stringId": "3303951593191264256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Better be\u2026",
+              "maleVariant": "",
+              "stringId": "3303951692126507008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Get right on it.",
+              "maleVariant": "",
+              "stringId": "3303953910678441984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, V. Really need you to look to those tracking stations.",
+              "maleVariant": "",
+              "stringId": "3303958572932550656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Use your scanner, find one nearby. Should be one close to Pacifica Serenity Bible Church.",
+              "maleVariant": "",
+              "stringId": "3303959429057105920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V? It\u0027s time we tended to the new you.",
+              "maleVariant": "",
+              "stringId": "3304619175997100032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Find a vantage point near the entrance of Dogtown. You\u0027ll grab a trace on the \u0027runners as they drive to the meetin\u0027.",
+              "maleVariant": "",
+              "stringId": "3304620201437319168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s not wrong.",
+              "maleVariant": "",
+              "stringId": "3307338845489643520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Honestly? Still wonderin\u0027 why neither of us went back to D.C. Not me, not Reed...",
+              "maleVariant": "",
+              "stringId": "3307341878625746944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They put him to sleep, saddled you with a Dogtown assignment.",
+              "maleVariant": "",
+              "stringId": "3307347509965406208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who\u0027re you kiddin\u0027? Say we\u0027d disobeyed orders, gone back\u2026 a dressin\u0027 down by some bureaucrat\u0027d be the worst we\u0027d\u0027ve had to endure.",
+              "maleVariant": "",
+              "stringId": "3307347729780490240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think\u2026 think we were both waitin\u0027 for somethin\u0027, like... the downing of Space Force One.",
+              "maleVariant": "",
+              "stringId": "3307348032139476992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Prolly makes us a sad fuckin\u0027 pair of hypocrites.",
+              "maleVariant": "",
+              "stringId": "3307348235613552640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "See a convoy \u2013 Hansen\u0027s goons. Doubt the \u0027runners would have a security escort, though. I\u0027ll keep watchin\u0027.",
+              "maleVariant": "",
+              "stringId": "3347629857910575104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. Additional support for the stadium, most likely.",
+              "maleVariant": "",
+              "stringId": "3347632563068882944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got a totaled Cortes blockin\u0027 the road. Traffic\u0027s pilin\u0027 up. Car\u0027s basic, run-o\u0027-the-mill. Definitely not them.",
+              "maleVariant": "",
+              "stringId": "3347633363996397580"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then we keep lookin\u0027.",
+              "maleVariant": "",
+              "stringId": "3347633363996397588"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Couple of bikers. Don\u0027t expect they\u0027d swap out four wheels for two last minute.",
+              "maleVariant": "",
+              "stringId": "3347637371720978444"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Charon Exotics \u2013 specializes in rare models. Charon has tracking stations around the city. Gain access to those, we find the car easy.",
+              "maleVariant": "",
+              "stringId": "3353333409694007296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tech worth tens of thousands can help any plan go off like a dream.",
+              "maleVariant": "",
+              "stringId": "3353342484792131584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Looks, sounds, smells risky\u2026",
+              "maleVariant": "",
+              "stringId": "3353346098856116224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dunno... Anything goes wrong, I\u0027ll be stuck in there.",
+              "maleVariant": "",
+              "stringId": "3353346317798785024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Suck it up. This is FIA trunk ops, soldier.",
+              "maleVariant": "",
+              "stringId": "3353346852035674112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It might...",
+              "maleVariant": "",
+              "stringId": "3353376628255408128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, not their style. On to the next.",
+              "maleVariant": "",
+              "stringId": "3353410139519631360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Seriously though, the tech just works. And we\u0027ll have your back the whole way.",
+              "maleVariant": "",
+              "stringId": "3362014421651210240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You a shit driver or just fuckin\u0027 stupid?!",
+              "maleVariant": "",
+              "stringId": "3457865364837257216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t fuckin\u0027 ride me, pal...",
+              "maleVariant": "",
+              "stringId": "3457866538034417664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t ride YOU? Choom, rammed your bumper up my ass! Wh-who you haulin\u0027 for?",
+              "maleVariant": "",
+              "stringId": "3457869426148265984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ain\u0027t your biz.",
+              "maleVariant": "",
+              "stringId": "3457869485002739712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure as shit is! Gimme your detes so I know who\u0027s paying for this damage. And you will pay, or my peeps\u0027ll find you.",
+              "maleVariant": "",
+              "stringId": "3457869541390962688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, V. How\u0027s the field treatin\u0027 ya? Get your head around those stations?",
+              "maleVariant": "",
+              "stringId": "3497049203174035456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Agh\u2026",
+              "maleVariant": "",
+              "stringId": "3505729162998628352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V\u2026 I hope you\u0027re not feelin\u0027 too raw post Farida\u0027s work. It\u0027s time to intercept and supplant the netrunners.",
+              "maleVariant": "",
+              "stringId": "3523150293766262784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So, we serve Hansen up on a silver platter, it\u0027ll be salutes and hand-shakes. Shit goes sideways\u2026 we\u0027re royally fucked?",
+              "maleVariant": "",
+              "stringId": "3541955174463619072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welcome to the Agency.",
+              "maleVariant": "",
+              "stringId": "3541963520474267648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Jack in]",
+              "maleVariant": "",
+              "stringId": "3569552441509990404"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s Reed\u0027s priority here?",
+              "maleVariant": "",
+              "stringId": "3600059040731938816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You know Reed better\u0027n I do. Way he thinks. What\u0027s his true aim here? Savin\u0027 So Mi or carryin\u0027 out a mission?",
+              "maleVariant": "",
+              "stringId": "3600059236454940672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sol imagines he\u0027s responsible for her \u2013 always has. Thinks he\u0027s responsible for all of us. Hell, even for you, I bet.",
+              "maleVariant": "",
+              "stringId": "3600110222179483648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027S how he keeps his grip on reality, life. With mixed results, mind you.",
+              "maleVariant": "",
+              "stringId": "3601210596172939264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm. And So Mi?",
+              "maleVariant": "",
+              "stringId": "3601211372169510912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Same story as always. Dares, lands neck-deep in shit, somehow crawls out. Rinse and repeat.",
+              "maleVariant": "",
+              "stringId": "3601211451240529920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just one hiccup \u2013 our access to Charon Exotics was cut. They musta discovered us.",
+              "maleVariant": "",
+              "stringId": "3732184554921107456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait, seriously? So we lost \u0027em?",
+              "maleVariant": "",
+              "stringId": "3732186227911532544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not entirely. We know they were last in City Center, headed our direction.",
+              "maleVariant": "",
+              "stringId": "3732187137236639744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, procedure\u0027s a wrap.",
+              "maleVariant": "",
+              "stringId": "3733462941853655040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Great. Just great.",
+              "maleVariant": "",
+              "stringId": "3843287181821292544"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7007257Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_lch_chat_036.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck, can\u0027t eat this scop.",
+              "maleVariant": "",
+              "stringId": "2157369755393355776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, you chose it. Mine was fine.",
+              "maleVariant": "",
+              "stringId": "2179366090072211456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, well, you\u0027d eat anything, wouldn\u0027t you?",
+              "maleVariant": "",
+              "stringId": "2179390661345230848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, I guess, except... asparagus. I don\u0027t like asparagus.",
+              "maleVariant": "",
+              "stringId": "2179392738767224832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh really? When\u0027s the last time you saw asparagus?!",
+              "maleVariant": "",
+              "stringId": "2179394347668684800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What else\u0027re you not a fan of, hm? White truffles?",
+              "maleVariant": "",
+              "stringId": "2222875721322807296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I dunno... I just know I don\u0027t like asparagus. What\u0027s wrong with that?",
+              "maleVariant": "",
+              "stringId": "2222884428949569536"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

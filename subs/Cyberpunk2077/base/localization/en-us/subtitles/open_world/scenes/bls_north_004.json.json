@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6550494Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_north_004.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Looks like you\u0027ve got a sniper on your hands!",
+              "maleVariant": "",
+              "stringId": "1973561824866508800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And what do you know? They ran into a Wraith patrol. Course, they start tussling, then shooting at each other...",
+              "maleVariant": "",
+              "stringId": "1974813072954212352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, did he paint another picture? Or did he take the car again?",
+              "maleVariant": "",
+              "stringId": "1974813095100137472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Did you hear what a talented kid my boy is?",
+              "maleVariant": "",
+              "stringId": "1974813112934318080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And my boy, if he didn\u0027t hit one of them square between the eyes!",
+              "maleVariant": "",
+              "stringId": "1974813160648720384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nope! The boys took him out on recon \u2013 he\u0027d been bothering them all week.",
+              "maleVariant": "",
+              "stringId": "1974813185059569664"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

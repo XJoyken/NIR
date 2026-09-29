@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7562027Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_awf_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You see the latest episode with Ziggy Q?",
+              "maleVariant": "[pl_pl]Ty, a widzia\u0142e\u015B ostatni odcinek Ziggy\u0027ego?",
+              "stringId": "1963249724537479168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, had a shift at my other job. Who was it this time?",
+              "maleVariant": "",
+              "stringId": "1967835503697121280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Some lady-badge. Shoulda seen, man, Ziggy roasted her on the motherfucking spot!",
+              "maleVariant": "",
+              "stringId": "1967837636651700224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good \u2013 fuck the badges. They\u0027re worse than Maelstrom.",
+              "maleVariant": "",
+              "stringId": "1967837892370026496"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

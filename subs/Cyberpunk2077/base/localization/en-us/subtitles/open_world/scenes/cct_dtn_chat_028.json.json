@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5797632Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_028.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But no gonk shit. We don\u0027t touch the dancers, we don\u0027t go lookin\u0027 for a beat-down. All right?",
+              "maleVariant": "",
+              "stringId": "2172237022637043712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, who you think I am? Look at me. I\u0027m chill. I\u0027m zen. I won\u0027t do nothin\u0027.",
+              "maleVariant": "",
+              "stringId": "2179453292302286848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, yeah, I know you. Four beers in, you\u0027re tryin\u0027 to pound some gonk into the pavement.",
+              "maleVariant": "",
+              "stringId": "2179453598587142144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But this isn\u0027t some no-name dive. The Animals huscle here, got it?",
+              "maleVariant": "",
+              "stringId": "2179453980856008704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "First strike, they\u0027ll be polite about it, warn ya.",
+              "maleVariant": "",
+              "stringId": "2179454250616864768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Second strike, you wake up in the gutter with a shattered jaw. Best case scenario.",
+              "maleVariant": "",
+              "stringId": "2179455234718023680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Pinche\u0022 b=\u0022\u0022 a=\u0022... don\u0027t be so dramatic.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2179455391199117312"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

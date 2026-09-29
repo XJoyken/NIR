@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6802027Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Forty-five, forty-six... Fuck, we\u0027re still short.",
+              "maleVariant": "",
+              "stringId": "2156381370002694144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuuuuuck... I could kill for a pack o\u0027 Morleys. You said your mom had you covered for smokes...",
+              "maleVariant": "",
+              "stringId": "2169541762232336384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, she does, but... well, you know...",
+              "maleVariant": "",
+              "stringId": "2169541826824617984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ever since she stopped working she\u0027s been having these attacks of, like, extreme fatigue. Sometimes she sleeps two days straight.",
+              "maleVariant": "",
+              "stringId": "2169541908982644736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, if my mom slept for two days straight? I\u0027d call Trauma, stat.",
+              "maleVariant": "",
+              "stringId": "2169541976645156864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, with what eddies? You wouldn\u0027t lift a fuckin\u0027 pinky finger and you know it.",
+              "maleVariant": "",
+              "stringId": "2169542054206226432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyway, lately she started forgetting all kinds o\u0027 shit...",
+              "maleVariant": "",
+              "stringId": "2169542134736863232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So go ask her for more eds! Maybe she\u0027ll forget she already gave you some.",
+              "maleVariant": "",
+              "stringId": "2169542274306523136"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

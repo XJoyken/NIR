@@ -1,0 +1,105 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.1762607Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\sq021\\sq021_06_call.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "River.",
+              "maleVariant": "",
+              "stringId": "1893756403007328260"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, hey. I need your help.",
+              "maleVariant": "",
+              "stringId": "1893756403007328276"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sounds like it. What happened?",
+              "maleVariant": "It sounds like it. What happened?",
+              "stringId": "1893756403007328292"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I shouldn\u0027t talk about this on the holo. We gotta meet.",
+              "maleVariant": "",
+              "stringId": "1893756403007328308"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When and where, tell me.",
+              "maleVariant": "",
+              "stringId": "1893756403007328324"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Glen, tonight. I\u0027ll flick you the details. Will you make it?",
+              "maleVariant": "",
+              "stringId": "1893756403242209284"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Do my best.",
+              "maleVariant": "",
+              "stringId": "1893756403242209296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks, V. Till then.",
+              "maleVariant": "",
+              "stringId": "1893756403258986500"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got eyes on you. Car at the intersection.",
+              "maleVariant": "",
+              "stringId": "1893886758569873408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "On my way.",
+              "maleVariant": "",
+              "stringId": "1895386408090210304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What happened?",
+              "maleVariant": "",
+              "stringId": "2260824514199511044"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "NCPD run into some trouble?",
+              "maleVariant": "",
+              "stringId": "2260825407418490880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "NCPD askin\u0027 a freelancer for help. Things gone that far to shit?",
+              "maleVariant": "",
+              "stringId": "2260828578178097152"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

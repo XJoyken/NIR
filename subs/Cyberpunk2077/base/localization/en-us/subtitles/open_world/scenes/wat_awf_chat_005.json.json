@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7562953Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_awf_chat_005.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Performance is weak again, Luiz. Substandard. Not good at all.",
+              "maleVariant": "",
+              "stringId": "1963248964126941184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But ma\u0027am, can\u0027t you see I\u0027m trying?. I work twenty hours a day, every day, no breaks...",
+              "maleVariant": "",
+              "stringId": "1967829186353876992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Instead of trying, you should get some decent implants. Hausstocks, for instance.",
+              "maleVariant": "",
+              "stringId": "1967830844194476032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But... it would take me fifty years to pay that off...",
+              "maleVariant": "",
+              "stringId": "1967831397825826816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That is not the company\u0027s concern, Luiz.",
+              "maleVariant": "",
+              "stringId": "1967831856196145152"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6110950Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_019.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What do you mean, no entry?! Let me in now! I\u0027m your superior here.",
+              "maleVariant": "",
+              "stringId": "2189968258685571072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ve been dehired.",
+              "maleVariant": "",
+              "stringId": "2191299022794625024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What?! Impossible, it must be a mistake. I think they would have told me.",
+              "maleVariant": "",
+              "stringId": "2191301224753893376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027re telling you now.",
+              "maleVariant": "",
+              "stringId": "2191301561623613440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let me in now!",
+              "maleVariant": "",
+              "stringId": "2191301698307592192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please step back.",
+              "maleVariant": "",
+              "stringId": "2191309998029901824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I-I\u0027m sorry for losing my temper there, I... I need to go in. Please. All my things are in there.",
+              "maleVariant": "",
+              "stringId": "2191310089297956864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whatever\u0027s inside is Arasaka property. Have a nice day.",
+              "maleVariant": "",
+              "stringId": "2191321237221117952"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

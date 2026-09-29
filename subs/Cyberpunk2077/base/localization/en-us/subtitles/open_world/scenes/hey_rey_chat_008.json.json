@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9478577Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_008.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know what they want?! Wanna see all our sisters behind bars. We just s\u0027posed to fuckin\u0027 go quietly?",
+              "maleVariant": "",
+              "stringId": "1833115977742147584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hell no! We gon\u0027 get our own jobs, then! Fuck that shit, you feel me?",
+              "maleVariant": "",
+              "stringId": "1833119357730414592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could I ask \u2013 where\u0027d you go lookin\u0027 for work, exactly? You hand out resumes?",
+              "maleVariant": "",
+              "stringId": "1833119583484633088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This right here\u0027s my fuckin\u0027 resume! See that ink? I earned this shit! You gonk that, you fuckin\u0027 pansy-ass media?",
+              "maleVariant": "",
+              "stringId": "1833119773889257472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I do.",
+              "maleVariant": "",
+              "stringId": "1833120001472192512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, those fucks ain\u0027t wanna hire me \u0027cause I did time.",
+              "maleVariant": "",
+              "stringId": "1833120244909596672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But know why I klepped in the first place? Gonks ain\u0027t wanna give me a job. Fuckin\u0027 vicious circle, man.",
+              "maleVariant": "",
+              "stringId": "1833120452057882624"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

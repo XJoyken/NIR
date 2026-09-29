@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.4218321Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\mq305\\mq305_03_apartment_johnny.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think I got it.",
+              "maleVariant": "",
+              "stringId": "3225902679746822144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What do we have here?",
+              "maleVariant": "",
+              "stringId": "3288132284771352576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take] Bingo.",
+              "maleVariant": "",
+              "stringId": "3288156022904602624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotta be bamboo.",
+              "maleVariant": "",
+              "stringId": "3288405630113169408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotta be bamboo.",
+              "maleVariant": "",
+              "stringId": "3288411448317460480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotta be bamboo.",
+              "maleVariant": "",
+              "stringId": "3288411514772013056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Really, dickweed? That look like a bamboo to you?",
+              "maleVariant": "",
+              "stringId": "3288480714312007684"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck, scan that? Militech logo, 2010s. Card\u0027s gotta be at least sixty years old.",
+              "maleVariant": "",
+              "stringId": "3292744123329167360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Didn\u0027t find that in a Kabuki bargain bin. Makes me think \u2013 what\u0027s this Bree chick up to?",
+              "maleVariant": "",
+              "stringId": "3298287160726241280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Pretty swanky pad for a media\u0027s pocket. Back in my day, the press lived in fuckin\u0027 roach closets \u2013 walk-ups both ways.",
+              "maleVariant": "",
+              "stringId": "3324767824270475264"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

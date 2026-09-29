@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6281114Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_023.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Security sys crashed again.",
+              "maleVariant": "",
+              "stringId": "2178301430946324480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lemme guess, the bypass diodes disappeared again, too?",
+              "maleVariant": "",
+              "stringId": "2188083722547085312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They did indeed.",
+              "maleVariant": "",
+              "stringId": "2188084092669247488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got us runnin\u0027 in circles here. They klep the parts, we fix \u0027em, they klep the parts...",
+              "maleVariant": "",
+              "stringId": "2188084399725854720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fucking nomads. Typical. Think the whole world revolves around them. All theirs for the taking!",
+              "maleVariant": "",
+              "stringId": "2188084834608070656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A solar farm?! More like an all-you-can-eat buffet! Be a real shame to let all these panels go to waste, huh?",
+              "maleVariant": "",
+              "stringId": "2188085055513673728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah... And no worries, some poor gonk out there\u0027ll fix it!",
+              "maleVariant": "",
+              "stringId": "2188085530644430848"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6332903Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_012.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, where\u0027d you disappear to yesterday?",
+              "maleVariant": "",
+              "stringId": "2181071947346698240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, took the kid to an interview at Clouds.",
+              "maleVariant": "",
+              "stringId": "2181072200363892736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ooh, aiming high. How\u0027d it go?",
+              "maleVariant": "",
+              "stringId": "2181074730435174400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, the gonk battered her with questions the whole damn day, only to say her legs were too short.",
+              "maleVariant": "",
+              "stringId": "2181075387565170688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh, what an ass! How long\u0027s it take to see what sort of legs are in front of you?",
+              "maleVariant": "",
+              "stringId": "2181075744936648704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Zackly. Anyway, girl\u0027s upset. Wanted to get outta here... Says at least it doesn\u0027t smell there, plus there\u0027s no Wraiths.",
+              "maleVariant": "",
+              "stringId": "2181076186747854848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, Wraiths are everywhere.",
+              "maleVariant": "",
+              "stringId": "2181076527929319424"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

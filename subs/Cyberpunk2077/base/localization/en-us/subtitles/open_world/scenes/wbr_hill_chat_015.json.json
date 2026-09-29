@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6599187Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_hill_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This here ain\u0027t nothin\u0027, believe me. You ever work a megablock before?",
+              "maleVariant": "",
+              "stringId": "2159236334708813824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit, not a week goes by you don\u0027t gotta scrape some poor gonk\u0027s grey matter off the ground-floor pavement.",
+              "maleVariant": "",
+              "stringId": "2210077338212319232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You mean, \u0027cause o\u0027 like, someone jumping?",
+              "maleVariant": "",
+              "stringId": "2210078074262339584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, man, they just \u0022trip\u0022 over the railing. Anyway, that kinda shit don\u0027t happen \u0027round here.",
+              "maleVariant": "",
+              "stringId": "2210079323057635328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Cause it\u0027s better here, right?",
+              "maleVariant": "",
+              "stringId": "2210084284667609088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Better? Psh. Find me a corporat who ain\u0027t depressed.",
+              "maleVariant": "",
+              "stringId": "2210084638901747712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Only thing stoppin\u0027 \u0027em here are the guards.",
+              "maleVariant": "",
+              "stringId": "2210084952803459072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you take the easy way out in Charter Hill, you go in style \u2013 OD on some preem, designer dope.",
+              "maleVariant": "",
+              "stringId": "2210085698651373568"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

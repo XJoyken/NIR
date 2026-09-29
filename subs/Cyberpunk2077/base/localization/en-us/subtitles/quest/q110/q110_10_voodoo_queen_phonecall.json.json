@@ -1,0 +1,105 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3897480Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q110\\q110_10_voodoo_queen_phonecall.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes?",
+              "maleVariant": "",
+              "stringId": "1709812103440781312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V?",
+              "maleVariant": "",
+              "stringId": "1709812493695602688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aha. As I expected...",
+              "maleVariant": "",
+              "stringId": "1709812581323001856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The biochip \u2013 you can take a peek.",
+              "maleVariant": "",
+              "stringId": "1709820319310565380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The biochip \u2013 I\u0027ll let you have a peek. If you can help me, that is.",
+              "maleVariant": "",
+              "stringId": "1709897449205682176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Actually, gotta go.",
+              "maleVariant": "",
+              "stringId": "1709898803278008320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Actually, gotta go.",
+              "maleVariant": "",
+              "stringId": "1709899043158642688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I am glad you have had change of heart.",
+              "maleVariant": "",
+              "stringId": "1709900708649652224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Didn\u0027t exactly have much of a choice.",
+              "maleVariant": "",
+              "stringId": "1709902214136352768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where can we meet?",
+              "maleVariant": "",
+              "stringId": "1709904552561496064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know you\u0027ve abandoned the hotel. Saw what NetWatch did there.",
+              "maleVariant": "",
+              "stringId": "1709911830970781696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You come to our chapel in Pacifica and must wait by de altar.",
+              "maleVariant": "",
+              "stringId": "1709921935686651904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine. I can do that.",
+              "maleVariant": "",
+              "stringId": "1712963947725131776"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

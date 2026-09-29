@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.4723623Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\quest\\vset\\vset_lizzy_wizzy.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u042D\u0439! \u0421\u043B\u0443\u0448\u0430\u0435\u0448\u044C? \u0423 \u0442\u0435\u0431\u044F \u0447\u0442\u043E, \u0434\u0440\u0443\u0433\u0430\u044F \u043B\u0438\u043D\u0438\u044F?!",
+              "maleVariant": "",
+              "stringId": "1966262295748026372"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410\u043B\u043B\u043E! \u041F\u0440\u0438\u0451\u043C! \u0421\u043B\u044B\u0448\u0438\u0448\u044C \u043C\u0435\u043D\u044F?",
+              "maleVariant": "",
+              "stringId": "1966262295781580804"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

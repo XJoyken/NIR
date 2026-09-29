@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.3453274Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\pac_cvi_chat_027.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0414\u0430\u0432\u0430\u0439 \u0431\u044B\u0441\u0442\u0440\u0435\u0439, \u0431\u043B\u044F\u0434\u044C!",
+              "maleVariant": "",
+              "stringId": "2179524516888473600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0421\u0435\u0439\u0447\u0430\u0441, \u0441\u0435\u0439\u0447\u0430\u0441.",
+              "maleVariant": "",
+              "stringId": "2182375796709314560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u044B \u0437\u043D\u0430\u0435\u0448\u044C, \u0447\u0442\u043E \u00AB\u0412\u0443\u0434\u0443\u0438\u0441\u0442\u044B\u00BB \u0441 \u043D\u0430\u043C\u0438 \u0441\u0434\u0435\u043B\u0430\u044E\u0442, \u0435\u0441\u043B\u0438 \u043F\u043E\u0439\u043C\u0430\u044E\u0442? \u0418\u043B\u0438 \u00AB\u041C\u0443\u0441\u043E\u0440\u0449\u0438\u043A\u0438\u00BB?! \u0411\u043B\u044F\u0434\u044C, \u044F \u0436\u0435 \u0433\u043E\u0432\u043E\u0440\u0438\u043B\u0430, \u043D\u0435 \u043D\u0430\u0434\u043E\u2026",
+              "maleVariant": "",
+              "stringId": "2182375876703080448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0417\u0430\u0442\u043A\u043D\u0438\u0441\u044C \u0443\u0436\u0435, \u0430? \u0421\u0432\u0430\u043B\u0438\u043C \u0447\u0435\u0440\u0435\u0437 \u043C\u0438\u043D\u0443\u0442\u0443.",
+              "maleVariant": "",
+              "stringId": "2182376385254051840"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

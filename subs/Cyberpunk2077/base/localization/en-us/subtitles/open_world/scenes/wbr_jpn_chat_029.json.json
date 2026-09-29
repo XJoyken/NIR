@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6469876Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_029.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Poverty might well be our lot, guv\u0027nor, but order must be maintained.",
+              "maleVariant": "",
+              "stringId": "2160375145841074176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Without order, man\u0027s but like a beast, ya feel me?",
+              "maleVariant": "",
+              "stringId": "2179780880398389248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But Morty, I\u0027m just... just... fuckin\u0027 hungry.",
+              "maleVariant": "",
+              "stringId": "2179782300136738816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hierarchy\u0027s inviolable, choom! Everyone\u0027s gotta know their place. Best bits go to Cataract Candy, I come second, you bring up the rear.",
+              "maleVariant": "",
+              "stringId": "2179782425227661312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That ain\u0027t fair. Dude gives you the scop for free. We should all get the same.",
+              "maleVariant": "",
+              "stringId": "2179783210686582784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, if this arrangement ain\u0027t to your likin\u0027, you don\u0027t need to hang with us. Go on, see how you manage alone a while.",
+              "maleVariant": "",
+              "stringId": "2179788644071870464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, don\u0027t need to hear that shit.",
+              "maleVariant": "",
+              "stringId": "2179788770521747456"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

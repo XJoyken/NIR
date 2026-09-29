@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6858986Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_008.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh, it reeks again. I\u0027m tellin\u0027 ya, one fine day this stench\u0027s gonna burn a hole clean through our lungs.",
+              "maleVariant": "",
+              "stringId": "1963287909145550848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mary says it is leak from Petrochem.",
+              "maleVariant": "",
+              "stringId": "1964955540303626240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It was. Neighbor\u0027s kids was playin\u0027 by this nasty thing near two hours till someone caught on.",
+              "maleVariant": "",
+              "stringId": "1964955780687577088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Littlest one inhaled so much of it she started foamin\u0027 at the mouth. Saw it myself.",
+              "maleVariant": "",
+              "stringId": "1964955966176477184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Terrible parents... If you make kids, you must watch them too!",
+              "maleVariant": "",
+              "stringId": "1964956436727054336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Natural selection at work.",
+              "maleVariant": "",
+              "stringId": "1964956785592483840"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

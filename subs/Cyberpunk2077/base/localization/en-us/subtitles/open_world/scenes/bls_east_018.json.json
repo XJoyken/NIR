@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6877005Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_east_018.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s the plan once we reach the city?",
+              "maleVariant": "",
+              "stringId": "2189630218970030080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well I\u0027m going to see Lizzy Wizzy! I heard she\u0027s amazing onstage. Like, supernova.",
+              "maleVariant": "",
+              "stringId": "2189643038306557952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wow, who even knew she\u0027d have the energy after all that shit she pulled with those anarchist gangoons.",
+              "maleVariant": "",
+              "stringId": "2189648064290709504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, you mean the Mox? She\u0027s got nothing to do with them.",
+              "maleVariant": "",
+              "stringId": "2189651387756535808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, suuure. They even named their club after her. I was there, you know.",
+              "maleVariant": "",
+              "stringId": "2189651692900540416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, right. If you were really there, you\u0027d know the club\u0027s named after some gangoon-killing badass.",
+              "maleVariant": "",
+              "stringId": "2189652102566600704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh, you sound like such a nomad. Nobody\u0027s gonna believe you\u0027re from Night City!",
+              "maleVariant": "",
+              "stringId": "2189654205036978176"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

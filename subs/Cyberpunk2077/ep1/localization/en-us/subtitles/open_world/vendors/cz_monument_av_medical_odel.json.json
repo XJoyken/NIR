@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6044587Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\vendors\\cz_monument_av_medical_odel.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got any meds for sale?",
+              "maleVariant": "",
+              "stringId": "3297128853850333188"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How\u0027re your patients doin\u0027?",
+              "maleVariant": "",
+              "stringId": "3297129645365829632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Your patients doin\u0027 well?",
+              "maleVariant": "",
+              "stringId": "3297130355914481664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can I see whatcha got in stock?",
+              "maleVariant": "",
+              "stringId": "3297135213572825088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please do. We can always use the money.",
+              "maleVariant": "",
+              "stringId": "3297177014526582784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Miss Anderson at all?",
+              "maleVariant": "",
+              "stringId": "3337919093000282112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Some are better, some \u2013 worse... I\u0027m no doctor, so all I can do is help them feel more comfortable.",
+              "maleVariant": "",
+              "stringId": "3337934085288271872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He and I were never chooms.",
+              "maleVariant": "",
+              "stringId": "3337939817140232192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I appreciate your optimism.",
+              "maleVariant": "",
+              "stringId": "3338957687009746944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gonna manage OK without Anderson?",
+              "maleVariant": "",
+              "stringId": "3338959267993919488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well... sold some of our implants. Without Anthony, got no one qualified to install them anyway.",
+              "maleVariant": "",
+              "stringId": "3343402349552377856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, \u0027least they got a roof over their heads again.",
+              "maleVariant": "",
+              "stringId": "3375198210464587776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Actually, I meant you\u2026 After losin\u0027 a choom, I mean.",
+              "maleVariant": "",
+              "stringId": "3375211163834294272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Should have enough food an\u0027 meds to last a couple weeks, then\u2026 Well, we\u0027ll see.",
+              "maleVariant": "",
+              "stringId": "3375215998826618880"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

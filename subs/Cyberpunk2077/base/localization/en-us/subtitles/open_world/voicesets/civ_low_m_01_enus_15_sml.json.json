@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4825340Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_m_01_enus_15_sml.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heya!",
+              "maleVariant": "",
+              "stringId": "1922615250374893572"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s up with you?",
+              "maleVariant": "",
+              "stringId": "1922615250391670788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh!",
+              "maleVariant": "",
+              "stringId": "1922615250475556864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stop it!",
+              "maleVariant": "",
+              "stringId": "1922615250492334084"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey.",
+              "maleVariant": "",
+              "stringId": "1922615250542665728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We playing today\u2026? I guess\u2026! I bought new ones\u2026 They move real nice.",
+              "maleVariant": "",
+              "stringId": "1922615250592997380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Twenties too\u2026? Wrong system\u2026 Yeah\u2026! We gonna own them!",
+              "maleVariant": "",
+              "stringId": "1922615250626551812"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "See ya.",
+              "maleVariant": "",
+              "stringId": "1922615250660106244"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh shit! Oh shit!",
+              "maleVariant": "",
+              "stringId": "1922615250844655620"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Help me!",
+              "maleVariant": "",
+              "stringId": "1922615250878210052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please, pleeease!",
+              "maleVariant": "",
+              "stringId": "1922615250945318916"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I don\u0027t want to!",
+              "maleVariant": "",
+              "stringId": "1922615250978873348"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh\u2026 what do you want?",
+              "maleVariant": "",
+              "stringId": "1922615251062759428"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could you back off?",
+              "maleVariant": "",
+              "stringId": "1922615251079536644"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6304905Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027re not my boxes! I don\u0027t know anything about them!",
+              "maleVariant": "",
+              "stringId": "2178251593605439488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They were in your car.",
+              "maleVariant": "",
+              "stringId": "2182404798256209920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The car\u0027s not mine!",
+              "maleVariant": "",
+              "stringId": "2182409824810786816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, no! So-- no, some\u2026 some tourist got lost in the Badlands. I gave her directions, and she left me this... wreck for me to hold on to.",
+              "maleVariant": "",
+              "stringId": "2182410033435467776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you stole her car.",
+              "maleVariant": "",
+              "stringId": "2182411254279921664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes! No. No!",
+              "maleVariant": "",
+              "stringId": "2182412606557085696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right. Just shut the fuck up, let me focus for two goddamn seconds.",
+              "maleVariant": "",
+              "stringId": "2182412942655053824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You came here in it. You tried to cross the border in it.",
+              "maleVariant": "",
+              "stringId": "2182431601049952256"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

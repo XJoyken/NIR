@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.5839732Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q005\\q005_06_undercover.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This is goin\u0027 pretty smooth, right? Right?",
+              "maleVariant": "",
+              "stringId": "1729894840456327168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Man, are you the silver lining type.",
+              "maleVariant": "",
+              "stringId": "1729898323137933312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey \u2013 when you gonna wave off that dark cloud hangin\u0027 over your head?",
+              "maleVariant": "",
+              "stringId": "1737124276444385280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ahh, there\u0027s the awkward silence. You, uh, wanna hear a joke?",
+              "maleVariant": "",
+              "stringId": "1737128935259164672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now? Seriously?",
+              "maleVariant": "",
+              "stringId": "1737129052162805760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, so why\u0027d the rockerboy\u0027s output kick him out of the apartment?",
+              "maleVariant": "",
+              "stringId": "1737129200087519232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Cause he wasn\u0027t chippin\u0027 in. Hahaaa!",
+              "maleVariant": "",
+              "stringId": "1797123202057003008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tellin\u0027 ya, it\u0027s downhill from here on in.",
+              "maleVariant": "",
+              "stringId": "1967674847021309952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jesus Christ...",
+              "maleVariant": "",
+              "stringId": "1995201251082313728"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

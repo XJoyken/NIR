@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6783766Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_020.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jeez, mom... Mommm, stop being so twentieth-century!",
+              "maleVariant": "",
+              "stringId": "2156416211431710720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, ugh, I\u0027m not tryin\u0027 to be \u0022nova.\u0022 It\u0027s about expression, Mom. You won\u0027t let me express myself!",
+              "maleVariant": "",
+              "stringId": "2170615755093819392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027re like, chemical implants. Put \u0027em under a few layers of skin, they emit whatever light they absorb.",
+              "maleVariant": "",
+              "stringId": "2170616557464174592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why not? Kelsey\u0027s cousin is a Microtech agent, nobody cares that she has one.",
+              "maleVariant": "",
+              "stringId": "2170616882539511808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When I\u0027m older? Let\u0027s see if I live that long first. And if I change my mind, I can just swap my skin.",
+              "maleVariant": "",
+              "stringId": "2170617485445545984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mom, seriously, really don\u0027t see what the big deal is.",
+              "maleVariant": "",
+              "stringId": "2170618013709746176"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

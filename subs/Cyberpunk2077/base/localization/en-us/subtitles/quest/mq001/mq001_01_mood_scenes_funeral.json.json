@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.7883587Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\mq001\\mq001_01_mood_scenes_funeral.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Soot and ash. That much remains.",
+              "maleVariant": "",
+              "stringId": "1807019459189952512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No. Go check Alice\u0027s pile. There\u0027s still quite a bit there.",
+              "maleVariant": "",
+              "stringId": "1807033337621794820"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look what I found.",
+              "maleVariant": "",
+              "stringId": "1807033424997535744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wow... Whose was that?!",
+              "maleVariant": "",
+              "stringId": "1807043816687685632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Josh\u0027s. He had it since he was a child.",
+              "maleVariant": "",
+              "stringId": "1807044023668199424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks. May they find peace.",
+              "maleVariant": "",
+              "stringId": "1807046517249036288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "May they find peace.",
+              "maleVariant": "",
+              "stringId": "1807046847223320576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let the wind carry them.",
+              "maleVariant": "",
+              "stringId": "1807048525012029440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let the rain wash them away.",
+              "maleVariant": "",
+              "stringId": "1807048642083442688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I need a power inverter for my pickup. Have you seen anything?",
+              "maleVariant": "",
+              "stringId": "1807049663329357824"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

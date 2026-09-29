@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6782972Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_007.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I said sell! Dump \u0027em all, every last share.",
+              "maleVariant": "",
+              "stringId": "1963275651845758976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh-huh? Ever heard of triple witching day? Third Friday, third month of every quarter, market goes wild, volatile as hell...",
+              "maleVariant": "",
+              "stringId": "1967858158607867904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, so \u2013 Freaky Friday\u0027s nothing compared to what\u0027s going on in Arasaka. Board meeting? Agh, please.",
+              "maleVariant": "",
+              "stringId": "1967858610955165696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Outside \u0027Saka Tower now. Know what I see? Windows. Lotsa windows. Best case, only thing they toss outta \u0027em is desks.",
+              "maleVariant": "",
+              "stringId": "1967859075063291904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, fuck the rating agencies! That Yorinobu...",
+              "maleVariant": "",
+              "stringId": "1967860160230400000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aaugh, goddamnit!",
+              "maleVariant": "",
+              "stringId": "1967861772990619648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ahem. You need a glass of water or something?",
+              "maleVariant": "",
+              "stringId": "1967862393730834432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, thanks. But lemme give you some advice. Start looking for a new gig.",
+              "maleVariant": "",
+              "stringId": "1967863130200285184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Um. That, uh... the witching day?",
+              "maleVariant": "",
+              "stringId": "1967863943962370048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You wish. You\u0027re in for a whole damn witches\u0027 sabbath.",
+              "maleVariant": "",
+              "stringId": "1967864866944131072"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7508187Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_awf_chat_018.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m sorry, sir. You\u0027re not showing up in the system.",
+              "maleVariant": "",
+              "stringId": "2177920697144373248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This must be a joke! I\u0027m in charge of the entire logistics department for warehouse four! How on earth am I not in the system?",
+              "maleVariant": "",
+              "stringId": "2177921938406699008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Warehouse four? Just a moment. I think I know what\u0027s going on.",
+              "maleVariant": "",
+              "stringId": "2177922972671733760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "About time.",
+              "maleVariant": "",
+              "stringId": "2177923397336625152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm, right. Here it is.",
+              "maleVariant": "",
+              "stringId": "2177923974758068224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All management positions at warehouse four have been eliminated.",
+              "maleVariant": "",
+              "stringId": "2177926208409497600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What?!",
+              "maleVariant": "",
+              "stringId": "2177926760581230592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Your contract has been terminated, effective immediately.",
+              "maleVariant": "",
+              "stringId": "2177926920551985152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck. No, that can\u0027t be right...",
+              "maleVariant": "",
+              "stringId": "2177932435860418560"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

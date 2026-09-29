@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.4644890Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\q005_02_saburo_documentary_part_1.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "1919 was a year of great change in our history. The onset of American prohibition, the end of World War I...",
+              "maleVariant": "",
+              "stringId": "1792116760528199680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the birth of Saburo Arasaka.",
+              "maleVariant": "",
+              "stringId": "1792544797840097280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "From an early age, Saburo was heavily involved in the business his father had founded.",
+              "maleVariant": "",
+              "stringId": "1792546671368585216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "As a young man, he quickly demonstrated the work ethic and natural talent becoming of an exceptional manager. That is, until his promising career was abruptly interrupted by war upon his doorstep.",
+              "maleVariant": "",
+              "stringId": "1792547934642618368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Saburo Arasaka enlisted as a pilot in the Nippon Kaigun, the Japanese Imperial Navy. By the age of 23, he had already achieved the rank of Lieutenant.",
+              "maleVariant": "",
+              "stringId": "1792549241235423232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "With 20 confirmed aerial victories, he forever will be honored as one of the Imperial Army\u0027s most accomplished fighter pilots.",
+              "maleVariant": "",
+              "stringId": "1792549875028312064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But in 1942, during a routine mission, his plane was severely damaged.",
+              "maleVariant": "",
+              "stringId": "1792550483554713600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yet, overcoming both grievous injury and a malfunctioning aircraft, Saburo managed to return to base... Join us after the break to hear what happened next.",
+              "maleVariant": "",
+              "stringId": "1792557854389682176"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

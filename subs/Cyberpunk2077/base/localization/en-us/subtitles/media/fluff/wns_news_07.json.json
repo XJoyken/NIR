@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6143331Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\wns_news_07.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "1",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022jpn\u0022 m=\u0022Konnichi-wa\u0022 b=\u0022\u0022 a=\u0022, Night City! I\u0027m Arif Iqbal and this is WNS News.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1793561989911322624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We begin today\u0027s broadcast with a piece of welcome local news. Next year, Night City will play host to a Japanese festival of culture.",
+              "maleVariant": "",
+              "stringId": "1796675346120818688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The lineup of activities will include anime braindances, a concert series featuring the year\u0027s hottest aidoru as well as culinary workshops.",
+              "maleVariant": "",
+              "stringId": "1796675539981549568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022jpn\u0022 m=\u0022\\\u0022Arigatou-gozaimasu!\\\u0022\u0022 b=\u0022The festival\u0027s headlining sponsor is the Arasaka Corporation. To them I offer my own personal, heartfelt \u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1796675727466938368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In other news, the homeless population in Night City has risen by 300 percent.",
+              "maleVariant": "",
+              "stringId": "1796676259640229888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The NCPD has announced that it will soon launch a sweeping catch-and-release program to relocate the vagrants outside city limits.",
+              "maleVariant": "",
+              "stringId": "1796676450766274560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The police are asking any willing volunteers eager to help in the effort to report to their local NCPD station. In exchange, the police are offering the chance of a criminal record reset to those who actively participate.",
+              "maleVariant": "",
+              "stringId": "1796676656253616128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Night City \u2013 what does it mean to you? How well do you know its history?",
+              "maleVariant": "",
+              "stringId": "1796678722283880448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who was Richard Night? How many stations are in the NCART system? Which city district boasts the best burrito in town?",
+              "maleVariant": "",
+              "stringId": "1796678965469626368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The answers to these questions and more can be found at the address at the bottom of your screen. Check it out and fall in love with Night City all over again.",
+              "maleVariant": "",
+              "stringId": "1796679144012759040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s it for today\u0027s latest. Thank you for spending your day with WNS News.",
+              "maleVariant": "",
+              "stringId": "1796679416357306368"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

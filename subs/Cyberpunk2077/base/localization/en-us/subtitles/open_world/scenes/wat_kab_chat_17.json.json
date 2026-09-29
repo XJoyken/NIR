@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7364297Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_17.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tygers\u0027re comin\u0027 today. For the rent. Just got a message.",
+              "maleVariant": "",
+              "stringId": "2156428633030762496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck. Fucking fuck.",
+              "maleVariant": "",
+              "stringId": "2169128396360306688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t got the eds...?",
+              "maleVariant": "",
+              "stringId": "2169130664103038976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Had a bad week... First my kid\u0027s sick, then that firefight scared people off...",
+              "maleVariant": "",
+              "stringId": "2169130891870523392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe they\u0027ll let it go? I always pay on time. Anyone can slip up once, right?",
+              "maleVariant": "",
+              "stringId": "2169131659075833856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen to me. Get the eds. Now. Dunno how, maybe you gotta yank out some implants, sell a kidney. Otherwise, they\u0027ll take it out on all of us! Got it?",
+              "maleVariant": "",
+              "stringId": "2169133135688945664"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

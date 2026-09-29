@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.8347804Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_wat_nid_06_truck_scene.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck you waitin\u0027 for? Keep cuttin\u0027!",
+              "maleVariant": "",
+              "stringId": "1624389656899293184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I-I\u0027m sorry, how was I... I mean, I didn\u0027t know the fuckin\u0027 guy was... Watchamacallhim...",
+              "maleVariant": "",
+              "stringId": "1624394592085151744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Didn\u0027t know he couldn\u0027t hear me \u2013 thought he was ignorin\u0027 me, then I lost it...",
+              "maleVariant": "",
+              "stringId": "1715789900933337088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And blood shot out of his ears.",
+              "maleVariant": "",
+              "stringId": "1715790575478083584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I said I was sorry...",
+              "maleVariant": "",
+              "stringId": "1715790646630256640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just shut the fuck up and cut.",
+              "maleVariant": "",
+              "stringId": "1715792043031498752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The handler.",
+              "maleVariant": "",
+              "stringId": "1720261494414086144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jesus... How long can this fuckin\u0027...",
+              "maleVariant": "",
+              "stringId": "1720283263741038592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wish you hadn\u0027t\u0027ve killed that asshole now, eh?",
+              "maleVariant": "",
+              "stringId": "1720283472869036032"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

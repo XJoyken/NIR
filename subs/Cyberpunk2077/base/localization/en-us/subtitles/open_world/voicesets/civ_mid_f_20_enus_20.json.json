@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4379294Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_mid_f_20_enus_20.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Something happen\u2026?",
+              "maleVariant": "",
+              "stringId": "1954477994549485572"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Should I say hello\u2026?",
+              "maleVariant": "",
+              "stringId": "1954477994566262788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the\u2026?",
+              "maleVariant": "",
+              "stringId": "1954477994616594436"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey!",
+              "maleVariant": "",
+              "stringId": "1954477994633371652"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Me again.",
+              "maleVariant": "",
+              "stringId": "1954477994650148868"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What if they don\u0027t hire me\u2026? But what will I do\u2026? What\u2026? When\u2026?",
+              "maleVariant": "",
+              "stringId": "1954477994700480516"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If only\u2026 If not, then\u2026 Ugh, I don\u0027t know anymore\u2026 Used to be easier.",
+              "maleVariant": "",
+              "stringId": "1954477994717257732"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks. I\u0027ll try.",
+              "maleVariant": "",
+              "stringId": "1954477994817921028"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Psychopath!",
+              "maleVariant": "",
+              "stringId": "1954477995052802052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Somebody stop her!",
+              "maleVariant": "Somebody stop him!",
+              "stringId": "1954477995086356480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not me!",
+              "maleVariant": "",
+              "stringId": "1954477995153465348"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, no, no\u2026!",
+              "maleVariant": "",
+              "stringId": "1954477995170242564"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Is she following me, or is it my imagination\u2026?",
+              "maleVariant": "Is he following me, or is it my imagination\u2026?",
+              "stringId": "1954477995254128644"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh? What\u0027s going on?",
+              "maleVariant": "",
+              "stringId": "1954477995270905860"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6336160Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_cvi_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck, I dunno \u0027bout you all, but I\u0027ma dig my own chrome out myself.",
+              "maleVariant": "",
+              "stringId": "2179396891616505856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait, what? You need the eds or somethin\u0027?",
+              "maleVariant": "",
+              "stringId": "2182439668946358272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, I just don\u0027t need them scavs. They already grabbed five on my street. Just come in at night, drag \u0027em out to the van... and that\u0027s it, gone without a trace.",
+              "maleVariant": "",
+              "stringId": "2182442139357859840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, think if you ain\u0027t got implants, they\u0027ll leave you be?",
+              "maleVariant": "",
+              "stringId": "2182442405360619520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh, yeah.",
+              "maleVariant": "",
+              "stringId": "2218390946335477760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ain\u0027t like they ask what you packin\u0027 first. They just slice \u0027n\u0027 dice. So keep your chrome, and get you some iron, too.",
+              "maleVariant": "",
+              "stringId": "2218391033291788288"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

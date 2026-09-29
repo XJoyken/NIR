@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.2240082Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\conversation_street_new_tcl_04.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u304A\u3058\u3044\u3061\u3083\u3093\u304C\u66F8\u3044\u305F\u4FF3\u53E5\u3092\u30BF\u30C8\u30A5\u30FC\u306B\uFF1F \u3069\u3053\u306B\u5165\u308C\u308B\u306E\uFF1F\u0022 t=\u0022A haiku from your grandpa? Where d\u0027you want it inked?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539304640684048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u307E\u3042\u3001\u307E\u305A\u306F\u805E\u3051\u3088\u2026 \u300C\u7720\u308B\u86C7 \u982D\u3092\u3042\u3052\u308C\u3070 \u96EB\u3057\u305F\u305F\u308B\u300D\u0022 t=\u0022Listen to this \u2013 \\\u0022A sleeping giant, a surge of glory, a dewdrop strokes the firm grain.\\\u0022 \u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539304640684060"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3082\u3063\u3068\u77ED\u304F\u3067\u304D\u306A\u304B\u3063\u305F\u306E\uFF1F \u5165\u308C\u308B\u5834\u6240\u304C\u306A\u3044\u3068\u601D\u3046\u3051\u3069\u2026\u0022 t=\u0022Pop-pop couldn\u0027t write anything shorter? Dunno if you even got space...\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539304640684072"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

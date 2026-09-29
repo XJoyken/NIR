@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9710249Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_005.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whaddaya think \u2013 who is Doc Paradox, really?",
+              "maleVariant": "",
+              "stringId": "1832717649556660224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nobody. Y\u0027ask me, it\u0027s all another one of them weird ad campaigns.",
+              "maleVariant": "",
+              "stringId": "1832725763269976064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ad campaign? But i-it\u0027s a pirate broadcast!",
+              "maleVariant": "",
+              "stringId": "1832725948473663488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Guy hacks the signal, cuts off the other programs!",
+              "maleVariant": "",
+              "stringId": "1832726182566158336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, yeah, and how d\u0027you know it ain\u0027t all set up with the station owners?",
+              "maleVariant": "",
+              "stringId": "1832726371309838336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tellin\u0027 ya, choom, just one of them stealth ads. Grab your attention first, then they spill all the lame details later.",
+              "maleVariant": "",
+              "stringId": "1832726522405445632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can\u0027t believe everything ya see on TV!",
+              "maleVariant": "",
+              "stringId": "1964907639154130944"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7097889Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_lch_chat_023.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, don\u0027t like this. How come she\u0027s not here yet? She said everything went fine...",
+              "maleVariant": "",
+              "stringId": "2156520533437739008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Chill. If somethin\u0027 went wrong, they woulda come for us already.",
+              "maleVariant": "",
+              "stringId": "2172367324411838464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Besides, she\u0027s one of the best. You know she zeroed that asshole from the board?",
+              "maleVariant": "",
+              "stringId": "2172367493761056768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t give a shit who she zeroed. If Brown gets word of this job, it\u0027s...",
+              "maleVariant": "",
+              "stringId": "2172367622089981952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s his word against ours. They can\u0027t prove a thing.",
+              "maleVariant": "",
+              "stringId": "2172367788234752000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Unless they caught her.",
+              "maleVariant": "",
+              "stringId": "2172367899115372544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even if they did, she wouldn\u0027t talk. Mercs who talk don\u0027t get gigs.",
+              "maleVariant": "",
+              "stringId": "2172368028232826880"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

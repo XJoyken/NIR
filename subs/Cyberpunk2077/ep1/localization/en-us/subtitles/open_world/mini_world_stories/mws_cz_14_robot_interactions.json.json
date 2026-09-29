@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.4051067Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\mini_world_stories\\mws_cz_14_robot_interactions.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "%%%\u0026\u0026\u0026%!$@{o.o}!",
+              "maleVariant": "",
+              "stringId": "3865358963007942656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "%%%\u0026\u0026\u0026%!$@{=o=}!!!",
+              "maleVariant": "",
+              "stringId": "3873808227522441216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "%%%\u0026\u0026\u0026%!$@{T.T}",
+              "maleVariant": "",
+              "stringId": "3873809643938902016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Jack in]",
+              "maleVariant": "",
+              "stringId": "3915941128833462276"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Wipe the robot\u0027s memory]",
+              "maleVariant": "",
+              "stringId": "3925937964738539524"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Leave the robot be]",
+              "maleVariant": "",
+              "stringId": "3925939306597052416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Reprogram the robot]",
+              "maleVariant": "",
+              "stringId": "3925939386758590464"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

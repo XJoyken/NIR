@@ -1,0 +1,117 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.4150365Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\mq306\\mq306_angelica.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Take the bitch down!",
+              "maleVariant": "Take the fucker down!",
+              "stringId": "3345176067281240072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re shit outta luck!",
+              "maleVariant": "",
+              "stringId": "3345176067298017288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit, she\u0027s strong!",
+              "maleVariant": "Shit, he\u0027s strong!",
+              "stringId": "3345176067365126152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Enough of this!",
+              "maleVariant": "",
+              "stringId": "3345176067398680584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bet you\u0027re regretting this!",
+              "maleVariant": "",
+              "stringId": "3345176067482566656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Standin\u0027 right here!",
+              "maleVariant": "",
+              "stringId": "3345176067767779336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, just leave why don\u0027t you\u2026",
+              "maleVariant": "",
+              "stringId": "3345176067818110984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gonna continue our convo?",
+              "maleVariant": "",
+              "stringId": "3345176067885219848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s get back to it.",
+              "maleVariant": "",
+              "stringId": "3345176067918774280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Ey, you with me?",
+              "maleVariant": "",
+              "stringId": "3345176067935551496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gonna speak, or what?",
+              "maleVariant": "",
+              "stringId": "3345176067969105928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah?",
+              "maleVariant": "",
+              "stringId": "3345176068203986952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Want somethin\u0027?",
+              "maleVariant": "",
+              "stringId": "3345176068237541380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not cool.",
+              "maleVariant": "",
+              "stringId": "3345176068388536328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Ey, watch it now.",
+              "maleVariant": "",
+              "stringId": "3345176068422090760"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0662662Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_009.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t you have your own people for that?",
+              "maleVariant": "",
+              "stringId": "1963264060534333440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027d rather keep a low profile, avoid any suspicion.",
+              "maleVariant": "",
+              "stringId": "1966556545382334464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This is a known public figure we\u0027re talking about. We can\u0027t allow any hard evidence leading back to us, that clear?",
+              "maleVariant": "",
+              "stringId": "1966556831282872320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotcha. So what\u0027s it gonna be? Couple\u0027a broken bones?",
+              "maleVariant": "",
+              "stringId": "1966557165099139072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just bruise her up \u2013 nothing hardcore. Baseball bat\u0027ll do the trick. I want this to scream \u00226th Street.\u0022",
+              "maleVariant": "",
+              "stringId": "1966557510827229184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And tell her that Dixie sends his regards. She\u0027ll know what that means.",
+              "maleVariant": "",
+              "stringId": "1966558290883887104"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9126481Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\intro\\intro_scene.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good morning, Night City!",
+              "maleVariant": "",
+              "stringId": "2039066195769614336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yesterday\u0027s body-count lottery rounded out to a solid \u0027n\u0027 sturdy thirty! Ten outta Heywood \u2013 thanks to unabated gang wars!",
+              "maleVariant": "",
+              "stringId": "2039101856863416320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One officer down, so I guess you\u0027re all screwed. \u0027Cause the NCPD will NOT let that go.",
+              "maleVariant": "",
+              "stringId": "2039101945061240832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got another blackout in Santo Domingo. Netrunners at it again, pokin\u0027 holes in the power grid!",
+              "maleVariant": "",
+              "stringId": "2039102328538066944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "While over in Westbrook, Trauma Team\u0027s scrapin\u0027 cyberpsycho victims off the pavement.",
+              "maleVariant": "",
+              "stringId": "2039102416819777536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And in Pacifica...",
+              "maleVariant": "",
+              "stringId": "2039102495404257280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well... Pacifica is still Pacifica.",
+              "maleVariant": "",
+              "stringId": "2039102603684409344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This has been your man, Stan. Join me for another day in our City of Dreams!",
+              "maleVariant": "",
+              "stringId": "2039102697200611328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In the City Center corpofiends\u0027re high as ever!",
+              "maleVariant": "",
+              "stringId": "2150458461520850944"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

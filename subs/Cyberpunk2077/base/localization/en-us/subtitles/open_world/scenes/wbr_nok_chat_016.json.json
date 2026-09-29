@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.5980812Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_nok_chat_016.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This situation? Putrid, headed for a crash. Bubble\u0027s gonna burst, spew pus all over, tellin\u0027 ya.",
+              "maleVariant": "",
+              "stringId": "2159360048521256960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I look around, I see their villas, their cars, their cocksucking poodles \u2013 I would drop napalm on it all.",
+              "maleVariant": "",
+              "stringId": "2196922895215816704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027ll do the droppin\u0027, don\u0027t you worry. Longer they don\u0027t give a shit about peeps like us, the harder that social justice fist\u0027s gonna ream \u0027em come time.",
+              "maleVariant": "",
+              "stringId": "2196925146315550720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, yes, but the time must come first.",
+              "maleVariant": "",
+              "stringId": "2196926551558385664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It will, don\u0027t worry. Justice is the ocean \u2013 ebb \u0027n\u0027 flow, ebb \u0027n\u0027 flow. North Oak\u0027s been livin\u0027 large at our expense for a while.",
+              "maleVariant": "",
+              "stringId": "2196926736510414848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But the tide is risin\u0027, baby. An\u0027 you an\u0027 me are hangin\u0027 ten on the crest, my friend.",
+              "maleVariant": "",
+              "stringId": "2196927792803934208"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

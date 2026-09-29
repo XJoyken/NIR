@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7345913Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_22.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So I ask him, \u0022What\u0027s so bad about personality readjustment?\u0022",
+              "maleVariant": "",
+              "stringId": "2156501492402987008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You took a criminal, poked around in their brain for the right neural pathway...",
+              "maleVariant": "",
+              "stringId": "2212585113999745024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And snip! Goodbye violent thoughts. Snip! Goodbye raping poor old ladies!",
+              "maleVariant": "",
+              "stringId": "2212607527638900736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And voila! You\u0027re a decent, normal fucking human being.",
+              "maleVariant": "",
+              "stringId": "2212618008214740992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm, too bad it wouldn\u0027t have worked on you \u2013 snip, snip, snip. Nope, still a crypto-fascist.",
+              "maleVariant": "",
+              "stringId": "2212618774983843840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fascist?! I won\u0027t apologize for getting rid of scum.",
+              "maleVariant": "",
+              "stringId": "2212620889852583936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And y\u0027know what else? Deviant thought-inhibiting chips. Did anyone complain?",
+              "maleVariant": "",
+              "stringId": "2212633064524587008"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

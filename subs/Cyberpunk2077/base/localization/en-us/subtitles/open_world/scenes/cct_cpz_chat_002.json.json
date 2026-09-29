@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6184424Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_002.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Spoke with Miguel. Valentinos\u0027ve accepted our terms.",
+              "maleVariant": "",
+              "stringId": "1963273134877483008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And Stevenson? He gonna give us the code to the cell? Almost got busted last time.",
+              "maleVariant": "",
+              "stringId": "1966137044216037376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Key word \u2013 \u0022almost.\u0022 Could\u0027ve happened to anyone.",
+              "maleVariant": "",
+              "stringId": "1966137389910573056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Luckily, Stevenson gives second chances. Besides, if everything goes smoothly, he gets a nice, juicy cut.",
+              "maleVariant": "",
+              "stringId": "1966137709231325184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Still \u2013 if we get caught with our dicks out, we\u0027re on our own. His hands\u0027ll be clean.",
+              "maleVariant": "",
+              "stringId": "1966138107539210240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, never misses an opportunity to make that clear.",
+              "maleVariant": "",
+              "stringId": "1966138517725364224"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6281846Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_022.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027ve gone whacked with these prices. A little more and CHOOH2\u0027ll cost more than diesel.",
+              "maleVariant": "",
+              "stringId": "2178299332183711744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe Biotechnica raised their fees?",
+              "maleVariant": "",
+              "stringId": "2182510920708374528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The greedy corpo bastards. Whatta they want? Tryin\u0027 to get us all on bikes?",
+              "maleVariant": "",
+              "stringId": "2182511172232396800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Great plan. Sure their cash flow\u0027ll skyrocket.",
+              "maleVariant": "",
+              "stringId": "2182511302692028416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hang on, I know. It\u0027s all \u0027cause of the wheat harvest. Real bad year, apparently.",
+              "maleVariant": "",
+              "stringId": "2182511531919130624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s wheat got to do with it?",
+              "maleVariant": "",
+              "stringId": "2182511856205938688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You serious? What do you think CHOOH2 comes from?",
+              "maleVariant": "",
+              "stringId": "2182511971633184768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I couldn\u0027t give a shit. Why should I care what I put in my ride, so long as it runs?",
+              "maleVariant": "",
+              "stringId": "2182512206514208768"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

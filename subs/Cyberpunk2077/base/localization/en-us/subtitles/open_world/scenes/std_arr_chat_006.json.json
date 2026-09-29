@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0668719Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Noooo, please! Take me with you!",
+              "maleVariant": "",
+              "stringId": "1963262113051877376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You nuts? Little shit like you can\u0027t be a soldier. Bet you couldn\u0027t even hold up a rifle up for five ticks.",
+              "maleVariant": "",
+              "stringId": "1966497025691992064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can hold a pistol!",
+              "maleVariant": "",
+              "stringId": "1966497183129387008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh-huh. And the recoil\u0027d prolly crack your skull open.",
+              "maleVariant": "",
+              "stringId": "1966497338536738816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No way, twerp. Anything happens to you, mom comes gunnin\u0027 for me. You get it?",
+              "maleVariant": "",
+              "stringId": "1966497499698675712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But I wanna shoot the Mail-store freaks, too!",
+              "maleVariant": "",
+              "stringId": "1966497634386165760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And I want a blowjob from Lizzy Wizzy. Can\u0027t have everything, ya little brat.",
+              "maleVariant": "",
+              "stringId": "1966497858261336064"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

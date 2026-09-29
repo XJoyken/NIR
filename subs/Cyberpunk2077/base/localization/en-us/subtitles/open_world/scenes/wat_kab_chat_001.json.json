@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7482427Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_001.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We tracked down the scratch. It\u0027s safe.",
+              "maleVariant": "",
+              "stringId": "1802435321311911936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where?",
+              "maleVariant": "",
+              "stringId": "1802437166755340288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Down at the station... guy carryin\u0027 it was white... How was we supposed to know?",
+              "maleVariant": "",
+              "stringId": "1802437348083490816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t think you understand the fuckin\u0027 game, pig!",
+              "maleVariant": "",
+              "stringId": "1802437612811182080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Relax, I\u0027ll take care of everything...",
+              "maleVariant": "",
+              "stringId": "1802437892806139904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When?",
+              "maleVariant": "",
+              "stringId": "1802438215582998528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Two days. Tops. All I gotta do is...",
+              "maleVariant": "",
+              "stringId": "1802438387532685312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All you gotta do is not fuck it up. \u0027Cause your salary sure as hell won\u0027t cover scratch like that.",
+              "maleVariant": "",
+              "stringId": "1802438793709084672"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

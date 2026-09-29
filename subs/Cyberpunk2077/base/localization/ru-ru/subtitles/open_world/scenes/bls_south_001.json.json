@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:17.3093060Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\bls_south_001.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0421\u043A\u0430\u0436\u0438 \u0441\u0432\u043E\u0435\u0439 \u0448\u043B\u044E\u0445\u0435, \u0447\u0442\u043E\u0431 \u043F\u0435\u0440\u0435\u0441\u0442\u0430\u043B\u0430 \u043E\u0440\u0430\u0442\u044C \u043D\u0430 \u0432\u0435\u0441\u044C \u043B\u0430\u0433\u0435\u0440\u044C.",
+              "maleVariant": "",
+              "stringId": "1973553625052520448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0418 \u0447\u0451? \u041C\u043E\u0436\u0435\u0442, \u0438\u043C \u0441\u043B\u0443\u0448\u0430\u0442\u044C \u043D\u0440\u0430\u0432\u0438\u0442\u0441\u044F. \u0410 \u044F \u043F\u043E\u0441\u043F\u0430\u0442\u044C \u0445\u043E\u0447\u0443 \u043D\u0430\u043A\u043E\u043D\u0435\u0446.",
+              "maleVariant": "",
+              "stringId": "1977697097271234560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0418\u0437-\u0437\u0430 \u0432\u0430\u0448\u0435\u0439 \u0435\u0431\u043B\u0438 \u0432 \u043B\u0430\u0433\u0435\u0440\u0435 \u043D\u0438\u043A\u0442\u043E \u0437\u0430\u0441\u043D\u0443\u0442\u044C \u043D\u0435 \u043C\u043E\u0436\u0435\u0442.",
+              "maleVariant": "",
+              "stringId": "1977697171191648256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0427\u0442\u043E-\u0442\u043E \u043D\u0438\u043A\u0442\u043E \u043D\u0435 \u0436\u0430\u043B\u043E\u0432\u0430\u043B\u0441\u044F. \u041A\u0440\u043E\u043C\u0435 \u0442\u0435\u0431\u044F.",
+              "maleVariant": "",
+              "stringId": "1977697208906829824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0410 \u044F \u0434\u0443\u043C\u0430\u044E, \u0442\u044B \u0434\u0440\u0443\u0433\u043E\u0433\u043E \u0445\u043E\u0447\u0435\u0448\u044C. \u0422\u044B \u0445\u043E\u0447\u0435\u0448\u044C, \u0447\u0442\u043E\u0431 \u044F \u0442\u0435\u0431\u0435 \u0435\u0451 \u043E\u0434\u043E\u043B\u0436\u0438\u043B \u043D\u0430 \u0432\u0435\u0447\u0435\u0440\u043E\u043A.",
+              "maleVariant": "",
+              "stringId": "1977824991616192512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E-\u043E-\u043E. \u0414\u0430.",
+              "maleVariant": "",
+              "stringId": "1977828942449233920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u0430, \u0438 \u0442\u043E\u0433\u0434\u0430 \u0442\u044B \u043F\u0435\u0440\u0435\u0441\u0442\u0430\u043D\u0435\u0448\u044C \u043C\u0435\u043D\u044F \u0434\u043E\u043D\u0438\u043C\u0430\u0442\u044C?",
+              "maleVariant": "",
+              "stringId": "1977829337468784640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0443 \u0434\u0430.",
+              "maleVariant": "",
+              "stringId": "1977829946397839360"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

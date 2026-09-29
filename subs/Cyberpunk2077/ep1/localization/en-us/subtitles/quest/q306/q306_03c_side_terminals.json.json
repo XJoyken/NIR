@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3124668Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q306\\q306_03c_side_terminals.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Na, na-na, na, na, na-na, na \u2013 naaaa, naaaa, naaaa! Na-na, na, na, na-na, na \u2013 na-naaaa, naaaa, naaaa!",
+              "maleVariant": "",
+              "stringId": "3176560830770601984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Orbital Air welcomes you to NCX \u2013 Night City International and Translunar.",
+              "maleVariant": "",
+              "stringId": "3268035995707211780"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thank you for choosing Orbital Air.",
+              "maleVariant": "",
+              "stringId": "3268053489712988160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Arasaka, Night City branch office\u0027s annual corporate retreat will begin in moments, literally. All participants please prepare for your biometric scans and processing.",
+              "maleVariant": "",
+              "stringId": "3607197743175098368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lousy corp retreat, and they shove complete physicals and psych evals on us? Makes me fear and wonder. Do you know anything, heard any rumors?",
+              "maleVariant": "",
+              "stringId": "3607562479934824448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Apart from standard combat implant deactivation, procedures today will also power down implants featuring any sort of sensory recording capability.",
+              "maleVariant": "",
+              "stringId": "3607565729631232000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A colleague in Europe mentioned a BD \u2013 he ran a marathon across a glacier, in the nude no less. To \u0022cast off the shackles of his context,\u0022 to convince himself that \u0022stress is just a social construct.\u0022",
+              "maleVariant": "",
+              "stringId": "3607702859028291584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm. You know we\u0027re due to be isolated, right? No Net, no comms, no nothing. Stinks of illegal. Either that or prototype testing.",
+              "maleVariant": "",
+              "stringId": "3607713336651341824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Actually, could mean both \u2013 illegal protos.",
+              "maleVariant": "",
+              "stringId": "3607717442421972992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The experience that awaits will be individually tailored to each participant. Consider it a supreme vacation, except with your work chums and completely gratis.",
+              "maleVariant": "",
+              "stringId": "3607718441723289600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The very aim of the retreat IS to arrive at a complete understanding of the retreat\u0027s very aim.",
+              "maleVariant": "",
+              "stringId": "3607720786943205376"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

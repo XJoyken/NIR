@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9637494Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ahh, choom... Think I\u0027m gettin\u0027 old.",
+              "maleVariant": "",
+              "stringId": "2161735494471331840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hahahahah, look at the bright side. If it hurts, that means you\u0027re still kickin\u0027.",
+              "maleVariant": "",
+              "stringId": "2176554386006458368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nothin\u0027 hurts, ya gonk. I mean the kids these days. \u0027Tinos used to have rules, respect.",
+              "maleVariant": "",
+              "stringId": "2176554719420071936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We respected Santa Muerte, and she looked after us. We took care of our family, our friends.",
+              "maleVariant": "",
+              "stringId": "2176555158060384256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, and now they don\u0027t? Damn, you are turning into a cranky old coot.",
+              "maleVariant": "",
+              "stringId": "2176555328231686144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know what I know. Now all they care about is scratch and supplements.",
+              "maleVariant": "",
+              "stringId": "2176555598009319424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look at us, slowly turnin\u0027 into a\u2026 a... fucking megacorp.",
+              "maleVariant": "",
+              "stringId": "2176555929023791104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, come on.",
+              "maleVariant": "",
+              "stringId": "2176556126021861376"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

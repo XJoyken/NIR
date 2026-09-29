@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0742954Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\sq031\\sq031_06_rogue_call.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V?",
+              "maleVariant": "",
+              "stringId": "1760819611437850624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Johnny wants to ask you out on a date. Whaddaya think?",
+              "maleVariant": "",
+              "stringId": "1760825499015929856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Johnny\u0027s asking? Or is it you?",
+              "maleVariant": "",
+              "stringId": "1760825682625781760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Johnny. You\u0027re the one who said you got no trouble tellin\u0027 us apart.",
+              "maleVariant": "",
+              "stringId": "1760825936280510464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK. And where\u0027d we go?",
+              "maleVariant": "",
+              "stringId": "1760826638289559552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where\u0027d you wanna go?",
+              "maleVariant": "",
+              "stringId": "1760830146455756800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Silver Pixel Cloud in North Oak.",
+              "maleVariant": "",
+              "stringId": "1760831721635012608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks, V.",
+              "maleVariant": "",
+              "stringId": "1779967069262667776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t mention it.",
+              "maleVariant": "",
+              "stringId": "1779967893040750592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Exactly where I was supposed to take her. Fifty odd years ago.",
+              "maleVariant": "",
+              "stringId": "1822873091378057216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK. I\u0027ll swing by the Afterlife, pick you up.",
+              "maleVariant": "",
+              "stringId": "1822874151966543872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just, this time don\u0027t go roamin\u0027 around town. And no tattoos. And don\u0027t clean out my cred.",
+              "maleVariant": "",
+              "stringId": "1822891917561892864"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

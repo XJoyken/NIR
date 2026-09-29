@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4504252Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_m_73_mex_20.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Hola,\u0022 b=\u0022\u0022 a=\u0022 beautiful.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1922905386908131332"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Your place or mine?",
+              "maleVariant": "",
+              "stringId": "1922905386924908548"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, slow down, girl!",
+              "maleVariant": "Eh, slow down, boy!",
+              "stringId": "1922905386992017412"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s the rush?",
+              "maleVariant": "",
+              "stringId": "1922905387025571840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9 pasa?\u0022 t=\u0022What\u0027s up?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1922905387059126276"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Today\u2026? To Bodycure\u2026 About time\u2026! Mm-hmm\u2026 The hair too\u2026 Got bored.",
+              "maleVariant": "",
+              "stringId": "1922905387126235140"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "For this? Always\u2026! You should also\u2026 That\u0027s the life\u2026! Ha, ha\u2026! Totally.",
+              "maleVariant": "",
+              "stringId": "1922905387143012356"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Later.",
+              "maleVariant": "",
+              "stringId": "1922905387193344004"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Virgen sant\u00EDsima!\u0022 t=\u0022Mother of God!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1922905387377893380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Murderers!",
+              "maleVariant": "",
+              "stringId": "1922905387394670596"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please, please, please!",
+              "maleVariant": "",
+              "stringId": "1922905387495333892"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027d I do to you?",
+              "maleVariant": "",
+              "stringId": "1922905387528888324"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022hermosa\u0022 b=\u0022Not now, \u0022 a=\u0022. Maybe later.\u0022/\u003E",
+              "maleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022guapo\u0022 b=\u0022Not now, \u0022 a=\u0022. Maybe later.\u0022/\u003E",
+              "stringId": "1922905387629551616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You look scary when you walk behind me like that.",
+              "maleVariant": "",
+              "stringId": "1922905387646328836"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

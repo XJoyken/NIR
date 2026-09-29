@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6819182Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_009.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, fuck... What if something serious happened to her? What\u0027ll dad say?",
+              "maleVariant": "",
+              "stringId": "1963288585217024000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Slow down. You won\u0027t get in anyway. Totentanz isn\u0027t for people like you. The same is true for me.",
+              "maleVariant": "",
+              "stringId": "1964994819994140672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She probably went out with some gang gonk. Just let her have fun.",
+              "maleVariant": "",
+              "stringId": "1964995475110871040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The fact my sister\u0027s probably fucking some Maelstromer\u0027s chrome prick is supposed to calm me down?!",
+              "maleVariant": "",
+              "stringId": "1964995763276333056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, hey, relax. Despite appearances, Maelstromers are people too.",
+              "maleVariant": "",
+              "stringId": "1964996161114456064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuckin\u0027 fantastic. But I wonder if they know that.",
+              "maleVariant": "",
+              "stringId": "1964996415322832896"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

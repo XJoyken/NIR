@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.7237718Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\street_stories\\sts_bls_ina_11_gate_guard.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0411\u043E\u0441\u0441 \u0443 \u0441\u0435\u0431\u044F.",
+              "maleVariant": "",
+              "stringId": "1693604479527989248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0420\u0430\u0437\u043E\u0437\u043B\u0438\u0448\u044C \u0435\u0433\u043E, \u043E\u043A\u0430\u0436\u0435\u0448\u044C\u0441\u044F \u043D\u0430 \u043F\u043E\u043C\u043E\u0439\u043A\u0435.",
+              "maleVariant": "",
+              "stringId": "1944454765530632192"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

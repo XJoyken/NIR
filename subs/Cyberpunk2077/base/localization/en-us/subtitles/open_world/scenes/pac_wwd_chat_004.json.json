@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6246519Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_004.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dey really is on de other side.",
+              "maleVariant": "",
+              "stringId": "1963303642265067520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Rosine saw them. It\u0027s not a rumor.",
+              "maleVariant": "",
+              "stringId": "1964752182543405056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Any news on Suzette?",
+              "maleVariant": "",
+              "stringId": "1964754894949470208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But... everyone? Flatlined?",
+              "maleVariant": "",
+              "stringId": "1964759870719414272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe it... it\u0027s a trick! All part of Placide plan!",
+              "maleVariant": "",
+              "stringId": "1964760524879843328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Believe me, I wish.",
+              "maleVariant": "",
+              "stringId": "1964761133053923328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And you said it couldn\u0027t be done.",
+              "maleVariant": "",
+              "stringId": "1964763136186404864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You meaning who? Paulette had doubts, not me.",
+              "maleVariant": "",
+              "stringId": "1964763488591826944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I knew it would work from de very beginning.",
+              "maleVariant": "",
+              "stringId": "1964763903475601408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Placide found work for her to do.",
+              "maleVariant": "",
+              "stringId": "1964768961084805120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Suzette?! I guess he taking anyone he can get now.",
+              "maleVariant": "",
+              "stringId": "1964769166186270720"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

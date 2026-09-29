@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5641668Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_depr_m_01_enus_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I have no reason to live.",
+              "maleVariant": "",
+              "stringId": "1955957015292452868"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Get out of town before it\u0027s too late.",
+              "maleVariant": "",
+              "stringId": "1955957015309230084"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, God...",
+              "maleVariant": "",
+              "stringId": "1955957015359561732"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jesus\u2026",
+              "maleVariant": "",
+              "stringId": "1955957015376338948"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, yeah, you win!",
+              "maleVariant": "",
+              "stringId": "1955957015409893380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll sign\u2026 Also\u2026 That one too, fuck\u2026 I don\u0027t give a damn\u2026 It\u0027s all going to shit anyways.",
+              "maleVariant": "",
+              "stringId": "1955957015460225028"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah be my guest\u2026 I got nothing to lose\u2026 You took everything from me, cocksucker.",
+              "maleVariant": "",
+              "stringId": "1955957015477002244"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ye-yeah, choke on your stupid contract.",
+              "maleVariant": "",
+              "stringId": "1955957015510556676"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She\u0027ll kill us!",
+              "maleVariant": "He\u0027ll kill us!",
+              "stringId": "1955957015661551620"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We can\u0027t escape!",
+              "maleVariant": "",
+              "stringId": "1955957015695106052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Go on, do it.",
+              "maleVariant": "",
+              "stringId": "1955957015762214916"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe it\u0027s better this way.",
+              "maleVariant": "",
+              "stringId": "1955957015778992132"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who sent you?",
+              "maleVariant": "",
+              "stringId": "1955957015862878212"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I said I\u0027ll sign everything!",
+              "maleVariant": "",
+              "stringId": "1955957015879655428"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

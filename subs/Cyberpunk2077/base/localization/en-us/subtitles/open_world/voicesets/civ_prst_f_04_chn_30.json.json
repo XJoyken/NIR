@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.3135976Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_prst_f_04_chn_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A little hanky-panky?",
+              "maleVariant": "",
+              "stringId": "1955906768570720260"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know you want me!",
+              "maleVariant": "",
+              "stringId": "1955906768587497476"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck!",
+              "maleVariant": "",
+              "stringId": "1955906768637829124"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Watch it!",
+              "maleVariant": "",
+              "stringId": "1955906768654606340"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I swear to god! Really!",
+              "maleVariant": "",
+              "stringId": "1955906768688160772"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He called, he paid\u2026 and said let\u0027s play \u0022Turbo Dracula\u0022\u2026 Heh, I\u0027m not fucking kidding!",
+              "maleVariant": "",
+              "stringId": "1955906768738492420"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He didn\u0027t even touch me\u2026 He said he only wanted to be around someone\u2026 I don\u0027t know if it\u0027s sad or fucked up.",
+              "maleVariant": "",
+              "stringId": "1955906768772046848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "People are fucked.",
+              "maleVariant": "",
+              "stringId": "1955906768788824068"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just fucking shoot her!",
+              "maleVariant": "Just fucking shoot him!",
+              "stringId": "1955906768939819012"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can\u0027t work here!",
+              "maleVariant": "",
+              "stringId": "1955906768973373440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck off, psycho!",
+              "maleVariant": "",
+              "stringId": "1955906769040482308"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re dead!",
+              "maleVariant": "",
+              "stringId": "1955906769057259524"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can obviously see you!",
+              "maleVariant": "",
+              "stringId": "1955906769141145604"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Do you wanna fuck? No? Then fuck OFF!",
+              "maleVariant": "",
+              "stringId": "1955906769191477252"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

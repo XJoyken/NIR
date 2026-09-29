@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.1974597Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\sq017_03_kerry_collaboration.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh my god! Juanita here! Today\u0027s news is nova max! Kerry Eurodyne... performed on stage! I\u0027m serious, people!",
+              "maleVariant": "",
+              "stringId": "1792269305569517568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And with who? With the kickass cuties from Us Cracks! They did a collab on the cult hit \u0022Off the Leash\u0022 BUT with a new wild, wild twist!",
+              "maleVariant": "",
+              "stringId": "1802311699667861504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I saw it live and wow... Just wow. Energy off the scales! Looks like rumors of Kerry\u0027s depression were just noisy chatter. That man was electric!",
+              "maleVariant": "",
+              "stringId": "1802311927653449728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The new Us Cracks single featuring Kerry will have its official premiere tomorrow at midnight.",
+              "maleVariant": "",
+              "stringId": "1802312161880162304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you don\u0027t get it, we can\u0027t be friends! Phew! After the break \u2013 Linda Oz breaks her silence on her former ex! Ooh!",
+              "maleVariant": "",
+              "stringId": "1802312558090895360"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

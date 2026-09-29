@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9386383Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_022.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "See, you think you can make your scratch dealin\u0027 in shit, but you won\u0027t get any on ya.",
+              "maleVariant": "",
+              "stringId": "2161904328059940864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, the fuck\u0027s she talkin\u0027 \u0027bout?",
+              "maleVariant": "",
+              "stringId": "2227410684245020672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t look at me, choom. I\u0027m just the fuckin\u0027 huscle.",
+              "maleVariant": "",
+              "stringId": "2227411668614615040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You think you\u0027re better\u0027n us, \u0027cause you don\u0027t get your hands dirty. Well get this, I can drag you into shit so deep you\u0027ll fuckin\u0027 choke.",
+              "maleVariant": "",
+              "stringId": "2227411956243206144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Enough.",
+              "maleVariant": "",
+              "stringId": "2227412958027550720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, it ain\u0027t. We change the rules. You give us access to your data, you ride with us on the job, or... you know the rest. We clear?",
+              "maleVariant": "",
+              "stringId": "2227413064613203968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All clear, Mr. Fixer?",
+              "maleVariant": "",
+              "stringId": "2227492232185090048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah. Clear as day.",
+              "maleVariant": "",
+              "stringId": "2227492476343914496"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

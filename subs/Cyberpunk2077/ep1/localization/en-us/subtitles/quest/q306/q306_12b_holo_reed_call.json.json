@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3074825Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q306\\q306_12b_holo_reed_call.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All clear to talk?",
+              "maleVariant": "",
+              "stringId": "3233361016605093888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Surgery \u2013 what\u0027s up with that?",
+              "maleVariant": "",
+              "stringId": "3233361105960546308"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, doubted we\u0027d talk again, ever.",
+              "maleVariant": "",
+              "stringId": "3233361161006592000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My surgery \u2013 linin\u0027 things up for me?",
+              "maleVariant": "Yeah \u2013 my surgery. Linin\u0027 things up for me?",
+              "stringId": "3233361207378817024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You all right?",
+              "maleVariant": "",
+              "stringId": "3233361735475245056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not quite, not yet. The process is complicated. But my finger\u0027s on the pulse.",
+              "maleVariant": "",
+              "stringId": "3233366766610001920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "To be honest \u2013 same here.",
+              "maleVariant": "",
+              "stringId": "3233369211050373120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Didn\u0027t expect to get this call, honestly.",
+              "maleVariant": "",
+              "stringId": "3511448445049544704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "More trouble, Reed?",
+              "maleVariant": "",
+              "stringId": "3511469181369753600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m on my way outta Night City. I\u0027d like to meet up, face-to-face.",
+              "maleVariant": "",
+              "stringId": "3511479820339290112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "CHOOH2 station out South Cali way.",
+              "maleVariant": "",
+              "stringId": "3511483068475416584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Reed?",
+              "maleVariant": "",
+              "stringId": "3511487592636260352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oo-kay\u2026",
+              "maleVariant": "",
+              "stringId": "3511489780385226752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, nothing\u0027s wrong, no trouble.",
+              "maleVariant": "",
+              "stringId": "3511493244645449728"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

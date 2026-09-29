@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5834460Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_025.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nothin\u0027 quite like blastin\u0027 at a target. Right away, you just feel... Powerful, you know?",
+              "maleVariant": "",
+              "stringId": "2172225876458713088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm, yeah. I guess... I dunno. Not really feeling it.",
+              "maleVariant": "",
+              "stringId": "2178193727191498752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean it\u0027s fine, don\u0027t get me wrong. But I\u0027m not getting chills or anything.",
+              "maleVariant": "",
+              "stringId": "2178193909173960704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, know the feeling. You need something real, not these dummies.",
+              "maleVariant": "",
+              "stringId": "2178194167962517504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look, I know a guy who organizes runs on NID. Homeless hunting.",
+              "maleVariant": "",
+              "stringId": "2178194513690607616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Put you in touch. Guarantee you\u0027ll get some chills then.",
+              "maleVariant": "",
+              "stringId": "2178194696243494912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmmm, I... What about the cops?",
+              "maleVariant": "",
+              "stringId": "2178194845762043904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, please. They got bigger problems than a few forgotten meatbags.",
+              "maleVariant": "",
+              "stringId": "2178195058346147840"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

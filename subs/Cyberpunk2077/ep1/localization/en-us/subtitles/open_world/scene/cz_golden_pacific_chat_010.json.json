@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6095362Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_golden_pacific_chat_010.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hansen killed, like, hundreds of people. Why should I feel sorry for him?",
+              "maleVariant": "",
+              "stringId": "3578031531418296320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So get this. Used to work not far from here, right? Well, one day a BARGHEST guy comes, starts shouting at me. \u0022My prices are outrageous,\u0022 yadda yadda.",
+              "maleVariant": "",
+              "stringId": "3579484292127236096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Which one? If you had to pick.",
+              "maleVariant": "",
+              "stringId": "3588041994700951552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait, you thought Hansen\u0027s people brought these for us to, like, test ride \u0027round Dogtown? Seriously?",
+              "maleVariant": "",
+              "stringId": "3588052128709840896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Obviously not. Just askin\u0027 what your dream ride is, sheesh....",
+              "maleVariant": "",
+              "stringId": "3588052260343877632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Didn\u0027t have to dream \u2013 could\u0027ve had one if only I hadn\u0027t ended up here...",
+              "maleVariant": "",
+              "stringId": "3588053061002956800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And all of a sudden, Hansen himself shows up. Demands to know what\u0027s goin\u0027 on, but this asshole\u0027s still haranguing me. So Hansen pulls out his gun and BANG! Shouting stops. \u0022Apologies for the commotion, ma\u0027am,\u0022 he says, and just leaves.",
+              "maleVariant": "",
+              "stringId": "3588075881120501760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Like I said \u2013 a killer.",
+              "maleVariant": "",
+              "stringId": "3588076670689841152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Please, like he\u0027s the only one. At least Hansen tried to keep the peace, laid down rules. Now? This place\u0027ll turn into a free-for-all.",
+              "maleVariant": "",
+              "stringId": "3588473576653950976"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

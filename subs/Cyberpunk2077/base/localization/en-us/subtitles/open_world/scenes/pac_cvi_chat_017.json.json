@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6326084Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_cvi_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sometimes, get this weird-ass urge to see what\u0027s really goin\u0027 down there.",
+              "maleVariant": "",
+              "stringId": "2179406238622969856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh, I\u0027d rather not know. Like to live a little longer.",
+              "maleVariant": "",
+              "stringId": "2189672989396287488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, what kinda borged-out motherfucker you gotta be to survive even one damn day?",
+              "maleVariant": "",
+              "stringId": "2189673139887915008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fabienne says they dump all the worst cyberpsychos in there, like one big psycho death match.",
+              "maleVariant": "",
+              "stringId": "2189673345459142656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, choom should swap his dealer. Don\u0027t even know the last time I heard scop like that.",
+              "maleVariant": "",
+              "stringId": "2189673630051057664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Cause you know so much more than he does.",
+              "maleVariant": "",
+              "stringId": "2189673815573512192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, saw a guy once... Came outta there for a second. Locked eyes with me.",
+              "maleVariant": "",
+              "stringId": "2189673934322647040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That look... Wasn\u0027t cyberpsychosis. Was somethin\u0027 much worse.",
+              "maleVariant": "",
+              "stringId": "2189674219384324096"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

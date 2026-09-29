@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5927268Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_003.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah.. I don\u0027t know what\u0027s wrong with me. I just never get that... kick... anymore.",
+              "maleVariant": "",
+              "stringId": "1963336118992355328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, before I literally couldn\u0027t live without braindances. And now...",
+              "maleVariant": "",
+              "stringId": "1963336656484024320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You just gotta up the ante. Try something nova. You\u0027ll thank me for it.",
+              "maleVariant": "",
+              "stringId": "1963337465011617792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Trust me, I\u0027ve relived everything. Nothing will surprise me.",
+              "maleVariant": "",
+              "stringId": "1963338303956303872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How about being burned alive?",
+              "maleVariant": "",
+              "stringId": "1963338610526371840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh...",
+              "maleVariant": "",
+              "stringId": "1963340557958496256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Go on.",
+              "maleVariant": "",
+              "stringId": "1963340761667452928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Walls have ears. Come by my place tomorrow.",
+              "maleVariant": "",
+              "stringId": "1966387211162861568"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

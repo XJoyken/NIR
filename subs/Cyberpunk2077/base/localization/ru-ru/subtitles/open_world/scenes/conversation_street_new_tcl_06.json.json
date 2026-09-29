@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.9546881Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\conversation_street_new_tcl_06.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u80CC\u9AA8\u304C\u304D\u3057\u3080\u2026 \u3053\u308C\u306F\u304A\u544A\u3052\u3060\u3002\u4ECA\u65E5\u306F\u6575\u304C\u8972\u3063\u3066\u3053\u306A\u3044\u304B\u3001\u96E8\u304C\u964D\u308B\u3002\u305D\u306E\u3069\u3063\u3061\u304B\u3060\u306A\u0022 t=\u0022\u0421\u043F\u0438\u043D\u0430 \u043D\u043E\u0435\u0442\u2026 \u042D\u0442\u043E \u0437\u043D\u0430\u043A: \u0438\u043B\u0438 \u043D\u0430 \u043D\u0430\u0441 \u0441\u0435\u0433\u043E\u0434\u043D\u044F \u043D\u0430\u043F\u0430\u0434\u0443\u0442, \u0438\u043B\u0438 \u0434\u043E\u0436\u0434\u044C \u043F\u043E\u0439\u0434\u0451\u0442.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539732191256588"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3078\u3048\u3001\u305D\u308A\u3083\u4E00\u523B\u3082\u65E9\u304F\u307F\u3093\u306A\u306B\u6559\u3048\u3066\u3084\u3089\u306D\u3048\u3068\u0022 t=\u0022\u0414\u0430 \u0442\u044B \u0447\u0442\u043E? \u041F\u043E\u0439\u0434\u0443 \u0441\u043A\u0430\u0436\u0443 \u0440\u0435\u0431\u044F\u0442\u0430\u043C, \u043F\u0443\u0441\u0442\u044C \u0433\u043E\u0442\u043E\u0432\u044F\u0442\u0441\u044F.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539732208033792"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

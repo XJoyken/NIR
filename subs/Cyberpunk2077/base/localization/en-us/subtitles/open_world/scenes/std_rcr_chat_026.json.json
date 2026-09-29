@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0370648Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_026.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s got you down, papi?",
+              "maleVariant": "",
+              "stringId": "2167684992423710720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nothin\u0027... just that corporat-fuck that ran over my daughter \u2013 saw it with my own eyes, but... he pays every month. Pays a lot...",
+              "maleVariant": "",
+              "stringId": "2198372816127746048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He\u0027ll pay when you redecorate the highway with his fuckin\u0027 brains...",
+              "maleVariant": "",
+              "stringId": "2198373788635848704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Mira\u0022 b=\u0022\u0022 a=\u0022, if I kill him or sell him out to the badges, I won\u0027t make the rent. Besides, the \u003CRich color=\\\u0022MainColors.ActiveBlue\\\u0022\u003Epinche cabr\u00F3n\u003C/\u003Ehas connections to Grove Street.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2198374283798601728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You think that\u0027s what Lisa would\u0027ve wanted? Revenge? She wasn\u0027t like that...",
+              "maleVariant": "",
+              "stringId": "2198375332810809344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Papi, you\u0027re killin\u0027 me. Fuck the eddies. Be a man and drag that piece o\u0027 dog shit \u0027round the streets for everyone to see.",
+              "maleVariant": "",
+              "stringId": "2198375610272407552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022\u00A1nom\u00E1s hazlo!\u0022 b=\u0022You mean 6th Street? See? You\u0027re gettin\u0027 everythin\u0027 mixed up now! Don\u0027t overthink this \u2013 \u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2227316616891949056"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

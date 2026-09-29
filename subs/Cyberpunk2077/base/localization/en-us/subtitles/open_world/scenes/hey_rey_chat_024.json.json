@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9382053Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_024.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Best thing is when they been there a few months.",
+              "maleVariant": "",
+              "stringId": "2161917832024322048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah. If the neighbors ain\u0027t notice, usually all dried up by then.",
+              "maleVariant": "",
+              "stringId": "2227530523127156736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But wait, on Tuesday... or, no, Wednesday! Yeah so Wednesday, I land this shit gig, came in right after the cops. Some gonk got wiped.",
+              "maleVariant": "",
+              "stringId": "2227530659928576000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Body\u0027s gone, right? But bits of the choom\u0027s still all over the walls, in the corners, y\u0027know. So I\u0027m scrubbin\u0027 it down, right?",
+              "maleVariant": "",
+              "stringId": "2227544008452050944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Zackly. Don\u0027t smell, easy to clean up. Easy eds.",
+              "maleVariant": "",
+              "stringId": "2227544393656930304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Boom! Floorboard comes loose, and choom, you won\u0027t believe what I found!",
+              "maleVariant": "",
+              "stringId": "2227546002776494080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whatcha find?!",
+              "maleVariant": "",
+              "stringId": "2227546580734808064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nuh-uh! I tell you, someone else\u0027s gonna wanna clean there after! I ain\u0027t no gonk!",
+              "maleVariant": "",
+              "stringId": "2227546685726625792"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

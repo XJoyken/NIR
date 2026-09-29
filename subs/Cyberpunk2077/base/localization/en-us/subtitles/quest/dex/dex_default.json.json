@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.1534024Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\dex\\dex_default.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This job supposed to be the great return of Dex DeShawn?",
+              "maleVariant": "",
+              "stringId": "1741437354780827648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Been wonderin\u0027... This heist heralding in the triumphant return of Dex DeShawn to the fixers\u0027 table?",
+              "maleVariant": "",
+              "stringId": "1741437354814382080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, everything\u0027s all good.",
+              "maleVariant": "",
+              "stringId": "1741437354847936512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Miss, V. There a problem?",
+              "maleVariant": "Mr. V. There a problem?",
+              "stringId": "1741437354898268160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, everything\u0027s good.",
+              "maleVariant": "",
+              "stringId": "1741440518326231040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Best get back to work then. Be in touch.",
+              "maleVariant": "",
+              "stringId": "1958802288800296960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotta admit, few years from my seat has left with a bit of an appetite.",
+              "maleVariant": "",
+              "stringId": "1958836477142626304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you come droppin\u0027 in with a bang.",
+              "maleVariant": "",
+              "stringId": "1958837858243047424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "DeShawn ain\u0027t just a name, it\u0027s a brand. \u0027Bout time my clientele remember who they do biz with.",
+              "maleVariant": "",
+              "stringId": "1958838290944225280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But you got my word \u2013 you don\u0027t disappoint, you\u0027ll get your cut. With interest.",
+              "maleVariant": "",
+              "stringId": "1958840284899569664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Best get back to work. Be in touch.",
+              "maleVariant": "",
+              "stringId": "1958845310262964224"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

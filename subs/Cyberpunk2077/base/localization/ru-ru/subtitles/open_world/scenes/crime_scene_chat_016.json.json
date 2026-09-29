@@ -1,0 +1,33 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.9045678Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\crime_scene_chat_016.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u043B\u0430\u0441\u0441\u043D\u044B\u0439 \u0445\u0440\u043E\u043C, \u0432\u044B\u0441\u0448\u0435\u0439 \u043F\u0440\u043E\u0431\u044B. \u0421\u0442\u0440\u0430\u043D\u043D\u043E, \u0447\u0442\u043E \u0435\u0433\u043E \u043D\u0435 \u0440\u0430\u0441\u043F\u043E\u0442\u0440\u043E\u0448\u0438\u043B\u0438.",
+              "maleVariant": "",
+              "stringId": "2182317430771539968"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

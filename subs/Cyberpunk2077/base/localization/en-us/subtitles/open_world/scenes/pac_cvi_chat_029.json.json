@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6279908Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_cvi_chat_029.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s no fair! No fuckin\u0027 fair!",
+              "maleVariant": "",
+              "stringId": "2179537880846987264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe tell \u0027im it\u0027s your spot, ask him to move, nice like...",
+              "maleVariant": "",
+              "stringId": "2188306224250601472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then he beats me into the damn ground! Seen guys like him before, fuckin\u0027 trash lords.",
+              "maleVariant": "",
+              "stringId": "2188306391519444992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Ey, come on. Don\u0027t look like a choom who\u0027d jump to fight ya.",
+              "maleVariant": "",
+              "stringId": "2188306540769558528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, might not look it, but that skin\u0027s hidin\u0027 chrome. A vet, for sure.",
+              "maleVariant": "",
+              "stringId": "2188306770265096192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm. If he\u0027s a vet, I\u0027d let it drop...",
+              "maleVariant": "",
+              "stringId": "2188307190618243072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Like I got a choice?",
+              "maleVariant": "",
+              "stringId": "2188307352786812928"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

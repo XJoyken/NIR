@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6146724Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_golden_pacific_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They combed through my shit like they were afraid I had lice. It\u2019s harder to get in here than into NC, man.",
+              "maleVariant": "",
+              "stringId": "3264951261494353920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wouldn\u2019t know about that. Night City born \u2018n\u2019 raised. Never left it. Dogtown\u0027s furthest I\u0027ve ever been from downtown NC.",
+              "maleVariant": "",
+              "stringId": "3323331552125902848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But here you are, huh? What happened?",
+              "maleVariant": "",
+              "stringId": "3323332467826352128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Life happened, that\u2019s what. And now I\u2019m here.",
+              "maleVariant": "",
+              "stringId": "3323332679957471232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u2019s many ways to separate yourself from the past. Thick walls are an obvious choice.",
+              "maleVariant": "",
+              "stringId": "3324391981681991680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh, you don\u2019t have to tell me that... But Dogtown, of all places?",
+              "maleVariant": "",
+              "stringId": "3324392634617683968"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

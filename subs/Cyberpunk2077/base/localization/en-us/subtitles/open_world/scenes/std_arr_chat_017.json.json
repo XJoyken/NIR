@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0637078Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Ey, over there \u2013 how old, ya think?",
+              "maleVariant": "",
+              "stringId": "2167917429009076224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Somewhere between \u0022don\u0027t give a shit\u0022 and \u0022nunna my biz.\u0022",
+              "maleVariant": "",
+              "stringId": "2214490052003991552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Twelve? Thirteen?",
+              "maleVariant": "",
+              "stringId": "2221632145621094400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You always get all NCPD when you drink?",
+              "maleVariant": "",
+              "stringId": "2221639630239141888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, just... I see kids like that, takes me back, y\u0027know?",
+              "maleVariant": "",
+              "stringId": "2221642353802055680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "First beer, first boosters, first output...",
+              "maleVariant": "",
+              "stringId": "2221643530623094784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Or input.",
+              "maleVariant": "",
+              "stringId": "2221643789646532608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just jealous, choom. Their lives still got color.",
+              "maleVariant": "",
+              "stringId": "2221643993405820928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mmm, yep.",
+              "maleVariant": "",
+              "stringId": "2221644260499099648"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

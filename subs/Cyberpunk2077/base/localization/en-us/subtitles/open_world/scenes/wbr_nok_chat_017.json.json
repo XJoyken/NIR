@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.5980982Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_nok_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We get it? That a wrap?",
+              "maleVariant": "",
+              "stringId": "2159361653899501568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yep, scrolled and sent \u2013 editors are workin\u0027 their magic already.",
+              "maleVariant": "",
+              "stringId": "2199674145485287424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Have the marketing team stick a link onto that old lady in the gallery. She paid a fortune, she\u0027ll get her five seconds of fame.",
+              "maleVariant": "",
+              "stringId": "2199680968846143488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Already told \u0027em. They\u0027re also tagging a link on the Delamain. Saw one pass while we were shooting.",
+              "maleVariant": "",
+              "stringId": "2199683396861620224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good, well, at least that\u0027s over with.",
+              "maleVariant": "",
+              "stringId": "2199694371325145088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How was the interview? Bearable?",
+              "maleVariant": "",
+              "stringId": "2199694651823419392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That a serious question?",
+              "maleVariant": "",
+              "stringId": "2199694844828512256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hahaha. OK, you got me.",
+              "maleVariant": "",
+              "stringId": "2199695023891738624"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

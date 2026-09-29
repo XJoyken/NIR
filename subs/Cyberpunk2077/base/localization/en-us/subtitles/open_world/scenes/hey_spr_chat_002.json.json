@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9307395Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_002.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027ll I\u2026 what\u0027ll I do now?",
+              "maleVariant": "",
+              "stringId": "1831668612518764544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Told you you weren\u0027t cut out for it.",
+              "maleVariant": "",
+              "stringId": "1831671789116841984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I saw how Price was looking at me. They wanna zero me.",
+              "maleVariant": "",
+              "stringId": "1831671941286191104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Go over to Ziggy\u0027s program. Like that one guy, the one whose arm they took.",
+              "maleVariant": "",
+              "stringId": "1831672094260846592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Say Arasaka tossed you.",
+              "maleVariant": "",
+              "stringId": "1831672318706442240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Militech\u0027ll be there in a heartbeat. They\u0027ll do anything, just to spite \u0027em.",
+              "maleVariant": "",
+              "stringId": "1831672542212513792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just don\u0027t say you tried to poison Price.",
+              "maleVariant": "",
+              "stringId": "1831672980013965312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nobody likes a careerist.",
+              "maleVariant": "",
+              "stringId": "1831673362198945792"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5833446Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_024.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wonder if they managed to catch the psycho who blew up half the stadium.",
+              "maleVariant": "",
+              "stringId": "3266508758034489344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022rus\u0022 m=\u0022Pohui\u0022 b=\u0022\u0022 a=\u0022. I don\u2019t give a single fuck about that. What if they did? Not like I will get compensated.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3294001658245586944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck, girl, did your stand get smashed, too?",
+              "maleVariant": "",
+              "stringId": "3294013348559364096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He\u2019d have to look for another line of work, anyway. With Hansen gone, they\u2019ll probably share the same fate as Larry\u0027s hand.",
+              "maleVariant": "",
+              "stringId": "3294038415011913728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even worse. They shot Larry. His hand got shredded to bits. How will he assemble those rifles for BARGHEST now?",
+              "maleVariant": "",
+              "stringId": "3294038977904287744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They caught Hansen\u2019s girl yet?",
+              "maleVariant": "",
+              "stringId": "3294045545160941592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u2019s no way they will catch her. I\u2019ve seen her run. Had more chrome than an Alvarado.",
+              "maleVariant": "",
+              "stringId": "3294045545160941604"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I kinda envy her, you know. I\u2019d love to leave this place once and for all just like her.",
+              "maleVariant": "",
+              "stringId": "3294045545177718804"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

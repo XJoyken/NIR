@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6569924Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_hill_chat_020.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tyger Claws swung by again yesterday, fresh meat in tow...",
+              "maleVariant": "",
+              "stringId": "2159304484917833728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eight persons. One: woman, around twenty years of age, eye color--",
+              "maleVariant": "",
+              "stringId": "2221839058622562304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You fucking gonk, you\u0027re writing all this down?! What for?",
+              "maleVariant": "",
+              "stringId": "2221839866646839296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know... case someone asks. Badges, for instance.",
+              "maleVariant": "",
+              "stringId": "2221840367681617920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heard they dish out eds for preem info...",
+              "maleVariant": "",
+              "stringId": "2221840933040242688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jesus christ... For the bajillionth time \u2013 the Tygers pay the badges. Got that?",
+              "maleVariant": "",
+              "stringId": "2221841556867465216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you didn\u0027t hear nothin\u0027, didn\u0027t see nothin\u0027, and don\u0027t know nothin\u0027.",
+              "maleVariant": "",
+              "stringId": "2221842577089970176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And we don\u0027t fuckin\u0027 know each other, OK?",
+              "maleVariant": "",
+              "stringId": "2221843076799348736"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

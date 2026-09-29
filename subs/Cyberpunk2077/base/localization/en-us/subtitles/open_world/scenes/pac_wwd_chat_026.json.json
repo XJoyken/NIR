@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6163916Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_026.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A\u0027ight, hundred-eddie question. Why we got chooms here so chromed-out, they don\u0027t even need to pump iron?",
+              "maleVariant": "",
+              "stringId": "2179631184448446464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dunno. Just wanna see how much they can hoist?",
+              "maleVariant": "",
+              "stringId": "2212564219017228288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, choom. One word \u2013 atavism.",
+              "maleVariant": "",
+              "stringId": "2212564933542080512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Atavism.",
+              "maleVariant": "",
+              "stringId": "2212565089788293120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah. Read all about it. Ripper can pump you full of wires and bolts and shit, but you still feel like you gotta work out.",
+              "maleVariant": "",
+              "stringId": "2212565145606090752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gonna take, like, generations for that shit to go.",
+              "maleVariant": "",
+              "stringId": "2212568570842509312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh. That like those phantom limbs? Way back in like Gen Zero, when you got something chopped off, you\u0027d still feel like your arm or leg was itching.",
+              "maleVariant": "",
+              "stringId": "2212568830134382592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even if they put a new one in. Chooms were out there, scratching their chrome.",
+              "maleVariant": "",
+              "stringId": "2212570605298053120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, \u0027zackly. Just like that. Human body, man. Weird-ass puzzle.",
+              "maleVariant": "",
+              "stringId": "2212571100007821312"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

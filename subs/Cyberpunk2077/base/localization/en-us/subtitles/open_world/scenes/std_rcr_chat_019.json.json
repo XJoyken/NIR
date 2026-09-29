@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0384636Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_019.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Left your \u0022lunch\u0022 in the usual place.",
+              "maleVariant": "",
+              "stringId": "2167621766914789376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, yeah, preem, still got time to squeeze in a quick line. Oh, and tell your mom she\u0027s got the best stims in the whole city.",
+              "maleVariant": "",
+              "stringId": "2214562282616492032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Change the subject. Talk about school stuff.",
+              "maleVariant": "",
+              "stringId": "2229078090105327616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Say what now?",
+              "maleVariant": "",
+              "stringId": "2229078409140867072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Case someone\u0027s listenin\u0027...",
+              "maleVariant": "",
+              "stringId": "2229078468867756032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uhh, right, so... did you know in the old days schools didn\u0027t have braindances? Everyone had to, uhh, y\u0027know, read books instead of just absorbing all the, uh, y\u0027know, all the things.",
+              "maleVariant": "",
+              "stringId": "2229079029226770432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No virtus? Seriously? Wow, that must\u0027ve been suuuuper boring.",
+              "maleVariant": "",
+              "stringId": "2229080389926096896"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.7626917Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\mq010\\mq010_05_barry_shot.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Barry... Barry, you fucking asshole! I\u0027m sorry, OK? I\u0027m sorry... I\u0027m so sorry...",
+              "maleVariant": "",
+              "stringId": "1896561456749199360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mendez... It\u0027s too late. He can\u0027t hear you.",
+              "maleVariant": "",
+              "stringId": "1896562543963127808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Your... your genes were fine, Barry! You were the strongest son of a bitch I knew!",
+              "maleVariant": "",
+              "stringId": "1896562750792646656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I-I\u0027m so... I\u0027m so sorry, Barry, I... I\u0027m sorry...",
+              "maleVariant": "",
+              "stringId": "1896563057312382976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Already told you \u2013 you ain\u0027t got a warrant, you ain\u0027t comin\u0027 in.",
+              "maleVariant": "",
+              "stringId": "1896865735099793408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dammit, Barry... can\u0027t we just talk?",
+              "maleVariant": "",
+              "stringId": "1896880223215665152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Petrova told me your last case was... a real ballbuster. Boss told you to keep your lips sealed, huh?",
+              "maleVariant": "",
+              "stringId": "1896880474353811456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Had a similar situation once, y\u0027know. Fuckin\u0027 child-killer. Dirtbag was on the Petrochem board, so it was out of our hands.",
+              "maleVariant": "",
+              "stringId": "1896880561209458688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hghh...",
+              "maleVariant": "",
+              "stringId": "1896880643904356352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Get in.",
+              "maleVariant": "",
+              "stringId": "1896880730055360512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Remember it to this day... that little kid\u0027s t-shirt. Green with this... funny yellow cat.",
+              "maleVariant": "",
+              "stringId": "1905575970232582144"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

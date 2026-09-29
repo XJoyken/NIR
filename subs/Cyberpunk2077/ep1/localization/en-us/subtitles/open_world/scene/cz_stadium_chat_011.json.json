@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5913115Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_011.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who\u2019s this, daddy?",
+              "maleVariant": "",
+              "stringId": "3264927600670744576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "These are the Nighthawks, honey. Night City\u2019s first football team.",
+              "maleVariant": "",
+              "stringId": "3278330120892751872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u2019s a \u201Cnighthawk?\u201D",
+              "maleVariant": "",
+              "stringId": "3278331348263542784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They were these fast, ferocious birds of prey, relentless in their attacks. Just like our players.",
+              "maleVariant": "",
+              "stringId": "3278331479578812416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh. And what happened to them?",
+              "maleVariant": "",
+              "stringId": "3278332848800964608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The footballers or the birds? Actually, doesn\u2019t matter. Both shared the same fate. They\u2019re just... gone with the wind.",
+              "maleVariant": "",
+              "stringId": "3346253887224324096"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

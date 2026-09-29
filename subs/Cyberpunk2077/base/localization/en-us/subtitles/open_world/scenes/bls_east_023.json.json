@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6686779Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_east_023.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All the fuckin\u0027 nomads\u0027 fault.",
+              "maleVariant": "",
+              "stringId": "2178273628618301440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They hadn\u0027t set up in the area, Militech wouldn\u0027ta sent those drones out.",
+              "maleVariant": "",
+              "stringId": "2211094758217150464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe it\u0027s the nomads, sure. Or maybe the corps\u0027ve got their own plans.",
+              "maleVariant": "",
+              "stringId": "2211095161373650944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What kind?",
+              "maleVariant": "",
+              "stringId": "2211095530203967488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Seen them reinforcing the border areas. Quiet, like. Could be another war.",
+              "maleVariant": "",
+              "stringId": "2211095602681540608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "True... Wouldn\u0027t be the worst thing, either.",
+              "maleVariant": "",
+              "stringId": "2211102282144215040"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

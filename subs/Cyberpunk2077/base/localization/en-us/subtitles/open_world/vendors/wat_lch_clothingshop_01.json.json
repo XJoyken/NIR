@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6908543Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\wat_lch_clothingshop_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Looking for some nice clothes.",
+              "maleVariant": "",
+              "stringId": "1805670482509590528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s trending?",
+              "maleVariant": "",
+              "stringId": "1805670482509590544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lookin\u0027 for some nice threads. Nothin\u0027 tacky.",
+              "maleVariant": "",
+              "stringId": "1805670482526367748"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s trendin\u0027 on the street right now?",
+              "maleVariant": "",
+              "stringId": "1805670482559922180"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Forget about other people. You need to express yourself. Show this city know who YOU are.",
+              "maleVariant": "",
+              "stringId": "1805670482559922188"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ll find you something dapper in no time.",
+              "maleVariant": "",
+              "stringId": "1973415758948257792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Idiosyncrasy.",
+              "maleVariant": "",
+              "stringId": "1973418752322359296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How long\u0027ve you been running this place?",
+              "maleVariant": "",
+              "stringId": "1973420549967499264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You been runnin\u0027 this place long?",
+              "maleVariant": "",
+              "stringId": "1973420648449757184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Few years now. Used to be a fashion designer.",
+              "maleVariant": "",
+              "stringId": "1973422911746527232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What happened?",
+              "maleVariant": "Wow, what happened?",
+              "stringId": "1973423275459792896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Same thing that\u0027s happening everywhere \u2013 gave the job to some algorithm. Program can spit out a thousand new designs in a second. Can\u0027t compete with that.",
+              "maleVariant": "",
+              "stringId": "1973423476165627904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wanna change my look.",
+              "maleVariant": "",
+              "stringId": "3775225521642532864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stuck on where to take my style. Anything you\u0027d recommend?",
+              "maleVariant": "Stuck on where I wanna take my style. Anything you\u0027d recommend?",
+              "stringId": "3836303419761356808"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

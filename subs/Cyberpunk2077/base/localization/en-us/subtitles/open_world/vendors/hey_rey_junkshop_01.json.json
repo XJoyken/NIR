@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9343857Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\hey_rey_junkshop_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wanna buy something...",
+              "maleVariant": "",
+              "stringId": "1863331944444870656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How\u0027s business?",
+              "maleVariant": "",
+              "stringId": "1863331944461647884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wanna get somethin\u0027...",
+              "maleVariant": "",
+              "stringId": "1863331944545533956"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Somethin\u0027...? Out with it, don\u0027t be shy!",
+              "maleVariant": "",
+              "stringId": "1863331944545533964"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How\u0027s biz treatin\u0027 ya?",
+              "maleVariant": "",
+              "stringId": "1863331944612642820"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Egh, not so kindly. I mean, there\u0027s no shortage of customers, but... someone\u0027s always harassin\u0027 me. Y\u0027know, Jesus-freaks or people from the mayor\u0027s office. \u0022Offends public decency.\u0022",
+              "maleVariant": "",
+              "stringId": "1863331944612642828"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Crazy, right? You can sell guns on every corner and nobody bats an eyelid. But put up a stall with vibrators and all hell breaks loose! Ugh!",
+              "maleVariant": "",
+              "stringId": "1975117007708016640"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

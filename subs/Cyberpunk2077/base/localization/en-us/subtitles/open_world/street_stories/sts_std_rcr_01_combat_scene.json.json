@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9197423Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_std_rcr_01_combat_scene.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, now what\u0027s a pretty girl like you doing in this kinda biz, anyway?",
+              "maleVariant": "",
+              "stringId": "1447099242555400192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Same as every other bonebrain like you \u2013 working.",
+              "maleVariant": "",
+              "stringId": "1447101522293841920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "God, sounds like it\u0027s someone\u0027s time of the month.",
+              "maleVariant": "",
+              "stringId": "1447101721892380672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shut up, or I\u0027ll make you bleed out of places you don\u0027t wanna.",
+              "maleVariant": "",
+              "stringId": "1447102027355152384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "See the word from Vic? \u0027Nother job just come in down the wire.",
+              "maleVariant": "",
+              "stringId": "1447103091466854400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Steel Workers United?",
+              "maleVariant": "",
+              "stringId": "1447104382540734464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You were supposed to cover your tracks.",
+              "maleVariant": "",
+              "stringId": "1783754276532039680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s what we did.",
+              "maleVariant": "",
+              "stringId": "1783754276532039688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. A little too well. HQ won\u0027t be happy about the trail of bodies you left behind.",
+              "maleVariant": "",
+              "stringId": "1783754276548816896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If they have a problem, they can call me. I don\u0027t have to answer to you.",
+              "maleVariant": "",
+              "stringId": "1783754276548816904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mh-hm. Striking again.",
+              "maleVariant": "",
+              "stringId": "1785376866505764864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bust a few kneecaps and they\u0027ll stop. Easy.",
+              "maleVariant": "",
+              "stringId": "1912690777100963840"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

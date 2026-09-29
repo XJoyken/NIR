@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4709617Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_m_11_enus_40_fat.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well hi there.",
+              "maleVariant": "",
+              "stringId": "1922625855605448708"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Life\u0027s a peach, am I right?",
+              "maleVariant": "",
+              "stringId": "1922625855622225924"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s the rush?",
+              "maleVariant": "",
+              "stringId": "1922625855672557572"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, come on!",
+              "maleVariant": "",
+              "stringId": "1922625855689334788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah?",
+              "maleVariant": "",
+              "stringId": "1922625855739666436"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh, why\u2026? I don\u0027t feel like it\u2026 Life\u0027s meant for living! Carpe diem!",
+              "maleVariant": "",
+              "stringId": "1922625855789998084"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We all gonna die anyhow\u2026 Yeah..! Yeah\u2026! Long as there\u0027s cash.",
+              "maleVariant": "",
+              "stringId": "1922625855806775300"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hang in there.",
+              "maleVariant": "",
+              "stringId": "1922625855857106948"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In the kisser! Again!",
+              "maleVariant": "",
+              "stringId": "1922625856024879108"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She\u0027ll kill us!",
+              "maleVariant": "He\u0027ll kill us!",
+              "stringId": "1922625856058433540"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Leave it, all right?",
+              "maleVariant": "",
+              "stringId": "1922625856142319620"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I was just passing through!",
+              "maleVariant": "",
+              "stringId": "1922625856175874052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aw, where are your friends, little girl?",
+              "maleVariant": "Aw, where are your friends, little boy?",
+              "stringId": "1922625856293314564"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Off you go.",
+              "maleVariant": "",
+              "stringId": "1922625856326868992"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

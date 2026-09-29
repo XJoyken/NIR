@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9489782Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_004.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know, I draw my lines, then I end up movin\u0027 \u0027em myself.",
+              "maleVariant": "",
+              "stringId": "1833097056163061760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s normal, chum. What else you gonna do? You don\u0027t bend a little, you break.",
+              "maleVariant": "",
+              "stringId": "1833099182960402432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, yeah, I know. But then, how\u0027s that make me any better than those stiff-collar fucks from Glen or downtown?",
+              "maleVariant": "",
+              "stringId": "1833099317312348160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re better. Trust.",
+              "maleVariant": "",
+              "stringId": "1833099644837158912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Mierda\u0022 b=\u0022\u0022 a=\u0022, but how?\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1833099827205496832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dunno? I mean, you got your people. Brothers, sisters.",
+              "maleVariant": "",
+              "stringId": "1833099984978436096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022Hijos de puta\u0022 b=\u0022Those suits? \u0022 a=\u0022 got only themselves. Fuck their scratch.\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1833100136174706688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dunno, choom. I just dunno.",
+              "maleVariant": "",
+              "stringId": "1833100312855568384"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

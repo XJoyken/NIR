@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9596799Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_021.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thing is to not let them get to you. Me, I never go over twelve hours a week.",
+              "maleVariant": "",
+              "stringId": "2161779516208394240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Like that chick in Bushido 9 \u2013 \u0022You\u0027re either amazingly brave or incredibly stupid.\u0022",
+              "maleVariant": "",
+              "stringId": "2177862613918793728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You want them to yank your implant service? Like the gonk on floor eight?",
+              "maleVariant": "",
+              "stringId": "2177862806907109376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Completely different. That guy dropped all sorts of balls. He deserved what he got.",
+              "maleVariant": "",
+              "stringId": "2177863031084269568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jane says he was only crunching ten hours a week. So almost as much as you.",
+              "maleVariant": "",
+              "stringId": "2177863175217332224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, sure. But I don\u0027t sneak off and take power naps in the bathroom.",
+              "maleVariant": "",
+              "stringId": "2177863367953989632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What counts is results, my dear. Said it a million times if I\u0027ve said it once.",
+              "maleVariant": "",
+              "stringId": "2177863474271207424"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

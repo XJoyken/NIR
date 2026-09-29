@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6143561Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\wbr_jpn_melee_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Need to brush up on my moves.",
+              "maleVariant": "",
+              "stringId": "1874911064186396676"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How did you and Kerry meet?",
+              "maleVariant": "",
+              "stringId": "1874912045955522560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How did you and Kerry meet?",
+              "maleVariant": "",
+              "stringId": "1874915597155278848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He never tell you? Hahah...",
+              "maleVariant": "",
+              "stringId": "1874916067655524352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027ve you got in stock?",
+              "maleVariant": "",
+              "stringId": "1974868942778585088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027ve you got in stock?",
+              "maleVariant": "",
+              "stringId": "1974869276645183488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Various item, if you are looking to cause pain.",
+              "maleVariant": "",
+              "stringId": "1974870483631656960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It was forty-three... or fourty-four, I can\u0027t remember. Kerry come to Memphis for a gig. At the time I was head of club security.",
+              "maleVariant": "",
+              "stringId": "1974871769622040576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And, well, I make big fuck-up. Some psycho get backstage, put a knife to Kerry\u0027s throat. But he talk him out of it, pour him a tequila... When I finally get there, the crazy man was already out cold.",
+              "maleVariant": "",
+              "stringId": "1974875873681395712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If Kerry tell me boss what happen... It would be bad news for me. But he feeling generous that day, keep his lips sealed. Kerry\u0027s a good man. A rare thing to find today.",
+              "maleVariant": "",
+              "stringId": "1974885779486593024"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

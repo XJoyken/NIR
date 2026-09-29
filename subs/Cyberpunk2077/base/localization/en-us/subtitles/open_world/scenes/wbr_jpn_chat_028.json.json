@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6374732Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_028.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the fuck? Somethin\u0027s sucking serious juice here. Can\u0027t be those eateries, can it?",
+              "maleVariant": "",
+              "stringId": "2160371417893347328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hear me? What the hell is this?",
+              "maleVariant": "",
+              "stringId": "2180890586751799296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, don\u0027t worry about that.",
+              "maleVariant": "",
+              "stringId": "2180890735481819136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon, man. Unnatural for a handful of restaurants to be using that much power.",
+              "maleVariant": "",
+              "stringId": "2180890813864972288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I said, don\u0027t worry about. Everything\u0027s in order.",
+              "maleVariant": "",
+              "stringId": "2180890895737786368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon, you know it\u0027s not. Somebody else musta cut in, be siphoning off.",
+              "maleVariant": "",
+              "stringId": "2180891312601272320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, asshole, focus on the shit you were sent here to do. Just that. Stop lookin\u0027 for other problems to fix. Got it?",
+              "maleVariant": "",
+              "stringId": "2180891467522084864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, I got it.",
+              "maleVariant": "",
+              "stringId": "2180891856451506176"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

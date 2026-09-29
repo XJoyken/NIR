@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6124750Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, speak corporate to me, baby.",
+              "maleVariant": "",
+              "stringId": "2172015214120787968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022We\u0027re in the home stretch! We just need one last big push to meet our metrics this quarter!\u0022",
+              "maleVariant": "",
+              "stringId": "2189931340874747904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oooh, keep going.",
+              "maleVariant": "",
+              "stringId": "2189933610211315712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022We\u0027re all set to finish pre-deadline, but we want to overdeliver on quality this time. No slowing down now!\u0022",
+              "maleVariant": "",
+              "stringId": "2189933679484440576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mmm... delicious. Corporate speak 2076... I get delicate, fruity undertones of overtime from \u0022Modernization Plan M251s\u0022...",
+              "maleVariant": "",
+              "stringId": "2189935892197904384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s right. But how could we forget \u2013 \u0022What, you don\u0027t like it? We\u0027ve got thousands of other candidates who\u0027d love to take your place!\u0022",
+              "maleVariant": "",
+              "stringId": "2189936601152720896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oooh, don\u0027t stop! Don\u0027t stop now!",
+              "maleVariant": "",
+              "stringId": "2189938042114248704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Free Bagel Friday!\u0022",
+              "maleVariant": "",
+              "stringId": "2189942507303178240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hnnnngh!",
+              "maleVariant": "",
+              "stringId": "2189944267166027776"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

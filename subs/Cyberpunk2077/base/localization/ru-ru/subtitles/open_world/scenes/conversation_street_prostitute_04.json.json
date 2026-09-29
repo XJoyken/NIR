@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.9316890Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\conversation_street_prostitute_04.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0414\u0430 \u043F\u043E\u0448\u0451\u043B \u0442\u044B \u043D\u0430 \u0445\u0443\u0439!",
+              "maleVariant": "",
+              "stringId": "1967730847711797248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435\u0442, \u044F \u043D\u0435 \u044F\u0441\u043D\u043E \u0432\u044B\u0440\u0430\u0437\u0438\u043B\u0441\u044F\u2026",
+              "maleVariant": "",
+              "stringId": "1967734609163624448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u044B \u043F\u0440\u0435\u0434\u0435\u043B\u044C\u043D\u043E \u044F\u0441\u043D\u043E \u0432\u044B\u0440\u0430\u0437\u0438\u043B\u0441\u044F!",
+              "maleVariant": "",
+              "stringId": "1967734713870229504"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

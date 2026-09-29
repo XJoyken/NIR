@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.5999098Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_nok_chat_020.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027re a little short this week.",
+              "maleVariant": "",
+              "stringId": "2159444640469065728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How come? I looked the other way, as usual. What\u0027s your excuse?",
+              "maleVariant": "",
+              "stringId": "2199601391759192064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Raffens ambushed the transport. Held them off, but... we lost part of the goods.",
+              "maleVariant": "",
+              "stringId": "2199603648479293440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well then, that makes me worry about our little deal.",
+              "maleVariant": "",
+              "stringId": "2199605527007391744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t worry, you\u0027ll get your cut. We\u0027re collecting a shipment from Sacramento next month. Preem-grade.",
+              "maleVariant": "",
+              "stringId": "2199607514755166208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll toss in a bonus for your trouble.",
+              "maleVariant": "",
+              "stringId": "2199608061608521728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now that\u0027s what I like to hear. Solutions, my friend, solutions.",
+              "maleVariant": "",
+              "stringId": "2199608539138420736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So... we\u0027re good, right?",
+              "maleVariant": "",
+              "stringId": "2199609173971496960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027re good. For now.",
+              "maleVariant": "",
+              "stringId": "2199609279483408384"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

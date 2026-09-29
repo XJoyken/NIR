@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.5264320Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\street_stories\\sts_wbr_hil_06_holocall_prebrief.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u0440\u0438\u0432\u0435\u0442, \u0443 \u043C\u0435\u043D\u044F \u0435\u0441\u0442\u044C \u043A\u043B\u0438\u0435\u043D\u0442\u2026 \u041D\u0430 \u0441\u0430\u043C\u043E\u043C \u0434\u0435\u043B\u0435 \u044D\u0442\u043E \u0441\u044B\u043D \u041D\u044D\u043D\u0441\u0438, \u043E\u043D \u043F\u0440\u043E\u0441\u0438\u0442 \u0432\u0435\u0440\u043D\u0443\u0442\u044C \u0432\u0435\u0449\u044C, \u043A\u043E\u0442\u043E\u0440\u0443\u044E \u0443 \u043D\u0435\u0433\u043E \u0443\u043A\u0440\u0430\u043B\u0438. \u0414\u0430, \u0442\u043E\u0439 \u0441\u0430\u043C\u043E\u0439 \u041D\u044D\u043D\u0441\u0438, \u043A\u043E\u0442\u043E\u0440\u0430\u044F \u0438\u0433\u0440\u0430\u043B\u0430 \u043D\u0430 \u043A\u043B\u0430\u0432\u0438\u0448\u0430\u0445 \u0432 \u00AB\u0421\u0430\u043C\u0443\u0440\u0430\u0435\u00BB.",
+              "maleVariant": "",
+              "stringId": "2328748527592960000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041A\u0441\u0442\u0430\u0442\u0438, \u0435\u0441\u043B\u0438 \u0443 \u0442\u0435\u0431\u044F \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u0441\u044F \u0435\u0449\u0451 \u0432\u0435\u0440\u043D\u0443\u0442\u044C \u0442\u0430\u0447\u043A\u0443 \u044D\u0442\u043E\u0433\u043E \u0437\u0430\u0441\u0440\u0430\u043D\u0446\u0430, \u0431\u0443\u0434\u0435\u0442 \u0441\u043E\u0432\u0441\u0435\u043C \u0445\u043E\u0440\u043E\u0448\u043E.",
+              "maleVariant": "",
+              "stringId": "2342910040040902656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0412\u043E\u0437\u044C\u043C\u0451\u0448\u044C\u0441\u044F? \u0415\u0441\u043B\u0438 \u0434\u0430, \u043F\u043E\u0441\u043C\u043E\u0442\u0440\u0438 \u043C\u043E\u0451 \u043F\u0438\u0441\u044C\u043C\u043E.",
+              "maleVariant": "",
+              "stringId": "2342945016778166272"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

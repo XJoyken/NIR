@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0604151Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_021.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, you\u0027re feeding me scop and you know it. A third-gen Kiroshi with first-gen muscles?! You\u0027re just asking for a full sys meltdown!",
+              "maleVariant": "",
+              "stringId": "2167959241924988928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Exactly the setup I got right now, and you don\u0027t see me complain. Just gotta tweak the soft a bit.",
+              "maleVariant": "",
+              "stringId": "2221752211264081920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, they pay you by the unit sold, or are you just trying to clear up storage!?",
+              "maleVariant": "",
+              "stringId": "2221753402026987520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, the problem\u0027s not with the implant. It\u0027s the software. Kiroshi keeps it incompatible, so gonks gotta swap their muscle weaves every two years.",
+              "maleVariant": "",
+              "stringId": "2221754091084025856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Truth is, Kiroshi sends the signal normal, but bam! Soft blocks it. It\u0027s all about eddies, nothing else.",
+              "maleVariant": "",
+              "stringId": "2221756819982094336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmm, well... How do you mod it, then?",
+              "maleVariant": "",
+              "stringId": "2221760427486187520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well! If you\u0027re interested, I can recommend a good runner, and I\u0027ll give you a little discount on this implant.",
+              "maleVariant": "",
+              "stringId": "2221760761419894784"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5864543Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_016.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We almost had it, but you just had to pull your gun out! Fucking bonehead!",
+              "maleVariant": "",
+              "stringId": "3265150217247858688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Didn\u2019t like the look on that BioDyne guy\u2019s face. He wanted to dick us over, I\u2019m positive.",
+              "maleVariant": "",
+              "stringId": "3288409098768785408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Everyone\u2019s either a thief or a liar in your world, you paranoid fuck. Should join the NCPD with that kinda mindset.",
+              "maleVariant": "",
+              "stringId": "3288410984729190400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Least I\u2019m not running to suck every corpo cock that comes my way. The Berserks he wanted to flog were clearly taken off of corpses. Come on.",
+              "maleVariant": "",
+              "stringId": "3288413131189428224"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

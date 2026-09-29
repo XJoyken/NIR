@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9057189Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\loading_screens\\loading_screen_5_after_q101.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Howdy, howdy, Night City. Welcome back! My guest tonight is Lieutenant Sara Krakosky, spokeswoman for the NCPD. Hi, there. Welcome to the show.",
+              "maleVariant": "",
+              "stringId": "1669213519101206528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, Ziggy. Thanks for having me.",
+              "maleVariant": "",
+              "stringId": "1670609732303638528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I hope you made it to the studio without any issues? No carjackings or drive-by\u0027s along the way?",
+              "maleVariant": "",
+              "stringId": "1670610060130439168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Haha, no, no... Uh, fortunately, the streets of Night City are getting safer every day. We\u0027ve seen recorded homicides drop from 7,103 a year ago to just--",
+              "maleVariant": "",
+              "stringId": "1670610396345847808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hold on, hold on. The streets are safe, you say, but what about the highways?",
+              "maleVariant": "",
+              "stringId": "1670610987793043456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m-I\u0027m sorry?",
+              "maleVariant": "",
+              "stringId": "1670614086091853824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You heard about the shooting off the Route 1 exit, I trust? Half an hour before any response team arrived on the scene. Over 700 rounds fired in that time! What happened? Where are the gunmen now?",
+              "maleVariant": "",
+              "stringId": "1670614770333831168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "W-well, the NCPD is responsible for the safety and security of all citizens within city limits. B-But, uh, Route 1--",
+              "maleVariant": "",
+              "stringId": "1670615510225833984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sara, Sara, sweetheart, don\u0027t feed us some NCPD script. Be honest with our viewers \u2013 when will they finally be safe? When will they no longer need to carry a concealed weapon for a trip to the mall? Or to take their kids to play ball in the park?",
+              "maleVariant": "",
+              "stringId": "1670616078721798144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh, I-- Th-the NCPD is doing everything it can--",
+              "maleVariant": "",
+              "stringId": "1670617498292375552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh. Look at that cop squirm.",
+              "maleVariant": "",
+              "stringId": "1670618039911239680"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

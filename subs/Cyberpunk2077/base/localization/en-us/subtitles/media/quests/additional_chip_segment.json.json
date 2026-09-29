@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6746959Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\additional_chip_segment.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heyo, Night City! Haha! I\u0027m Josh Kavorkin, and Your Business is My Business!",
+              "maleVariant": "",
+              "stringId": "1792324021036949504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huuuge news from Toyko today! The \u0022Nippon Daily News\u0022 has revealed a secret Arasaka project called \u0022Relic.\u0022",
+              "maleVariant": "",
+              "stringId": "1803724588316344320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Rumors had been swirling for a while about some sort of groundbreaking new tech, but even the biggest names in stocks had no clue what was coming.",
+              "maleVariant": "",
+              "stringId": "1803724760098258944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "According to reporters from \u0022Nippon Daily News,\u0022 the Relic is a biochip onto which you can transfer someone\u0027s... well, what, uh... Consciousness? Mind? Soul?",
+              "maleVariant": "",
+              "stringId": "1803724975148613632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This chip contains a person\u0027s neural engram, as it\u0027s technically called, which you then connect to your own interface and... voil\u00E0! Now your brain has company.",
+              "maleVariant": "",
+              "stringId": "1803725172415119360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can you imagine?! Your mom dies at Christmas dinner, you pop her engram back in your head, and you pick your conversation right up where you left off.",
+              "maleVariant": "",
+              "stringId": "1803725882443677696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But, but, but, but... Don\u0027t reach for those wallets yet. In an official statement, Arasaka has said the \u0022Relic\u0022 won\u0027t yet go on sale in the \u0022forseeable future,\u0022 and is likely to be limited to an \u0022exclusive client pool.\u0022",
+              "maleVariant": "",
+              "stringId": "1803726088987983872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sounds like us scopsucking peasants will have to settle buying Arasaka shares. Did you hear me? BUY, BUY, BUY! This announcement could take the roof off!",
+              "maleVariant": "",
+              "stringId": "1803726349504593920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s it for now, Night City! And remember \u2013 you\u0027ve got what it takes to earn those eddies!",
+              "maleVariant": "",
+              "stringId": "1803726577540513792"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

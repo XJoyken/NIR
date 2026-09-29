@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0557834Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_028.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Flew by again today.",
+              "maleVariant": "",
+              "stringId": "2168036817355853824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who? What?",
+              "maleVariant": "",
+              "stringId": "2211130605405167616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The AVs! They fly around in figure eights, poisoning us! It\u0027s been going on for half a century at least!",
+              "maleVariant": "",
+              "stringId": "2212880550973890560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I dunno, I mean, don\u0027t cars pollute?",
+              "maleVariant": "",
+              "stringId": "2212884117961007104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "CHOOH2 doesn\u0027t pollute! Don\u0027t you see? These AVs \u2013 they\u0027re like crop dusters, rainin\u0027 chemicals on us, tryin\u0027 to turn us into communist vegetables!",
+              "maleVariant": "",
+              "stringId": "2212884347573985280"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

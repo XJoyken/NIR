@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7633681Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\vset\\vset_wilson.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027ll it be? Gonna buy a new toy today?",
+              "maleVariant": "",
+              "stringId": "1796861803501699072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You got a tough discussion comin\u0027 up? I\u0027ll help you win it! Got your arguments right here! All calibers!",
+              "maleVariant": "",
+              "stringId": "1796861803518476292"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Leave now, you\u0027ll break my heart.",
+              "maleVariant": "",
+              "stringId": "1796861803619139588"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait, wait, don\u0027t go!",
+              "maleVariant": "",
+              "stringId": "1796861803652694020"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Phew. Thought you weren\u0027t comin\u0027 back.",
+              "maleVariant": "",
+              "stringId": "1796861803736580096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Missed ya, too.",
+              "maleVariant": "",
+              "stringId": "1796861803753357316"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Little out of it, huh? C\u0027mon, spit it out.",
+              "maleVariant": "",
+              "stringId": "1796861803770134532"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hellooo, anybody home?",
+              "maleVariant": "",
+              "stringId": "1796861803803688964"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Ey, c\u0027mon.",
+              "maleVariant": "",
+              "stringId": "1796861804038569988"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s even nice.",
+              "maleVariant": "",
+              "stringId": "1796861804072124416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, hello? You there?",
+              "maleVariant": "",
+              "stringId": "1966196182058147844"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s with you? You hear me?",
+              "maleVariant": "",
+              "stringId": "1966196182074925060"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3854600Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q110\\q110_ow_fluff_garage_area.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That gonna be enough? Pack\u0027s so bored in here, all they do is eat.",
+              "maleVariant": "",
+              "stringId": "1653504655092637696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So we bring some more in a couple of days.",
+              "maleVariant": "",
+              "stringId": "1653506503555964928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Couple of DAYS? How long we s\u0027posed to sit here, then?",
+              "maleVariant": "",
+              "stringId": "1653508123832377344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got two of \u0027em. Just sittin\u0027 there.",
+              "maleVariant": "",
+              "stringId": "1703684761597267968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And?",
+              "maleVariant": "",
+              "stringId": "1703684761597267984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And nothin\u0027. Just sittin\u0027 there, lookin\u0027.",
+              "maleVariant": "",
+              "stringId": "1703684761597268000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027re gonna be lookin\u0027 for a long fuckin\u0027 while, then.",
+              "maleVariant": "",
+              "stringId": "1703684761597268016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Somethin\u0027s not goin\u0027 right for the big guy up top.",
+              "maleVariant": "",
+              "stringId": "1714196674373816320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could be a while.",
+              "maleVariant": "",
+              "stringId": "1714198917168828416"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

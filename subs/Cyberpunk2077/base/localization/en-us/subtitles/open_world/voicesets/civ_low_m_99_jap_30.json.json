@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4402321Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_m_99_jap_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What do you want?",
+              "maleVariant": "",
+              "stringId": "1922924173766172676"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Give me a break.",
+              "maleVariant": "",
+              "stringId": "1922924173782949892"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30D0\u30AB\u91CE\u90CE\uFF01\u0022 t=\u0022Idiot!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1922924173850058756"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not another one!",
+              "maleVariant": "",
+              "stringId": "1922924173883613188"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s right. Me again.",
+              "maleVariant": "",
+              "stringId": "1922924173933944832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m begging you\u2026 Please give me a chance\u2026! This time I won\u0027t\u2026 Never again\u2026! I swear!",
+              "maleVariant": "",
+              "stringId": "1922924173984276484"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can\u0027t live here\u2026! I\u0027ll do anything\u2026 to come back\u2026 No\u2026 please, no\u2026!",
+              "maleVariant": "",
+              "stringId": "1922924174017830912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello\u2026? Hello!",
+              "maleVariant": "",
+              "stringId": "1922924174068162564"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Police! Where\u0027s the police!",
+              "maleVariant": "",
+              "stringId": "1922924174235934720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Help!",
+              "maleVariant": "",
+              "stringId": "1922924174252711940"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re mistaking me for someone else!",
+              "maleVariant": "",
+              "stringId": "1922924174370152452"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let me go!",
+              "maleVariant": "",
+              "stringId": "1922924174403706884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I don\u0027t care why you\u0027re following me.",
+              "maleVariant": "",
+              "stringId": "1922924174487592964"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just fucking fuck off.",
+              "maleVariant": "",
+              "stringId": "1922924174521147396"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

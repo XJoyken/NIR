@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9142204Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\infoflash_1.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u0027s sooo much going on in NC on any given day, it\u0027s easy to ignore what\u0027s happenin\u0027 across the globe.",
+              "maleVariant": "",
+              "stringId": "1793516201533415424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s why every now and again I gather some of the world\u0027s latest snippets for a segment I call my \u0022Bullshit Bulletin.\u0022",
+              "maleVariant": "",
+              "stringId": "1811001501829283840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "President Myers has officially unveiled a new mega-church in Salt Lake City. It stands 800 feet tall and can fit about 20,000 of its faithful inside. Or approximately three Mormon families.",
+              "maleVariant": "",
+              "stringId": "1811001806788739072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The goverment of the Republic of Texas has announced its border guard will no longer give warning before opening fire. Before this, patrols were required to first shout \u0022Fuck off, this is Texas!\u0022",
+              "maleVariant": "",
+              "stringId": "1811002929788469248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Miami has been hit with its sixth malaria outbreak this year and its second month without power. When asked for comment, Florida\u0027s governor simply said... \u0022tick tock.\u0022",
+              "maleVariant": "",
+              "stringId": "1811003340763152384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yesterday, 170 people were killed in a shooting in Chicago\u0027s South Side. Politicians in Washington have called it a \u0022massacre.\u0022 Locals have called it a \u0022typical Tuesday.\u0022",
+              "maleVariant": "",
+              "stringId": "1811004580666523648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The Gulf Coast is in tatters in the wake of category 5 hurricane \u0022Zebadaiah.\u0022 This is already the thirtieth named tropical storm to pummel the region this year. Unevacuated locals are running low on basic supplies. And meteorologists likewise on names.",
+              "maleVariant": "",
+              "stringId": "1811004961979088896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That is all for this \u0022Bullshit Bulletin.\u0022 I\u0027m Ruth Dzeng. See ya next time!",
+              "maleVariant": "",
+              "stringId": "1811005212026716160"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

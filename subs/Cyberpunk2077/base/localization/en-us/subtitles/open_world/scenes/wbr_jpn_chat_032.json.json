@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6367643Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_032.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You only say so because you\u0027ve never had real top sirloin!",
+              "maleVariant": "",
+              "stringId": "2160395616628285440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u0027s things I\u0027ll put in my mouth and things I won\u0027t. Dead flesh is in the latter category.",
+              "maleVariant": "",
+              "stringId": "2196887786190381056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Haha! That\u0027s right, I forgot! You have that trash, your\u2026 your synthmeat.",
+              "maleVariant": "",
+              "stringId": "2196890640330366976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Callin\u0027 that trash? Strong term for somebody pinin\u0027 for corpse meat.",
+              "maleVariant": "",
+              "stringId": "2196909340248875008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I long for tradition!",
+              "maleVariant": "",
+              "stringId": "2196911285046976512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, no, no! None of this noble, global shit now!",
+              "maleVariant": "",
+              "stringId": "2197036057386917888"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.4173803Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\mq306\\mq306_01_intro.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027d be that! It\u2019s over!",
+              "maleVariant": "",
+              "stringId": "2918411694085398528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good fight.",
+              "maleVariant": "",
+              "stringId": "3226105583450849280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aaron Waines?",
+              "maleVariant": "",
+              "stringId": "3226105716309622784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah. Autograph seeker?",
+              "maleVariant": "",
+              "stringId": "3226154055663222784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who you slated to fight?",
+              "maleVariant": "",
+              "stringId": "3226161980414754816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Need to see Damir specifically \u2013 why?",
+              "maleVariant": "",
+              "stringId": "3226180595524435972"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mentioned the Animals... You really leave the street to box?",
+              "maleVariant": "",
+              "stringId": "3226182641690476544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wouldn\u0027t be here otherwise.",
+              "maleVariant": "",
+              "stringId": "3226190283074830340"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got more important things on my mind right now.",
+              "maleVariant": "",
+              "stringId": "3226190606589886464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got a few things cookin\u0027 in Dogtown. Put you on the list, but this\u0027ll have to wait.",
+              "maleVariant": "",
+              "stringId": "3226195079815102464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not too long, I hope. Got another fight comin\u0027 up, don\u0027t want this cloudin\u0027 my soul.",
+              "maleVariant": "",
+              "stringId": "3226196428569051136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Vince Marino. Heard of \u0027im?",
+              "maleVariant": "",
+              "stringId": "3226251462216384512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nice not to have to take a dive for a change, huh?",
+              "maleVariant": "",
+              "stringId": "3226417196666060800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck you, Will.",
+              "maleVariant": "",
+              "stringId": "3233435627854057472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aaron, right?",
+              "maleVariant": "",
+              "stringId": "3234539921273606144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Decent hook ya got.",
+              "maleVariant": "",
+              "stringId": "3234541152587042816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks.",
+              "maleVariant": "",
+              "stringId": "3234545901713575936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who you gonna fight?",
+              "maleVariant": "",
+              "stringId": "3234685707714121728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mh, really? Trained with Razor a while. Weren\u0027t many others had the balls to step in the ring with him.",
+              "maleVariant": "",
+              "stringId": "3234863183346094080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Razor Hughes.",
+              "maleVariant": "",
+              "stringId": "3234865128110641152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ultimate prize fight \u2013 still in the works.",
+              "maleVariant": "",
+              "stringId": "3234872316745043968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Scav base, clinic, home to a ripper \u2013 Damir.",
+              "maleVariant": "",
+              "stringId": "3253598041815732224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gettin\u0027 a ripper to overclock your chrome before the fight?",
+              "maleVariant": "",
+              "stringId": "3254021308577828864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, Fred\u0027s paradin\u0027 you through his side hustle. Slapped down anyone I\u0027d\u0027ve heard of?",
+              "maleVariant": "",
+              "stringId": "3254021915124518912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Waines by KO! Too damn strong!",
+              "maleVariant": "",
+              "stringId": "3262228476993032192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, gonna help. Need detes to start.",
+              "maleVariant": "",
+              "stringId": "3262340114182131712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look, V... Got a thing I need to care of. Dangerous people involved.",
+              "maleVariant": "",
+              "stringId": "3262340644895805440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Need tough huscle to watch my back, won\u0027t run from trouble. Interested?",
+              "maleVariant": "",
+              "stringId": "3262418142195175424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So how\u0027re things, V? Feelin\u0027 any more helpful?",
+              "maleVariant": "",
+              "stringId": "3262422884879257600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure.",
+              "maleVariant": "",
+              "stringId": "3262433439929159684"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No.",
+              "maleVariant": "",
+              "stringId": "3262433953966280704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Haven\u0027t forgotten. I\u0027ll free up some time, be back.",
+              "maleVariant": "",
+              "stringId": "3262435021030772736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hah. Lots of that goin\u0027 around, same here.",
+              "maleVariant": "",
+              "stringId": "3263664424012304384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Pay] Fine. Bettin\u0027 on Aaron.",
+              "maleVariant": "",
+              "stringId": "3266867896541642756"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Pay] Wanna bet on Aaron, triple wager.",
+              "maleVariant": "",
+              "stringId": "3266868850947129344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know this racket. Bookie rakes in a hundred eddies and a win nets me... what on top? Ten? Twenty?",
+              "maleVariant": "",
+              "stringId": "3266870368429539328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wow... Old man said he got someone. Was sure he was lyin\u0027.",
+              "maleVariant": "",
+              "stringId": "3277974702182977536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Name\u2019s V. Fred sent me.",
+              "maleVariant": "",
+              "stringId": "3277987514020089856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuckin\u0027 shitty story all in all, V. I\u2019ll finish it once we\u0027re there.",
+              "maleVariant": "",
+              "stringId": "3282721087620993024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Make up your mind, come see me.",
+              "maleVariant": "",
+              "stringId": "3283970410107195392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u2018Kay. Got a deal, I\u0027ll help.",
+              "maleVariant": "",
+              "stringId": "3283977771177824256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Preem fuckin\u2019 news, V. So listen, got some things to figure out, tend to here, but then I\u0027ll meet you at Terra Cognita.",
+              "maleVariant": "",
+              "stringId": "3283978444783046656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, this Damir \u2013 you sure only he can help you?",
+              "maleVariant": "",
+              "stringId": "3284165837024743424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Met him back in my days runnin\u0027 with the Animals. Our crews were tight, did biz together.",
+              "maleVariant": "",
+              "stringId": "3284188618873458688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fight I got comin\u0027 up\u0027s important. Should see Damir before I hop in the ring. Need you to help me with the latter.",
+              "maleVariant": "",
+              "stringId": "3284194699188195328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Need protection from scavs?",
+              "maleVariant": "",
+              "stringId": "3284195159504670720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, need a good ripper, I know a few. All easier to get an appointment with.",
+              "maleVariant": "",
+              "stringId": "3284197785491296256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Need protection from scavs? Puzzling. Said you\u0027ve done biz with \u0027em.",
+              "maleVariant": "",
+              "stringId": "3284220554689990656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But Damir\u0027s good people. He\u0027ll help me, I just know. Once we reach him.",
+              "maleVariant": "",
+              "stringId": "3284221581589827584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gang supported me at first. Paid for my coaching, implants\u2026",
+              "maleVariant": "",
+              "stringId": "3284223936590860288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But I got tired of splitting my time, compromising. I chose boxing. They weren\u2019t happy, obviously.",
+              "maleVariant": "",
+              "stringId": "3284226296658612224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not me. My gang did. Ex-gang to be precise.",
+              "maleVariant": "",
+              "stringId": "3285270035502026752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, I\u0027ll help you out.",
+              "maleVariant": "",
+              "stringId": "3285272407733260292"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Left the Animals for a boxing career?",
+              "maleVariant": "",
+              "stringId": "3285273305616306176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think I didn\u0027t consider that? Damir\u2019s my one option.",
+              "maleVariant": "",
+              "stringId": "3288129727085498368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So... we agreed, all good?",
+              "maleVariant": "",
+              "stringId": "3288513566148481024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Which one\u2019s Aaron Waines?",
+              "maleVariant": "",
+              "stringId": "3302656760779984900"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aaron Waines \u2013 which one\u0027s he?",
+              "maleVariant": "",
+              "stringId": "3302657856785174528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aah, Aaron? Aah... Orange shorts.",
+              "maleVariant": "",
+              "stringId": "3302659090682302464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, thanks.",
+              "maleVariant": "",
+              "stringId": "3302662730734194688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine. Bettin\u0027 on Aaron.",
+              "maleVariant": "",
+              "stringId": "3302662908455243776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks, think I\u2019ll pass.",
+              "maleVariant": "",
+              "stringId": "3302662938503237632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not how we do it in Heywood. How \u2018bout this? Three hundred on Aaron, you pay out double or nothing. Deal?",
+              "maleVariant": "",
+              "stringId": "3302664398775341056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Um, uh... Fine, you got it.",
+              "maleVariant": "",
+              "stringId": "3302666801524330496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lookin\u0027 to overclock your chrome before the fight?",
+              "maleVariant": "",
+              "stringId": "3302702364893728768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can\u2019t say I have.",
+              "maleVariant": "",
+              "stringId": "3302715715329806340"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Viktor mighta alluded to \u0027im.",
+              "maleVariant": "",
+              "stringId": "3302716509798092800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Steel Vince? Who hasn\u0027t.",
+              "maleVariant": "",
+              "stringId": "3302716622574538752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No idea who he is.",
+              "maleVariant": "",
+              "stringId": "3302717539919155200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Know the name. Got a good friend, real chatterer slash boxing aficionado.",
+              "maleVariant": "",
+              "stringId": "3302717965926223872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Solid Steel Vince \u2013 who hasn\u0027t heard of \u0027im?",
+              "maleVariant": "",
+              "stringId": "3302718383360135168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well... Vince is a former heavyweight champ. Good technique, great distance control.",
+              "maleVariant": "",
+              "stringId": "3302720294905794560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Past his prime, but still packs a punch like a fucking hammer. Horror show for a fighter like me given my style.",
+              "maleVariant": "",
+              "stringId": "3302721000823934976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heavyweight champ once. Heywood gangoon who worked it, made it to the top.",
+              "maleVariant": "",
+              "stringId": "3302722580583370752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Valentinos see \u0027im as a legend. Shame his whole story\u0027s horseshit.",
+              "maleVariant": "",
+              "stringId": "3302723195367673856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huge pile of bodies \u2013 his leg up on his way to the top. Gang offed anyone who stood in his way.",
+              "maleVariant": "",
+              "stringId": "3302723960912039936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh. Know him better than I do.",
+              "maleVariant": "",
+              "stringId": "3302725048578953216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wha?",
+              "maleVariant": "",
+              "stringId": "3302727654298701824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Know some boxers, been around a few brawls. Rarely in proper rings, though.",
+              "maleVariant": "",
+              "stringId": "3302730121790967808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "By the time we parted... we weren\u0027t choomy.",
+              "maleVariant": "",
+              "stringId": "3302739817679638528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Will Correy. Dogtown, born and bred, baby.",
+              "maleVariant": "",
+              "stringId": "3302880664035348480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who hasn\u0027t bet yet? Last bets, last bets!",
+              "maleVariant": "",
+              "stringId": "3302881394498555904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the other\u0027s...?",
+              "maleVariant": "",
+              "stringId": "3327601033572864000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bets are an even hundy. Want in? Last chance.",
+              "maleVariant": "",
+              "stringId": "3327601547895197696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Pay] My money\u0027s on Will.",
+              "maleVariant": "",
+              "stringId": "3327601956453961728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Puttin\u0027 my scratch on Will.",
+              "maleVariant": "",
+              "stringId": "3327605836168384580"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Twenty-five.",
+              "maleVariant": "",
+              "stringId": "3327615772340342784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What makes you say that?",
+              "maleVariant": "",
+              "stringId": "3357914926975111168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Sit and wait]",
+              "maleVariant": "",
+              "stringId": "3834945801016033284"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Get up]",
+              "maleVariant": "",
+              "stringId": "3872625318380777484"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

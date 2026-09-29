@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6029413Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_032.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All I\u0027ll say is this \u2013 quit giving a fuck, you\u0027ll be all right.",
+              "maleVariant": "",
+              "stringId": "2172137024292249600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But what if somethin\u0027 gets out? Whose fuckin\u0027 heads\u0027re gonna roll then? Not theirs.",
+              "maleVariant": "",
+              "stringId": "2208353720441606144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you gotta make sure it don\u0027t get out.",
+              "maleVariant": "",
+              "stringId": "2208363762360356864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But we\u0027re talkin\u0027 ten whole fuckin\u0027 containers. Fake docs, all of \u0027em. And y\u0027know what was inside? Fuckin\u0027 corpo gear. Combat shit.",
+              "maleVariant": "",
+              "stringId": "2208364599878979584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It ain\u0027t. Take the eds an\u0027 forget it. And start pretendin\u0027 you\u0027re dumber than you are.",
+              "maleVariant": "",
+              "stringId": "2208366026630205440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You even see where they sent it? I\u0027m tellin\u0027 ya, that shit\u0027s comin\u0027 back to wipe us.",
+              "maleVariant": "",
+              "stringId": "2208372639286005760"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

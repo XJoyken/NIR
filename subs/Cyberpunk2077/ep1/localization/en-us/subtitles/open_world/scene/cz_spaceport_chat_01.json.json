@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6008185Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_spaceport_chat_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Daaad? When will we go to the Mooon?",
+              "maleVariant": "",
+              "stringId": "3266640568634605568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And why would we go there? There\u2019s nothing interesting on the Moon.",
+              "maleVariant": "",
+              "stringId": "3322882057776308224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But Vicky\u2019s mom goes there every week on business trips! Vicky says it\u2019s because her mom is a Vee Aye Pee!",
+              "maleVariant": "",
+              "stringId": "3322884095805399040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Your mom is a VIP too, sweetie. That\u2019s why we\u2019re moving to Tokyo. You will love it there, you\u2019ll see.",
+              "maleVariant": "",
+              "stringId": "3323036836133511168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Vicky used to live in Tokyo too, but she says Night City is better.",
+              "maleVariant": "",
+              "stringId": "3323041315515965440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You shouldn\u2019t believe everything Vicky says.",
+              "maleVariant": "",
+              "stringId": "3323056939617132544"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

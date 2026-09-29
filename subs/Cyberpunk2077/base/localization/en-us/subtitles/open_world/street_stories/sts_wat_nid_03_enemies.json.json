@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.8448509Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_wat_nid_03_enemies.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u5974\u306F\u4E2D\u306B\u3044\u308B\u3002\u60C5\u5831\u901A\u308A\u3060\u306D\u0022 t=\u0022That sonofabitch is inside. Intel\u0027s legit.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1364503421751017488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30DC\u30B9\u306E\u547D\u4EE4\u901A\u308A\u3001\u554F\u7B54\u7121\u7528\u3067\u6483\u3063\u3066\u3044\u3044\u3002\u3044\u3044\u306A\uFF1F \u305D\u308C\u3058\u3083\u884C\u304F\u305E\u3001\u304A\u524D\u3089\uFF01\u0022 t=\u0022Boss wants him dead. No words \u2013 only lead flies, got it? Let\u0027s move it, people!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1364509839405236224"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

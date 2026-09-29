@@ -1,0 +1,105 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5831653Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_025.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When\u2019s the last time you\u2019ve seen Simon?",
+              "maleVariant": "",
+              "stringId": "3266624180650057728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How \u2018bout you come over to my workshop sometime? Could use your help.",
+              "maleVariant": "",
+              "stringId": "3294100823336198152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmm... Right before the ruckus at the stadium. Why?",
+              "maleVariant": "",
+              "stringId": "3294102054666412032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, same. He was working the door at the VIP lounge when everything went to shit.",
+              "maleVariant": "",
+              "stringId": "3294102299563433984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, fuck. You don\u2019t think that...",
+              "maleVariant": "",
+              "stringId": "3294124250906402816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I don\u2019t know. I asked around everywhere. Even went to the morgue.",
+              "maleVariant": "",
+              "stringId": "3294124420574388224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I will pray for him. For both of you.",
+              "maleVariant": "",
+              "stringId": "3294139200496377856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How about you leave your prayers for another time and help me find him, huh?",
+              "maleVariant": "",
+              "stringId": "3294141645289070592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But I don\u2019t even know where the fuel cap is.",
+              "maleVariant": "",
+              "stringId": "3294160929021140992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ha, ha, what? Did they think she hid under the hood or something?",
+              "maleVariant": "",
+              "stringId": "3294162161055997952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You could help me clean up, though. Hansen\u2019s men turned everything upside down while looking for that girl. Can\u2019t find a single thing in this goddamned mess.",
+              "maleVariant": "",
+              "stringId": "3294194829298671616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Beats me. So, what do you think? Come by in the evening? We\u2019ll have a drink, listen to some music...",
+              "maleVariant": "",
+              "stringId": "3294199180184428544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine, I\u2019ll come. But you gotta promise to keep your hands off of me.",
+              "maleVariant": "",
+              "stringId": "3294199858856370176"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.4662793Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_m_16_enus_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who are you?",
+              "maleVariant": "",
+              "stringId": "1922629282435702788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027re everywhere!",
+              "maleVariant": "",
+              "stringId": "1922629282469257220"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whadaya want?",
+              "maleVariant": "",
+              "stringId": "1922629282519588868"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t touch me!",
+              "maleVariant": "",
+              "stringId": "1922629282553143300"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Is it you? Really you?",
+              "maleVariant": "",
+              "stringId": "1922629282586697732"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I saw them\u2026! Really, really\u2026! Blue eyes\u2026! Just like he said\u2026!",
+              "maleVariant": "",
+              "stringId": "1922629282637029380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What if\u2026 But\u2026 they\u0027re everywhere\u2026! Yes, even you!",
+              "maleVariant": "",
+              "stringId": "1922629282670583812"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stay alert.",
+              "maleVariant": "",
+              "stringId": "1922629282704138244"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s started!",
+              "maleVariant": "",
+              "stringId": "1922629282922242052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027ll take us all!",
+              "maleVariant": "",
+              "stringId": "1922629282955796480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not now, not yet...!",
+              "maleVariant": "",
+              "stringId": "1922629283056459780"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let me live!",
+              "maleVariant": "",
+              "stringId": "1922629283073236996"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Are you one of them?",
+              "maleVariant": "",
+              "stringId": "1922629283173900292"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You want to kidnap me too?",
+              "maleVariant": "",
+              "stringId": "1922629283207454724"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

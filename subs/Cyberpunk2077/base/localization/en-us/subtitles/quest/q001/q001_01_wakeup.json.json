@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.5056810Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q001\\q001_01_wakeup.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Woah, V! Tsk, you get your beauty sleep? Hah, no matter. Time you got up!",
+              "maleVariant": "Woah, V! You get any sleep? Aa, no matter. Time you got up!",
+              "stringId": "1623126824373383168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m up.",
+              "maleVariant": "",
+              "stringId": "1623139818662719488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Do I have to?",
+              "maleVariant": "",
+              "stringId": "1623140181688119296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I am up. Just don\u0027t see any reason why I should be.",
+              "maleVariant": "",
+              "stringId": "1623204012669988864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Be nice, asshole. Yesterday was shit and you know it.",
+              "maleVariant": "",
+              "stringId": "1623204145713311744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, lemme take ya. I brought your ride. Yeah, throw on some threads, meet me downstairs.",
+              "maleVariant": "",
+              "stringId": "1623208923512107008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Damn, V. Still carryin\u0027 yesterday\u0027s grief, huh? Want me to call later?",
+              "maleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022ese\u0022 b=\u0022Damn, \u0022 a=\u0022. Still carryin\u0027 yesterday\u0027s grief? Want me to call later?\u0022/\u003E",
+              "stringId": "1623222054099546112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shoulda drowned your grief in tequila like I did. Want me to call later?",
+              "maleVariant": "",
+              "stringId": "1623222682255290368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think I mighta caught somethin\u0027. When I jacked into that corpo\u0027s biomon... Dunno, a neurovirus or\u2026",
+              "maleVariant": "",
+              "stringId": "1623226480247894016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait, wait... like, you seein\u0027 trippy shit?",
+              "maleVariant": "",
+              "stringId": "1624372076606320640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, I wish. No, feels like a hangover for the fuckin\u0027 ages. Think I might vom\u2026",
+              "maleVariant": "I wish. No, feels more like a hangover for the fuckin\u0027 ages. Ugh, think I might vom\u2026",
+              "stringId": "1624372349269635072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Need to see Vik. Let him tell me what\u0027s got my head reelin\u0027 and my stomach churnin\u0027.",
+              "maleVariant": "",
+              "stringId": "1625588173477179392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022\u00BFC\u00F3mo te sientes?\u0022 b=\u0022V, hey! \u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1867549271199477760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Rest]",
+              "maleVariant": "",
+              "stringId": "1877747864803897348"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6249997Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_024.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh, no surprise it\u0027s generating less. Whole panel\u0027s covered in dust.",
+              "maleVariant": "",
+              "stringId": "2178303088333938688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Should be spending all that time in their labs thinking up ways to stop the storms.",
+              "maleVariant": "",
+              "stringId": "2188194950707658752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, nothin\u0027 we can do. Better report it, let \u0027em send in a cleaning crew.",
+              "maleVariant": "",
+              "stringId": "2188195143947632640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, I can see it now. They\u0027ll send \u0027em, they take a few shortcuts, we take all the blame.",
+              "maleVariant": "",
+              "stringId": "2188195292644098048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s just make sure nothing else is damaged.",
+              "maleVariant": "",
+              "stringId": "2188195402450976768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, yeah. No need to rush me.",
+              "maleVariant": "",
+              "stringId": "2188195579601600512"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

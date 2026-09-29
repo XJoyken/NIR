@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6295614Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll never understand why all these gonks wanna come here.",
+              "maleVariant": "",
+              "stringId": "2178285980640337920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, Night City\u0027s not so bad.",
+              "maleVariant": "",
+              "stringId": "2182456240052592640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s shit.",
+              "maleVariant": "",
+              "stringId": "2182457442727321600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s with you today?",
+              "maleVariant": "",
+              "stringId": "2182457546746060800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My uncle. Hanged himself. Thought he had cyberpsychosis, was afraid he\u0027d go whacko and hurt someone.",
+              "maleVariant": "",
+              "stringId": "2182457743878348800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh fuck. Well, um... Guess he did the right thing. I mean... Real selfless of him.",
+              "maleVariant": "",
+              "stringId": "2182459290519560192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I dunno... He didn\u0027t even have any implants.",
+              "maleVariant": "",
+              "stringId": "2182459754761904128"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

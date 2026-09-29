@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9927604Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_cct_dtn_03_holocall_debriefs.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hahahah! That\u0027s what I\u0027m fuckin\u0027 talkin\u0027 about!",
+              "maleVariant": "",
+              "stringId": "2328731950680498176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know, true, I didn\u0027t say \u0022Don\u0027t make a complete fuckin\u0027 mess\u0022 \u2013 but I didn\u0027t think I had to.",
+              "maleVariant": "",
+              "stringId": "2328802268707151872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Get in, install what you need, get out like it ain\u0027t no thing. Gig is closed!",
+              "maleVariant": "",
+              "stringId": "2333232222174953472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Larry wants to get back into his biz, not blow it into low Earth orbit. Ah, whatever. Closin\u0027 the gig.",
+              "maleVariant": "",
+              "stringId": "2333233815876255744"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

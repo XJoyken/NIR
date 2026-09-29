@@ -1,0 +1,105 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3037364Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\rihanna_kumar_default.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ve got the data \u2013 what now?",
+              "maleVariant": "",
+              "stringId": "1950200392976035844"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What were you working on at Cytech?",
+              "maleVariant": "",
+              "stringId": "1950201057991323648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You got your program. What now?",
+              "maleVariant": "",
+              "stringId": "1950204319633108992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What exactly were you working on behind the corp\u0027s back?",
+              "maleVariant": "",
+              "stringId": "1950204401086492672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, I can\u0027t afford to set up my own lab \u2013 even if it was in my own pad. I\u0027ll have to someone who\u0027ll be interested in what I\u0027ve got.",
+              "maleVariant": "",
+              "stringId": "1950205771986366464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Careful with Cytech. The sooner you\u0027re off their radar \u2013 the better.",
+              "maleVariant": "",
+              "stringId": "1950207031384862720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t worry. I\u0027ve got a fixer on that already.",
+              "maleVariant": "",
+              "stringId": "1950208065012363264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They\u0027ll find someone who can encrypt their eddy trail and screen me from Cytech\u0027s investigation.",
+              "maleVariant": "",
+              "stringId": "1950210354968129536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Did you know that Cytech codes its drivers to get users addicted to only certain brands of implant? Of course you didn\u0027t know.",
+              "maleVariant": "",
+              "stringId": "1950289395620376576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You chip an implant from the competition \u2013 your body reacts like your hand\u0027s been cut off, or you removed a kidney.",
+              "maleVariant": "",
+              "stringId": "1950290047146782720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I tried to script a program that would find and delete this kind of algorithm from every kind of implant.",
+              "maleVariant": "",
+              "stringId": "1950291454268665856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wow, respect. I\u0027ll keep my fingers crossed.",
+              "maleVariant": "",
+              "stringId": "1950300756479963136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Couple that with artificial withdrawal symptoms and you\u0027ve got a whole army of users who can\u0027t live without your product.",
+              "maleVariant": "",
+              "stringId": "1950302163635400704"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

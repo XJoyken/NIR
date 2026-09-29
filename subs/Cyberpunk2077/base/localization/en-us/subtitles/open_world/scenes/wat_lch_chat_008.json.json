@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7150119Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_lch_chat_008.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022chin\u0022 o=\u0022\u7B49\u6211\u55BA\u5EA6\u51FA\u4EBA\u982D\u5730\uFF0C\u6211\u5C31\u6703\u7FFB\u8FD4\u53BB\u3002\u0022 t=\u0022I\u0027ll go back to China once I make something of myself here.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1827234610655387648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022chin\u0022 o=\u0022\u6211\u5514\u60F3\u8FD4\u53BB\u3002\u0022 t=\u0022I\u0027m never going back.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1827236932420755456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022chin\u0022 o=\u0022\u4F60\u60F3\u5C07\u6642\u9593\u90FD\u6D6A\u8CBB\u55BA\u5EA6\u5440\uFF1F\u4EBA\u54CB\u4E00\u4E16\u548B\u3002\u0022 t=\u0022You wanna waste what time you got? Here? You only get one life.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1827237118731739136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022chin\u0022 o=\u0022\u4FC2\u5416\uFF0C\u5481\u4F60\u505A\u5497\u5572\u54A9\uFF1F\u9664\u5497\u6435\u96DE\u53EB\uFF0C\u589E\u52A0\u95B1\u6B77\u2026\u0022 t=\u0022Well yeah\u2026 and what\u0027re you doing with yours? Besides having fun, collecting \\\u0022experiences\\\u0022\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1827237874629206016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022chin\u0022 o=\u0022\u4F60\u4E00\u5B9A\u8981\u505A\u5572\u54A9\uFF1F\u7559\u4F4E\u5572\u4E5C\u5622\uFF1F\u0022 t=\u0022You gotta do something. Leave something behind.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1827238055806361600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022chin\u0022 o=\u0022\u570D\u908A\u500B\uFF1F\u0022 t=\u0022For what?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1827238239147778048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022chin\u0022 o=\u0022\u70BA\u5497\u5C4B\u4F01\u4EBA\u56C9\u3002\u0022 t=\u0022For your family.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1827238995900882944"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

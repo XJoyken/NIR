@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9065088Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\loading_screens\\loading_screen_11_after_q113.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good evening, Night City. Tonight\u0027s main story \u2013 what\u0027s next for Arasaka? How will the Japanese megacorp emerge from this crisis?",
+              "maleVariant": "",
+              "stringId": "1672053263212388352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u7686\u3055\u3093\u3001\u3054\u82E6\u52B4\u611F\u8B1D\u3059\u308B\u0022 t=\u0022Good day, everyone. Welcome.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1680726200143892480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u306A\u305C\u306A\u3089\u3001\u30A2\u30E9\u30B5\u30AB\u306F\u305F\u3060\u306E\u4E00\u4F01\u696D\u3067\u306F\u306A\u3044\u304B\u3089\u3060\u0022 t=\u0022That is because Arasaka is more than just a corporation.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1680726428431470592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The company was recently shocked by a series of disastrous events \u2013 the most significant of which being an attack on their corporate headquarters last night.",
+              "maleVariant": "",
+              "stringId": "1680727482325848064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3069\u3046\u3082\u6211\u3005\u306E\u6575\u306F\u3001\u30A2\u30E9\u30B5\u30AB\u3092\u6F70\u305B\u308B\u3068\u8003\u3048\u305F\u3089\u3057\u3044\u0022 t=\u0022It seems our enemies believed Arasaka could be destroyed.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1680728991738417152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3060\u304C\u79C1\u306F\u3001\u5F7C\u3089\u306B\u3053\u3046\u4F1D\u3048\u305F\u3044\u2026 \u4E0D\u53EF\u80FD\u3067\u3042\u308B\u3068\u3002\u592A\u967D\u3092\u6D88\u3057\u53BB\u308A\u3001\u6D77\u3092\u5E72\u4E0A\u304C\u3089\u305B\u308B\u307B\u3046\u304C\u307E\u3060\u7C21\u5358\u3060\u308D\u3046\u0022 t=\u0022But I have message for them... It cannot be done. They\u0027ve a better chance to extinguish the sun, or empty the seas.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1680729275122372608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30A2\u30E9\u30B5\u30AB\u3068\u3044\u3046\u5F37\u5927\u306A\u5B58\u5728\u306F\u8AB0\u306B\u3082\u6B62\u3081\u3089\u308C\u306A\u3044\u3002\u30A2\u30E9\u30B5\u30AB\u306F\u529B\u305D\u306E\u3082\u306E\u306A\u306E\u3060\u0022 t=\u0022Arasaka is a force \u2013 one that cannot be stopped or slowed. Arasaka is strength.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1680730020366307328"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

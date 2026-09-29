@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.1324315Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\finalboards\\fb_judy_nomads_hut.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heeeeey, V!",
+              "maleVariant": "",
+              "stringId": "1790638455853588484"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know what you\u0027re thinkin\u0027 \u2013 why\u0027s my crazy output leaving a message on the machine while I\u0027m making breakfast?",
+              "maleVariant": "",
+              "stringId": "1800990085298765824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, you know me \u2013 I get mushy when it comes to sharing... feelings.",
+              "maleVariant": "",
+              "stringId": "1800990262734602240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So, uh \u2013 ahem \u2013 what the hell, I figured I\u0027d just tell you here.",
+              "maleVariant": "",
+              "stringId": "1800990552510676992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, I just wanted you to know that... I\u0027m happy. For the first time in my life. And I wanted to--",
+              "maleVariant": "",
+              "stringId": "1800990722178662400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Rise and shine! Breakfast on the table!",
+              "maleVariant": "",
+              "stringId": "1800991008465076224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Speak o\u0027 the devil... See you soon. Mwah!",
+              "maleVariant": "",
+              "stringId": "1800993210306904064"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

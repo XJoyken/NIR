@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.8222247Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_wbr_jpn_01_holocall_debriefs.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I see you do not ask unnecessary questions, V. You simply do what is asked of you.",
+              "maleVariant": "",
+              "stringId": "2333111386495176708"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You would be the last person to get bought by a corpo stuffed in a trunk. Or so I thought. You never fail to surprise, V.",
+              "maleVariant": "",
+              "stringId": "2333111428991864836"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My dear V, you have disappointed me. What use is there in that?",
+              "maleVariant": "",
+              "stringId": "2333111461707436032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Next time, think before you act \u2013 otherwise you gamble with my temper. It is a losing game. Talk soon, V.",
+              "maleVariant": "",
+              "stringId": "2343017082554519552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I admire such an approach, and I know how to compensate it. Contract closed.",
+              "maleVariant": "",
+              "stringId": "2344958500550316032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Quid pro quo, V. Quid pro quo. Contract closed.",
+              "maleVariant": "",
+              "stringId": "2345012894079750144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Though I do suppose he who offers most shall get his way. Oh, I do not mean Sergei. No, sadly he was outbid by another interested party. Who knows what will become of him now...",
+              "maleVariant": "",
+              "stringId": "2345017834718203904"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

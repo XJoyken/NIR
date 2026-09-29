@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.2265187Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\conversation_street_new_scv_13.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u0412\u043E\u0442 \u0442\u044B \u0433\u043E\u0432\u043E\u0440\u0438\u043B, \u0442\u0438\u043F\u0430, \u0433\u043E\u0440\u043E\u0434 \u2014 \u0441\u0438\u043B\u0430. \u0410 \u0442\u0443\u0442 \u0432\u0441\u0435 \u0441\u043B\u0430\u0431\u044B\u0435.\u0022 t=\u0022You said the city gives force, but everyone here is weak.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276538068847730692"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u0413\u043E\u0440\u043E\u0434 \u2014 \u044D\u0442\u043E \u0442\u0451\u043C\u043D\u0430\u044F \u0441\u0438\u043B\u0430. \u0421\u0438\u043B\u044C\u043D\u044B\u0435 \u043F\u0440\u0438\u0435\u0437\u0436\u0430\u044E\u0442 \u0438 \u0441\u0442\u0430\u043D\u043E\u0432\u044F\u0442\u0441\u044F \u0441\u043B\u0430\u0431\u044B\u043C\u0438.\u0022 t=\u0022Because the city is an evil force. Those are strong, who come here, are drained of their strength.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276538068847730704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022rus\u0022 o=\u0022\u042F \u043D\u0435 \u0441\u0442\u0430\u043D\u0443.\u0022 t=\u0022 Not me.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276538068847730716"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

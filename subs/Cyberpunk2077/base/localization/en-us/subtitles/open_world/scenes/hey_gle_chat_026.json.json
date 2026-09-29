@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9583187Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_026.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, it\u0027s just another dude screaming his lungs out. No substance at all.",
+              "maleVariant": "",
+              "stringId": "2161801046577459200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, right! \u0027Cause Eurodyne\u0027s version is soooo much better!",
+              "maleVariant": "",
+              "stringId": "2178034536342601728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Oooh-ooh-ooh, I got a metal soul! Side note \u2013 I\u0027d totally fuck the corps but I\u0027m scaaaared.\u0022",
+              "maleVariant": "",
+              "stringId": "2178034739514687488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure. I mean, a metaphor - what the fuck\u0027s that? Better to just howl for three and half minutes about how you\u0027re gonna zero everyone!",
+              "maleVariant": "",
+              "stringId": "2178035441204969472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t get it? That\u0027s the fuckin\u0027 point. Why they formed the whole band. To scream people awake.",
+              "maleVariant": "",
+              "stringId": "2178035555592028160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, ok, great. Too bad that\u0027s not what music\u0027s for.",
+              "maleVariant": "",
+              "stringId": "2178035758797668352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whoa-ho-ho now!",
+              "maleVariant": "",
+              "stringId": "2178035935663079424"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

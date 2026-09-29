@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6590726Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_hill_chat_018.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Every BD star like her thinks she\u0027s the next Lizzy Wizzy.",
+              "maleVariant": "",
+              "stringId": "2159283235885903872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon, choom, what\u0027s wrong with Casillo?",
+              "maleVariant": "",
+              "stringId": "2212875906790801408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She seems nice, y\u0027know, in the friendly next-door neighbor kinda way.",
+              "maleVariant": "",
+              "stringId": "2212876460707364864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, yeah. You know what she stipulated in her contract?",
+              "maleVariant": "",
+              "stringId": "2212876948437811200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gimme a break, every actor\u0027s got their quirk- it\u0027s part o\u0027 their image.",
+              "maleVariant": "",
+              "stringId": "2212877492992688128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Quirks? Bruh, every night, in her room, she wants there to be a--",
+              "maleVariant": "",
+              "stringId": "2212877879908843520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, you know what? Why am I even spillin\u0027 this \u2013 not like you\u0027re gonna believe me anyway...",
+              "maleVariant": "",
+              "stringId": "2212878931806732288"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6631107Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\n54_news_8.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This is Gillean Jordan from N54 News. We interrupt this program for a special message from President Myers.",
+              "maleVariant": "",
+              "stringId": "1751875055675564032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Arasaka Corp.\u0027s increasingly antagonistic language has caused my administration great unease.",
+              "maleVariant": "",
+              "stringId": "1751888072815468544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Any accusations of Militech or NUS involvement in the death of Saburo Arasaka are not only unfounded, but profoundly irresponsible.",
+              "maleVariant": "",
+              "stringId": "1751888171801042944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Both Militech and the NUS government have steadfastly respected and adhered to the provisions of the Arvin Accord.",
+              "maleVariant": "",
+              "stringId": "1751888295382016000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "However, if provoked, I can assure you that we are thoroughly prepared to respond in full force.",
+              "maleVariant": "",
+              "stringId": "1751888401363689472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In the Unification War, we, as a nation, exposed Saburo Arasaka to the truth that he is not omnipotent. If necessary, I will not hesitate to teach his son the same lesson.",
+              "maleVariant": "",
+              "stringId": "1751888503704707072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We can only hope President Myers\u0027s unflinching stance will temper Arasaka\u0027s aggressive and reckless rhetoric.",
+              "maleVariant": "",
+              "stringId": "1751888621698867200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We now return you to your regularly scheduled program.",
+              "maleVariant": "",
+              "stringId": "1751888804570521600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thank you.",
+              "maleVariant": "",
+              "stringId": "1812537319890862080"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

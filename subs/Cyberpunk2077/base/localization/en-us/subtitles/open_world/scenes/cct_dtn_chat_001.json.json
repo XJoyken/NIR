@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5948354Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_001.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, listen, I know they say virtus\u0027ve peaked, but this is some next-level shit.",
+              "maleVariant": "",
+              "stringId": "1963242833007329280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon, man, everyone knows that was faked!",
+              "maleVariant": "",
+              "stringId": "1963245719477010432"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You didn\u0027t relive it, so you can\u0027t say shit. They don\u0027t fake virtus like these.",
+              "maleVariant": "",
+              "stringId": "1963245999186755584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t ride a bike down a vertical fuckin\u0027  wall and live!",
+              "maleVariant": "There\u0027s no way he rode a bike on a wall and fuckin\u0027 survived.",
+              "stringId": "1963246445058048000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This was scrolled by N54 News! They don\u0027t do fakes! I mean, what good it do them to...",
+              "maleVariant": "",
+              "stringId": "1963247034408091648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Holy shit... I think that\u0027s her!",
+              "maleVariant": "Holy shit... I think that\u0027s him!",
+              "stringId": "1963247994333282304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Should I get an autograph...?",
+              "maleVariant": "",
+              "stringId": "1964622555163377664"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

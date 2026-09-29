@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.4184401Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\mq305\\mq305_04a_video_recordings.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, Caesar managed to breach one of the dataforts. He found fragments of some outdated code. Command controls for a weapon, perhaps?",
+              "maleVariant": "",
+              "stringId": "3224280229023989764"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Day fifty, five-oh. We received orders from HQ to shut down and return home. Pff. They say we\u0027re not safe here anymore...",
+              "maleVariant": "",
+              "stringId": "3283705182017961984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Caesar has packed us, we await Lisa\u0027s return. Poor thing\u0027s been in the bunker for two days, jacked in\u2026 Or is it three? She\u2026 she just won\u0027t come out.",
+              "maleVariant": "",
+              "stringId": "3292912076700368896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She\u0027s trying to download the data from the fortresses. But, we can\u0027t hope to take it with us if she does.",
+              "maleVariant": "",
+              "stringId": "3292921221591711744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s it. I\u0027m going to get her, Caesar.",
+              "maleVariant": "",
+              "stringId": "3292923657475702784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah? OK, it\u0027s recording. Senior research specialist Evan McRay. This is day... three ...of our expedition.",
+              "maleVariant": "",
+              "stringId": "3294359337821126656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ve moved some equipment to the bunker. The old rail system remains largely functional.",
+              "maleVariant": "",
+              "stringId": "3294359490862891008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They might\u0027ve used it to transport heat exchangers from the lab, once upon a time.",
+              "maleVariant": "",
+              "stringId": "3294359636908556288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All we need now is an AI to merge his findings. Lisa will probe the Blackwall for any potential gateways.",
+              "maleVariant": "",
+              "stringId": "3294361147612971008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh? R-right, uh, day thirty-nine. Th-thanks, Lisa!",
+              "maleVariant": "",
+              "stringId": "3294361180898967552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There is a mountain of old research here. I\u0027ll see if we can find a use for any of it.",
+              "maleVariant": "",
+              "stringId": "3487040400836902912"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

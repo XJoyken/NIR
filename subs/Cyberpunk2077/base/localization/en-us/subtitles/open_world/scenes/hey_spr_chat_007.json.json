@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9271913Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_007.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Police! Open up, assholes!\u0022",
+              "maleVariant": "",
+              "stringId": "1831693541750464512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yo, fuck the police. Fuck the NCPD. You feel me? I\u0027ma say it now, I\u0027ma say it forever, choom.",
+              "maleVariant": "",
+              "stringId": "1831695597831839744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Great, choom, but I was tellin a story. You always gotta butt the fuck in.",
+              "maleVariant": "",
+              "stringId": "1831695749212659712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Chill, chum, I\u0027m just quick is all! Boom! Heh heh.",
+              "maleVariant": "",
+              "stringId": "1831695888245448704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh\u2026 anyways, so I hear \u0022Police! Police!\u0022, they bust into my room\u2026",
+              "maleVariant": "",
+              "stringId": "1831696055027752960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An\u0027 I got some boosters here, some merch there. Coulda got real hot, real fast.",
+              "maleVariant": "",
+              "stringId": "1831696211794059264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022mex\u0022 m=\u0022carajo\u0022 b=\u0022So I got my Malorian ready at the door, I open up. And \u0022 a=\u0022 it\u0027s fuckin\u0027 strippers at the door!\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1831696415805005824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom I was so whacked, I forgot I ordered \u0027em.",
+              "maleVariant": "",
+              "stringId": "1831696709121073152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh heh, you was \u0027bout to blow some heads off too, heh.",
+              "maleVariant": "",
+              "stringId": "1831696887731314688"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

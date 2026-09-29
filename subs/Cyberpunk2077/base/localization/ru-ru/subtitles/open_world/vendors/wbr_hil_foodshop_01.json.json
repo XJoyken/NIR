@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.3408561Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\vendors\\wbr_hil_foodshop_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0415\u0441\u0442\u044C \u043C\u0435\u043D\u044E?",
+              "maleVariant": "",
+              "stringId": "1764923827777089536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u0443\u0442 \u043C\u0438\u043B\u043E.",
+              "maleVariant": "",
+              "stringId": "1764924182615207936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u0438\u043B\u044B\u0439 \u0440\u0435\u0441\u0442\u043E\u0440\u0430\u043D, \u0438\u0437\u044B\u0441\u043A\u0430\u043D\u043D\u044B\u0439.",
+              "maleVariant": "",
+              "stringId": "1764924610551656448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u043C. \u041C\u0438\u043B\u044B\u0439 \u0440\u0435\u0441\u0442\u043E\u0440\u0430\u043D \u0434\u043B\u044F \u043C\u0438\u043B\u044B\u0445 \u043B\u044E\u0434\u0435\u0439. \u041F\u0440\u0438\u043B\u0438\u0447\u043D\u044B\u0445 \u0438 \u0441\u043E\u0441\u0442\u043E\u044F\u0442\u0435\u043B\u044C\u043D\u044B\u0445. \u041C\u044B \u043D\u0435 \u043E\u0431\u0441\u043B\u0443\u0436\u0438\u0432\u0430\u0435\u043C \u0432\u0441\u044F\u043A\u0438\u0435 \u043E\u0442\u0431\u0440\u043E\u0441\u044B \u0438\u0437 \u0423\u043E\u0442\u0441\u043E\u043D\u0430.",
+              "maleVariant": "",
+              "stringId": "1764924913531400192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0415\u0441\u0442\u044C \u043C\u0435\u043D\u044E?",
+              "maleVariant": "",
+              "stringId": "1764925173796352000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0414\u0430, \u0435\u0441\u0442\u044C.",
+              "maleVariant": "",
+              "stringId": "1764925400087441408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0412\u044B\u043F\u0438\u0442\u044C.]",
+              "maleVariant": "",
+              "stringId": "4108827857818365964"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0412\u0441\u0442\u0430\u0442\u044C \u0438\u0437-\u0437\u0430 \u0441\u0442\u043E\u0439\u043A\u0438.]",
+              "maleVariant": "",
+              "stringId": "4108827871894450184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[\u0421\u0435\u0441\u0442\u044C \u0443 \u0431\u0430\u0440\u0430.] \u041D\u0430\u043B\u0435\u0439 \u0447\u0435\u0433\u043E-\u043D\u0438\u0431\u0443\u0434\u044C.",
+              "maleVariant": "",
+              "stringId": "4115800971752124416"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

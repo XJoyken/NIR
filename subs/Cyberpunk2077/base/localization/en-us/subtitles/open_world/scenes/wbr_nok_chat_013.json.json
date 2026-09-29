@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6023434Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_nok_chat_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And they had salmon tartare, from an actual salmon farm - can you imagine how much that must\u0027ve cost?",
+              "maleVariant": "",
+              "stringId": "2159261559435010048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Next time you should take me with you. It\u0027s been ages since I was in Tokyo.",
+              "maleVariant": "",
+              "stringId": "2199801429072474112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, and I also saw Hashima Island. They built this beautiful colombarium inside a disused mine.",
+              "maleVariant": "",
+              "stringId": "2199802107979296768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Really took my breath away. S\u0027just too bad all the niches were already reserved.",
+              "maleVariant": "",
+              "stringId": "2199803581387960320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You thinkin\u0027 about your parents?",
+              "maleVariant": "",
+              "stringId": "2199804502155128832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They keep saying they wanna go back to Okinawa, they don\u0027t know how much time they have left...",
+              "maleVariant": "",
+              "stringId": "2199804818153992192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, the colombarium in Night City also has its charm... And they\u0027d be close, too...",
+              "maleVariant": "",
+              "stringId": "2199807281334513664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "True... I just hope I won\u0027t have to be makin\u0027 that decision anytime soon...",
+              "maleVariant": "",
+              "stringId": "2199807697711460352"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

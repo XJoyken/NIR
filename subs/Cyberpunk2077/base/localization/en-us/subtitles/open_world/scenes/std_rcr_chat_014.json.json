@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0415677Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sick and tired of all these deadbeats...",
+              "maleVariant": "",
+              "stringId": "2167583306455732224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. Got no ounce o\u0027 respect for theyselves.",
+              "maleVariant": "",
+              "stringId": "2214544611510423552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Specially the ones above me. S\u0027posed to be some legendary rockerboys, \u0027cept all they do is snort lines and blast the stereo all night. Can\u0027t get a wink o\u0027 sleep.",
+              "maleVariant": "",
+              "stringId": "2228790780600094720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And if you complain, they\u0027ll find out and come after yo ass.",
+              "maleVariant": "",
+              "stringId": "2228826334876241920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wish things went back to the way they used to be...",
+              "maleVariant": "",
+              "stringId": "2228826932262572032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mean when megablocks didn\u0027t just let any piece o\u0027 human trash move in?",
+              "maleVariant": "",
+              "stringId": "2228827845245112320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Exactly.",
+              "maleVariant": "",
+              "stringId": "2228829954459930624"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9545677Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_030.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t smell it? The air...! Pfff, mmm,don\u0027t even need filters! Not like in Santo Domingo.",
+              "maleVariant": "",
+              "stringId": "2161819553457319936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, \u0027stead you catch a bullet for no reason. Least in SanDomo they tell ya why first.",
+              "maleVariant": "",
+              "stringId": "2212571365205450752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aw, you\u0027re just jealous. If you just got up a little earlier, worked a little harder...",
+              "maleVariant": "",
+              "stringId": "2212869673048186880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Finally! My whole life, always wanted to live here.",
+              "maleVariant": "",
+              "stringId": "2212870011679514624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where, the Glen? Downtown I get, but the Glen?!",
+              "maleVariant": "",
+              "stringId": "2212870412856303616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What if you just let me live my fuckin\u0027 life?",
+              "maleVariant": "",
+              "stringId": "2212886881858068480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, sure. Anyway, let\u0027s get a drink. No worries, my treat.",
+              "maleVariant": "",
+              "stringId": "2212908928747282432"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

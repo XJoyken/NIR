@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.3430512Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\vendors\\pac_cvi_clothingshop_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0443\u0436\u043D\u0430 \u043A\u0440\u0443\u0442\u0430\u044F \u043E\u0434\u0435\u0436\u0434\u0430.",
+              "maleVariant": "",
+              "stringId": "1885053884739907584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u044B \u0438\u0437 \u00AB\u0412\u0443\u0434\u0443\u0438\u0441\u0442\u043E\u0432\u00BB?",
+              "maleVariant": "",
+              "stringId": "1885053884739907600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041C\u043D\u0435 \u0431\u044B \u0448\u043C\u043E\u0442\u043A\u0443 \u043A\u0440\u0443\u0442\u0443\u044E \u043F\u043E\u0434\u043E\u0431\u0440\u0430\u0442\u044C.",
+              "maleVariant": "",
+              "stringId": "1885053884790239236"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Cmothertongue l=\u0022creo\u0022 m=\u0022mon ami\u0022 b=\u0022\u041E-\u043E, \u0442\u044B \u043F\u0440\u0438\u0448\u043B\u0430 \u043F\u043E \u0430\u0434\u0440\u0435\u0441\u0443, \u0022 a=\u0022.\u0022/\u003E",
+              "maleVariant": "\u003Cmothertongue l=\u0022creo\u0022 m=\u0022mon ami\u0022 b=\u0022\u041E-\u043E, \u0442\u044B \u043F\u0440\u0438\u0448\u0451\u043B \u043F\u043E \u0430\u0434\u0440\u0435\u0441\u0443, \u0022 a=\u0022.\u0022/\u003E",
+              "stringId": "1885053884790239244"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u044B \u0438\u0437 \u00AB\u0412\u0443\u0434\u0443\u0438\u0441\u0442\u043E\u0432\u00BB?",
+              "maleVariant": "",
+              "stringId": "1885053884840570884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0435 \u0437\u0430\u0434\u0430\u0432\u0430\u0439 \u0442\u0430\u043A\u0438\u0445 \u0432\u043E\u043F\u0440\u043E\u0441\u043E\u0432. \u042D\u0442\u043E \u043E\u043F\u0430\u0441\u043D\u043E.",
+              "maleVariant": "",
+              "stringId": "1885053884840570892"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u043E\u0447\u0443 \u043E\u0431\u043D\u043E\u0432\u0438\u0442\u044C \u0433\u0430\u0440\u0434\u0435\u0440\u043E\u0431.",
+              "maleVariant": "",
+              "stringId": "3775248409053491200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u043E\u0447\u0443 \u0447\u0442\u043E-\u043D\u0438\u0431\u0443\u0434\u044C \u043E\u0431\u043D\u043E\u0432\u0438\u0442\u044C.",
+              "maleVariant": "",
+              "stringId": "3836295490496753752"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

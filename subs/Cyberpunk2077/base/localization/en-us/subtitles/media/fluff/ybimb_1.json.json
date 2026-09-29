@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6215354Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\ybimb_1.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, Night City! As always, Your Business is My Business!",
+              "maleVariant": "",
+              "stringId": "1751919096035336192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Today we\u0027ll be taking a deep dive into Petrochem BetterLife. How\u0027s the CHOOH2 super-producer doing these days?",
+              "maleVariant": "",
+              "stringId": "1751924347001954304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In a word \u2013 tanking. 2076 was a painful year for Petrochem thanks to severe droughts. Soybean and corn \u2013 the fuel\u0027s primary components \u2013 suffered record-low yields.",
+              "maleVariant": "",
+              "stringId": "1751924477310590976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the salt in the wound? The governments of Brazil and Colombia \u2013 where Petrochem has its largest plantations \u2013 have planned to seize crop harvests in an effort to quell surging famine and unrest.",
+              "maleVariant": "",
+              "stringId": "1751924640603234304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Although Petrochem\u0027s expert team of lobbyists have prevented the seizures so far, the company\u0027s stock still plummeted as much as 11 percent last year.",
+              "maleVariant": "",
+              "stringId": "1751924763647336448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But before you kick \u0027em outta the window... Petrochem CEO Lars Muhammed announced last week the planned acquisition of one million acres of arable land in the USSR, specifically in its Kazakh, Turkmen, and Dagestani territories.",
+              "maleVariant": "",
+              "stringId": "1751924918819807232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Such a weighty investment likely ensures the company will never again suffer from supply shortages that could slow the flow of CHOOH2.",
+              "maleVariant": "",
+              "stringId": "1751925260789800960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Should Muhammed\u0027s gamble pay dividends, we can expect a mighty resurgence of investor confidence and skyrocketing stock prices.",
+              "maleVariant": "",
+              "stringId": "1751925396416815104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In other words \u2013 get out there and buy, buy, buy!",
+              "maleVariant": "",
+              "stringId": "1751925719663435776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And that\u0027s today\u0027s juiciest take. Until next time, Night City!",
+              "maleVariant": "",
+              "stringId": "1751925869534306304"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

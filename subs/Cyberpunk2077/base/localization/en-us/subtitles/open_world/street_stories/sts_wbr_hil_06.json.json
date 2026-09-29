@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.8251774Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_wbr_hil_06.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, Wyatt really knows how to move up the ladder, huh?",
+              "maleVariant": "",
+              "stringId": "1318377528401293312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could say that again. Did everything legit too \u2013 garage is approved and everything.",
+              "maleVariant": "",
+              "stringId": "1318383482752692224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "For real? Man, head\u0027s screwed straight on that choom.",
+              "maleVariant": "",
+              "stringId": "1624225864327065600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gorgeous hunk o\u0027 metal, choom.",
+              "maleVariant": "",
+              "stringId": "1760773975902023680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Risk big, win big.",
+              "maleVariant": "",
+              "stringId": "1760778456844759040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got a buyer yet?",
+              "maleVariant": "",
+              "stringId": "1760778658825662464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, I\u0027m keepin\u0027 her with me. Just gotta repaint her and put in some new wheels.",
+              "maleVariant": "",
+              "stringId": "1760778842250964992"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

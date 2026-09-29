@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0232485Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_bls_ina_04_guards_chats.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You there! What\u0027s our ETA?",
+              "maleVariant": "",
+              "stringId": "1354469372152164352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes, we\u0027re making good progress. Affirmative.",
+              "maleVariant": "",
+              "stringId": "1650446486561271808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The jammers aren\u0027t causing any problems, no. Tech is ancient.",
+              "maleVariant": "",
+              "stringId": "1650457661613191168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ll have a written report on your desk... Of course, end of the week it is.",
+              "maleVariant": "",
+              "stringId": "1650460531121106944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Longer than I thought. Need a new generator...",
+              "maleVariant": "",
+              "stringId": "1659177644358807552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I was told there\u0027d be results, and I don\u0027t see any.",
+              "maleVariant": "",
+              "stringId": "1659177849091174400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m giving you \u0027til tomorrow. Better not screw it up.",
+              "maleVariant": "",
+              "stringId": "1659178466962485248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This new radar flips the whole playing field upside down... Heheh, yeah, that\u0027s what I told them, too.",
+              "maleVariant": "",
+              "stringId": "1670601700362596352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Effectiveness? I\u0027d say around seventy, eighty percent.",
+              "maleVariant": "",
+              "stringId": "1924411937064800256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Patrols might as well\u0027ve been wearing blindfolds before \u2013 and now? It\u0027s all there, right in front of you... I know, right?",
+              "maleVariant": "",
+              "stringId": "1924413101940461568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We just have to iron out a few glitches, fix a few things... Oh, OK, no, I get it! I won\u0027t keep you. Catch you later, choom.",
+              "maleVariant": "",
+              "stringId": "1924414364006535168"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

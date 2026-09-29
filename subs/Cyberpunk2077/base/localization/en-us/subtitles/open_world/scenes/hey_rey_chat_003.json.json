@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9490228Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_003.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My\u2026 my favorite arm.  It\u0027s... gone!",
+              "maleVariant": "",
+              "stringId": "1833093299459186688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Scavs... they klepped it. While I\u2026 I was sleepin\u0027. An\u0027 if they got it\u2026 it\u0027s\u2026 gone forever.",
+              "maleVariant": "",
+              "stringId": "1833095428773109760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh God, th-they\u0027ll kill me next! And I wasted my whole life!",
+              "maleVariant": "",
+              "stringId": "1833095623690805248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, you sold it for a spot of skag. That was two months ago.",
+              "maleVariant": "",
+              "stringId": "1833095790926094336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oooh. R-right...",
+              "maleVariant": "",
+              "stringId": "1833095945897238528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This\u0027s the new one your mom got you.",
+              "maleVariant": "",
+              "stringId": "1964789105170300928"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

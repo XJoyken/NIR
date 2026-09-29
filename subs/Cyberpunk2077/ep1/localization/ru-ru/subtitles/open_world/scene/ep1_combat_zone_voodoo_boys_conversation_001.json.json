@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:25:38.4005930Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\ru-ru\\subtitles\\open_world\\scene\\ep1_combat_zone_voodoo_boys_conversation_001.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Nou gen k\u00E8k nouvo pil pou mete ajou. Sipoze ajoute yon plas nan chak nan yo.\u0022 t=\u0022\u041D\u0430\u0434\u043E \u043F\u0435\u0440\u0435\u043F\u0440\u043E\u0448\u0438\u0442\u044C \u043D\u043E\u0432\u044B\u0435 \u0434\u0435\u043A\u0438. \u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u043F\u043E \u0440\u0430\u0437\u044A\u0451\u043C\u0443.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3373600396547960832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022MK-4s? Non, batri a pa ka kenbe li.\u0022 t=\u0022\u041A\u0443\u0434\u0430, \u0432 MK-4? \u0410\u043A\u043A\u0443\u043C\u0443\u043B\u044F\u0442\u043E\u0440 \u0436\u0435 \u043D\u0435 \u0432\u044B\u0442\u044F\u043D\u0435\u0442.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3395559913426341888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022creo\u0022 o=\u0022Di sa pou fout makak BARGHEST sa yo\u0022 t=\u0022\u0421\u043A\u0430\u0436\u0438 \u044D\u0442\u043E \u0438\u0434\u0438\u043E\u0442\u0430\u043C \u0438\u0437 \u00AB\u0411\u0430\u0440\u0433\u0435\u0441\u0442\u0430\u00BB.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3395560322454867968"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

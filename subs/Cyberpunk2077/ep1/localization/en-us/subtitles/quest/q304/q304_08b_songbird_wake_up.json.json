@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3421210Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q304\\q304_08b_songbird_wake_up.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So Mi, you OK? What\u0027s wrong?",
+              "maleVariant": "",
+              "stringId": "3375409430146658304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The matrix, the-- the stadium\u2026 the Blackwall\u2026 Just lost control for a sec.",
+              "maleVariant": "",
+              "stringId": "3375409963444023296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But\u2026 yeah, I\u0027m OK now.",
+              "maleVariant": "",
+              "stringId": "3375410145795584000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, we need to bolt\u2026",
+              "maleVariant": "",
+              "stringId": "3375410257766723584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the\u2026?",
+              "maleVariant": "",
+              "stringId": "3375410960245534720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "FUUUCK...!",
+              "maleVariant": "",
+              "stringId": "3375411130601385984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Reed! They\u0027re givin\u0027 us the slip!",
+              "maleVariant": "",
+              "stringId": "3569717501480845312"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

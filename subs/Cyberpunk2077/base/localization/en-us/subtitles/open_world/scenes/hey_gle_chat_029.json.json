@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9543564Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_029.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ma make my dad send us cred for boosters, then push \u0027em off on some gang for some iron...",
+              "maleVariant": "",
+              "stringId": "2161812406312972288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An\u0027 then, I\u0027ll break into motherfuckin\u0027 Scav HQ and clean it the fuck up!",
+              "maleVariant": "",
+              "stringId": "2211251664009404416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heheh, damn choom, ambitious. Why though?",
+              "maleVariant": "",
+              "stringId": "2211251784687919104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Want my name to ring out, choom.",
+              "maleVariant": "",
+              "stringId": "2211252653764485120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then, I\u0027ma get the NCPD chief\u0027s daughter, fuck her right on his desk, scroll a preem BD out of it...",
+              "maleVariant": "",
+              "stringId": "2228628751934398464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh heh, I\u0027ma swap all those vegan scopsicles with rat meat...",
+              "maleVariant": "",
+              "stringId": "2228650484015931392"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

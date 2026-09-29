@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6667270Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\n54_news_2.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welcome to N54 News. I\u0027m Gillean Jordan, and this is the latest from around the world.",
+              "maleVariant": "",
+              "stringId": "1771915963735646208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The \u0022Lunarinskaya\u0022 uranium mine collapse that occurred just outside Novosibirsk in southern Siberia has concluded with a happy ending.",
+              "maleVariant": "",
+              "stringId": "1791016967512313856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "As you recall, thirty-five miners became trapped deep underground following a high-magnitude earthquake.",
+              "maleVariant": "",
+              "stringId": "1791017428264996864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But thanks to their Suslik-2 hibernation implants, the miners were able to survive without access to food and fresh water for two weeks.",
+              "maleVariant": "",
+              "stringId": "1791017736160464896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fortunately, after their rescue and following a brief rest for technical evaluation, the miners were able to immediately return to work.",
+              "maleVariant": "",
+              "stringId": "1791017942184677376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Moving from below the earth to above it, Militech has announced plans to establish a new colony on the Red Planet.",
+              "maleVariant": "",
+              "stringId": "1791018176679825408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The proposed base will be subdivided into three areas \u2013 industrial, scientific, and residential.",
+              "maleVariant": "",
+              "stringId": "1791018313061814272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ten residential modules are already available for purchase at a starting rate of one hundred million eurodollars. A hefty price, yes, but can you truly put a price on your security?",
+              "maleVariant": "",
+              "stringId": "1791018577588178944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In New Mexico and Oklahoma, a new bout of unrest has erupted in the wake of suicide blasts at NUS bases. President Myers has openly blamed the Republic of Texas for the attacks.",
+              "maleVariant": "",
+              "stringId": "1791018917846896640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In a swift reprisal, NUS forces carried out a series of bombings on Texan airports in Wellington and El Paso.",
+              "maleVariant": "",
+              "stringId": "1791019213260115968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Although both sides have expressed a desire to avoid further escalation of the conflict, bookies have put the odds of a full-blown border war at 3 to 1.",
+              "maleVariant": "",
+              "stringId": "1791019401819246592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That concludes today\u0027s world news segment. Please, join us again next time.",
+              "maleVariant": "",
+              "stringId": "1791019714429112320"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

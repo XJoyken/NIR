@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.5996462Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_nok_chat_021.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "1",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe I\u0027ll drop by The Afterlife. See if anythin\u0027 beats this grind.",
+              "maleVariant": "",
+              "stringId": "2159445825242505216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I dunno, choom. I used to man the door to The Afterlife. Saw hundreds like you walk in.",
+              "maleVariant": "",
+              "stringId": "2199481560359694336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bright-eyed, game for anythin\u0027, ready to bring this city to its knees.",
+              "maleVariant": "",
+              "stringId": "2199483687660351488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Strolled in like minor fuckin\u0027 deities. Know how they walked out?",
+              "maleVariant": "",
+              "stringId": "2199485195378421760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What?",
+              "maleVariant": "",
+              "stringId": "2199487287312707584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In the best case \u2013 \u0027thout a flicker of hope left in their eyes. Worst case \u2013 in a body bag.",
+              "maleVariant": "",
+              "stringId": "2199487342811738112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You think you just hook up with a fixer and its easy sailin\u0027 from there. But take it from the guy who\u0027s seen this shit \u2013 you\u0027re plain wrong.",
+              "maleVariant": "",
+              "stringId": "2199487833780187136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Keep your ass put. You wanna live to see the next Bushido sequel, don\u0027t you?",
+              "maleVariant": "",
+              "stringId": "2199489087625424896"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

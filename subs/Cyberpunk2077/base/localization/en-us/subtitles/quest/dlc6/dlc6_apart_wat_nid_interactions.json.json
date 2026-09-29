@@ -1,0 +1,165 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.1515982Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\dlc6\\dlc6_apart_wat_nid_interactions.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Sit]",
+              "maleVariant": "",
+              "stringId": "2028697799592157188"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Sleep]",
+              "maleVariant": "",
+              "stringId": "2028698177566056448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Stand]",
+              "maleVariant": "",
+              "stringId": "2028699165173653504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take shower]",
+              "maleVariant": "",
+              "stringId": "2028737051734482948"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Leave shower]",
+              "maleVariant": "",
+              "stringId": "2078186557357858816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Look in mirror]",
+              "maleVariant": "",
+              "stringId": "2086887489105780736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Stop looking]",
+              "maleVariant": "",
+              "stringId": "2086931518929461248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Turn on TV]",
+              "maleVariant": "",
+              "stringId": "2123159550320091136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Switch to next channel]",
+              "maleVariant": "",
+              "stringId": "2318488737380474884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Switch to previous channel]",
+              "maleVariant": "",
+              "stringId": "2318489634374328320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Turn off]",
+              "maleVariant": "",
+              "stringId": "2318490007398948864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Smile]",
+              "maleVariant": "",
+              "stringId": "2531839124031037440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Scowl]",
+              "maleVariant": "",
+              "stringId": "2531839124031037460"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Pout]",
+              "maleVariant": "",
+              "stringId": "2531839124031037480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Gawk]",
+              "maleVariant": "",
+              "stringId": "2531839124047814664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Stare]",
+              "maleVariant": "",
+              "stringId": "2531839124047814684"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Turn on]",
+              "maleVariant": "",
+              "stringId": "2736102100211507200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Turn off]",
+              "maleVariant": "",
+              "stringId": "2736102100396056576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Change appearance]",
+              "maleVariant": "",
+              "stringId": "2898444689223868416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Change facial expression]",
+              "maleVariant": "",
+              "stringId": "2898444689240645632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Back]",
+              "maleVariant": "",
+              "stringId": "2898445154741280768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Rent apartment]",
+              "maleVariant": "",
+              "stringId": "3003954375804493824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Open Wardrobe]",
+              "maleVariant": "",
+              "stringId": "3357982992827834368"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9613032Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_018.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Crushed half the choom\u0027s face. Good thing the guy had a plate, \u0027cause otherwise, psycho woulda punched clean down his throat.",
+              "maleVariant": "",
+              "stringId": "2161756884465430528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You catch him?",
+              "maleVariant": "",
+              "stringId": "2176659187822215168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could say so, yeah. \u0027Splained to him that illegal chrome cheatin\u0027 motherfuckers can fuck off to orbit.",
+              "maleVariant": "",
+              "stringId": "2176659314758631424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, and what\u0027d he say?",
+              "maleVariant": "",
+              "stringId": "2176659469377454080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nothin\u0027. Fucked off, actually. Good thing, too, \u0027cause nobody wanted to throw down with him.",
+              "maleVariant": "",
+              "stringId": "2176659666157420544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, I don\u0027t get it. You fight to test your own fucking strength... not your fucking chrome.",
+              "maleVariant": "",
+              "stringId": "2176659887096578048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, but what can you do? Decent sparrer\u0027s hard to find.",
+              "maleVariant": "",
+              "stringId": "2176660080068116480"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

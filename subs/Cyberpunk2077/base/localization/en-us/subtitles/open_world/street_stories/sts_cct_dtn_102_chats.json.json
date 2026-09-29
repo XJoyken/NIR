@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9846375Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_cct_dtn_102_chats.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heard Mike flatlined? Had the same sores as all those \u0022cured\u0022 gonks in the photos.",
+              "maleVariant": "",
+              "stringId": "1945942052525072384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here comes that medal for his \u0022lasting contribution to Biotechnica research.\u0022",
+              "maleVariant": "",
+              "stringId": "1947417355488694272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, fuck that. Shit, man... Out where they took the samples...",
+              "maleVariant": "",
+              "stringId": "1947417675195322368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. More than a few of those poor bastards.",
+              "maleVariant": "",
+              "stringId": "1947422216083050496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022More than a few\u0022? Heard there were over seventy!",
+              "maleVariant": "",
+              "stringId": "1947422430059663360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Subjects.\u0022",
+              "maleVariant": "",
+              "stringId": "1963321823447060480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah.",
+              "maleVariant": "",
+              "stringId": "1963322452928204800"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

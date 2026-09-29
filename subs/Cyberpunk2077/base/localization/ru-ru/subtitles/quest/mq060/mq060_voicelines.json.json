@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.4064912Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\quest\\mq060\\mq060_voicelines.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0436\u0430\u043B\u0443\u0439\u0441\u0442\u0430, \u043F\u043E\u043A\u0438\u043D\u044C\u0442\u0435 \u0442\u0435\u0440\u0440\u0438\u0442\u043E\u0440\u0438\u044E.",
+              "maleVariant": "",
+              "stringId": "4885937432890863624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E\u0433\u043E\u2026 \u041F\u0440\u043E\u0441\u0442\u043E \u043E\u0444\u0438\u0433\u0435\u0442\u044C\u2026",
+              "maleVariant": "\u041E\u0433\u043E\u2026 \u041F\u0440\u043E\u0441\u0442\u043E \u043E\u0445\u0440\u0435\u043D\u0435\u0442\u044C\u2026",
+              "stringId": "4885937498003238924"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E, \u0438\u043D\u0442\u0435\u0440\u0435\u0441\u043D\u043E.",
+              "maleVariant": "",
+              "stringId": "4885963297888563200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0425\u043C, \u0430 \u044D\u0442\u043E \u0447\u0442\u043E\u2026",
+              "maleVariant": "\u0422\u0430\u043A, \u0430 \u044D\u0442\u043E \u0447\u0442\u043E\u2026",
+              "stringId": "4886989726872924160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E\u0433\u043E!",
+              "maleVariant": "",
+              "stringId": "4886993918610010112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0421\u043E\u0445\u0440\u0430\u043D\u044F\u0439\u0442\u0435 \u0434\u0438\u0441\u0442\u0430\u043D\u0446\u0438\u044E. Hanare-nasai. Mantenga la distancia. Bao chi ju li.",
+              "maleVariant": "",
+              "stringId": "4886996808619683840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0411\u043B\u0430\u0433\u043E\u0434\u0430\u0440\u044E \u0437\u0430 \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u0447\u0435\u0441\u0442\u0432\u043E. Gokyouryoku-ni-kannsha-shimasu. Gracias por su cooperaci\u00F3n. Xie xie ni de he zuo.",
+              "maleVariant": "",
+              "stringId": "4887001122813669376"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

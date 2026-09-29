@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7497936Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_awf_chat_019.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thirty-first floor, great view, three bedroom, two bath...",
+              "maleVariant": "",
+              "stringId": "2156493044876091392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You got BD?",
+              "maleVariant": "",
+              "stringId": "2178036096271839232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All in the contract.",
+              "maleVariant": "",
+              "stringId": "2178036603866509312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nice. No limits?",
+              "maleVariant": "",
+              "stringId": "2178037757065228288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, I mean there\u0027s the usual NetWatch blockers, but you can get around those. Plus Trauma \u2013 platinum.",
+              "maleVariant": "",
+              "stringId": "2178037839189700608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, whose asshole did you have to kiss and for how long?",
+              "maleVariant": "",
+              "stringId": "2178038326953701376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hah, you think it was just one?",
+              "maleVariant": "",
+              "stringId": "2178038873203077120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hahaha.",
+              "maleVariant": "",
+              "stringId": "2178041556517449728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even gave me a pass to the Crystal Palace. Starting next year, if I keep my stats up. And they kept the interest flat.",
+              "maleVariant": "",
+              "stringId": "2178041733399638016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, yeah, enough. They raised mine. My last quarter was \u0022below expectations.\u0022",
+              "maleVariant": "",
+              "stringId": "2178042506493751296"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

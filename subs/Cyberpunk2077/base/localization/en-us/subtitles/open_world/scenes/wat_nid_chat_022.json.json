@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6775834Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_022.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Used to think Brick was fuckin\u0027 psycho.",
+              "maleVariant": "",
+              "stringId": "2156423008251011072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, he isn\u0027t? Boys said he did some fucked-up shit before becomin\u0027 boss.",
+              "maleVariant": "",
+              "stringId": "2170944424312029184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I heard he broke into a 6th Street spot and started yelling, said whoever licks the NUSA\u0027s butthole is a fuckin\u0027 braindead gonk.",
+              "maleVariant": "",
+              "stringId": "2170944770342109184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Course, after the lead stopped flyin\u0027, they had to get him a new trachea. Crazy fuck said it was worth it.",
+              "maleVariant": "",
+              "stringId": "2170957039553724416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, don\u0027t mean that. Sure, Brick had a couple gonk ideas in that head, but mostly he was sharp enough.",
+              "maleVariant": "",
+              "stringId": "2170957432258019328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jumpin\u0027 Militech though \u2013 that\u0027s some next-level gonk shit.",
+              "maleVariant": "",
+              "stringId": "2170957803504254976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now, Royce\u2026",
+              "maleVariant": "",
+              "stringId": "2170958471908540416"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0445562Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_008.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Ey, grandpa! Where Lars at? An\u0027 what\u0027re you doin\u0027 in his house?",
+              "maleVariant": "",
+              "stringId": "1963294577585594368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lars got that cyberpsychosis \u2013 Max Tac picked him up last week. Now I\u0027m here.",
+              "maleVariant": "",
+              "stringId": "1969389514669146112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The fuck...? He ain\u0027t comin\u0027 back?",
+              "maleVariant": "",
+              "stringId": "1969389843653574656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Far as I know, tried to eat the lady next door. So no, I\u0027d say he ain\u0027t.",
+              "maleVariant": "",
+              "stringId": "1969390122675453952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the hell...? Choom barely had any chrome! Just that one Kiroshi!",
+              "maleVariant": "",
+              "stringId": "1969390325897871360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Luck of the draw, kid. Luck of the draw.",
+              "maleVariant": "",
+              "stringId": "1969390486556491776"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5938329Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_008.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, hi! Back already? How\u2019s the piece? Handles well, huh?",
+              "maleVariant": "",
+              "stringId": "3263781867007582208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hitting an empty beer can is hardly a challenge.",
+              "maleVariant": "",
+              "stringId": "3278124590853169152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It does have a comfy grip...",
+              "maleVariant": "",
+              "stringId": "3385486701106733056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Comfort is key, of course, of course... It\u2019s so compact, it will fit in your purse! I hope it was as accurate as it was comfortable?",
+              "maleVariant": "",
+              "stringId": "3385490101076664320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I need to be sure I\u2019m able to hit a moving target before I spend my hard-earned cash.",
+              "maleVariant": "",
+              "stringId": "3385504741999419392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I think I didn\u2019t make myself clear. I want the target to be mobile and alive. Two-legged, if possible.",
+              "maleVariant": "",
+              "stringId": "3385510072976580608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We could fire up the target range...",
+              "maleVariant": "",
+              "stringId": "3386691352443396096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uhh... I think... that could be arranged.",
+              "maleVariant": "",
+              "stringId": "3386764570495721472"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

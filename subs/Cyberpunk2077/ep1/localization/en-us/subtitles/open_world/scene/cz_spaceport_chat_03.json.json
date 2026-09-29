@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5999188Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_spaceport_chat_03.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Boy, I really hope the Tycho Terminal construction continues forever.",
+              "maleVariant": "",
+              "stringId": "3266710311571849216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Same here. Less passengers, less overtime...",
+              "maleVariant": "",
+              "stringId": "3318983124381507584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then again, since I\u2019m home more often, electricity bills are through the roof.",
+              "maleVariant": "",
+              "stringId": "3318983327603924992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I feel you, I really do. Since Coleen moved out, all my bills effectively doubled.",
+              "maleVariant": "",
+              "stringId": "3318983713412784128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You guys had a fight?",
+              "maleVariant": "",
+              "stringId": "3318986794582056960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not exactly. It\u2019s just... since I have weekends off, we got to know each other well. Better than we wanted, really.",
+              "maleVariant": "",
+              "stringId": "3318986923967946752"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

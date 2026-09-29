@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6050405Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_luxor_heights_chat_04.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Moo... Moo. Hehe. Shame.",
+              "maleVariant": "",
+              "stringId": "3374282040388440064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But they don\u2019t sell glitter here. Tyger Claws stay away from Dogtown. So... that\u2019s a moot point.",
+              "maleVariant": "",
+              "stringId": "3374283199526293504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nothin\u2019 compares to that glitter high... You boost it an\u2019 two seconds later, everything is... full of stars... Like, all shiny an\u2019 cozy an\u2019 shit... Get it?",
+              "maleVariant": "",
+              "stringId": "3374285016297459712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not really.",
+              "maleVariant": "",
+              "stringId": "3374289269053280256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, girl. This shit ain\u2019t shit compared to the shit glitter is. Now, that\u2019s the shit. Shiiit. Twelve out of ten.",
+              "maleVariant": "",
+              "stringId": "3375083521165316096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "More proof that the shit we just boosted... is shit.",
+              "maleVariant": "",
+              "stringId": "3375104388582690816"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

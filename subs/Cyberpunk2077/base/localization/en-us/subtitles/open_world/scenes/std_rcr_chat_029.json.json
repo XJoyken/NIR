@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0345989Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_029.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good work, kid. You keep it up, could make shift lead.",
+              "maleVariant": "",
+              "stringId": "2167918149588766720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, not for me. Soon as I save up enough, I\u0027m goin\u0027 to college.",
+              "maleVariant": "",
+              "stringId": "2182257696601067520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "College? Eh, come on. Whaddaya need college for? Only thing you\u0027ll get is a mountain of debt.",
+              "maleVariant": "",
+              "stringId": "2182258314002616320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah. And a decent corp job.",
+              "maleVariant": "",
+              "stringId": "2182258729792360448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Pssh. You think all you need is a diploma, and suddenly it\u0027s raining eddies? Not in this world, son.",
+              "maleVariant": "",
+              "stringId": "2182258897447079936"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

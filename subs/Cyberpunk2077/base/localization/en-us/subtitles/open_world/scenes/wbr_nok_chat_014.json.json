@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6012306Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_nok_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No man, woman or child can escape themself.",
+              "maleVariant": "",
+              "stringId": "2159345535122120704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes \u2013 place metal where flesh once was. Yes \u2013 feign that you are meat no more.",
+              "maleVariant": "",
+              "stringId": "2196916705295527936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But nay \u2013 no kind of chrome can stand in for your soul!",
+              "maleVariant": "",
+              "stringId": "2196917335061884928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Metal\u2026 rusts. Meat\u2026 rots. While the soul ever calls \u2013 desperately, plaintively \u2013 \u0022Be warned! Treeeemble!\u0022",
+              "maleVariant": "",
+              "stringId": "2196917606970224640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes, I say unto you, this city bathes in rust, luxuriates in rot.",
+              "maleVariant": "",
+              "stringId": "2196918519952764928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So be waaarned! And tremble!",
+              "maleVariant": "",
+              "stringId": "2196920029096898560"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

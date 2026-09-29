@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6156040Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_golden_pacific_chat_003.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just look at that hotel. Meant to symbolize everything great about America.",
+              "maleVariant": "",
+              "stringId": "3263435729569947648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You should be happy, though \u2013 we finally live in an apartment in a gated neighborhood. Just like you always wanted.",
+              "maleVariant": "",
+              "stringId": "3318753818192109568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Instead, it\u2019s the worst and the scummiest. Us.",
+              "maleVariant": "",
+              "stringId": "3318773957830631424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "To be fair, you did say our lives are gonna change when you took that start-up loan.",
+              "maleVariant": "",
+              "stringId": "3318775819766063104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Celebrities rubbing elbows with businesspeople, politicians making deals... The best and brightest from the entire world!",
+              "maleVariant": "",
+              "stringId": "3318796350884143104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, honey. We don\u2019t \u201Clive.\u201D We survive. And this is not a North Oak penthouse, but a fucking squat.",
+              "maleVariant": "",
+              "stringId": "3318797336830795776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Suuure, blame me for the international crisis and raising the fucking interest rates.",
+              "maleVariant": "",
+              "stringId": "3318797803472281600"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6396166Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\bls_ina_se1_ripperdoc_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wanna get an implant.",
+              "maleVariant": "",
+              "stringId": "1935685493203578880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Recommend any specific implants?",
+              "maleVariant": "",
+              "stringId": "1935685493220356104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wanna get myself chipped.",
+              "maleVariant": "",
+              "stringId": "1935685493270687748"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Straight to the point. I like it.",
+              "maleVariant": "",
+              "stringId": "1935685493270687756"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Recommend any chrome in particular?",
+              "maleVariant": "You recommend any chrome in particular?",
+              "stringId": "1935685493321019396"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, y\u0027know, cyberimplantation is like buying shoes \u2013 everyone needs somethin\u0027 different. A netrunner won\u0027t have the same needs as a solo.",
+              "maleVariant": "",
+              "stringId": "1935685493321019404"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But...! If you spend a lotta time in the Badlands, it\u0027s worth investing in cloaking gear. Holoskin, active camo \u2013 what have you.",
+              "maleVariant": "",
+              "stringId": "1976512165255106560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Compared to the city, surrounding area might look deserted... but less folk doesn\u0027t mean you\u0027ll be safer.",
+              "maleVariant": "",
+              "stringId": "1976518681693573120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here\u0027s what I recommend \u2013 move quietly, don\u0027t draw too much attention, else things can get real ugly, real quick.",
+              "maleVariant": "",
+              "stringId": "1976522523105611776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know. I was raised by the Bakkers.",
+              "maleVariant": "",
+              "stringId": "1976524114894311424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, well I don\u0027t have to tell you, then.",
+              "maleVariant": "",
+              "stringId": "1976527848965722112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I want to change my appearance.",
+              "maleVariant": "",
+              "stringId": "3378317372547682304"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027d like to use your services.",
+              "maleVariant": "",
+              "stringId": "3378318216928186368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Straight to the point. I like it.",
+              "maleVariant": "",
+              "stringId": "3378318693736665088"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

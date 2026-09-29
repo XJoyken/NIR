@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3041566Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q306\\q306_post_spaceport.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m sorry...",
+              "maleVariant": "",
+              "stringId": "1641980741753004032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Express condolences] Sorry. Damn sorry.",
+              "maleVariant": "",
+              "stringId": "3633914104005713920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Express condolences] Through hardships\u2026 to the stars.",
+              "maleVariant": "",
+              "stringId": "3633917854921449472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Express condolences] History\u0027ll remember.",
+              "maleVariant": "",
+              "stringId": "3633917963755249664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Express condolences] Night City\u0027ll never forget\u2026",
+              "maleVariant": "",
+              "stringId": "3633918126443913216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Express condolences] The family \u2013 you\u0027ll forever be in their hearts.",
+              "maleVariant": "",
+              "stringId": "3633918358254706688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Deliver Dotty\u0027s letter]",
+              "maleVariant": "",
+              "stringId": "3633991697572749312"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

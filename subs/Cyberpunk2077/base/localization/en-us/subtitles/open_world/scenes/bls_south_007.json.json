@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6351019Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_007.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hold on, sweetpie, let me just catch my breath...",
+              "maleVariant": "",
+              "stringId": "1973556380106268672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Is it true their farms are inside, like, these ginormous domes?!",
+              "maleVariant": "",
+              "stringId": "1974972641759272960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So? What is it like, huh? Huh?!",
+              "maleVariant": "",
+              "stringId": "1974972818054258688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s true.",
+              "maleVariant": "",
+              "stringId": "1974978067527704576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And that they look just like like the ones on the moon?!",
+              "maleVariant": "",
+              "stringId": "1974979230524317696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sweetheart, I haven\u0027t been to the moon, so I wouldn\u0027t know.",
+              "maleVariant": "",
+              "stringId": "1974980262390210560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And, and, and that we\u0027re gonna go there and work for them?!",
+              "maleVariant": "",
+              "stringId": "1974982278592143360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ll see.",
+              "maleVariant": "",
+              "stringId": "1974982756558249984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Saul says we will!",
+              "maleVariant": "",
+              "stringId": "1974984133766356992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And I\u0027m saying I\u0027m dead tired and need to get me some proper rest.",
+              "maleVariant": "",
+              "stringId": "1974985909181685760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You can tell me everything on the way! Come on!",
+              "maleVariant": "",
+              "stringId": "1974986929169309696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh... guess I\u0027m not gettin\u0027 outta this one, huh?",
+              "maleVariant": "",
+              "stringId": "1974987982895915008"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

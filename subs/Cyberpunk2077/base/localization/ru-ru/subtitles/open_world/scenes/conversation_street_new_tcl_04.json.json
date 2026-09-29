@@ -1,0 +1,45 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.9566095Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\conversation_street_new_tcl_04.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u304A\u3058\u3044\u3061\u3083\u3093\u304C\u66F8\u3044\u305F\u4FF3\u53E5\u3092\u30BF\u30C8\u30A5\u30FC\u306B\uFF1F \u3069\u3053\u306B\u5165\u308C\u308B\u306E\uFF1F\u0022 t=\u0022\u0422\u0432\u043E\u0439 \u0434\u0435\u0434 \u043D\u0430\u043F\u0438\u0441\u0430\u043B \u0445\u0430\u0439\u043A\u0443? \u0418 \u0433\u0434\u0435 \u0442\u044B \u0435\u0433\u043E \u0445\u043E\u0447\u0435\u0448\u044C \u043D\u0430\u0431\u0438\u0442\u044C?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539304640684048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u307E\u3042\u3001\u307E\u305A\u306F\u805E\u3051\u3088\u2026 \u300C\u7720\u308B\u86C7 \u982D\u3092\u3042\u3052\u308C\u3070 \u96EB\u3057\u305F\u305F\u308B\u300D\u0022 t=\u0022\u0422\u044B \u043F\u043E\u0441\u043B\u0443\u0448\u0430\u0439: \u00AB\u0421\u043F\u044F\u0449\u0438\u0439 \u0432\u0435\u043B\u0438\u043A\u0430\u043D. \u041F\u0440\u0438\u043B\u0438\u0432 \u043F\u0440\u0438\u0431\u043B\u0438\u0436\u0430\u0435\u0442\u0441\u044F. \u0420\u043E\u0441\u0430 \u043D\u0430 \u0441\u0442\u0435\u0431\u043B\u0435\u00BB.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539304640684060"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3082\u3063\u3068\u77ED\u304F\u3067\u304D\u306A\u304B\u3063\u305F\u306E\uFF1F \u5165\u308C\u308B\u5834\u6240\u304C\u306A\u3044\u3068\u601D\u3046\u3051\u3069\u2026\u0022 t=\u0022\u0410 \u0442\u0432\u043E\u0439 \u0434\u0435\u0434 \u043D\u0438\u0447\u0435\u0433\u043E \u043A\u043E\u0440\u043E\u0447\u0435 \u043D\u0435 \u043D\u0430\u043F\u0438\u0441\u0430\u043B? \u0410 \u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u043C\u0435\u0441\u0442\u0430 \u043D\u0435 \u0445\u0432\u0430\u0442\u0438\u0442\u044C\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276539304640684072"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

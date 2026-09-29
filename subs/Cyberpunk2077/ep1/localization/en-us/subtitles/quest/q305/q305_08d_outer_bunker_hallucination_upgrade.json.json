@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.3276754Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\quest\\q305\\q305_08d_outer_bunker_hallucination_upgrade.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "By the time you wake up, it\u0027ll be over and done with.",
+              "maleVariant": "",
+              "stringId": "3092691335650172928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit, feelin\u0027... dizzy\u2026",
+              "maleVariant": "",
+              "stringId": "3092933557880578048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think I might be scared... What if I\u0027m no\u2026 better?",
+              "maleVariant": "",
+              "stringId": "3092935075648200704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anesthetic\u0027s kicking in.",
+              "maleVariant": "",
+              "stringId": "3092935481942040576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, So Mi, now just lie back and close your eyes.",
+              "maleVariant": "",
+              "stringId": "3092935713366958080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Seein\u0027 this, doc? So... beautiful...",
+              "maleVariant": "",
+              "stringId": "3092935874495340544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now count down for me, start at ten.",
+              "maleVariant": "",
+              "stringId": "3092936018930393088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ten... N-nine... Eight--",
+              "maleVariant": "",
+              "stringId": "3092936140867198976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Patient\u0027s fully sedated.",
+              "maleVariant": "",
+              "stringId": "3092936265136037888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s begin.",
+              "maleVariant": "",
+              "stringId": "3092936474431807488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm, again, weird\u2026",
+              "maleVariant": "",
+              "stringId": "3343221753915662340"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

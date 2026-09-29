@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9536976Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_031.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, I don\u0027t like it. Them payin\u0027 us by the hour, not by the job.",
+              "maleVariant": "",
+              "stringId": "2161828539552313344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, what\u0027s your deal? Job\u0027s gonna stretch out for months. Gig of a lifetime!",
+              "maleVariant": "",
+              "stringId": "2211336622489051136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, and you know who\u0027s buildin\u0027 it? Asukaga \u0026 Finch. Finance.",
+              "maleVariant": "",
+              "stringId": "2211337528441937920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An\u0027 if someone\u0027s in finance and starts buildin\u0027 all a sudden, means somethin\u0027 stinks.",
+              "maleVariant": "",
+              "stringId": "2211337954600001536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even if it does, so what? You got a gig? You got one.",
+              "maleVariant": "",
+              "stringId": "2211338584500576256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Rather know my hands weren\u0027t launderin\u0027 someone else\u0027s eddies.",
+              "maleVariant": "",
+              "stringId": "2211338801127989248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even got insurance... Fuckin\u0027 luxury investment. Nah, total front.",
+              "maleVariant": "",
+              "stringId": "2211339086357438464"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

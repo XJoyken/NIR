@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6766309Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_024.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, can you imagine?! He was livin\u0027 on that boat! The whole time! I walked right over \u0027im!",
+              "maleVariant": "",
+              "stringId": "2156427882250362880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, you didn\u0027t know? Choom was there for ages, ever since Saburo dumped him. Y\u0027know, after that tower fell.",
+              "maleVariant": "",
+              "stringId": "2170890123594153984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Saw him a few times when he went out on shore.",
+              "maleVariant": "",
+              "stringId": "2170890338862612480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No way!!! What\u0027d he look like?",
+              "maleVariant": "",
+              "stringId": "2170890524888383488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whattaya think? Like a machine. I mean, you look at him and you think \u2013 shit. It\u0027s actually possible.",
+              "maleVariant": "",
+              "stringId": "2170890780187279360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You can actually reach that level, y\u0027know? You\u0027re not meat anymore.",
+              "maleVariant": "",
+              "stringId": "2170891365896667136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All that gunk, those... fluids, feelings. Gone. You can be a perfect machine... like Smasher.",
+              "maleVariant": "",
+              "stringId": "2170891584956776448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Like Smasher.",
+              "maleVariant": "",
+              "stringId": "2170891771519418368"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

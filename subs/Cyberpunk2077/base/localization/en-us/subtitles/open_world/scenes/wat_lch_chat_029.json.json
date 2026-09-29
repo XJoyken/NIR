@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7035455Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_lch_chat_029.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And don\u0027t down every drink they buy you. Even if you do have a fancy filter implant.",
+              "maleVariant": "",
+              "stringId": "2156541085661556736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But... the bar\u0027s gotta make some eds. The boss said we have to get clients to drink.",
+              "maleVariant": "",
+              "stringId": "2172254098906923008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And she\u0027s right. You go to the bathroom with your drink, dump it down the toilet, pour in juice instead.",
+              "maleVariant": "",
+              "stringId": "2172254557377904640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even if it\u0027s Chateau Piquette?",
+              "maleVariant": "",
+              "stringId": "2172254697216000000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look, this is a gig like any other, mostly. You drink on the job anywhere else?",
+              "maleVariant": "",
+              "stringId": "2172255166759944192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But \u2013 but Chateau Piquette!",
+              "maleVariant": "",
+              "stringId": "2172255484570746880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, maybe one.",
+              "maleVariant": "",
+              "stringId": "2172255827882917888"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

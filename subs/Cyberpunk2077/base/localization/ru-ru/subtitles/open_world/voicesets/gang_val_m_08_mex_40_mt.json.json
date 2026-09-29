@@ -1,0 +1,417 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.7633893Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\voicesets\\gang_val_m_08_mex_40_mt.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Aqu\u00ED te vas a sentar en la mera mazacuata, \u00BFc\u00F3mo la ves?\u0022 t=\u0022\u0426\u0435\u043D\u0438 \u0431\u0440\u0430\u0442\u0443\u0445 \u0438 \u0441\u0441\u044B \u043D\u0430 \u0448\u043B\u044E\u0445.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Aqu\u00ED te vas a sentar en la mera mazacuata.\u0022 t=\u0022\u0426\u0435\u043D\u0438 \u0431\u0440\u0430\u0442\u0443\u0445 \u0438 \u0441\u0441\u044B \u043D\u0430 \u0448\u043B\u044E\u0445.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588010883473412"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9 dijiste de mi jefecita? Ya te carg\u00F3 la chingada.\u0022 t=\u0022\u0421\u043A\u0430\u0436\u0435\u0448\u044C \u0447\u0435\u0433\u043E \u043F\u0440\u043E \u043C\u043E\u044E \u043C\u0430\u043C\u043A\u0443, \u0438 \u044F \u0442\u0435\u0431\u044F \u0432\u044B\u0435\u0431\u0443.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588010900250628"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Mira, se acab\u00F3 el paseo. A la chingada, \u00F3rale.\u0022 t=\u0022\u0412\u0441\u0451, \u0445\u043E\u0440\u043E\u0448 \u0437\u0434\u0435\u0441\u044C \u043E\u0442\u0438\u0440\u0430\u0442\u044C\u0441\u044F. \u0423\u0445\u043E\u0434\u0438 \u0434\u0430\u0432\u0430\u0439.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588010984136704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Aguas, mu\u00F1eca. F\u00EDjate por d\u00F3nde andas.\u0022 t=\u0022\u0413\u043B\u0430\u0437\u0430 \u0440\u0430\u0437\u0443\u0439, \u043A\u0443\u043A\u043B\u0430. \u0421\u043C\u043E\u0442\u0440\u0438, \u043A\u0443\u0434\u0430 \u043F\u0440\u0451\u0448\u044C.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Aguas, mu\u00F1eco. F\u00EDjate por d\u00F3nde andas.\u0022 t=\u0022\u0413\u043B\u0430\u0437\u0430 \u0440\u0430\u0437\u0443\u0439, \u043A\u0443\u043A\u043B\u0430. \u0421\u043C\u043E\u0442\u0440\u0438, \u043A\u0443\u0434\u0430 \u043F\u0440\u0451\u0448\u044C.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011000913924"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022No me provoques, g\u00FCey.\u0022 t=\u0022\u041D\u0435 \u0431\u0435\u0441\u0438 \u043C\u0435\u043D\u044F, \u0443\u0451\u0431\u0438\u0449\u0435.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022No me provoques, culero.\u0022 t=\u0022\u041D\u0435 \u0431\u0435\u0441\u0438 \u043C\u0435\u043D\u044F, \u0443\u0451\u0431\u0438\u0449\u0435.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011051245572"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Qu\u00EDtame esa mierda de la pinche vista.\u0022 t=\u0022\u0422\u044B \u044D\u0442\u0443 \u0445\u0435\u0440\u043D\u044E \u043B\u0443\u0447\u0448\u0435 \u0443\u0431\u0435\u0440\u0438.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011068022788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Est\u00E1s a punto de despertar a la bestia.\u0022 t=\u0022\u041D\u0435 \u0431\u0443\u0434\u0438 \u0432\u043E \u043C\u043D\u0435 \u0437\u0432\u0435\u0440\u044F.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011135131652"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Alivi\u00E1nate, mu\u00F1eca.\u0022 t=\u0022\u041B\u0435\u0433\u0447\u0435, \u043A\u0440\u043E\u0448\u043A\u0430.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Alivi\u00E1nate, mu\u00F1eco.\u0022 t=\u0022\u041B\u0435\u0433\u0447\u0435, \u043C\u0430\u043B\u044B\u0448.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011151908868"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Chingado, en una celda ya hubieras valido madres, me cae.\u0022 t=\u0022\u0421\u0443\u043A\u0430, \u0432 \u043A\u0430\u043C\u0435\u0440\u0435 \u044F \u0431\u044B \u0442\u0435\u0431\u0435 \u0443\u0441\u0442\u0440\u043E\u0438\u043B.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011185463300"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Je. En el hoyo no ser\u00EDas m\u00E1s que otra pinche cucaracha.\u0022 t=\u0022\u0425\u0430-\u0445\u0430! \u0412 \u0442\u044E\u0440\u044C\u043C\u0435 \u0442\u0435\u0431\u044F \u0431\u044B \u0441\u0440\u0430\u0437\u0443 \u043F\u043E \u0440\u0443\u043A\u0430\u043C \u043F\u0443\u0441\u0442\u0438\u043B\u0438.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011370012676"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQui\u00E9n anda ah\u00ED?\u0022 t=\u0022\u041A\u0442\u043E \u0437\u0434\u0435\u0441\u044C?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011403567108"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Ey!\u0022 t=\u0022\u042D\u0439!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011420344324"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022No, pues hay que saber decir hasta aqu\u00ED.\u0022 t=\u0022\u0413\u043B\u0430\u0432\u043D\u043E\u0435\u00A0\u2014 \u0432\u043E\u0432\u0440\u0435\u043C\u044F \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u0438\u0442\u044C\u0441\u044F.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011470675972"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Va, a la chingada.\u0022 t=\u0022\u041A\u043E\u0440\u043E\u0447\u0435, \u0432\u0441\u0451, \u043D\u0430\u0445\u0443\u0439.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011487453188"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Igual te voy a encontrar, mierdita!\u0022 t=\u0022\u042F \u0442\u0435\u0431\u044F \u0432\u0441\u0451 \u0440\u0430\u0432\u043D\u043E \u043D\u0430\u0439\u0434\u0443, \u0441\u0443\u043A\u0430!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Igual te voy a encontrar, mierdita!\u0022 t=\u0022\u042F \u0442\u0435\u0431\u044F \u0432\u0441\u0451 \u0440\u0430\u0432\u043D\u043E \u043D\u0430\u0439\u0434\u0443, \u0441\u0443\u0447\u0451\u043D\u044B\u0448!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011537784836"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Sal, chingada madre, pinche perra sarnosa!\u0022 t=\u0022\u0412\u044B\u043B\u0435\u0437\u0430\u0439, \u0441\u0441\u044B\u043A\u043B\u043E \u0442\u044B \u0451\u0431\u0430\u043D\u043E\u0435!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Sal, chingada madre, pinche perro sarnoso!\u0022 t=\u0022\u0412\u044B\u043B\u0435\u0437\u0430\u0439, \u0441\u0441\u044B\u043A\u043B\u043E \u0442\u044B \u0451\u0431\u0430\u043D\u043E\u0435!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011554562052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1La pelona escogi\u00F3 a otro!\u0022 t=\u0022\u041A\u043E\u0441\u0442\u043B\u044F\u0432\u0430\u044F \u0437\u0430 \u043D\u0430\u0448\u0438\u043C \u043F\u0440\u0438\u0448\u043B\u0430!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011571339268"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFEh? Ah, bueno.\u0022 t=\u0022\u0427\u0435\u0433\u043E? \u0410, \u043B\u0430\u0434\u043D\u043E.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011604893700"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Ah\u00ED te va la reata!\u0022 t=\u0022\u0421\u0435\u0439\u0447\u0430\u0441 \u0431\u0443\u0434\u0435\u0442 \u0431\u043E\u043B\u044C\u043D\u043E!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011655225344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00D3rale, prep\u00E1rate, culera, ya te cay\u00F3 la verga!\u0022 t=\u0022\u041F\u0440\u0438\u0433\u043E\u0442\u043E\u0432\u044C\u0441\u044F, \u0441\u0435\u0439\u0447\u0430\u0441 \u0441\u0432\u0435\u0440\u0448\u0438\u0442\u0441\u044F \u043F\u0440\u0430\u0432\u043E\u0441\u0443\u0434\u0438\u0435!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Prep\u00E1rate, culero, ya te cay\u00F3 la reata!\u0022 t=\u0022\u041F\u0440\u0438\u0433\u043E\u0442\u043E\u0432\u044C\u0441\u044F, \u0441\u0435\u0439\u0447\u0430\u0441 \u0441\u0432\u0435\u0440\u0448\u0438\u0442\u0441\u044F \u043F\u0440\u0430\u0432\u043E\u0441\u0443\u0434\u0438\u0435!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011655225360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Di AAAAH!\u0022 t=\u0022\u0421\u043A\u0430\u0436\u0438 \u00AB\u0410-\u0410-\u0410\u00BB!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011688779780"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Te voy a sacar el puto coraz\u00F3n!\u0022 t=\u0022\u0412\u044B\u0440\u0432\u0443 \u0442\u0435\u0431\u0435 \u0441\u0435\u0440\u0434\u0446\u0435!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011739111428"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00C1guilas aztecas, a volar!\u0022 t=\u0022\u041B\u0435\u0442\u0438\u0442\u0435, \u0430\u0446\u0442\u0435\u043A\u0441\u043A\u0438\u0435 \u043E\u0440\u043B\u044B!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011739111444"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Estense al tiro, hijos de la chingada!\u0022 t=\u0022\u041D\u0435 \u0441\u043F\u0430\u0442\u044C, \u0443\u0440\u043E\u0434\u044B!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011772665860"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Te vas a la chingada conmigo!\u0022 t=\u0022\u042F \u0442\u0435\u0431\u044F \u0441 \u0441\u043E\u0431\u043E\u0439 \u0437\u0430\u0431\u0435\u0440\u0443!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011789443076"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00BFQu\u00E9, traes ganas de bronca?!\u0022 t=\u0022\u0427\u0435\u0433\u043E \u044D\u0442\u043E \u0442\u044B \u043C\u0443\u0442\u0438\u0448\u044C?!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011856551940"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00D3rale pinche culera!\u0022 t=\u0022\u041F\u0441\u0438\u0445\u043E\u043F\u0430\u0442\u043A\u0430 \u0434\u043E\u043B\u0431\u0430\u043D\u0430\u044F!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00D3rale pinche culero!\u0022 t=\u0022\u0414\u043E\u043B\u0431\u0430\u043D\u044B\u0439 \u043F\u0441\u0438\u0445!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011856551956"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Pura pinche lengua.\u0022 t=\u0022\u0410\u043B\u0451, \u0431\u043B\u044F\u0434\u044C.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011873329156"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9? Pinche culera hija de la chingada\u2026 \u00BFQu\u00E9 pedo?\u0022 t=\u0022\u0427\u0442\u043E \u0442\u044B \u0441\u0435\u0439\u0447\u0430\u0441 \u0441\u043A\u0430\u0437\u0430\u043B, \u0433\u043E\u0432\u043D\u043E\u0435\u0434? \u041F\u043E\u0432\u0442\u043E\u0440\u0438!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9? Pinche culero hijo de la chingada\u2026 \u00BFQu\u00E9 pedo?\u0022 t=\u0022\u0427\u0442\u043E \u0442\u044B \u0441\u0435\u0439\u0447\u0430\u0441 \u0441\u043A\u0430\u0437\u0430\u043B, \u0433\u043E\u0432\u043D\u043E\u0435\u0434? \u041F\u043E\u0432\u0442\u043E\u0440\u0438!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588011923660804"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9? \u00A1Pero si acabas de salir!\u0022 t=\u0022\u0427\u0435\u0433\u043E?! \u041D\u043E \u0442\u044B \u0436\u0435 \u0442\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u043E \u0432\u044B\u0448\u0435\u043B!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011940438020"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Usa tu pinche cabeza! \u00A1La cabeza, animal!\u0022 t=\u0022\u041D\u0443 \u043D\u0435 \u0442\u0443\u043F\u0438! \u0413\u043E\u043B\u043E\u0432\u043E\u0439 \u0434\u0443\u043C\u0430\u0439!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588011990769668"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Se la estoy dejando ir doblada!\u0022 t=\u0022\u0421\u0437\u0430\u0434\u0438 \u0437\u0430\u0445\u043E\u0436\u0443!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012024324100"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Tenemos pinches granadas!\u0022 t=\u0022\u041D\u0430\u0440\u043E\u0434, \u0442\u0443\u0442 \u0433\u0440\u0430\u043D\u0430\u0442\u044B!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012041101316"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFHola? \u00A1Hola! Carajo, \u00BFqu\u00E9 chingados hice para tener un hijo as\u00ED?\u0022 t=\u0022\u0410\u043B\u043B\u043E? \u0410\u043B\u043B\u043E!.. \u0411\u043B\u044F\u0434\u044C, \u043F\u043E\u0441\u043B\u0430\u043B \u0436\u0435 \u0431\u043E\u0433 \u0441\u044B\u043D\u043E\u0447\u043A\u0430\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012057878532"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9 chingados pasa?\u0022 t=\u0022\u0427\u0451 \u0437\u0430 \u0445\u0443\u0439\u043D\u044F?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012074655748"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Te vienes conmigo, pinche pendeja! \u00A1Mu\u00E9vete!\u0022 t=\u0022\u0410 \u043D\u0443 \u043F\u0438\u0437\u0434\u0443\u0439 \u0437\u0430 \u043C\u043D\u043E\u0439, \u0447\u0443\u043C\u0431\u0430! \u0411\u044B\u0441\u0442\u0440\u043E!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Te vienes conmigo, pinche pendejo! \u00A1Mu\u00E9vete!\u0022 t=\u0022\u0410 \u043D\u0443 \u043F\u0438\u0437\u0434\u0443\u0439 \u0437\u0430 \u043C\u043D\u043E\u0439, \u0447\u0443\u043C\u0431\u0430! \u0411\u044B\u0441\u0442\u0440\u043E!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "1805588012158541824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Recarga esa mierda y v\u00E1monos.\u0022 t=\u0022\u0417\u0430\u0440\u044F\u0436\u0430\u0439 \u043F\u0443\u0448\u043A\u0443 \u0438 \u043F\u043E\u0448\u043B\u0438.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012175319044"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9 chingados ves? \u00A1Ve a ver qu\u00E9 pedo!\u0022 t=\u0022\u0425\u0443\u043B\u0438 \u0441\u0442\u043E\u0438\u0448\u044C \u043F\u044F\u043B\u0438\u0448\u044C\u0441\u044F?! \u0418\u0434\u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u044C!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012225650692"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Y entonces cay\u00F3 la implacable mano del Se\u00F1or!\u0022 t=\u0022\u0420\u0443\u043A\u0430 \u0413\u043E\u0441\u043F\u043E\u0434\u0430 \u043F\u043E\u043A\u0430\u0440\u0430\u0435\u0442 \u0442\u0435\u0431\u044F!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012242427908"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Agh\u2026 agh\u2026 agh\u2026 puta\u2026 madre\u2026\u0022 t=\u0022\u0423-\u0443-\u0443\u2026 \u041E-\u043E-\u043E\u2026 \u043E\u0442\u044A\u0435\u0431\u0438\u0441\u044C\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1805588012292759556"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFDe qu\u00E9 chingados hablas? No, no voy a o\u00EDr esas pendejadas. \u00A1Pedazo de mierda sin cerebro!\u0022 t=\u0022\u0427\u0442\u043E \u0437\u0430 \u0445\u0443\u0439\u043D\u044E \u0442\u044B \u043D\u0435\u0441\u0451\u0448\u044C? \u0415\u0431\u0430\u043B\u043E \u0437\u0430\u0432\u0430\u043B\u0438! \u0422\u0443\u043F\u043E\u0440\u044B\u043B\u044B\u0439, \u0431\u043B\u044F\u0434\u044C!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1867607286192136192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00BFTe agarraron OTRA VEZ?! \u00A1Me lleva la puta chingada! \u00A1Tienes caca en la cabeza!\u0022 t=\u0022\u0422\u0435\u0431\u044F \u0447\u0442\u043E, \u043E\u043F\u044F\u0442\u044C \u043F\u043E\u0432\u044F\u0437\u0430\u043B\u0438?! \u041D\u0443 \u0451\u0431\u0430\u043D\u044B\u0439 \u0442\u044B \u043D\u0430\u0445\u0443\u0439! \u0412\u043E\u043E\u0431\u0449\u0435 \u043C\u043E\u0437\u0433\u043E\u0432 \u043D\u0435\u0442!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1867607949361930240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9 fue eso?\u0022 t=\u0022\u042D\u0442\u043E \u0447\u0442\u043E?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002625052516352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Carajo!\u0022 t=\u0022\u0411\u043B\u044F!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002625371283460"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00D3rale!\u0022 t=\u0022\u0414\u0430\u0432\u0430\u0439!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002625471946756"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Todav\u00EDa respira! \u00A1Tengan cuidado!\u0022 t=\u0022\u0415\u0449\u0451 \u0434\u044B\u0448\u0438\u0442! \u0411\u0443\u0434\u044C\u0442\u0435 \u043E\u0441\u0442\u043E\u0440\u043E\u0436\u043D\u044B!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002625639718916"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00D3pticas de mierda\u2026\u0022 t=\u0022\u0413\u0430\u043B\u0438\u043C\u0430\u044F \u043E\u043F\u0442\u0438\u043A\u0430\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002625690050564"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9 pasa? Yo no llam\u00E9 a nadie, lo juro.\u0022 t=\u0022\u0412 \u0447\u0451\u043C \u0434\u0435\u043B\u043E? \u041D\u0438\u043A\u043E\u0433\u043E \u044F \u043D\u0435 \u0437\u0432\u0430\u043B, \u0447\u0435\u0441\u0442\u043D\u043E.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002625891377156"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Al suelo! \u00A1\u00BFCu\u00E1ntas veces voy a tener que repetirlo?!\u0022 t=\u0022\u0421\u043A\u043E\u043B\u044C\u043A\u043E \u0440\u0430\u0437 \u0432\u0430\u043C \u043F\u043E\u0432\u0442\u043E\u0440\u044F\u0442\u044C, \u043D\u0435 \u0432\u044B\u0441\u043E\u0432\u044B\u0432\u0430\u0439\u0442\u0435\u0441\u044C!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002626210144260"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00BFSabes qui\u00E9n carajo soy?!\u0022 t=\u0022\u0414\u0430 \u0442\u044B \u0445\u043E\u0442\u044C \u0437\u043D\u0430\u0435\u0448\u044C, \u043A\u0442\u043E \u044F?!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002626310807556"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1\u00BFQu\u00E9 chingados quieres?!\u0022 t=\u0022\u0422\u0435\u0431\u0435 \u043A\u0430\u043A\u043E\u0433\u043E \u0445\u0443\u044F \u043D\u0430\u0434\u043E?!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002626411470852"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Le di!\u0022 t=\u0022\u041F\u043E\u043F\u0430\u043B!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002626797346816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Est\u00E1 cansada! \u00A1Sigan presionando!\u0022 t=\u0022\u041C\u044B \u0435\u0451 \u0438\u0437\u043C\u043E\u0442\u0430\u043B\u0438! \u041D\u0435 \u043E\u0442\u0441\u0442\u0443\u043F\u0430\u0442\u044C!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Est\u00E1 cansado! \u00A1Sigan presionando!\u0022 t=\u0022\u041C\u044B \u0435\u0433\u043E \u0438\u0437\u043C\u043E\u0442\u0430\u043B\u0438! \u041D\u0435 \u043E\u0442\u0441\u0442\u0443\u043F\u0430\u0442\u044C!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "2235002627082559492"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Entendido!\u0022 t=\u0022\u041F\u043E\u043D\u044F\u043B!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627149668356"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Deja de esconderte como una puta y pelea!\u0022 t=\u0022\u0414\u0435\u0440\u0438\u0441\u044C, \u0430 \u043D\u0435 \u043F\u0440\u044F\u0447\u044C\u0441\u044F, \u043A\u0430\u043A \u0441\u0441\u044B\u043A\u043B\u043E!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Deja de esconderte como una gallina y pelea!\u0022 t=\u0022\u0414\u0435\u0440\u0438\u0441\u044C, \u0430 \u043D\u0435 \u043F\u0440\u044F\u0447\u044C\u0441\u044F, \u043A\u0430\u043A \u0441\u0441\u044B\u043A\u043B\u043E!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "2235002627233554436"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Recargando!\u0022 t=\u0022\u041F\u0435\u0440\u0435\u0437\u0430\u0440\u044F\u0436\u0430\u044E\u0441\u044C!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627300663296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Mierda, creo que se volvieron locos!\u0022 t=\u0022\u0427\u0451\u0440\u0442! \u042D\u0442\u043E \u043F\u043E\u0445\u043E\u0436\u0435 \u043D\u0430 \u043F\u0441\u0438\u0445\u043E\u0437!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627350994944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1No veo nada! \u00A1Mierda, ay\u00FAdenme!\u0022 t=\u0022\u041D\u0438 \u0445\u0435\u0440\u0430 \u043D\u0435 \u0432\u0438\u0436\u0443! \u041F\u043E\u043C\u043E\u0433\u0438\u0442\u0435!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627451658244"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Me cans\u00E9 de tus pinches trucos!\u0022 t=\u0022\u0427\u0442\u043E \u0442\u044B \u0442\u0430\u043C \u043C\u0443\u0445\u043B\u044E\u0435\u0448\u044C?!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627501989892"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Listo para reventar cosas!\u0022 t=\u0022\u041F\u043E\u0440\u0430 \u0431\u0438\u0442\u044C \u0435\u0431\u0430\u043B\u0430!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627552321540"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Llama a los muchachos! \u00A1Nos est\u00E1n chingando!\u0022 t=\u0022\u0417\u043E\u0432\u0438\u0442\u0435 \u043F\u0430\u0440\u043D\u0435\u0439, \u043F\u043E\u043A\u0430 \u043D\u0430\u0441 \u0442\u0443\u0442 \u043D\u0435 \u043F\u0435\u0440\u0435\u0431\u0438\u043B\u0438!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627619430404"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Ven aqu\u00ED, carajo!\u0022 t=\u0022\u041D\u0443, \u0434\u0430\u0432\u0430\u0439!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627669762052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Con esto deber\u00EDa bastar!\u0022 t=\u0022\u0412\u043E\u0442 \u044D\u0442\u043E \u0440\u0435\u0448\u0438\u0442 \u043F\u0440\u043E\u0431\u043B\u0435\u043C\u0443!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627753648132"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Los cubro, cabrones!\u0022 t=\u0022\u041F\u0440\u0438\u043A\u0440\u044B\u0432\u0430\u044E \u0432\u0430\u0441, \u0441\u0443\u043A\u0438!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627803979780"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Madres! \u00A1Nos est\u00E1n aniquilando!\u0022 t=\u0022\u0411\u043B\u044F\u0434\u044C! \u041D\u0430\u0441 \u0442\u0430\u043A \u0432\u0441\u0435\u0445 \u043F\u0435\u0440\u0435\u0431\u044C\u044E\u0442!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2235002627854311428"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

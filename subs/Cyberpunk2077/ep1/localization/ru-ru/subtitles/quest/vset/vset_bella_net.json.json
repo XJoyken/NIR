@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:25:38.0990611Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\ru-ru\\subtitles\\quest\\vset\\vset_bella_net.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0443 \u043F\u0440\u0438\u0432\u0435\u0442.",
+              "maleVariant": "",
+              "stringId": "3383726072847978504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0420\u0430\u0434\u0430 \u0442\u0435\u0431\u044F \u0432\u0438\u0434\u0435\u0442\u044C.",
+              "maleVariant": "",
+              "stringId": "3383726072881532936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0422\u0435\u0431\u0435 \u043D\u0443\u0436\u043D\u043E \u0432 \u0442\u0443\u0430\u043B\u0435\u0442?",
+              "maleVariant": "",
+              "stringId": "3383726073015750664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022fra\u0022 o=\u0022Putain, les Ricains et la politesse\u2026\u0022 t=\u0022\u0412\u043E\u0442 \u043E\u043D\u0438, \u0430\u043C\u0435\u0440\u0438\u043A\u0430\u043D\u0441\u043A\u0438\u0435 \u043C\u0430\u043D\u0435\u0440\u044B\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "3383726073049305096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041D\u0430\u043A\u043E\u043D\u0435\u0446-\u0442\u043E.",
+              "maleVariant": "",
+              "stringId": "3383726073149968388"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0418\u0442\u0430\u043A\u2026",
+              "maleVariant": "",
+              "stringId": "3383726073183522824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041F\u043E\u0442\u0435\u0440\u044F\u043B\u0430 \u0434\u0430\u0440 \u0440\u0435\u0447\u0438?",
+              "maleVariant": "\u041F\u043E\u0442\u0435\u0440\u044F\u043B \u0434\u0430\u0440 \u0440\u0435\u0447\u0438?",
+              "stringId": "3383726073217077248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u041E \u0447\u0451\u043C \u0434\u0443\u043C\u0430\u0435\u0448\u044C? \u041E\u0431\u043E \u043C\u043D\u0435?",
+              "maleVariant": "",
+              "stringId": "3383726073250631680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022fra\u0022 o=\u0022Regarde o\u00F9 tu vas, connasse\u2026\u0022 t=\u0022\u0421\u043C\u043E\u0442\u0440\u0438, \u043A\u0443\u0434\u0430 \u0438\u0434\u0451\u0448\u044C, \u043E\u0432\u0446\u0430\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022fra\u0022 o=\u0022Regarde o\u00F9 tu vas, connard\u2026\u0022 t=\u0022\u0421\u043C\u043E\u0442\u0440\u0438, \u043A\u0443\u0434\u0430 \u0438\u0434\u0451\u0448\u044C, \u0431\u0430\u0440\u0430\u043D\u2026\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "3383726073602953224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022fra\u0022 o=\u0022Encul\u00E9e.\u0022 t=\u0022\u0422\u0443\u043F\u0438\u0446\u0430.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "\u003Ckiroshi l=\u0022fra\u0022 o=\u0022Encul\u00E9.\u0022 t=\u0022\u0418\u0434\u0438\u043E\u0442.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "stringId": "3383726073636507656"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

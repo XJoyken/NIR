@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.5034260Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q003\\q003_01_call_militech.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "First exit off Skyline driving towards the NID. Storm channel under the overpass \u2013 meet you there.",
+              "maleVariant": "",
+              "stringId": "1667888193326505984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stout here. Start by telling me how you got this number.",
+              "maleVariant": "",
+              "stringId": "1667888193443946496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Know more than your number. Heard you misplaced a convoy.",
+              "maleVariant": "",
+              "stringId": "1717311373233053712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You! Shut him up!",
+              "maleVariant": "",
+              "stringId": "1717311373233053736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nuh-uh, not on the horn. Let\u0027s meet, cut a deal.",
+              "maleVariant": "",
+              "stringId": "1717313126200467476"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A deal\u2026 Fine.",
+              "maleVariant": "",
+              "stringId": "1717313126200467492"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s meet up, cut a deal.",
+              "maleVariant": "",
+              "stringId": "1717313824468197380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re in no position to negotiate.",
+              "maleVariant": "",
+              "stringId": "1717315521500372992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Transport fuck-up\u0027s toxic for you, I know. So listen carefully.",
+              "maleVariant": "",
+              "stringId": "1717316065333829632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mutual self interest, agreed...",
+              "maleVariant": "",
+              "stringId": "1717316065333829648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Spill what you know. Don\u0027t make me wait.",
+              "maleVariant": "",
+              "stringId": "1741923384569032704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You an\u0027 me\u0027re gonna meet. See if we can\u0027t find a way to help each other out.",
+              "maleVariant": "",
+              "stringId": "1741948057964965888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No one. This job \u2013 ugh, sometimes it\u0027s hurry up and wait\u2026",
+              "maleVariant": "No one. This job \u2013 sometimes it\u0027s hurry up and wait\u2026",
+              "stringId": "1768011511928414208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Sit and wait]",
+              "maleVariant": "",
+              "stringId": "2020188459274428416"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9277909Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_005.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Electronic Murderer,\u0022 I got one word \u2013 masterpiece. Didn\u0027t quite click till that last scene...",
+              "maleVariant": "",
+              "stringId": "1831685761031331840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then boom! All the pieces came together!",
+              "maleVariant": "",
+              "stringId": "1831687367449763840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The heroine, it was \u0027cause of her outdated optics model she got hacked!",
+              "maleVariant": "",
+              "stringId": "1831687527269523456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Little bit of horror, little bit sci-fi. Perfect combo.",
+              "maleVariant": "",
+              "stringId": "1831687823622266880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The bodies were never there! That netrunner was feeding her hallucinations.",
+              "maleVariant": "",
+              "stringId": "1831687973291810816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It broke her down, she couldn\u0027t take it \u2013 took to the noose.",
+              "maleVariant": "",
+              "stringId": "1965082878785863680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bottom line \u2013 keep current on your chrome. Think we\u0027ve been in her shoes, haha.",
+              "maleVariant": "",
+              "stringId": "1965083077059002368"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

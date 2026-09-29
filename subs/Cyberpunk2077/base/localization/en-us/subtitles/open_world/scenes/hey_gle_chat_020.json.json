@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9602795Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_gle_chat_020.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Daaaad... Come on! Just one hot dog! Or at least some Moonchies!",
+              "maleVariant": "",
+              "stringId": "2161769665046589440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You heard your mom. She already made dinner.",
+              "maleVariant": "",
+              "stringId": "2177813109035220992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, sure! Synthrice and scop. Real preem.",
+              "maleVariant": "",
+              "stringId": "2177813561130860544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How come we never have anything good for a fucking change?",
+              "maleVariant": "",
+              "stringId": "2177813831982235648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey! Watch your language! You can talk that way around your friends, not around me!",
+              "maleVariant": "",
+              "stringId": "2177814097448124416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jeez, sorry. Just had enough of that gunk.",
+              "maleVariant": "",
+              "stringId": "2177814258224185344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, I know. Just be patient. I\u0027ll get a better job soon, we\u0027ll all go to Pepper \u0026 Spice. OK?",
+              "maleVariant": "",
+              "stringId": "2177815004223094784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah... OK.",
+              "maleVariant": "",
+              "stringId": "2177815628889178112"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

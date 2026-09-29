@@ -1,0 +1,171 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7949525Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\vset_dakota_smith.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m listening.",
+              "maleVariant": "",
+              "stringId": "1933064763283636228"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes? Talk to me.",
+              "maleVariant": "",
+              "stringId": "1933064763317190660"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm... We will finish later.",
+              "maleVariant": "",
+              "stringId": "1933064763417853956"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Another time, then.",
+              "maleVariant": "",
+              "stringId": "1933064763451408388"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyway, as I was saying...",
+              "maleVariant": "",
+              "stringId": "1933064763518517252"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where did we leave off...?",
+              "maleVariant": "",
+              "stringId": "1933064763535294468"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V. I\u0027m waiting.",
+              "maleVariant": "",
+              "stringId": "1933064763568848900"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V? You want to say something?",
+              "maleVariant": "",
+              "stringId": "1933064763602403332"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmmph.",
+              "maleVariant": "",
+              "stringId": "1933064763870838788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Watch out.",
+              "maleVariant": "",
+              "stringId": "1933064763887616004"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There is a reward for a certain person.",
+              "maleVariant": "",
+              "stringId": "1933067947481792512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got a job for a certain person.",
+              "maleVariant": "",
+              "stringId": "1933071217092755456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "When someone calls for help, you answer.",
+              "maleVariant": "",
+              "stringId": "1933073060640358400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Someone is in trouble, needs help.",
+              "maleVariant": "",
+              "stringId": "1933073909835923456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ve got a job \u2013 a little sabotage.",
+              "maleVariant": "",
+              "stringId": "1933074108595601408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ve got a new mission. Quick and precise.",
+              "maleVariant": "",
+              "stringId": "1933074374816464896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I need someone to carry something for my client.",
+              "maleVariant": "",
+              "stringId": "1933074553326043136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I have a transport job. Point A to point B.",
+              "maleVariant": "",
+              "stringId": "1933075154235588608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Need you to get something back for a client of mine.",
+              "maleVariant": "",
+              "stringId": "1933075322813054976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My client wants something that was taken from him.",
+              "maleVariant": "",
+              "stringId": "1933078274982313984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Have a job for you \u2013 theft. Doesn\u0027t have to be bold.",
+              "maleVariant": "",
+              "stringId": "1933078416934338560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I need a certain thing. You need to take it from someone.",
+              "maleVariant": "",
+              "stringId": "1933078699982749696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Leave the package in the locker.",
+              "maleVariant": "",
+              "stringId": "1950342543427796992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You can leave the package for me in the locker.",
+              "maleVariant": "",
+              "stringId": "1950342617985744896"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

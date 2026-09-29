@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7520965Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_awf_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Didn\u0027t notice any effects till the second or third day.",
+              "maleVariant": "",
+              "stringId": "2156471016643141632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They didn\u0027t detect a thing? They just gave you overtime?",
+              "maleVariant": "",
+              "stringId": "2177867570647068672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, they even asked if I wanted a second shift, \u0027cause the system detected \u0022additional energy resources\u0022 in me.",
+              "maleVariant": "",
+              "stringId": "2177868057874198528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m telling you, those boosters are a miracle. Go see that ripper, tell him I sent you. He\u0027ll give you a discount.",
+              "maleVariant": "",
+              "stringId": "2177868857006551040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What about the side effects?",
+              "maleVariant": "",
+              "stringId": "2177869408389754880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Side effects? Girl, I\u0027m done reading all that fine print. Waste of time.",
+              "maleVariant": "",
+              "stringId": "2177869515478724608"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

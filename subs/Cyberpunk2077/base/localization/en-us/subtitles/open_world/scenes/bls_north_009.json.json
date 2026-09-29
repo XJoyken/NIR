@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6528180Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_north_009.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh... Fucking desert.",
+              "maleVariant": "",
+              "stringId": "1973569779229827072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, just like any other. Just got the sun beatin\u0027 down on you, just got nothin\u0027 to do but pick sand outta your teeth.",
+              "maleVariant": "",
+              "stringId": "1975078611001786368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They just sent me... Somebody\u0027s gotta guard the border. Post like any other.",
+              "maleVariant": "",
+              "stringId": "1975078621588209664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And you? How\u0027d you land here?",
+              "maleVariant": "",
+              "stringId": "1975078634590552064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Had a whole thing going \u2013 resold \u0027em on the street, cheap. Choom, I was swimmin\u0027 in eddies.",
+              "maleVariant": "",
+              "stringId": "1975078648029102080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, caught me klepping some Crushers from storage.",
+              "maleVariant": "",
+              "stringId": "1975078657759887360"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

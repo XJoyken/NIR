@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0473689Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_002.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m gonna be the best nomad in the world!",
+              "maleVariant": "",
+              "stringId": "1963291900445237248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh yeah? And what kind? Just a regular ol\u0027 nomad \u2013 or maybe a scout?",
+              "maleVariant": "",
+              "stringId": "1969142892513181696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, a scout! An\u0027 I\u0027ll have a Yaiba bike, an\u0027 I\u0027ll be the fastest one in the convoy!",
+              "maleVariant": "",
+              "stringId": "1969143248206938112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m gonna shoot behind me, too, that\u0027ll make me go faster. Pow pow!",
+              "maleVariant": "",
+              "stringId": "1969143666966249472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re not gonna be a nomad. You\u0027re gonna work for Petrochem, like your grandpa and--",
+              "maleVariant": "",
+              "stringId": "1969143905605369856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, come on. Let the kid dream a little, while he still can.",
+              "maleVariant": "",
+              "stringId": "1969144417780219904"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

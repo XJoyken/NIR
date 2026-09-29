@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6675232Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_east_025.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ve got a sweet new jacket, looking to sell.",
+              "maleVariant": "",
+              "stringId": "2189788081919057920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh. Where from?",
+              "maleVariant": "",
+              "stringId": "2189788572803620864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Down at the market. I couldn\u0027t even look at that old coat of mine anymore, so I swiped it. It\u0027s too small, though.",
+              "maleVariant": "",
+              "stringId": "2189788764936298496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No way. Out in the Badlands, a fancy-ass jacket is like wearing a target on your back. You\u0027d better lose it, quick.",
+              "maleVariant": "",
+              "stringId": "2189789918302789632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, well, with that face, anyone can tell you\u0027re from here. Nobody\u0027s going to target you.",
+              "maleVariant": "",
+              "stringId": "2189790658647777280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hah, pretty soon your mom won\u0027t even recognize your stupid face.",
+              "maleVariant": "",
+              "stringId": "2189791078581493760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Relax, I just meant that stunning windswept look you got. You\u0027re no blanched, red-eyed corpo from town.",
+              "maleVariant": "",
+              "stringId": "2189792209147748352"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

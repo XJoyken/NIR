@@ -1,0 +1,1215 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.4036135Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\overlays_quest\\q004\\q004_02_meeting_evelyn.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, this is important.",
+              "maleVariant": "",
+              "stringId": "1603775375583342592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Judy\u0027s always been there for me. Always helped out. I trust her.",
+              "maleVariant": "",
+              "stringId": "1603775375583342608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But she\u0027s a Mox, not the latest member of your crew. Try not to forget.",
+              "maleVariant": "",
+              "stringId": "1603775375583342624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you\u0027ll be a good girl, tread lightly and keep that tongue on a leash.",
+              "maleVariant": "So you\u0027ll be a good boy, tread lightly and keep that tongue on a leash.",
+              "stringId": "1603775375600119816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dex had a load to say about you. Called you professional, effective...",
+              "maleVariant": "",
+              "stringId": "1603775375633674240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m good at what I do. Got a solid crew at my back, too. Never once botched a job.",
+              "maleVariant": "",
+              "stringId": "1603775375667228672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You do realize I expect more of you than scraping streetcorner dataterms? Much, much more.",
+              "maleVariant": "",
+              "stringId": "1603775375667228688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m the best. And I know what I\u0027m getting into. Dex was clear \u2013 the job\u0027s high-risk.",
+              "maleVariant": "",
+              "stringId": "1603775375667228704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "By the way, you worked together long? You and Dex?",
+              "maleVariant": "",
+              "stringId": "1603775375684005916"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s... cut to the chase. Whaddaya got for me?",
+              "maleVariant": "",
+              "stringId": "1603775375717560320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One more thing. Data that\u0027s on the chip \u2013 what is it?",
+              "maleVariant": "",
+              "stringId": "1603775375835000832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Irrelevant. Entirely.",
+              "maleVariant": "",
+              "stringId": "1603775375835000848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027re talkin\u0027 about data Yorinobu snuck out of Arasaka. What\u0027s more, he wants to pass it onto NetWatch. Sounds pretty damn relevant to me.",
+              "maleVariant": "",
+              "stringId": "1603775375835000860"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, V. The Relic \u2013 that\u0027s my concern. Your concern \u2013 earning a paycheck.",
+              "maleVariant": "",
+              "stringId": "1603775375851778048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just get the job done. I\u0027ll make sure your bank accounts\u0027re sated.",
+              "maleVariant": "",
+              "stringId": "1603775375851778064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Your... target \u2013 I trust you know what it is?",
+              "maleVariant": "",
+              "stringId": "1603775375969218560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Relic. \u0022Secure Your Soul\u0022 trinket. Key tech in the program, actually.",
+              "maleVariant": "",
+              "stringId": "1603775375985995780"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm, Arasaka\u0027s poured billions into personality transfer technology. But me \u2013 I just want the data on this one.",
+              "maleVariant": "",
+              "stringId": "1603775375985995792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The chip is tucked away inside Konpeki Plaza, the hotel. You ever been?",
+              "maleVariant": "",
+              "stringId": "1603775376002772996"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Stand] OK. What\u0027s next?",
+              "maleVariant": "",
+              "stringId": "1603775376036327424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yori Arasaka \u2013 what else do you know?",
+              "maleVariant": "",
+              "stringId": "1603775376053104648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s on this Relic?",
+              "maleVariant": "",
+              "stringId": "1603775376053104664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK. What\u0027s next?",
+              "maleVariant": "",
+              "stringId": "1603775376103436288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What else you know about Yorinobu?",
+              "maleVariant": "",
+              "stringId": "1603775376136990720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Quite a bit, actually. He studied finance and biotech in Tokyo. Hm, probably didn\u0027t have a choice in the matter, come to think of it. Saburo was grooming him to be his successor.",
+              "maleVariant": "",
+              "stringId": "1603775376136990736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Seems to be risking everything with this Relic scam...",
+              "maleVariant": "",
+              "stringId": "1603775376187322368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes, because he\u0027s fallen for the biggest lie this town puts forward.",
+              "maleVariant": "",
+              "stringId": "1603775376187322384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That he can gain and retain control. Of anything.",
+              "maleVariant": "",
+              "stringId": "1603775376204099604"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s see this braindance.",
+              "maleVariant": "",
+              "stringId": "1603775376237654016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Judy\u0027ll help. She\u0027s a Mox, too. Besides, we go back, uh... years.",
+              "maleVariant": "",
+              "stringId": "1603775376254431248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m the best.",
+              "maleVariant": "",
+              "stringId": "1603775376858411008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t care what Dex thinks.",
+              "maleVariant": "",
+              "stringId": "1603775376875188232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s just cut to the chase.",
+              "maleVariant": "",
+              "stringId": "1603775376875188248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No. You\u0027re here to gain some knowledge, the life-changing kind.",
+              "maleVariant": "",
+              "stringId": "1603775376925519884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, now you got me all excited.",
+              "maleVariant": "",
+              "stringId": "1603775376925519896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now comes the best part.",
+              "maleVariant": "",
+              "stringId": "1603775377093292032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t give a rat\u0027s dick what Dex thinks. We both know that.",
+              "maleVariant": "",
+              "stringId": "1603775377143623680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You have trouble accepting compliments?",
+              "maleVariant": "",
+              "stringId": "1603775377160400896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Name\u0027s V.",
+              "maleVariant": "",
+              "stringId": "1603775377244286976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A big tipper.",
+              "maleVariant": "",
+              "stringId": "1603775377244286992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Name\u0027s V. She and I have a... date.",
+              "maleVariant": "Name\u0027s V. She and I have a, uh... date.",
+              "stringId": "1603775377311395840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, V, it\u0027s a pleasure. I\u0027m Mateo.",
+              "maleVariant": "",
+              "stringId": "1603775377311395852"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh-huh... So, Evelyn?",
+              "maleVariant": "",
+              "stringId": "1603775377311395864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just answer the damn question.",
+              "maleVariant": "",
+              "stringId": "1603775377395281920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Seem a little tense, choomba. Go grab a box \u2013 might take the edge off.",
+              "maleVariant": "",
+              "stringId": "1603775377395281932"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And? Like what you see?",
+              "maleVariant": "",
+              "stringId": "1603775377764380672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If I didn\u0027t, rest assured... you\u0027d know.",
+              "maleVariant": "",
+              "stringId": "1603775377764380684"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mind if we talk about the job? Heard you got somethin\u0027 for me.",
+              "maleVariant": "",
+              "stringId": "1603775377865043968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. But not here. Come with me.",
+              "maleVariant": "",
+              "stringId": "1603775377865043980"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ll be in the lounge, Mateo. Anyone asks, we\u0027re not here.",
+              "maleVariant": "",
+              "stringId": "1603775377865043992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon. Know a place we can talk where ears won\u0027t prick up to listen.",
+              "maleVariant": "",
+              "stringId": "1603775377932152832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ll be in the lounge, Mateo. Anyone asks, we\u0027re not here.",
+              "maleVariant": "",
+              "stringId": "1603775377948930052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why didn\u0027t you come over sooner?",
+              "maleVariant": "",
+              "stringId": "1603775378083147776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Centzon? Only tequila I drink.",
+              "maleVariant": "",
+              "stringId": "1603775378099924992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm. How would you know?",
+              "maleVariant": "",
+              "stringId": "1603775378116702224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Sit]",
+              "maleVariant": "",
+              "stringId": "1603775378586464256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look, if you\u0027ve got any spare aces up your sleeve, now\u0027s the time to show \u0027em.",
+              "maleVariant": "",
+              "stringId": "1603775378922008576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now, this should make your tits perk up. Yorinobu recently swiped the chip from an Arasaka laboratory. He\u0027s made a deal with NetWatch, aims to sell it to them.",
+              "maleVariant": "Now, this should make your prick perk up. Yorinobu recently swiped the chip from an Arasaka laboratory. He\u0027s made a deal with NetWatch, aims to sell it to them.",
+              "stringId": "1603775378922008588"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Stand]",
+              "maleVariant": "",
+              "stringId": "1603775379240775680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And trustworthy.",
+              "maleVariant": "",
+              "stringId": "1603775379425325056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So what\u0027s on the tape?",
+              "maleVariant": "",
+              "stringId": "1603775380280963072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yorinobu\u0027s suite. The glorious interior.",
+              "maleVariant": "",
+              "stringId": "1603775380297740288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ll need to locate the Relic yourself. Hope I grabbed enough detail to make that possible.",
+              "maleVariant": "",
+              "stringId": "1603775380297740316"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hold up... Mean to say you recorded this?",
+              "maleVariant": "",
+              "stringId": "1603775380297740340"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sit, sit. We\u0027ve got a lot to cover.",
+              "maleVariant": "",
+              "stringId": "1603775380952051712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s talk shop, the contract.",
+              "maleVariant": "",
+              "stringId": "1608061306301706240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why meet here?",
+              "maleVariant": "",
+              "stringId": "1608067444497838080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe Dex is beneath you. Have you known each other long?",
+              "maleVariant": "",
+              "stringId": "1608083953345490944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just started working with \u0027im, in fact.",
+              "maleVariant": "",
+              "stringId": "1608103371513393152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You writin\u0027 Dex\u0027s bio? Hate to disappoint, but I just don\u0027t know much.",
+              "maleVariant": "",
+              "stringId": "1608103543211421696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ve heard there are two kinds of fixers. Those with stable crews on long contracts and short leashes.",
+              "maleVariant": "",
+              "stringId": "1608106087560114176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In other words, you hardly know each other... Yet he fingered you for this job. Hm, curious.",
+              "maleVariant": "",
+              "stringId": "1608174639902224384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why we meetin\u0027 here? Any particular reason?",
+              "maleVariant": "",
+              "stringId": "1608423499014729728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Actually, doesn\u0027t seem much like your thing, this place.",
+              "maleVariant": "",
+              "stringId": "1608424576783085568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm, I\u0027ll take that as a compliment.",
+              "maleVariant": "",
+              "stringId": "1608435177332797440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yorinobu\u0027s got an army around him, I bet.",
+              "maleVariant": "",
+              "stringId": "1608458988497268736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Seriously, HE\u0027s my target? Yorinobu Arasaka?",
+              "maleVariant": "",
+              "stringId": "1608460659793195008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Top dog like Yorinobu\u0027s bound to have an army on call. Hotel\u0027s prolly a goddamn fortress by now, too.",
+              "maleVariant": "",
+              "stringId": "1608472871744172032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yorinobu keeps exactly no huscle around. Not one guard. Got rid of them a long time ago.",
+              "maleVariant": "",
+              "stringId": "1608479055674994688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh. Why\u0027s that?",
+              "maleVariant": "",
+              "stringId": "1608480623187062784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Surely you know what they say about Arasaka intel?",
+              "maleVariant": "",
+              "stringId": "1608481050318204928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So we\u0027re not jumpin\u0027 the corp. We\u0027re jumping Yorinobu Arasaka himself.",
+              "maleVariant": "",
+              "stringId": "1608482763104186368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, Yorinobu is a puppet. He lost all his cards years ago when he failed to do daddy\u0027s bidding.",
+              "maleVariant": "",
+              "stringId": "1608484961708011520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But then Yorinobu vanished to chase his own dreams, cut himself off from the corp for years. Long story short, though the black sheep returned, the bitter taste remained.",
+              "maleVariant": "",
+              "stringId": "1608505276165124096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s all right, Mateo. I was waitin\u0027 for this one.",
+              "maleVariant": "",
+              "stringId": "1611199584982921216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Evelyn Parker.",
+              "maleVariant": "",
+              "stringId": "1611205480328851456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I knew it was you as soon as you walked in.",
+              "maleVariant": "",
+              "stringId": "1611208450466508800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why not say hello sooner?",
+              "maleVariant": "",
+              "stringId": "1611211140592431104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I like to know everything about the people I work with.",
+              "maleVariant": "",
+              "stringId": "1611212536356139008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Either that or it was just a lucky guess.",
+              "maleVariant": "",
+              "stringId": "1611213446285225984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I wanted to get a good look at you first.",
+              "maleVariant": "",
+              "stringId": "1611214283350863872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And? Like what you see?",
+              "maleVariant": "",
+              "stringId": "1611215513338900484"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s talk business.",
+              "maleVariant": "",
+              "stringId": "1611215992496189440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why\u0027re we meeting here?",
+              "maleVariant": "",
+              "stringId": "1611216236755677184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I hope he wasn\u0027t overselling...",
+              "maleVariant": "",
+              "stringId": "1611327554540138496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Loyalty and predictability they value above all else. Then there\u0027s the other kind \u2013 Dex\u0027s kind.",
+              "maleVariant": "",
+              "stringId": "1611357726131744768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nope. Outta my price range.",
+              "maleVariant": "",
+              "stringId": "1611401675491897344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m familiar with the franchise.",
+              "maleVariant": "",
+              "stringId": "1611402053566459904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Never had the opportunity.",
+              "maleVariant": "",
+              "stringId": "1611403469043396608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Classy corp hotels? Mm, yeah, no. Outta my price range.",
+              "maleVariant": "Classy corp hotels? Yeah, no. Outta my price range.",
+              "stringId": "1611412242319405056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm. The decor\u0027s to die for. As you\u0027ll see for yourself.",
+              "maleVariant": "",
+              "stringId": "1611412651096272896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The two are identical to each other.",
+              "maleVariant": "",
+              "stringId": "1611414474427330560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027know, just never rolled through that neighborhood.",
+              "maleVariant": "",
+              "stringId": "1611419780607766528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Damn shame. The fresh they serve is sinfully good. Chef must\u0027ve made a deal with the devil.",
+              "maleVariant": "",
+              "stringId": "1611421212710924288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So where\u0027s this chip hiding, exactly?",
+              "maleVariant": "",
+              "stringId": "1611422426290843648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In a suite on the top floor. The room\u0027s occupied by Yorinobu Arasaka.",
+              "maleVariant": "",
+              "stringId": "1611439751249391616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s see what\u0027s up your sleeve.",
+              "maleVariant": "",
+              "stringId": "1612437064163913728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where does Yorinobu keep the Relic?",
+              "maleVariant": "",
+              "stringId": "1612475737190297604"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "NetWatch? Something doesn\u0027t add up.",
+              "maleVariant": "",
+              "stringId": "1612494579664809984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine, so no Arasaka security on the device \u0027cause Yorinobu whisked it away in secret. Now, where\u0027s he hidin\u0027 it?",
+              "maleVariant": "",
+              "stringId": "1612498689478750208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the case is...?",
+              "maleVariant": "",
+              "stringId": "1612502708477620224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Risky move with the biochip.",
+              "maleVariant": "",
+              "stringId": "1612514914606903300"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe he\u0027s just got a taste for power?",
+              "maleVariant": "",
+              "stringId": "1612515709209407488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could be another power-hungry corpodick. Like so many others.",
+              "maleVariant": "Could just be another power-hungry corpodick. Like so many others.",
+              "stringId": "1612528632715669504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm. Ever tried to imagine what life might be like for an emperor\u0027s son?",
+              "maleVariant": "",
+              "stringId": "1612531778175234048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You have everything, yet you are no one, nothing. At least as long as you remain in Saburo Arasaka\u0027s shadow.",
+              "maleVariant": "",
+              "stringId": "1612533166137536512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I... sympathize. It\u0027s a vulnerability I understand well.",
+              "maleVariant": "",
+              "stringId": "1612593552018763776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And one you plan to exploit fully.",
+              "maleVariant": "",
+              "stringId": "1612816419901796352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "NetWatch provides net security for all corporations. And collects eddies in the millions for it.",
+              "maleVariant": "",
+              "stringId": "1614227769609809920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Likely in a specialized container, one that mimics an organic neural environment. On the outside, it looks like an ordinary briefcase.",
+              "maleVariant": "",
+              "stringId": "1614239914854576128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And if something goes south \u2013 got a backup plan?",
+              "maleVariant": "",
+              "stringId": "1618372624007163904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Afraid Plan A is all we got. It HAS to work.",
+              "maleVariant": "",
+              "stringId": "1618375777133916160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Answer the question.",
+              "maleVariant": "",
+              "stringId": "1618567008388509696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A big tipper. Generous when I get the answers I\u0027m lookin\u0027 for.",
+              "maleVariant": "",
+              "stringId": "1618567784116645888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Have fun, relax, find me once your mood\u0027s improved. Serve you a drink, then.",
+              "maleVariant": "",
+              "stringId": "1618569698363437056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Appreciate the gesture, truly.",
+              "maleVariant": "",
+              "stringId": "1618571682218897408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But, afraid I don\u0027t get paid to talk. Opposite, actually.",
+              "maleVariant": "",
+              "stringId": "1618573421311553536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Club\u0027s big. Gonna have to look around. Can\u0027t do it for you.",
+              "maleVariant": "",
+              "stringId": "1618579991688769536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ll see for yourself soon enough. Provided we\u0027re done gossiping about the Arasakas.",
+              "maleVariant": "",
+              "stringId": "1637147179181797376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Saburo\u0027s had Yori\u0027s balls in a vise for years. He might just turn the screw and crush them outright if he learns his son\u0027s up to no good again.",
+              "maleVariant": "",
+              "stringId": "1639917172638216192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sneeze in Night City and a blossom drops from a cherry tree in Tokyo. Yorinobu was convinced his Arasaka security detail reported directly to his father.",
+              "maleVariant": "",
+              "stringId": "1639917880418627584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But that\u0027s only one side of him. There\u0027s another \u2013 an intelligent man who has always walked his own path and so has his own designs on the corp.",
+              "maleVariant": "",
+              "stringId": "1639931289440743424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mmmhm.",
+              "maleVariant": "",
+              "stringId": "1679127720151871488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Follow me.",
+              "maleVariant": "",
+              "stringId": "1679145201507627008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got somethin\u0027 for ya. Should help you plan. Braindance from Konpeki Plaza.",
+              "maleVariant": "",
+              "stringId": "1679145701871316992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How\u0027s a braindance supposed to help? Need facts, not thrills.",
+              "maleVariant": "",
+              "stringId": "1679149009985990656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think BDs are only good for fondling virtual tits, jackin\u0027 off to in those boxes?",
+              "maleVariant": "",
+              "stringId": "1679149187455381504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No. They can be a very useful tool. Good for analyzing details human perception, even boosted, doesn\u0027t grasp. Exactly what you need.",
+              "maleVariant": "",
+              "stringId": "1679151038166855680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Supposed to be Yorinobu\u0027s pad on the tape. Means you were inside. You, uh, know each other?",
+              "maleVariant": "Supposed to be Yorinobu\u0027s pad on the tape. Means you were inside. You know each other?",
+              "stringId": "1679188187671031808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How else could I get all this intel? I know him pretty well, actually.",
+              "maleVariant": "",
+              "stringId": "1679188187671031820"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We have an arrangement. Strictly business. Suits us both, I think.",
+              "maleVariant": "",
+              "stringId": "1679188187671031832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In you go.",
+              "maleVariant": "",
+              "stringId": "1705512620357525504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m waiting.",
+              "maleVariant": "",
+              "stringId": "1705512922095755264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uhh, V?",
+              "maleVariant": "",
+              "stringId": "1705512976202276864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But... in this day and age, everyone\u0027s in the game, and no one can afford to be a saint. To win, one has to go all in.",
+              "maleVariant": "",
+              "stringId": "1721215017030381568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yorinobu Arasaka... in Night City? Huh, guess the screamsheets weren\u0027t lyin\u0027 this time.",
+              "maleVariant": "Yorinobu Arasaka...? In Night City? Heh, guess the screamsheets weren\u0027t lyin\u0027 this time.",
+              "stringId": "1721229910014029824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yorinobu Arasaka? He\u0027s in town?",
+              "maleVariant": "",
+              "stringId": "1721230021280526336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t you read the screamsheets? The media couldn\u0027t get enough of Yori coming to Night City, it was all over the headlines.",
+              "maleVariant": "",
+              "stringId": "1721233674334760960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Only a handful of people in Night City know what the Arasakas\u0027 real plans are.",
+              "maleVariant": "",
+              "stringId": "1721235139623251968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tellin\u0027 me you\u0027re one of \u0027em?",
+              "maleVariant": "",
+              "stringId": "1721235663240163328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyway, he\u0027s heir apparent to the Arasaka empire \u2013 Saburo Arasaka\u0027s only surviving son.",
+              "maleVariant": "",
+              "stringId": "1721242107486269440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s on the lips of everyone in the city. Saburo Arasaka\u0027s only surviving son, heir apparent to the Arasaka empire in town? Hm, please.",
+              "maleVariant": "",
+              "stringId": "1721242702557343744"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. BD rec implant. Why, you object?",
+              "maleVariant": "",
+              "stringId": "1730119903607463936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Drink] Mmm. My tequila of choice.",
+              "maleVariant": "",
+              "stringId": "1731634166587138052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s just talk biz.",
+              "maleVariant": "",
+              "stringId": "1735649404186652676"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The other kind? Elaborate, please.",
+              "maleVariant": "",
+              "stringId": "1735650402565222400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon, can\u0027t leave that hangin\u0027.",
+              "maleVariant": "",
+              "stringId": "1735652097298919460"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Headhunters. They lay their trust elsewhere, not in people but in a thing \u2013 their intuition. They bet on potential. And if they lose that bet...",
+              "maleVariant": "",
+              "stringId": "1735652097298919472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s the last mistake they ever make.",
+              "maleVariant": "",
+              "stringId": "1735653302456676352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m hoping Dex\u0027s intuition has served him well in this case.",
+              "maleVariant": "",
+              "stringId": "1735654169251540992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s talk business.",
+              "maleVariant": "",
+              "stringId": "1735656508817534980"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got any doubts, ring Dex.",
+              "maleVariant": "",
+              "stringId": "1735656944756715520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit, buzz Dex right now if you\u0027re gettin\u0027 cold feet \u2013 I can wait.",
+              "maleVariant": "",
+              "stringId": "1735657405442289712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I doubt he\u0027d add anything I haven\u0027t already heard. Anything I\u0027d really like to hear, for that matter.",
+              "maleVariant": "",
+              "stringId": "1735657405459066880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "There\u0027s only one other bunch that\u0027s worse than fixers in that respect \u2013 used car salesmen. I\u0027ll go with my gut for now.",
+              "maleVariant": "",
+              "stringId": "1735657405459066892"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No. Just think flattery\u0027s beneath you. Am I wrong?",
+              "maleVariant": "",
+              "stringId": "1752090779263197184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s talk biz. I mean, it\u0027s nice, but I didn\u0027t come here to get my ego stroked.",
+              "maleVariant": "",
+              "stringId": "1752103319007420416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Arasaka seems to have quite the touch with that hotel chain, but I gotta say, Konpeki in Tokyo\u0027s still leagues above the rest.",
+              "maleVariant": "",
+              "stringId": "1752129291496742912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Japan\u0027s staff, heh, the service can\u0027t be beat. Singapore, Paris, Washington... ugh, all the rest act like charity-case cousins by comparison.",
+              "maleVariant": "Japan\u0027s staff, huh, the service can\u0027t be beat. Singapore, Paris, Washington... all the rest act like charity-case cousins by comparison.",
+              "stringId": "1752133372772638720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, it\u0027s hard to argue with that, true.",
+              "maleVariant": "",
+              "stringId": "1752140409288024064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Have you spotted my ace yet or do I need to spell things out?",
+              "maleVariant": "",
+              "stringId": "1752159522697797632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just started working with him.",
+              "maleVariant": "",
+              "stringId": "1755995785052942340"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, you writing Dex\u0027s bio?",
+              "maleVariant": "",
+              "stringId": "1755996059024879616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s get down to biz.",
+              "maleVariant": "",
+              "stringId": "1755996235789627392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t know him well. Haven\u0027t worked together long.",
+              "maleVariant": "",
+              "stringId": "1791001898382913536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No idea if Dex exaggerates. A little, a lot \u2013 you got me.",
+              "maleVariant": "No idea if Dex exaggerates. A little, a lot \u2013 ya got me.",
+              "stringId": "1791002879178960896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who\u0027s asking?",
+              "maleVariant": "",
+              "stringId": "1824330029781102608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Relax. Believe it or not, I\u0027m no stranger to tact, in biz or life.",
+              "maleVariant": "Relax. Believe it or not, I\u0027m no stranger to tact. In biz or life.",
+              "stringId": "1915465624640417792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027re tangling with Arasaka. Makin\u0027 this heist one dangerous, risky motherfucker.",
+              "maleVariant": "",
+              "stringId": "1915595084182188032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So what\u0027s Yorinobu slated to get in return?",
+              "maleVariant": "",
+              "stringId": "1915604655013490688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So what\u0027s Yorinobu due to walk away with?",
+              "maleVariant": "",
+              "stringId": "1915605087328792576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Unimportant. You focus on the biochip.",
+              "maleVariant": "",
+              "stringId": "1915605088754855936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What could cyberspace\u0027s watchers and protectors offer him? Intelligence on his enemies?",
+              "maleVariant": "",
+              "stringId": "1915605090164142080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That doesn\u0027t matter in the least. Because you\u0027ll make sure the transaction never happens, and I get the chip.",
+              "maleVariant": "",
+              "stringId": "1915605091539873792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nope, don\u0027t buy it. NetWatch\u0027s integrity rests on their neutrality. Why would they tarnish their rep by procuring stolen goods?",
+              "maleVariant": "",
+              "stringId": "1964563205055967232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait \u2013 neutral NetWatch is mixed up in this?",
+              "maleVariant": "",
+              "stringId": "1964564055946031104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you know Yorinobu personally?",
+              "maleVariant": "",
+              "stringId": "1964595848703242244"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, no objections.",
+              "maleVariant": "",
+              "stringId": "1964604602299576320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, not at all.",
+              "maleVariant": "",
+              "stringId": "1964609328105779200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Could it be? Emperor\u0027s prepared to cede his throne after a hundred and fifty years? Doubt it.",
+              "maleVariant": "",
+              "stringId": "1964647565276868608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, so Arasaka Junior\u0027s plannin\u0027 to grab the reins while in Night City?",
+              "maleVariant": "",
+              "stringId": "1964648037974929408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Even so... it\u0027s still Yorinobu-fucking-Arasaka.",
+              "maleVariant": "",
+              "stringId": "1964652421811138560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heard a few things about Yorinobu.",
+              "maleVariant": "",
+              "stringId": "1964667684279414784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heard a bit about Yorinobu. Studied finance and biotech in Tokyo, prob\u0027ly to please his father.",
+              "maleVariant": "Heard a bit about Yorinobu. Studied finance and biotech in Tokyo, prolly to please his father.",
+              "stringId": "1964674574782689280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. Saburo was grooming him to be his successor.",
+              "maleVariant": "",
+              "stringId": "1964677213067014144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But then Yorinobu cut himself off from the corp. Joined the Steel Dragons, nomads from Tokyo. Heard they were plannin\u0027 an Arasaka coup, or its downfall.",
+              "maleVariant": "But then Yorinobu cut himself off from the corp. Joined the Steel Dragons, nomads from Tokyo. Heard they were planning an Arasaka coup, or its downfall.",
+              "stringId": "1964677666706157568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhh. That flash of youthful rebellion ended like it usually does \u2013 Yorinobu returned to the fold, but the bitter taste remained.",
+              "maleVariant": "",
+              "stringId": "1964683738816835584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You know your stuff. But that\u0027s only one side of him. There\u0027s another \u2013 an intelligent man who has his own designs on the corp.",
+              "maleVariant": "",
+              "stringId": "1964693455962238976"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0435079Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_rcr_chat_009.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right. We don\u0027t got the scratch, there\u0027s still another way.",
+              "maleVariant": "",
+              "stringId": "1963294977520869376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Gotta go down by the Totentanz. Heard they\u0027re \u0027bout to toss some fresh samples on the street.",
+              "maleVariant": "",
+              "stringId": "1978195128139718656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck, man! You gonked? You even know how many good chooms we lost to that shit?",
+              "maleVariant": "",
+              "stringId": "1978195862495240192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dunno what Maelstrom cuts in their stuff, but it ain\u0027t baby powder. More like rat poison.",
+              "maleVariant": "",
+              "stringId": "1978196760210513920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Or... maybe it\u0027s just that good?",
+              "maleVariant": "",
+              "stringId": "1978197650745139200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good stuff shouldn\u0027t leave you face down in your own puke.",
+              "maleVariant": "",
+              "stringId": "1978198038886031360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Risk\u0027s part of the game, choom. You know that.",
+              "maleVariant": "",
+              "stringId": "1978199633610743808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine! Go shoot your gonk self in the head. That shit\u0027s risky, too.",
+              "maleVariant": "",
+              "stringId": "1978202759709401088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So you ain\u0027t comin\u0027 with?",
+              "maleVariant": "",
+              "stringId": "1979076513125703680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fuck...",
+              "maleVariant": "",
+              "stringId": "1979077176429715456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, knew it.",
+              "maleVariant": "",
+              "stringId": "1979077716941283328"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

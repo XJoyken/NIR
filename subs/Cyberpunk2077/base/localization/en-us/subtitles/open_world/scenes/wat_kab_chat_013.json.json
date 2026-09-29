@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7392846Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Scroll anything good lately?",
+              "maleVariant": "",
+              "stringId": "2156355141694365696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You know, I did! \u0022Home Again.\u0022 Preem BD, super chill.",
+              "maleVariant": "",
+              "stringId": "2169009110404878336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, cool. What\u0027s it about? Action? Comedy?",
+              "maleVariant": "",
+              "stringId": "2169010367890771968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "None of the above. You\u0027re a vet, just got back from the war. Haven\u0027t been home for five years. Got your wife, kids, dog all waitin\u0027 for you at the airport.",
+              "maleVariant": "",
+              "stringId": "2169010470164680704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, OK. A feel-good one.",
+              "maleVariant": "",
+              "stringId": "2169012349900738560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, exactly. And I got all those reductions going on in my team, so a little escape is good.",
+              "maleVariant": "",
+              "stringId": "2169012581057220608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehhh, yeah, know what you mean.",
+              "maleVariant": "",
+              "stringId": "2169013057093947392"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

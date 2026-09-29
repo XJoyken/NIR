@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:16.9443270Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\scenes\\conversation_street_new_val_11.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Te voy a chingar con tantas pinches ganas que vas a terminar en la panocha fl\u00E1cida de tu jefita, f\u00EDjate.\u0022 t=\u0022\u042F \u0442\u0435\u0431\u0435 \u0442\u0430\u043A \u0432\u044A\u0435\u0431\u0443, \u0447\u0442\u043E \u0442\u044B \u043E\u0431\u0440\u0430\u0442\u043D\u043E \u0432 \u043C\u0430\u043C\u043A\u0438\u043D\u0443 \u043F\u0438\u0437\u0434\u0443 \u0443\u043B\u0435\u0442\u0438\u0448\u044C.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276542635807252492"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00A1Pff! \u00D3rale, sabes que yo no lo busqu\u00E9, \u00BFverdad? \u00C9l me busc\u00F3 a m\u00ED.\u0022 t=\u0022\u041F\u0444-\u0444-\u0444. \u0422\u044B \u0436\u0435 \u043F\u043E\u043D\u0438\u043C\u0430\u0435\u0448\u044C, \u0447\u0442\u043E \u044D\u0442\u043E \u043D\u0435 \u044F \u043A \u043D\u0435\u043C\u0443 \u043F\u0440\u0438\u0448\u043B\u0430, \u0430 \u043E\u043D \u043A\u043E \u043C\u043D\u0435?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276542635807252504"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

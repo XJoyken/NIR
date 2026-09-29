@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6464473Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_020.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Clean and simple, clean and simple. Got iron for us, paid off the pigs. We go in, we snatch it, we fuck off and away. So, you game?",
+              "maleVariant": "",
+              "stringId": "2160323573585059840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sounds all right. Did Wakako give you her go?",
+              "maleVariant": "",
+              "stringId": "2169430319558873088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What the hell for? We\u0027ll be masked, no chance of bein\u0027 made.",
+              "maleVariant": "",
+              "stringId": "2169431743055319040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Pff, nooo! Can\u0027t hide shit from Wakako, doesn\u0027t work. No idea how, but she knows \u2013 everything, get me? Shit in her yard, and you\u0027re dead.",
+              "maleVariant": "",
+              "stringId": "2169432328915701760"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

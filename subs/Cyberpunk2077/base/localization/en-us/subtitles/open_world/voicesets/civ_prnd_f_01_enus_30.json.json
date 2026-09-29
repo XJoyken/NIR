@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.3216702Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_prnd_f_01_enus_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Everything under control\u2026",
+              "maleVariant": "",
+              "stringId": "1957761794859638788"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Business as usual\u2026",
+              "maleVariant": "",
+              "stringId": "1957761794876416004"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Agh!",
+              "maleVariant": "",
+              "stringId": "1957761794926747652"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No\u2026!",
+              "maleVariant": "",
+              "stringId": "1957761794943524868"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I told you. They\u0027re watching me!",
+              "maleVariant": "",
+              "stringId": "1957761794993856516"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He was right\u2026! Blue eyes\u2026 They\u0027re everywhere\u2026 I know what I saw\u2026! They\u0027re watching me\u2026 They must have me bugged.",
+              "maleVariant": "",
+              "stringId": "1957761795044188160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The neighbor next door looks at me weird\u2026 He came over\u2026 Maybe.. I don\u0027t know, I left for a moment.",
+              "maleVariant": "",
+              "stringId": "1957761795060965380"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can you walk me home\u2026?",
+              "maleVariant": "",
+              "stringId": "1957761795094519812"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s them!",
+              "maleVariant": "",
+              "stringId": "1957761795245514752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s begun!",
+              "maleVariant": "",
+              "stringId": "1957761795262291972"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I don\u0027t know anything!",
+              "maleVariant": "",
+              "stringId": "1957761795329400836"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I won\u0027t tell anyone!",
+              "maleVariant": "",
+              "stringId": "1957761795346178052"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Are you taking me to your mothership?",
+              "maleVariant": "",
+              "stringId": "1957761795430064132"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I knew it! How long have you been tracking me?!",
+              "maleVariant": "",
+              "stringId": "1957761795446841348"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5983052Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_035.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And who\u0027s her mom again?",
+              "maleVariant": "",
+              "stringId": "2172160189013811200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, she used to be a media with News 54, but now she\u0027s one of the top project managers at Kiroshi. I heard she might even step into a role on the board soon.",
+              "maleVariant": "",
+              "stringId": "2208535656682328064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Try living up to a mom like that.",
+              "maleVariant": "",
+              "stringId": "2208539025798959104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why would she have to live up to her? She\u0027s already got a job, a decent pad, a car.",
+              "maleVariant": "",
+              "stringId": "2208539240295665664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, all thanks to mommy dearest.",
+              "maleVariant": "",
+              "stringId": "2208540377136599040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, so? Wish I had a mom like that.",
+              "maleVariant": "",
+              "stringId": "2208673911998353408"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

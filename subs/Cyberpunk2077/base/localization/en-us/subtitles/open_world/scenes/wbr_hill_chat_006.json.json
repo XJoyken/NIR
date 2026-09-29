@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6672676Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_hill_chat_006.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "H-hey man. G-gonna need a few more of your wheezers.",
+              "maleVariant": "",
+              "stringId": "1806791716371030016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An\u0027 I\u0027m gonna need some corp data.",
+              "maleVariant": "",
+              "stringId": "1806794787138428928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wh-what? What\u0027re you...? No. No, man, I can\u0027t.... Please. I got the eddies right here, like always.",
+              "maleVariant": "",
+              "stringId": "1806795000108408832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not this time.",
+              "maleVariant": "",
+              "stringId": "1806795640058535936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, please. I\u0027m beggin\u0027 ya. Jesus, look at me.",
+              "maleVariant": "",
+              "stringId": "1806795790684381184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shakes\u0027re just gonna get worse. You think you\u0027re the only \u0027Saka gonk who buys from us?",
+              "maleVariant": "",
+              "stringId": "1806795988689084416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All-- all right. Fuck it, fine! Just gimme \u2013 gimme the wheezers.",
+              "maleVariant": "",
+              "stringId": "1806796203621998592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Here. An\u0027 one more thing\u2026",
+              "maleVariant": "",
+              "stringId": "1806796365689905152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We know where you live, we know where your kids go to school, we know you\u0027re slottin\u0027 Julia. Now get the fuck outta my sight.",
+              "maleVariant": "",
+              "stringId": "1824457203882758144"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

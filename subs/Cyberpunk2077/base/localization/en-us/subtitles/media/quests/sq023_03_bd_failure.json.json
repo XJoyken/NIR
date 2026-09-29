@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.1685616Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\sq023_03_bd_failure.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey all, Karina here \u2013 your BD M.D. Have you relived \u0022The Passion of Joshua\u0022 yet?",
+              "maleVariant": "",
+              "stringId": "1792308309140611072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If that\u0027s a \u0022no,\u0022 good. You haven\u0027t seen a steaming pile like this in your feeder\u0027s BD library in a while.",
+              "maleVariant": "",
+              "stringId": "1802363372603949056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s just that same juiced-up ride we\u0027ve all had before, playing at emotional extremes. Problem is \u2013 no depth.",
+              "maleVariant": "",
+              "stringId": "1802363590288326656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The feel is cranked all the way up, but it comes across as forced and insincere.",
+              "maleVariant": "",
+              "stringId": "1802363776079216640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And y\u0027know the big death scene they hyped so much in the trailers? It hurt like hell, but man did it feel hollow.",
+              "maleVariant": "",
+              "stringId": "1802363957659025408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I give it 2 stars, and that\u0027s being generous. I honestly expected more from a Rachel Casich production.",
+              "maleVariant": "",
+              "stringId": "1802364106489708544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "After the break, I\u0027ll be back with more BD news from around the world!",
+              "maleVariant": "",
+              "stringId": "1802364303940763648"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

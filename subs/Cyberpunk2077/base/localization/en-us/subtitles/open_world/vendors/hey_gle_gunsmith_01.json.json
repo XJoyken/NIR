@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9478750Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\hey_gle_gunsmith_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wanna see what you\u0027ve got on hand.",
+              "maleVariant": "",
+              "stringId": "1751768568234586112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Recommend any solid weaponry?",
+              "maleVariant": "",
+              "stringId": "1751768568234586128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Just wonderin\u0027 what you\u0027ve got on hand.",
+              "maleVariant": "",
+              "stringId": "1751768568268140544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure. Take all the time you need.",
+              "maleVariant": "",
+              "stringId": "1751768568268140552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got any preem iron that\u0027s a little... unorthodox?",
+              "maleVariant": "",
+              "stringId": "1751768568301694976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh... How about the Quasar DR12? It\u0027s an electromagnetic pistol. Lightweight, compact, quiet. And lethal.",
+              "maleVariant": "",
+              "stringId": "1751768568301694984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you\u0027re hungry for a classic, then you\u0027ll want the Crusher. Recoil on that baby gives you a real pushback. And that finish... heh. They don\u0027t make beauties likes that anymore.",
+              "maleVariant": "",
+              "stringId": "1976257049499324416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Eh, if you\u0027re looking for something more all-purpose, then maybe the Dian from Kang Tao? Lock-on system\u0027s so accurate you can pump lead with your eyes closed.",
+              "maleVariant": "",
+              "stringId": "1976262380476485632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s new in the neighborhood?",
+              "maleVariant": "",
+              "stringId": "1976265534962192384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s new in the neighborhood?",
+              "maleVariant": "",
+              "stringId": "1976267316467650560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not much. I\u0027ll tell you one thing, though \u2013 it\u0027s bad biz being next to a precinct. Squad cars blaring sirens all day. Then at night they drag all the poor bums inside, kicking and screaming.",
+              "maleVariant": "",
+              "stringId": "1976267781632741376"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

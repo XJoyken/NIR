@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:25:38.1907661Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\ru-ru\\subtitles\\quest\\q307\\q307_ending_02_takemura.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Я узнал, что ты в Найт-Сити. Тебя вылечили и избавили от биочипа. Прими мои поздравления, Ви.",
+              "maleVariant": "",
+              "stringId": "3439073347535806464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Прошло много времени. Я не знаю, что сказать тебе, поэтому я процитирую слова старого самурая. Он говорил: «Сильное лекарство всегда горькое на вкус».",
+              "maleVariant": "",
+              "stringId": "3449280753403936768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "После того как ты пропала, я и Ханако-сама попытались отбить Арасака-тауэр, которую захватили Ёринобу и его союзники.",
+              "maleVariant": "После того как ты пропал, я и Ханако-сама попытались отбить Арасака-тауэр, которую захватили Ёринобу и его союзники.",
+              "stringId": "3449280847909994496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "У нас не получилось. Они были слишком сильны. Ханако-сама погибла. Меня обвинили в её убийстве. Я скрываюсь уже два года.",
+              "maleVariant": "",
+              "stringId": "3449280938070753280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Моя жизнь теперь подобна той куче мусора, где я тебя нашёл. Я хочу, чтобы ты знала это.",
+              "maleVariant": "Моя жизнь теперь подобна той куче мусора, где я тебя нашёл. Я хочу, чтобы ты знал это.",
+              "stringId": "3449281046971662336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ты была очень сильным лекарством, Ви.",
+              "maleVariant": "Ты был очень сильным лекарством, Ви.",
+              "stringId": "3449281365319335936"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

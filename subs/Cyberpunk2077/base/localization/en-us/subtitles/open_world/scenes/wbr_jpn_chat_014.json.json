@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6465144Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_jpn_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey choom, listen... BDs \u2013 you done any, ever?",
+              "maleVariant": "",
+              "stringId": "2159541901230907392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure, yeah, maybe a couple. Why you askin\u0027?",
+              "maleVariant": "",
+              "stringId": "2167915006325477376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thinking of taking a dip, you know...? Money\u0027s better.",
+              "maleVariant": "",
+              "stringId": "2167915155844026368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "True that... but I can\u0027t recommend that gig. Here, you just sellin\u0027 your body. There, you givin\u0027 up thoughts, your soul \u2013 feel me? Get strange motherfuckers thrashin\u0027 around in your bean.",
+              "maleVariant": "",
+              "stringId": "2167915361734021120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "An\u0027 that ain\u0027t no good feelin, nuh-uh, not no way.",
+              "maleVariant": "",
+              "stringId": "2167915904124637184"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

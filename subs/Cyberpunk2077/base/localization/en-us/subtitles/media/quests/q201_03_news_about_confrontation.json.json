@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3190089Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\q201_03_news_about_confrontation.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Over the past several weeks, tensions between Arasaka Corp. and Militech escalated to troubling levels.",
+              "maleVariant": "",
+              "stringId": "1743128075853680640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u300C\u7D99\u7D9A\u306F\u529B\u306A\u308A\u300D\u2015\u2015\u30A2\u30E9\u30B5\u30AB\u793E\u306E\u57FA\u672C\u7406\u5FF5\u3067\u3059\u0022 t=\u0022\\\u0022Strength in continuity\\\u0022 \u2013 that is a founding principle of Arasaka.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1743128857470619648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Saburo Arasaka and NUS President Rosalind Myers have agreed to meet in person to lay the groundwork for a lasting peace.",
+              "maleVariant": "",
+              "stringId": "1743129221250994176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Many pundits and analysts warned of a possible outbreak of armed conflict.",
+              "maleVariant": "",
+              "stringId": "1743131549039382528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The exacerbation of tensions was heightened when Yorinobu Arasaka assumed leadership following his father\u0027s death and accused Militech of his murder.",
+              "maleVariant": "",
+              "stringId": "1743131827675385856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "However, in an unexpected shift, the return of Saburo Arasaka appears to have defused the situation between the rival megacorporations.",
+              "maleVariant": "",
+              "stringId": "1743132092067532800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u606F\u5B50\u306E\u30E8\u30EA\u30CE\u30D6\u306F\u3053\u306E\u8A00\u8449\u3092\u5FD8\u308C\u3001\u7126\u3063\u3066\u5909\u5316\u3092\u6C42\u3081\u3059\u304E\u307E\u3057\u305F\u0022 t=\u0022My son, Yorinobu, forgot the wisdom in these words. He sought too much change too quickly.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1743133623089156096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u79C1\u304C\u6575\u5473\u65B9\u4E21\u8005\u306B\u8AAC\u304D\u7D9A\u3051\u3066\u304D\u305F\u6559\u8A13\u2015\u2015\u5B8C\u74A7\u306A\u7269\u3092\u5909\u3048\u308B\u5FC5\u8981\u306F\u306A\u3044\u3002\u3053\u308C\u304C\u771F\u7406\u306A\u306E\u3067\u3059\u0022 t=\u0022I have repeated to allies and enemies alike one simple truth \u2013 what is perfect requires no change.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1743134039717761024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u4EE5\u4E0A\u3068\u306A\u308A\u307E\u3059\u0022 t=\u0022Thank you.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1743134328688529408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A first step of goodwill was taken today as the Arasaka CEO withdrew from Night City fifteen armored vehicles from the company\u0027s Aka-ashi series.",
+              "maleVariant": "",
+              "stringId": "1743140047974354944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stay tuned to N54 News for developments on this story.",
+              "maleVariant": "",
+              "stringId": "1743140692890537984"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

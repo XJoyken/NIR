@@ -1,0 +1,51 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:50:15.5785623Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\ru-ru\\subtitles\\open_world\\street_stories\\sts_wat_kab_07_garage.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u898B\u3066\u3088\u30021600cc\u306E\u76F4\u52176\u6C17\u7B52\u3002\u3053\u308C\u304C\u307E\u305F\u3044\u3044\u97F3\u3092\u594F\u3067\u308B\u306E\u0022 t=\u0022\u0422\u044B \u0433\u043B\u044F\u043D\u044C! \u0420\u044F\u0434\u043D\u0430\u044F \u0448\u0435\u0441\u0442\u0451\u0440\u043A\u0430 \u043D\u0430 1600 \u043A\u0443\u0431\u0438\u043A\u043E\u0432. \u0410 \u043A\u0430\u043A \u043E\u043D\u0430 \u0440\u044B\u0447\u0438\u0442!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1376182346466082816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u4E0B\u75E2\u3057\u3066\u308B\u3068\u304D\u307F\u305F\u3044\u306A\u97F3\u3060\u308D\uFF1F\u0022 t=\u0022\u0410 \u043A\u0430\u043A\u043E\u0439 \u0430\u0440\u043E\u043C\u0430\u0442 \u0433\u043E\u0440\u044F\u0449\u0438\u0445 \u0434\u0435\u043D\u0435\u0433 \u0438\u0437 \u0433\u043B\u0443\u0448\u0430\u043A\u0430!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1376182564469227520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u4ECA\u306B\u898B\u3066\u306A\u3002\u305D\u3063\u3061\u306E\u3061\u3083\u3063\u3061\u3044\u96FB\u6C60\u5F0F\u306E\u30AC\u30E9\u30AF\u30BF\u306A\u3093\u304B\u3001\u7F6E\u3044\u3066\u3051\u307C\u308A\u306B\u3057\u3066\u3084\u308B\u304B\u3089\u0022 t=\u0022\u0414\u0430 \u0442\u044B \u043F\u043E\u0433\u043E\u0434\u0438, \u044F \u0435\u0433\u043E \u0431\u044B\u0441\u0442\u0440\u043E \u0432 \u0447\u0443\u0432\u0441\u0442\u0432\u043E \u043F\u0440\u0438\u0432\u0435\u0434\u0443. \u0422\u0432\u043E\u0451 \u0432\u0435\u0434\u0440\u043E \u043D\u0430 \u0431\u0430\u0442\u0430\u0440\u0435\u0439\u043A\u0430\u0445 \u0440\u044F\u0434\u043E\u043C \u043D\u0435 \u0432\u0430\u043B\u044F\u043B\u043E\u0441\u044C.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1376183055404122112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3075\u3093\u3001\u307E\u305A\u306F\u8D70\u308C\u308B\u3088\u3046\u306B\u3057\u3066\u304B\u3089\u8A00\u3048\u3088\u0022 t=\u0022\u041D\u0443, \u043F\u043E\u0441\u043C\u043E\u0442\u0440\u0438\u043C, \u0441\u043A\u043E\u043B\u044C\u043A\u043E \u0442\u044B \u043D\u0430 \u043D\u0451\u043C \u043F\u0440\u043E\u0435\u0434\u0435\u0448\u044C.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "1643284118736572416"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

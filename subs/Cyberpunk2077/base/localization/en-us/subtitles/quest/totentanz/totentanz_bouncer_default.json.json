@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.8090995Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\totentanz\\totentanz_bouncer_default.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027re fucking closed  \u2013 can\u0027t you see?",
+              "maleVariant": "",
+              "stringId": "1802342029536960512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heard someone shot Royce.",
+              "maleVariant": "",
+              "stringId": "1802342295388725252"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Cause any trouble and you\u0027ll kiss the curb.",
+              "maleVariant": "",
+              "stringId": "1802342721513234436"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heard someone shot Royce.",
+              "maleVariant": "",
+              "stringId": "1802355493135360000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anything interesting happen in Totentanz?",
+              "maleVariant": "",
+              "stringId": "1802357723968217088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anything interesting ever happen in Totentanz?",
+              "maleVariant": "",
+              "stringId": "1802357972170350596"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not \u0022someone\u0022  \u2013 cocksuckin\u0027 Militech agents did it.",
+              "maleVariant": "",
+              "stringId": "1802359046952361984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not today you don\u0027t. Get lost.",
+              "maleVariant": "",
+              "stringId": "1956146762027442180"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I look like a fucking encyclopedia to you? Something \u0022interesting\u0027s\u0022 always goin\u0027 on here.",
+              "maleVariant": "",
+              "stringId": "1956163220526669824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "None o\u0027 your fuckin\u0027 biz, anyway.",
+              "maleVariant": "",
+              "stringId": "1975272928558522368"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,1407 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3550106Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q114\\q114_04b_party.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the occasion would be...?",
+              "maleVariant": "",
+              "stringId": "1430207699609468928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Drink] Count me in.",
+              "maleVariant": "",
+              "stringId": "1432943257863602176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll take a swig.",
+              "maleVariant": "",
+              "stringId": "1432943657161342976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Over here, V! Take a seat! We have this little ritual we engage in.",
+              "maleVariant": "",
+              "stringId": "1550093583535587328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Sit] What\u0027s this ritual?",
+              "maleVariant": "",
+              "stringId": "1550094111430688768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s this ritual about?",
+              "maleVariant": "",
+              "stringId": "1550094399814254592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A few cold ones ahead of a raid.",
+              "maleVariant": "",
+              "stringId": "1550094715813117952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mind if I join you?",
+              "maleVariant": "",
+              "stringId": "1550189466566541316"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mind if join ya? Doubt I even remember what it\u0027s like not to hear my mind churnin\u0027 away.",
+              "maleVariant": "",
+              "stringId": "1550190574181564416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you like.",
+              "maleVariant": "",
+              "stringId": "1567594284276793344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Twelve bottles shattered in fifteen seconds. Full focus \u2013 tha\u0027ss your only chance at doin\u0027 it. I\u0027m doubtful you\u0027ll pull it off.",
+              "maleVariant": "",
+              "stringId": "1567594945332658176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Begin!",
+              "maleVariant": "",
+              "stringId": "1567777884733456384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The line, do you see the line?",
+              "maleVariant": "",
+              "stringId": "1567783347529203712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Stop!",
+              "maleVariant": "",
+              "stringId": "1567793941401583616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Piss poor. This doe\u0027n\u0027t bode well for tomorrow, kid.",
+              "maleVariant": "",
+              "stringId": "1567795305171140608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027ll do. But I swear I heard your thoughts rumblin\u0027 on.",
+              "maleVariant": "",
+              "stringId": "1567799645688578048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027ll do almost, kid. But practice makes perfect.",
+              "maleVariant": "",
+              "stringId": "1567800666397622272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not bad. You coulda done better, but you coulda done worse.",
+              "maleVariant": "",
+              "stringId": "1567801376661061632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Twelve bottles of beer off the wall. It like in those westerns o\u0027 yore \u2013 \u0022I got nothin\u0027 left to teach ya.\u0022",
+              "maleVariant": "",
+              "stringId": "1567802655319801856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Christ! What kind of machinery have you got in there? You should be givin\u0027 me lessons.",
+              "maleVariant": "",
+              "stringId": "1567802718603460608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Never drink ahead of a mission.",
+              "maleVariant": "",
+              "stringId": "1567948924390490112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks. Rather keep a clear head, though.",
+              "maleVariant": "Thanks, rather keep a clear head, though.",
+              "stringId": "1567949240573902848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I can\u0027t say I get it, but I respect it.",
+              "maleVariant": "",
+              "stringId": "1567949868998082560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, that kind.",
+              "maleVariant": "",
+              "stringId": "1567993069758857216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V! Hey, how\u0027s things? Is everything going all right?",
+              "maleVariant": "",
+              "stringId": "1692480998475583488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s goin\u0027. Yourself?",
+              "maleVariant": "",
+              "stringId": "1692480998542692352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You all right?",
+              "maleVariant": "",
+              "stringId": "1692486896270987264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The end times.",
+              "maleVariant": "",
+              "stringId": "1692563455220666368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You could say that.",
+              "maleVariant": "",
+              "stringId": "1752022572582326272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Take revolver] Thanks.",
+              "maleVariant": "",
+              "stringId": "1752031135069392900"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Your gun, can\u0027t accept it.",
+              "maleVariant": "",
+              "stringId": "1752032145779216384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks, Cass, but... I think you should keep it. Suits you more.",
+              "maleVariant": "Thanks, Cass, but I think you should keep it. Suits you more.",
+              "stringId": "1752033461817593856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks, Cass.",
+              "maleVariant": "",
+              "stringId": "1752034051939389440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm, maybe you\u0027re right.",
+              "maleVariant": "",
+              "stringId": "1752034332236337152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Essentially. Take what you want.",
+              "maleVariant": "",
+              "stringId": "1780627642931531776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You, uh\u2026 mad at me?",
+              "maleVariant": "",
+              "stringId": "1780628210638966784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I once found a dead magpie under the hood of my car.",
+              "maleVariant": "",
+              "stringId": "1780629950654369792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It had been a cold night. The magpie, looking for warmth, had found the engine. It couldn\u0027t get out next morning, got cooked alive.",
+              "maleVariant": "",
+              "stringId": "1780630043549814784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I still remember the smell \u2013 charred feathers, misery, death.",
+              "maleVariant": "",
+              "stringId": "1780630247292325888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The moment I met you, that vision appeared before my eyes. Today, I understand why.",
+              "maleVariant": "",
+              "stringId": "1780630409829994496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But your future is not etched in stone, V \u2013 remember that.",
+              "maleVariant": "",
+              "stringId": "1780630506064105472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Worthy gesture. Dramatic, even.",
+              "maleVariant": "",
+              "stringId": "1780630899573706752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Actually, pragmatic. I\u0027m giving away my stock to you so you survive tomorrow\u0027s mad hell and come back to me.",
+              "maleVariant": "",
+              "stringId": "1780630960927985664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yesss. Do you know what I realized today? That I\u0027m one lucky son of an Irish gun.",
+              "maleVariant": "",
+              "stringId": "1780740212749291520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, that so?",
+              "maleVariant": "Heh, \u0027s that so?",
+              "stringId": "1780740716887855104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Don\u0027t look at me that way \u2013 I\u0027m clean. Look, there was the mine first, then that whole mess with the Wraiths\u2026",
+              "maleVariant": "",
+              "stringId": "1780740802921418752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But I\u0027m here now. And you know what else? I\u0027m not going anywhere.",
+              "maleVariant": "",
+              "stringId": "1780740956734935040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll start countin\u0027 as soon as you step on that line.",
+              "maleVariant": "",
+              "stringId": "1781952888645144576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "One more time, now.",
+              "maleVariant": "",
+              "stringId": "1781962363007455232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s find out.",
+              "maleVariant": "",
+              "stringId": "1781981338609176576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Are you that confident? Well, I\u0027ll bet my revolver you can\u0027t do it.",
+              "maleVariant": "",
+              "stringId": "1781981506934984704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022The trick is to hear silence in your mind at the bang.\u0022 Learned somethin\u0027 after all.",
+              "maleVariant": "",
+              "stringId": "1781986974344466436"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You earned it.",
+              "maleVariant": "",
+              "stringId": "1782017751291580416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where\u0027s Mitch?",
+              "maleVariant": "",
+              "stringId": "1782237282941325312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where\u0027s Mitch?",
+              "maleVariant": "",
+              "stringId": "1782239151822524420"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "To tomorrow.",
+              "maleVariant": "",
+              "stringId": "1782252888000352260"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, well, not bad.",
+              "maleVariant": "",
+              "stringId": "1782254292790202368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What was it someone said, then...? Tsk, shit, can\u0027t remember who. Someone said, \u0022When we finish \u0027em all, the Aldecaldos\u0027 luck will run out.\u0022",
+              "maleVariant": "",
+              "stringId": "1782255976954253312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aa, superstitious bullcrap is your hobby.",
+              "maleVariant": "",
+              "stringId": "1782256142729924608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He was here just a second ago.",
+              "maleVariant": "",
+              "stringId": "1782256799641817088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He said the panzer needed some fine-tuning.",
+              "maleVariant": "",
+              "stringId": "1782256869032382464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That basilisk\u0027s seen better days. If I know Mitch, he be up to his elbows in grease till the crack of dawn.",
+              "maleVariant": "",
+              "stringId": "1782256998367940608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We all have our own rituals.",
+              "maleVariant": "",
+              "stringId": "1782257309182644224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Next time.",
+              "maleVariant": "",
+              "stringId": "1782258190758236160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "To goddam safe returns.",
+              "maleVariant": "",
+              "stringId": "1782261136266940416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, no. C major, then G.",
+              "maleVariant": "",
+              "stringId": "1792156200841564160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Kay,\u0027 kay, hold on!",
+              "maleVariant": "",
+              "stringId": "1792159995243843584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, I stink at this.",
+              "maleVariant": "",
+              "stringId": "1792160237087412224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Know this number?",
+              "maleVariant": "",
+              "stringId": "1792160786088251392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You having a sale?",
+              "maleVariant": "",
+              "stringId": "1802748063060348932"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027re you playin\u0027?",
+              "maleVariant": "",
+              "stringId": "1802769266709909508"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027re you playin\u0027?",
+              "maleVariant": "What\u0027re ya playin\u0027?",
+              "stringId": "1802770715053412352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Benedict?",
+              "maleVariant": "",
+              "stringId": "1802782488380854276"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You all right?",
+              "maleVariant": "",
+              "stringId": "1802785075645665284"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s this? Yard sale of some sort?",
+              "maleVariant": "",
+              "stringId": "1803944256783306752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s Benedict, right?",
+              "maleVariant": "",
+              "stringId": "1804066509470617600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aim to prep for tomorrow?",
+              "maleVariant": "",
+              "stringId": "1804071293963522048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wait.",
+              "maleVariant": "",
+              "stringId": "1834335222467710976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I feel I need to make one thing clear.",
+              "maleVariant": "",
+              "stringId": "1834337240766795776"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dakota told me to sit tight for a while longer. Militech\u0027s still sniffin\u0027, just have to wait it out. Startin\u0027 to get itchy hands though, y\u0027know?",
+              "maleVariant": "",
+              "stringId": "1843220260085092352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But this isn\u0027t your average brew. It\u0027s one of the last bottles from our very first run. We kept a few crates, for good luck.",
+              "maleVariant": "",
+              "stringId": "1845849694680174592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m just worried about that wall. How the hell are we gonna get over it?",
+              "maleVariant": "",
+              "stringId": "1846054022615453696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Do you fellas really think we\u0027ll find anything of value there?",
+              "maleVariant": "",
+              "stringId": "1846054422349402116"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We gonna start worrying about that after tomorrow.",
+              "maleVariant": "",
+              "stringId": "1846057336920920064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But once we\u0027re down south, you know where we could go? Bertie\u0027s.",
+              "maleVariant": "",
+              "stringId": "1846057424682536960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You talking about that beat up old diner down by El Cajon?",
+              "maleVariant": "",
+              "stringId": "1846057686138671104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027re you callin\u0027 beat up? They have the best spare ribs I ever had.",
+              "maleVariant": "",
+              "stringId": "1846057902380208128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Teddy\u0027s right. You haven\u0027t tasted nothin\u0027, heathen woman.",
+              "maleVariant": "",
+              "stringId": "1846058039802384384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It seldom happens, but they both seemed to agree on that point.",
+              "maleVariant": "",
+              "stringId": "1846063945080426496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m going to buy myself a vintage RV.",
+              "maleVariant": "",
+              "stringId": "1846064091763625984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aheh, old age is hittin\u0027 hard, huh?",
+              "maleVariant": "",
+              "stringId": "1846064357497950208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Haha.",
+              "maleVariant": "",
+              "stringId": "1846064444622032896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, screw you all.",
+              "maleVariant": "",
+              "stringId": "1846064672758616064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Glad to hear it, Tanner. Lemme know if you need anything.",
+              "maleVariant": "Glad to hear it, Tanner. Let me know if you need anything.",
+              "stringId": "1846068449427378176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmm?",
+              "maleVariant": "",
+              "stringId": "1877992217418264576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ve done a lot for this clan. And for me, more than... anyone ever has. But the family comes first.",
+              "maleVariant": "",
+              "stringId": "1878011343142514688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Saul\u2026",
+              "maleVariant": "",
+              "stringId": "1878013426369425408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let me finish.",
+              "maleVariant": "",
+              "stringId": "1878013594292580352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I also know there\u0027s just one thing that could break it up at this point. If Panam and me\u2026 if we went our separate ways.",
+              "maleVariant": "",
+              "stringId": "1878015228259201024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The Aldecaldos would not survive that split were it to occur again. Do you understand what I\u0027m trying to tell you?",
+              "maleVariant": "",
+              "stringId": "1878037415842148352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re helping \u0027cause you got no choice. Want the clan to think you and Panam are actin\u0027 as one. In other words, you\u0027re playin\u0027 politics.",
+              "maleVariant": "You\u0027re helpin\u0027 \u0027cause you got no choice. Want the clan to think you and Panam are actin\u0027 as one. In other words, you\u0027re playin\u0027 politics.",
+              "stringId": "1878041682153959424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re usin\u0027 me. The clan\u0027ll grab spoils from Mikoshi, while you do Panam a favor by helpin\u0027 me out. Hm, not bad, Saul.",
+              "maleVariant": "Now you\u0027re usin\u0027 me. The clan\u0027ll grab spoils from Mikoshi, while you do Panam a favor by helpin\u0027 me out. Not bad, Saul.",
+              "stringId": "1878041756326031360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wonder if Panam feels the same.",
+              "maleVariant": "",
+              "stringId": "1878041823720108032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It isn\u0027t that simple.",
+              "maleVariant": "",
+              "stringId": "1878046845862277120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, I\u0027ll send these people to their deaths tomorrow. So I have to know I\u0027m not doing it just for you, me or Panam.",
+              "maleVariant": "",
+              "stringId": "1878047630985654272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But for the good of the clan. I get it.",
+              "maleVariant": "",
+              "stringId": "1878048896558166016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ll understand eventually. That jacket wasn\u0027t for nothing.",
+              "maleVariant": "",
+              "stringId": "1878049243645210624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Helpin\u0027 me \u0027cause you don\u2019t got no choice.",
+              "maleVariant": "",
+              "stringId": "1882092828384423936"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Usin\u0027 me to strengthen your position...",
+              "maleVariant": "",
+              "stringId": "1882092828384423952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Wonder if Panam feels the same.",
+              "maleVariant": "",
+              "stringId": "1882092828401201164"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We good \u2013 you and me?",
+              "maleVariant": "",
+              "stringId": "1882092828585750528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Take care, Saul.",
+              "maleVariant": "",
+              "stringId": "1882092828602527752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, says the brother who\u0027s hand is all shaky when he pops one open.",
+              "maleVariant": "",
+              "stringId": "1886317334812553216"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now that\u0027s what we should drink to.",
+              "maleVariant": "",
+              "stringId": "1886320081913901056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "To Saul and Panam. Because if they don\u0027t kiss \u0027n\u0027 make up, everything\u0027s liable to go tits up.",
+              "maleVariant": "",
+              "stringId": "1886321732758401024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bob \u2013 you just always the optimist, ain\u0027t you.",
+              "maleVariant": "",
+              "stringId": "1886323604844048384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Buried the hatchet. Saw it myself.",
+              "maleVariant": "",
+              "stringId": "1886326224891539460"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You really think they\u0027re at loggerheads?",
+              "maleVariant": "",
+              "stringId": "1886326434891952128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let\u0027s not talk about them. Wanna hear about you.",
+              "maleVariant": "",
+              "stringId": "1886326632544333824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think it\u0027s really that bad between \u0027em?",
+              "maleVariant": "You think it\u0027s really that bad between \u0027em?",
+              "stringId": "1886328180024406016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Talked to them. They\u0027ve buried the hatchet.",
+              "maleVariant": "",
+              "stringId": "1886328304628789248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Had it up to here with the Panam versus Saul debate.",
+              "maleVariant": "",
+              "stringId": "1886328405778624512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022Buried the hatchet\u0022? Well, I\u0027m really glad they\u0027ve come to agree on sending us on a suicide mission.",
+              "maleVariant": "",
+              "stringId": "1886337536375779328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Be cool, now, Bobby.",
+              "maleVariant": "",
+              "stringId": "1886339176717742080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s nothin\u0027 personal, V. I\u0027m just sayin\u0027 how things are.",
+              "maleVariant": "",
+              "stringId": "1886339622656143360"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The truth is we need cash. And fast.",
+              "maleVariant": "",
+              "stringId": "1886342696778985472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Amen.",
+              "maleVariant": "",
+              "stringId": "1886344431190798336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This Mikoshi\u0027s a personal thing to you. But Saul, he sees an opportunity for the clan.",
+              "maleVariant": "",
+              "stringId": "1886348581488160768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If anyone of the family is still left standin\u0027 tomorrow.",
+              "maleVariant": "",
+              "stringId": "1886353049445330944"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sorry. It\u0027s all my fault.",
+              "maleVariant": "",
+              "stringId": "1886354324731850752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Aldecaldos\u0027ll survive. I\u0027ll make sure of it.",
+              "maleVariant": "",
+              "stringId": "1886355051990609920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Have faith in Saul.",
+              "maleVariant": "",
+              "stringId": "1886355680532230144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Put your trust in Panam.",
+              "maleVariant": "",
+              "stringId": "1886358069792337920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This is all my fault \u2013 I\u0027m exposing the entire family to danger. I\u0027m sorry.",
+              "maleVariant": "This is all my fault \u2013 I\u0027m exposin\u0027 the entire family to danger. I\u0027m sorry.",
+              "stringId": "1886359222135418880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ve got nothin\u0027 to be sorry about.",
+              "maleVariant": "",
+              "stringId": "1886360114498760704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The situation is fixin\u0027 to be a doozy, sure. But if the Aldecaldos are to rise from the ashes, it\u0027ll be thanks to you. And thanks to this raid.",
+              "maleVariant": "",
+              "stringId": "1886361746636664832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh. For once I agree with him.",
+              "maleVariant": "",
+              "stringId": "1886362552547012608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Can promise you one thing. Aldecaldos will survive. Make sure of it myself.",
+              "maleVariant": "",
+              "stringId": "1886363870447661056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Easy on the promises, V.",
+              "maleVariant": "",
+              "stringId": "1886364613745438720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But you\u0027re right. This clan has a chance to rise from the ashes.",
+              "maleVariant": "",
+              "stringId": "1886364976082972672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m of the same mind. If we come back from Mikoshi, if this crazy-ass plan works \u2013 it\u0027ll be a fresh start for the Aldecaldos, I say.",
+              "maleVariant": "",
+              "stringId": "1886366176241119232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mhm. This feels like the part where Bobby says \u0022IF.\u0022",
+              "maleVariant": "",
+              "stringId": "1886367125093347328"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, now. I\u0027m no defeatist, don\u0027t call me that.",
+              "maleVariant": "",
+              "stringId": "1886367884849573888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Might wanna give Saul a fair chance here. Planned everything as best he could.",
+              "maleVariant": "",
+              "stringId": "1886370413243133952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He should start planning his own retirement.",
+              "maleVariant": "",
+              "stringId": "1886371976929996800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Would you wanna take his place?",
+              "maleVariant": "",
+              "stringId": "1886381308283318272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, not in a thousand years.",
+              "maleVariant": "",
+              "stringId": "1886381668741804032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So I thought. Let\u0027s focus on tomorrow. We can talk politics once the dust\u0027s settled.",
+              "maleVariant": "",
+              "stringId": "1886381929258414080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Amen.",
+              "maleVariant": "",
+              "stringId": "1886387891964866560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think Panam knows exactly what she\u0027s doin\u0027.",
+              "maleVariant": "",
+              "stringId": "1886388349362106368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But does she know what she wants? Useful if she wants to take the clan wheel.",
+              "maleVariant": "",
+              "stringId": "1886399420126851072"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Cool your heels, friend. No one\u0027s takin\u0027 over anything just yet.",
+              "maleVariant": "",
+              "stringId": "1886400076166328320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We need to focus on tomorrow, brothers. Let\u0027s all get back in one piece \u2013 then we talk clan politics.",
+              "maleVariant": "",
+              "stringId": "1886400669274468352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Best be goin\u0027. See you tomorrow.",
+              "maleVariant": "",
+              "stringId": "1886402358253580292"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, best be goin\u0027. See you tomorrow.",
+              "maleVariant": "",
+              "stringId": "1886411065209253888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Join the club, child.",
+              "maleVariant": "",
+              "stringId": "1886415590779383808"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How\u0027re things goin\u0027 with you guys?",
+              "maleVariant": "How\u0027re things with you guys?",
+              "stringId": "1886416118238277632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not much to say. All seems set for tomorrow.",
+              "maleVariant": "",
+              "stringId": "1886427788218068992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We still waitin\u0027 on some intelligence from the drone. Should know more come morning.",
+              "maleVariant": "",
+              "stringId": "1886447487253344256"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Apart from that, we\u0027re keepin\u0027 our toes crossed we don\u0027t get fucked tomorrow. Pardon my French.",
+              "maleVariant": "",
+              "stringId": "1886451660166393856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think we\u0027ll get it done tomorrow?",
+              "maleVariant": "",
+              "stringId": "1886494926744186884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Everything ready?",
+              "maleVariant": "",
+              "stringId": "1886495594443829248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think we\u0027ll pull through tomorrow?",
+              "maleVariant": "",
+              "stringId": "1886497340280926208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Everything prepped \u0027head of tomorrow?",
+              "maleVariant": "",
+              "stringId": "1886497475220074496"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know these people. Some better than myself.",
+              "maleVariant": "",
+              "stringId": "1886498819108630528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The focus of mind, sense of purpose, calm before the storm. They\u0027ll give it their all.",
+              "maleVariant": "",
+              "stringId": "1886499472413421568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Huh, bet they will.",
+              "maleVariant": "Yeah. I bet they will.",
+              "stringId": "1886501158070644736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No worries. Everything\u0027s under control.",
+              "maleVariant": "",
+              "stringId": "1886503566758768640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Good.",
+              "maleVariant": "",
+              "stringId": "1886504133962887168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "G\u0027night, Saul.",
+              "maleVariant": "Goodnight, Saul.",
+              "stringId": "1886504983712100352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t even believe that. You think I\u0027d put the clan at peril for my own gain? What for?",
+              "maleVariant": "",
+              "stringId": "1886516716136689664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not the kind of guy to willingly surrender power.",
+              "maleVariant": "You\u0027re not the kind of guy to willingly surrender power.",
+              "stringId": "1886518916384681984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And if all is lost tomorrow, who will I govern? Dust and ghosts?",
+              "maleVariant": "",
+              "stringId": "1886520455258042368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re wrong, V. This isn\u0027t about power. That jacket wasn\u0027t for nothing, V. You\u0027ll understand soon enough what it\u0027s like to be part of a whole.",
+              "maleVariant": "",
+              "stringId": "1886521648084545536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You all think Panam and I are facing off, there\u0027s a... wall between us.",
+              "maleVariant": "",
+              "stringId": "1886525053859393536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Isn\u0027t there?",
+              "maleVariant": "",
+              "stringId": "1886525693255872512"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Quite the contrary, V. Panam cares about this clan as much as I do.",
+              "maleVariant": "",
+              "stringId": "1886527567287676928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Granted, we don\u0027t see all things the same way, but oddly enough, the family stands to benefit from that. I\u0027ve seen it, and soon, you will, too.",
+              "maleVariant": "",
+              "stringId": "1886529791476756480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How about us, Saul? We good?",
+              "maleVariant": "",
+              "stringId": "1886570336085471232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hope so. Take care, Saul. G\u0027night.",
+              "maleVariant": "Hope so. Take care, Saul. Goodnight.",
+              "stringId": "1886570484446392320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s an important day tomorrow. Get some rest.",
+              "maleVariant": "",
+              "stringId": "1886572329805934592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Goodnight.",
+              "maleVariant": "",
+              "stringId": "1886573568786558976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Best not fuck with Dakota \u2013 that\u0027s good advice. And... look out for yourself.",
+              "maleVariant": "Best not to fuck with Dakota \u2013 that\u0027s good advice. And look out for yourself.",
+              "stringId": "1886592730112061440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Let this be a reminder to ya.",
+              "maleVariant": "",
+              "stringId": "1886631157620666368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Break a leg tomorrow.",
+              "maleVariant": "",
+              "stringId": "1886637331384496128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, I\u0027ll break more than that, kid.",
+              "maleVariant": "",
+              "stringId": "1886638050690854912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine shootin\u0027, kid.",
+              "maleVariant": "",
+              "stringId": "1886642103999131648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, you must know where they stand. Do you?",
+              "maleVariant": "",
+              "stringId": "1913872463883268096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You mad at me?",
+              "maleVariant": "",
+              "stringId": "1935808372752904192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uhh, OK... Sorry I even brought it up.",
+              "maleVariant": "",
+              "stringId": "1935813467674636288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Samurai \u2013 know any of their songs?",
+              "maleVariant": "",
+              "stringId": "1935820244596158464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey. Know any... Samurai songs?",
+              "maleVariant": "Hey. Know any Samurai songs?",
+              "stringId": "1935821105871319040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "On a night like this, I\u0027m not thinkin\u0027 about anarchy. It\u0027s all about unity, sister.",
+              "maleVariant": "On a night like this, I\u0027m not thinking about anarchy. It\u0027s all about unity, brother.",
+              "stringId": "1935821826754736128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Revolver, empty bottles, middle o\u0027 nowhere \u2013 perfect.",
+              "maleVariant": "",
+              "stringId": "1935921424345198592"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022The trick is to hear silence in your mind at the bang.\u0022",
+              "maleVariant": "",
+              "stringId": "1935923561762516996"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I heard that a long time ago, \u0027round about when I was your age. I remember it to this day.",
+              "maleVariant": "",
+              "stringId": "1935923561762517012"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u2019m expecting bangs in good numbers tomorrow, so I\u0027m trying to remind myself of that silence.",
+              "maleVariant": "",
+              "stringId": "1935923561762517024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hmph. I\u0027m a believer in old ways and legacy tech. I can\u0027t tell ya why, but I don\u0027t quite trust chrome.",
+              "maleVariant": "",
+              "stringId": "1935925652002304000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How\u0027re things, Jake? All good?",
+              "maleVariant": "",
+              "stringId": "1948851809300533248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Great, I\u0027d say. The kidney\u0027s taken just like a new oil filter.",
+              "maleVariant": "",
+              "stringId": "1948875749834117120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How goes, Bruce?",
+              "maleVariant": "",
+              "stringId": "1957497923641823236"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, how ya been, Bruce? Sprouted your first shy roots yet?",
+              "maleVariant": "",
+              "stringId": "1966677906478092292"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, V. Got a worn-out truth for you \u2013 camps aren\u0027t all alike. Feel at home here. I mean, like\u2026",
+              "maleVariant": "",
+              "stringId": "1966677911276376064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s possible I\u0027ll make this my home? Dakota says I got valuable knowledge, like, safe passages south, areas to avoid\u2026 I dunno, but\u2026 feels good.",
+              "maleVariant": "",
+              "stringId": "1966677916024328192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Glad to hear it. Good place for you, this.",
+              "maleVariant": "Glad to hear it. It\u0027s a good place for you, this.",
+              "stringId": "1966677920755503104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, hope it will be. Thanks again, V.",
+              "maleVariant": "",
+              "stringId": "1966677925469900800"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I need me some ammunition. Three or four packs\u0027 worth. Do you got any left?",
+              "maleVariant": "",
+              "stringId": "1973534886643650560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I might have. You have to look around.",
+              "maleVariant": "",
+              "stringId": "1973542871054962688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So maybe I\u0027ll take two more forty-fives, seein\u0027 as Dakota seems to be feeling generous today.",
+              "maleVariant": "",
+              "stringId": "1973545177234296832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You have my thanks, V.",
+              "maleVariant": "",
+              "stringId": "1998018376502996992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "A life, a home",
+              "maleVariant": "",
+              "stringId": "2034663811087880192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Years, lone roads",
+              "maleVariant": "",
+              "stringId": "2034665291693969408"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ooo-oo, but the fire flamed high, boy\u0027s heart howling \u0027bout a life busted",
+              "maleVariant": "",
+              "stringId": "2034665539208237056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "With that fire raging hot, he kept on gunning for vengeance",
+              "maleVariant": "",
+              "stringId": "2034665911947644928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In cinders scattered, glowing",
+              "maleVariant": "",
+              "stringId": "2034670424112779264"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Set this boy to roam",
+              "maleVariant": "",
+              "stringId": "2034670617939955712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In his heart a fire unseen",
+              "maleVariant": "",
+              "stringId": "2034670693655531520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Raging, growing",
+              "maleVariant": "",
+              "stringId": "2034672569482498048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Busy streets a shadow",
+              "maleVariant": "",
+              "stringId": "2034673132676861952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Crowds a bygone drone",
+              "maleVariant": "",
+              "stringId": "2034673224196575232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the starlight high above",
+              "maleVariant": "",
+              "stringId": "2034673537360089088"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now his hearthstone",
+              "maleVariant": "",
+              "stringId": "2034673909277413376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Then a badge with a grudge, picked a fight, oh, this boy got dusted",
+              "maleVariant": "",
+              "stringId": "2034674333136998400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the badge\u0027s slug doused the fire, made this boy a legend\u2026",
+              "maleVariant": "",
+              "stringId": "2034674848801509376"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How you feeling?",
+              "maleVariant": "",
+              "stringId": "2081082870567731200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Drink]",
+              "maleVariant": "",
+              "stringId": "2198299917197705220"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Drink]",
+              "maleVariant": "",
+              "stringId": "2218289449481469952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Drink]",
+              "maleVariant": "",
+              "stringId": "2218289547091312640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Prepping for tomorrow?",
+              "maleVariant": "",
+              "stringId": "2503964279610687488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Revolver, empty bottles \u2013 definitely your style.",
+              "maleVariant": "",
+              "stringId": "2503964279610687512"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

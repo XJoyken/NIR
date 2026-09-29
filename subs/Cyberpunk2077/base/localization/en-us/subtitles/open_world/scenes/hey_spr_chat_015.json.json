@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9250727Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Look, I\u0027m telling you this \u0027cause I like you and we got history \u2013 don\u0027t waste your time in school. Find something more your level.",
+              "maleVariant": "",
+              "stringId": "2162084750020030464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hahaha! You and your jokes. Choom, I finish this course, we\u0027ll be desk buddies at Militech.",
+              "maleVariant": "",
+              "stringId": "2209951033022844928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We won\u0027t. They\u0027ll never take you. You\u0027re not me. Besides, who are your parents again?",
+              "maleVariant": "",
+              "stringId": "2217609008499757056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh... C-c\u0027mon, choom, you know.",
+              "maleVariant": "",
+              "stringId": "2217609914251317248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Answer me.",
+              "maleVariant": "",
+              "stringId": "2217610067225972736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dad works down at the docks, mom\u0027s a waitress \u2013 but it doesn\u0027t matter. Not if I pass the exam.",
+              "maleVariant": "",
+              "stringId": "2217610135677014016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, it does. Your family and mine couldn\u0027t be more different. Can tell from the way you speak, from the way you... Pffft, sorry, but you look like you\u0027re ready for trick-or-treat.",
+              "maleVariant": "",
+              "stringId": "2217612365301911552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Anyway, telling you for your own good. As a choom. The sooner you know your place, the better.",
+              "maleVariant": "",
+              "stringId": "2217613456492040192"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

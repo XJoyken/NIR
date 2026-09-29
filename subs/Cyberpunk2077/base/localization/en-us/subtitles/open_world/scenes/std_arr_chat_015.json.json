@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0645132Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_015.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3053\u3053\u3088\u3001\u3053\u3053\uFF01 \u3042\u306E\u4EBA\u305F\u3061\u304C\u30E9\u30A4\u30D6\u3092\u3057\u305F\u5E97\u306B\u81EA\u5206\u304C\u3044\u308B\u306A\u3093\u3066\uFF01\u0022 t=\u0022Here! Right here! One of their shows, right here!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2167890254985875456"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Mmm, great. Can we go now?",
+              "maleVariant": "",
+              "stringId": "2214431610316886016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3082\u3046\u3001\u51B7\u305F\u3044\u306A\u0022 t=\u0022Ughhh, you are the woooorst.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221584187127074816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, been to a million shows. I love shows. Maybe if I was a few implants short I\u0027d think this was nova.",
+              "maleVariant": "",
+              "stringId": "2221584597598441472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But I\u0027m not, and I don\u0027t.",
+              "maleVariant": "",
+              "stringId": "2221594023155830784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30B8\u30E7\u30CB\u30FC\u304C\u6F14\u3063\u305F\u306E\u3088\u3002\u3008Samurai\u3009\u3068\u0022 t=\u0022Johnny played here. With Samurai.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2221594210775437312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, so what?",
+              "maleVariant": "",
+              "stringId": "2221594701509005312"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7510150Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_awf_chat_017.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, could never put on a tie, do an office gig. It\u0027s like I\u0027m allergic to that sorta work.",
+              "maleVariant": "",
+              "stringId": "2156483003242553344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Come on. Not like they wouldn\u0027t train you.",
+              "maleVariant": "",
+              "stringId": "2177971215657005056"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean it, wouldn\u0027t last a month in a place like that. Wouldn\u0027t have a life.",
+              "maleVariant": "",
+              "stringId": "2177971759507238912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You got no ambition. Me, I ain\u0027t tryin\u0027 to stay here my whole life.",
+              "maleVariant": "",
+              "stringId": "2177973417398169600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, think you\u0027ll have a career in a corp? Choom, no offense, but you\u0027re a nobody.",
+              "maleVariant": "",
+              "stringId": "2177974101086498816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They can dress you up, but you\u0027ll still be a nobody. A nobody in a suit. \u0027Stead of standin\u0027 here, you\u0027ll be brewin\u0027 coffee there.",
+              "maleVariant": "",
+              "stringId": "2177976209378570240"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But for twice the eddies.",
+              "maleVariant": "",
+              "stringId": "2177976584651337728"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Money can\u0027t buy happiness.",
+              "maleVariant": "",
+              "stringId": "2177976683989233664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think I\u0027ll see for myself.",
+              "maleVariant": "",
+              "stringId": "2177976844480081920"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

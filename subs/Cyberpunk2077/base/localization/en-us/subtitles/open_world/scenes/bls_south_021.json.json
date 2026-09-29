@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6285826Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_south_021.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What on earth was I thinkin\u0027, coming to this goddamn city?",
+              "maleVariant": "",
+              "stringId": "2178297681288880128"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Same thing as all of us. Gonna make your dreams come true and all that bullshit.",
+              "maleVariant": "",
+              "stringId": "2182451169291124736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How old was I? Nineteen, twenty? Young and stupid, that\u0027s for sure.",
+              "maleVariant": "",
+              "stringId": "2182451371439800320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We all were. I mean, get this \u2013 I was gonna be a BD star, live in a mansion in North Oak.",
+              "maleVariant": "",
+              "stringId": "2182451868011839488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And here I am, scrubbin\u0027 toilets and rottin\u0027 in a motel.",
+              "maleVariant": "",
+              "stringId": "2182452170572152832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Dream was over before it even began.",
+              "maleVariant": "",
+              "stringId": "2182452340491796480"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

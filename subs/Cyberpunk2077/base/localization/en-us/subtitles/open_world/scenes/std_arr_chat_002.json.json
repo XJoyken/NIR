@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0711529Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_002.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Did ya have to punch \u0027im right away like that? Just asked if I was lost.",
+              "maleVariant": "",
+              "stringId": "1963259988687233024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Always how they start. \u0027Fore you know it, some kid finds you chopped to pieces in a plastic bag.",
+              "maleVariant": "",
+              "stringId": "1966219490676686848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If that\u0027s you wanted, then consider me real fuckin\u0027 sorry.",
+              "maleVariant": "",
+              "stringId": "1966220363444240384"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not every man I talk to\u0027s tryna fuck me or kill me!",
+              "maleVariant": "",
+              "stringId": "1966220689610096640"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "These night patrols lately, you\u0027re \u0027em too far now.",
+              "maleVariant": "",
+              "stringId": "1966220969722494976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shut your mouth, bitch, or I\u0027ll shut it for you!",
+              "maleVariant": "",
+              "stringId": "1966221701443993600"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

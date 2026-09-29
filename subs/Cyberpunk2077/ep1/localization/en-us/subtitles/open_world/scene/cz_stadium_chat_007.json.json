@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.5940306Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_stadium_chat_007.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Do you smell that? What\u2019s that scent? Is that... cumin?",
+              "maleVariant": "",
+              "stringId": "3263739647680389120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ha, ha. Go ahead, laugh it up.",
+              "maleVariant": "",
+              "stringId": "3294225614886051840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Serves you right for buying cheap hash from the Moroccans, brother.",
+              "maleVariant": "",
+              "stringId": "3294227465882738688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Those boys know what they\u2019re doing. The customs officer at the port didn\u2019t even peek under that tarp. And their smoke is preem, trust me. Sells like fresh Moonchies.",
+              "maleVariant": "",
+              "stringId": "3388089758898364416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine, fine. Maybe I\u2019ll buy some from you. Cumin, I mean. The wife loves the jeera rice I make.",
+              "maleVariant": "",
+              "stringId": "3388110100316463104"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

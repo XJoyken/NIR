@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.1291001Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\finalboards\\fb_peralez.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, V! Jefferson Peralez here. You know, mayor of Night City.",
+              "maleVariant": "",
+              "stringId": "1790713264939638784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, it\u0027s Peralez.",
+              "maleVariant": "",
+              "stringId": "1790713335756267524"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m callin\u0027 about our recent program to tackle homelessness.",
+              "maleVariant": "",
+              "stringId": "1801097216932954112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What would you say about bein\u0027 the head of my security detail, huh?",
+              "maleVariant": "",
+              "stringId": "1801097369924386816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "As you know, the number of people I can trust are few and far between. Next week we\u0027re gonna be raisin\u0027 the city\u0027s taxes, so things might get a little hairy.",
+              "maleVariant": "",
+              "stringId": "1801097781452718080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Come by and we\u0027ll hammer out a good deal for you... I\u0027m no ennypincher when it comes to safety.",
+              "maleVariant": "",
+              "stringId": "1801098777348259840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, well, we\u0027ll be in touch, V.",
+              "maleVariant": "",
+              "stringId": "1801099272192245760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "V, you\u0027re gonna wanna hear this, but first you need to go somewhere no one\u0027s listenin\u0027.",
+              "maleVariant": "",
+              "stringId": "1801100374941876224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, so my wife, Elizabeth... she\u0027s in on the whole thing.",
+              "maleVariant": "",
+              "stringId": "1801100576922779648"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She-she keeps saying I should look after myself... tells me to take these pills... says they\u0027re vitamins.",
+              "maleVariant": "",
+              "stringId": "1801100731424161792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Got \u0027em analyzed at a lab a-and they look OK, b-but how am I supposed to know if somebody didn\u0027t falsify the results?",
+              "maleVariant": "",
+              "stringId": "1801100898642673664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "W-w-when you\u0027ve got a sec, call me, OK? Oh yeah, and don\u0027t forget to delete this message.",
+              "maleVariant": "",
+              "stringId": "1801101104415227904"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6750338Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_nid_chat_026.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Me cae que se tuvo que haber filtrado alg\u00FAn virus del biolaboratorio y clausuraron el lugar.\u0022 t=\u0022Way I see it, some virus must\u0027ve leaked from the biolab, shut the whole place down.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2156435943719428096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFQu\u00E9 virus? \u00BFD\u00F3nde? Si hubiera llegado a la comida de la gente, alguien ya se habr\u00EDa enfermado.\u0022 t=\u0022What virus? Where? If it got out there, in people\u0027s food, someone would\u0027ve gotten sick by now.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2172061775908552704"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00D3rale, \u00BFahora eres cient\u00EDfica o qu\u00E9? \u00BFRealizas estudios? \u00BFAnalizas la velocidad de transmisi\u00F3n, eh?\u0022 t=\u0022Oh, look, we got ourselves a scientist! You conduct studies? Analyze the rate of transmission, hm?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2172062112493060096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Nom\u00E1s pi\u00E9nsalo, el continente entero se atiborra con comida de All Foods. Si hubiera una nueva epidemia, nos habr\u00EDamos enterado.\u0022 t=\u0022Think about it, the entire continent stuffs All Foods into their fat faces. If there was a new epidemic, we would\u0027ve heard about it.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2172062316000690176"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Entonces, \u00BFpor qu\u00E9 abandonaron la f\u00E1brica?\u0022 t=\u0022Then why\u0027d they leave the factory?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2172062509240664064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022\u00BFC\u00F3mo voy a saberlo? Igual y construyeron otra.\u0022 t=\u0022How should I know? Maybe they built another one?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2172062783028051968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Nel, es un virus. Apostar\u00EDa lo que sea.\u0022 t=\u0022Nah. Virus. Bet eddies on it.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2172062988918046720"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

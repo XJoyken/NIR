@@ -1,0 +1,87 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7235914Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\vendors\\wat_kab_ripperdoc_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lookin\u0027 to get chipped.",
+              "maleVariant": "",
+              "stringId": "1766016670462922752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s the word around Kabuki?",
+              "maleVariant": "",
+              "stringId": "1766016670479699980"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lookin\u0027 to get chipped.",
+              "maleVariant": "",
+              "stringId": "1979375562925592576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Glad to hear it. Let\u0027s get you set up.",
+              "maleVariant": "",
+              "stringId": "1979375811547156480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s the word around Kabuki? Any juicy detes?",
+              "maleVariant": "",
+              "stringId": "1979378498804174848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "O-ho, are there. While back some badges rolled in. Thought they were gonna sweep the place, check my permit...",
+              "maleVariant": "",
+              "stringId": "1979378712545906688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Turns out they were looking for some Soviet spy. Hah! How\u0027s that for drama? Wonder what those russkies are up to...",
+              "maleVariant": "",
+              "stringId": "1979386343880708096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I want to change my appearance.",
+              "maleVariant": "",
+              "stringId": "3378203087326695424"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lookin\u0027 for a change.",
+              "maleVariant": "",
+              "stringId": "3378203561014611968"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Glad to hear it. Let\u0027s get you set up.",
+              "maleVariant": "",
+              "stringId": "3378204323421638656"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

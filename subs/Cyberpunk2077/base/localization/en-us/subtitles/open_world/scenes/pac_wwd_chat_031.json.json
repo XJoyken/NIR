@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6123176Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_031.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Found two of \u0027em yesterday. Right \u0027round here, not even swole up yet. Lead to the skull.",
+              "maleVariant": "",
+              "stringId": "2179665325831348224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Way it is. Maybe today we\u0027ll get a better catch.",
+              "maleVariant": "",
+              "stringId": "2211510122474303488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yep. Gangs got \u0027em. Ain\u0027t nobody gonna come for \u0027em after.",
+              "maleVariant": "",
+              "stringId": "2212661038854369280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Grabbed a few things off \u0027em, then left \u0027em on the sand. Tide should wash \u0027em out.",
+              "maleVariant": "",
+              "stringId": "2212708700978868224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Found one yesterday, too. Naked, gutted for chrome. Fishes already gnawin\u0027 at the holes in \u0027er.",
+              "maleVariant": "",
+              "stringId": "2212709487243096064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Scavs. Fucking vultures.",
+              "maleVariant": "",
+              "stringId": "2212715433390436352"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

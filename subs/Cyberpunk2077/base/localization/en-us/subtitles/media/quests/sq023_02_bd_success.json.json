@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.1706254Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\sq023_02_bd_success.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey all, Karina here \u2013 your BD M.D. Have you relived \u0022The Passion of Joshua\u0022 yet?",
+              "maleVariant": "",
+              "stringId": "1792307208521687040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If that\u0027s a \u0022no,\u0022 then drop everything and slip that wreath on!",
+              "maleVariant": "",
+              "stringId": "1802358581718925312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now, I\u0027ve come across a lot of emotionally powerful BDs in my time. Birth, death of a loved one... even rape, as horrible as it sounds.",
+              "maleVariant": "",
+              "stringId": "1802358762510204928"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But this... Wow! This is on another level! Like a revelation, a true-to-life miracle!",
+              "maleVariant": "",
+              "stringId": "1802358998599188480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I felt like I was touchin\u0027 heaven, like God spoke to me. I was bawlin\u0027 like a baby, I\u0027m serious!",
+              "maleVariant": "",
+              "stringId": "1802359218867257344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m tellin\u0027 ya, it\u0027s a BD experience everyone oughta relive. Today. Right now.",
+              "maleVariant": "",
+              "stringId": "1802359419925413888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0022The Passion of Joshua\u0022 is already available on all feeders for only E$39.99. And it\u0027s worth every enny!",
+              "maleVariant": "",
+              "stringId": "1802359598283997184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Be right back with more BD news from around the world after the break!",
+              "maleVariant": "",
+              "stringId": "1802359798536847360"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

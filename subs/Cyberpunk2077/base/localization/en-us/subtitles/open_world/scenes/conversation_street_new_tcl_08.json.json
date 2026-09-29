@@ -1,0 +1,39 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.2230023Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\conversation_street_new_tcl_08.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u30D5\u30A1\u30D2\u30FC\u30BF\u5E97\u306E\u524D\u3067\u4EF2\u9593\u304C\u6483\u305F\u308C\u305F\u3089\u3057\u3044\u3002\u304D\u3063\u3068\u30F4\u30A1\u30EC\u30F3\u30C6\u30A3\u30FC\u30CE\u30BA\u306E\u4ED5\u696D\u3060\u0022 t=\u0022You hear they gunned down one of ours? In front of that fajita joint \u2013 Valentinos.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276540097515134984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u76F8\u5909\u308F\u3089\u305A\u306E\u5358\u7D30\u80DE\u3076\u308A\u3060\u306A\u3002\u3042\u308A\u3083\u7C9B\u6E05\u3060\u3002\u3042\u3044\u3064\u306FNCPD\u306E\u30B9\u30D1\u30A4\u3060\u3063\u305F\u3093\u3060\u3088\u0022 t=\u0022So fajitas equals Valentinos? You gonk, that was us. The fucker was an NCPD mole.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2276540097515134996"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6609259Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_hill_chat_013.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Son-of-a-bitch was lying from the start. Told me I was the first person he\u0027d ever cheated on his wife with.",
+              "maleVariant": "",
+              "stringId": "2159186788284854272"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So? What difference does it make? Not like he\u0027s gonna divorce her...",
+              "maleVariant": "",
+              "stringId": "2209884301980942336"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You don\u0027t get it! I thought he broke the rules just for me. Me!",
+              "maleVariant": "",
+              "stringId": "2209885014945513472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That I was special enough for him, not just the next piece of ass next in line!",
+              "maleVariant": "",
+              "stringId": "2209885437899128832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hm, good point. D\u0027ya know what number you are? In the line? Five? Thirty-eight?",
+              "maleVariant": "",
+              "stringId": "2209885864996716544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Cause thirty-eight\u0027d be preeeetty shitty if you ask me\u2026",
+              "maleVariant": "",
+              "stringId": "2209886106353745920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re a cunt, you know that?",
+              "maleVariant": "",
+              "stringId": "2209887007743229952"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

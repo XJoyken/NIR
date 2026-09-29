@@ -1,0 +1,57 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.7363582Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wat_kab_chat_18.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "C\u0027mon, take a hit. Don\u0027t be such a pussy.",
+              "maleVariant": "",
+              "stringId": "2156436149844287488"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "OK, but, like, who\u0027d you get it from?",
+              "maleVariant": "",
+              "stringId": "2169147410264412160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Who the fuck you think? Choom sold it to me. Shit is fire, I\u0027m tellin\u0027 ya.",
+              "maleVariant": "",
+              "stringId": "2169147515323338752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But, like, your choom \u2013 d\u0027you trust him? \u0027Cause I don\u0027t wanna go on a one-way trip...",
+              "maleVariant": "",
+              "stringId": "2169147899873906688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Jesus, could you be any more of a fuckin\u0027 buzzkill? Fine, your loss.",
+              "maleVariant": "",
+              "stringId": "2169148703183785984"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

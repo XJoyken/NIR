@@ -1,0 +1,105 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.1584349Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\sq025\\sq025_06_reward.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ve accounted for all my lost items.",
+              "maleVariant": "",
+              "stringId": "1729851202988056576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks, Del.",
+              "maleVariant": "",
+              "stringId": "1730283129746399236"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Why\u0027d your personality split, why\u0027d they run?",
+              "maleVariant": "",
+              "stringId": "1740126323413786624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How did your personality fracture, anyway? And why?",
+              "maleVariant": "How\u0027d your personality fracture, anyway? And why?",
+              "stringId": "1740127855240716288"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Thanks, pleasure to work with you.",
+              "maleVariant": "",
+              "stringId": "1740127907887620096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ah, that is the question! I\u0027m looking into it, but still know little more than you do, I fear.",
+              "maleVariant": "",
+              "stringId": "1740129606933061632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Allow me to express my gratitude for your assistance.",
+              "maleVariant": "",
+              "stringId": "1934372546077548544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Felt like a scavenger hunt for a range of your mood swings. You\u0027re more complex than I thought.",
+              "maleVariant": "",
+              "stringId": "1934373207267631104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yes, well... I\u0027ve sent the final installment of your fee. Truly, I thank you once again.",
+              "maleVariant": "",
+              "stringId": "1934376764591071232"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Likewise. I look forward to doing so again in the future. A pleasant day to you.",
+              "maleVariant": "",
+              "stringId": "1934380960556015616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello, miss!",
+              "maleVariant": "Hello, sir!",
+              "stringId": "1945775179374436352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[Return scanner]",
+              "maleVariant": "",
+              "stringId": "1945828576253353988"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I forgot to remind you to return the scanner. If you happen to have it on your person, I\u0027d ask you, please, place it back.",
+              "maleVariant": "",
+              "stringId": "1999790065613037568"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

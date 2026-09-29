@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6687581Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\n54_news_1.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welcome to N54 News. I\u0027m Gillean Jordan.",
+              "maleVariant": "",
+              "stringId": "1771914114332794880"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We begin now with your latest local news.",
+              "maleVariant": "",
+              "stringId": "1773623243702587392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The 54th Anniversary of the AHQ Disaster is fast approaching.",
+              "maleVariant": "",
+              "stringId": "1773623579431456768"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "In 2023, Night City was shaken to its core by the detonation of a tactical nuclear bomb in Arasaka\u0027s NC headquarters.",
+              "maleVariant": "",
+              "stringId": "1773623936568053760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Twelve thousand were killed instantly by the blast and thousands more later succumbed to acute radiation sickness.",
+              "maleVariant": "",
+              "stringId": "1773624205825593344"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This tragic incident \u2013 which some ultimately attribute to Arasaka\u0027s wanton imperialist tendencies \u2013 has forever left a mark on our city\u0027s history.",
+              "maleVariant": "",
+              "stringId": "1773624474378489856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And now, an important message for Watson residents. The homelessness problem plaguing the district\u0027s sewer system will be addressed as fumigation of the tunnels begins tomorrow.",
+              "maleVariant": "",
+              "stringId": "1773624803631353856"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Due to the use of potent neurotoxins, Watson residents are urged to stay clear of storm drains and sewer entrances to minimize risk of injury and death.",
+              "maleVariant": "",
+              "stringId": "1773625198348914688"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Next \u2013 is it the end of eastbound traffic jams on the I-9? Long-awaited repairs to Ringroad East may begin as early as next month.",
+              "maleVariant": "",
+              "stringId": "1773625560451567616"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Estimates put investment into this major artery at close to 20 million eurodollars, with priority being placed on efficiency and anti-nomad barriers.",
+              "maleVariant": "",
+              "stringId": "1773625926614306816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And that is it for your lastest local news. After the break, we have a look at our world report.",
+              "maleVariant": "",
+              "stringId": "1773626165807075328"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

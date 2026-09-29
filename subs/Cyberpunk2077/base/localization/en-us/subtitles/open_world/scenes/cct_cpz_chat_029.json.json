@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6041559Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_029.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You take the older one.",
+              "maleVariant": "",
+              "stringId": "2172097639878352896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, you take him. You\u0027re the one who wanted a natural child. And you got one. A natural, slow son.",
+              "maleVariant": "",
+              "stringId": "2207215055103430656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "He\u0027s not \u0022slow,\u0022 he\u0027s just not the perfect, vat-grown specimen you wanted from the lab.",
+              "maleVariant": "",
+              "stringId": "2207238080808980480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Cause you didn\u0027t want him to be perfect. And now what? He\u0027ll never get a corp job, never get an education. I\u0027m sure as hell not taking him.",
+              "maleVariant": "",
+              "stringId": "2207238270307635200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Uh-huh. So I get the shit end of everything, right? I gotta give you the apartment and the youngest?! This is all a game to you, isn\u0027t it?",
+              "maleVariant": "",
+              "stringId": "2207240677368369152"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And it\u0027s not to you?! Psssh... Please. You can have the fucking apartment, but I want custody of the youngest.",
+              "maleVariant": "",
+              "stringId": "2207242121031028736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine... But I want that extra alimony each month \u2013 under the table.",
+              "maleVariant": "",
+              "stringId": "2207242622736896000"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

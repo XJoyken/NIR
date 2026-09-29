@@ -1,0 +1,111 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5126351Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\voicesets\\civ_low_f_114_car_30.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All good?",
+              "maleVariant": "",
+              "stringId": "1949189021782548484"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You just taking a stroll?",
+              "maleVariant": "",
+              "stringId": "1949189021799325700"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Slow down!",
+              "maleVariant": "",
+              "stringId": "1949189021849657348"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, go to\u2026!",
+              "maleVariant": "",
+              "stringId": "1949189021866434564"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We on for tomorrow?",
+              "maleVariant": "",
+              "stringId": "1949189021899988996"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine by me\u2026 No doubt\u2026 We gotta\u2026 Oh yeah\u2026 Seize life by the balls.",
+              "maleVariant": "",
+              "stringId": "1949189021950320644"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll take the blonde\u2026 I like her\u2026 Of course you can\u2026! Mhm\u2026 Sure, take her.",
+              "maleVariant": "",
+              "stringId": "1949189021967097860"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bye now.",
+              "maleVariant": "",
+              "stringId": "1949189022034206724"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Take cover!",
+              "maleVariant": "",
+              "stringId": "1949189022201978884"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Run, people, run!",
+              "maleVariant": "",
+              "stringId": "1949189022218756100"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u2026 you won\u0027t kill me, right?",
+              "maleVariant": "",
+              "stringId": "1949189022285864964"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What did I ever do to you?",
+              "maleVariant": "",
+              "stringId": "1949189022319419396"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The boys send you?",
+              "maleVariant": "",
+              "stringId": "1949189022386528260"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Off you go, girlfriend.",
+              "maleVariant": "Off you go, friend.",
+              "stringId": "1949189022403305476"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

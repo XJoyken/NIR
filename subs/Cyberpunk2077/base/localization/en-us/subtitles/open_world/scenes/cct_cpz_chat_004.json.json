@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6181658Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_004.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Are you listening to me?",
+              "maleVariant": "",
+              "stringId": "1963274269587709952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "S-sorry. I\u0027m... I\u0027m kind of out of it today.",
+              "maleVariant": "",
+              "stringId": "1966154191168323584"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Welcome to the real world, honey. You taking your tabs?",
+              "maleVariant": "",
+              "stringId": "1966154541610811392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I.. I wanted to find out what was in them, first, but I can\u0027t get a straight answer out of anyone.",
+              "maleVariant": "",
+              "stringId": "1966154832024420352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "If you wanna keep working here, I\u0027d start takin\u0027 them.",
+              "maleVariant": "",
+              "stringId": "1966155093363113984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027re not the only one who wanted this job. Understand what I\u0027m sayin\u0027?",
+              "maleVariant": "",
+              "stringId": "1966155307440390144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I-I understand...",
+              "maleVariant": "",
+              "stringId": "1966155614278893568"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

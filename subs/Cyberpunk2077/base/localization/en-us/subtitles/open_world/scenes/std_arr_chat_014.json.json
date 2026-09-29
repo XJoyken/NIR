@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.0652801Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\std_arr_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So they locked him in some pad, tortured the poor guy for hours.",
+              "maleVariant": "",
+              "stringId": "2167875610674122752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, what else were they s\u0027posed to do? They\u0027re cops.",
+              "maleVariant": "",
+              "stringId": "2214413480169410560"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I know, but still. Not that I feel bad for any 6th Streeter, but... Ehhh, never mind.",
+              "maleVariant": "",
+              "stringId": "2221567679705485312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Think about it, choom. NCPD got worse tech than 6th Street. Not to mention your average scopsuckers.",
+              "maleVariant": "",
+              "stringId": "2221567779513143296"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Sides, if they took the gonk downtown, that\u0027s just for a minute, right? Can\u0027t hold \u0027im forever on nothin\u0027.",
+              "maleVariant": "",
+              "stringId": "2221568006877974528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe this way, they got somethin\u0027 outta him.",
+              "maleVariant": "",
+              "stringId": "2221568120996597760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Not sayin\u0027 they don\u0027t.",
+              "maleVariant": "",
+              "stringId": "2221573257240612864"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

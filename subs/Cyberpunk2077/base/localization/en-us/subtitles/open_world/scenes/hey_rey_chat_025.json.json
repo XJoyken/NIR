@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9376860Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_025.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well now, how\u0027s our little corpo princess?",
+              "maleVariant": "",
+              "stringId": "2161935480598589440"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Fine.",
+              "maleVariant": "",
+              "stringId": "2227630222672760832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You comfortable? Water ain\u0027t too hot, ain\u0027t too cold?",
+              "maleVariant": "",
+              "stringId": "2227630290301718528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s great.",
+              "maleVariant": "",
+              "stringId": "2227630408010665984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the food? You taste-test all our specialties? You savor their, uh... delicate bouquet?",
+              "maleVariant": "",
+              "stringId": "2227630527347003392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, wonderful.",
+              "maleVariant": "",
+              "stringId": "2227630706393452544"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hah! Told ya Militech wasn\u0027t the whole world, didn\u0027t I? And now? Betcha wouldn\u0027t even know what to do in your corpo-penthouse.",
+              "maleVariant": "",
+              "stringId": "2227630985012678656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Bet I wouldn\u0027t.",
+              "maleVariant": "",
+              "stringId": "2227632256339775488"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

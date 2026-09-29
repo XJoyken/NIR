@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.9876289Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\street_stories\\sts_cct_dtn_05_guards.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, I gotta go \u2013 work\u0027s callin\u0027... Yeah. See ya.",
+              "maleVariant": "",
+              "stringId": "1384880022980997120"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hell they need such a big boat for? Never even seen it leave port.",
+              "maleVariant": "",
+              "stringId": "1384894183270068224"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You know why. They have orgies on it.",
+              "maleVariant": "",
+              "stringId": "1672020428858667008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What\u0027s wrong with bonin\u0027 on dry land, huh? Y\u0027see? This is what bein\u0027 loaded do to motherfuckers \u2013  make \u0027em bored and depraved.",
+              "maleVariant": "",
+              "stringId": "1924372661702807552"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You gonna stand there and tell me you\u0027d give all your eddies to orphans?",
+              "maleVariant": "",
+              "stringId": "1924373341599485952"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hell to the fucking yeah I would. Shit, man \u2013 I love kids.",
+              "maleVariant": "",
+              "stringId": "1924374985733099520"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

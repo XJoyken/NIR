@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.3650607Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\quests\\q113_03_arasaka_board_meeting.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, hey, Night City! Today, as always, Your Business is My Business!",
+              "maleVariant": "",
+              "stringId": "1792192090177708032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ve got big news for all you hungry investors \u2013 Yorinobu Arasaka is convening an emergency meeting of the Arasaka supervisory board in Night City.",
+              "maleVariant": "",
+              "stringId": "1795451087302148096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Top execs from Tokyo headquarters, branch directors from Paris, Shanghai, Kinshasa. A great, big meeting of the minds.",
+              "maleVariant": "",
+              "stringId": "1795451377514430464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now, the official press release didn\u0027t give a reason for the meeting, but analysts are pointing the finger at a bloodbath of internal politics.",
+              "maleVariant": "",
+              "stringId": "1795451645547233280"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The young Arasaka likely plans to consolidate control, with some of the core management team he inherited from Saburo getting kicked to the curb.",
+              "maleVariant": "",
+              "stringId": "1795451886468055040"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Or could be they need a battleplan, with times getting tense between Arasaka and the Militech-NUSA alliance?",
+              "maleVariant": "",
+              "stringId": "1795452155406827520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s no secret Yorinobu prefers sticks to carrots, but I wouldn\u0027t be shocked if the Board is singin\u0027 to a different tune.",
+              "maleVariant": "",
+              "stringId": "1795452499843072000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Want my recommendation? I think you know what I\u0027m gonna say. BUY. Anybody with a wallet and half a brain already has Arasaka in their portfolio. But if you don\u0027t, time to hop on the Arasaka money-makin\u0027 machine.",
+              "maleVariant": "",
+              "stringId": "1795452824096325632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "That\u0027s it for today, Night City. And remember \u2013 you\u0027ve got what it takes to earn those eddies!",
+              "maleVariant": "",
+              "stringId": "1795453070385856512"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

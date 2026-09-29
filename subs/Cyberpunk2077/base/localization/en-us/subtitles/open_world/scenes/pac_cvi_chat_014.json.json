@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6337632Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_cvi_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Y\u0027see that gonk in the suit? I almost feel bad for \u0027im.",
+              "maleVariant": "",
+              "stringId": "2179385098424840192"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Heh, three tits to the wind, that choom. Won\u0027t even remember how he stumbled in here.",
+              "maleVariant": "",
+              "stringId": "2192295237202460672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Me, I\u0027s just walkin\u0027 by the hotel when he showed up. Mumbled he had some bet goin\u0027 with his work chooms, said he\u0027d spend a few nights.",
+              "maleVariant": "",
+              "stringId": "2192295368484175872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Corpo, right? Shit... bet he came all the way from Charter Hill.",
+              "maleVariant": "",
+              "stringId": "2192295527381188608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, few after-hour shots. Ain\u0027t that what they all do after work?",
+              "maleVariant": "",
+              "stringId": "2192295795262996480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Like to see his face when he wakes up \u2013 no iron, no cred.",
+              "maleVariant": "",
+              "stringId": "2192295941845532672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, you jump him?",
+              "maleVariant": "",
+              "stringId": "2192296046787018752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit, be a sin not to. Preem iron, all I gotta say.",
+              "maleVariant": "",
+              "stringId": "2192296340455407616"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

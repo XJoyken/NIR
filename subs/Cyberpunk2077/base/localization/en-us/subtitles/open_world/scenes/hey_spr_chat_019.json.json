@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9235295Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_spr_chat_019.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022El g\u00FCey de al lado estir\u00F3 la pata. Muri\u00F3 de joven, adem\u00E1s. Apenas pasaba los cuarenta.\u0022 t=\u0022Ehhh, guy next door croaked. Dead, and young, too. Just over forty.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2162117537582264320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Pues no era tan joven.\u0022 t=\u0022Forty\u0027s not that young.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2213022632756219904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Oye, que ya pas\u00E9 la flor de la vida pero nunca me sent\u00ED tan viva.\u0022 t=\u0022Hey now, I\u0027m over the hill, never felt younger!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2218651103259889664"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Y... \u00BFQu\u00E9 le pas\u00F3?\u0022 t=\u0022Well, I... What happened to him?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2218651296550195200"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022Una neurodanza. Se pasaba sentado en su casa viviendo las vidas de otros. Estaba d\u00EDas enteros sin salir.\u0022 t=\u0022Braindance. Just sat at home all the time, binging other people\u0027s lives. Wouldn\u0027t go out for days.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2218651901301723136"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022S\u00ED, pero todos lo hacen a veces... \u00BFCu\u00E1nto tardaron en encontrarlo?\u0022 t=\u0022Yeah, but everyone does that sometimes... How long before they found him?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2218658762679750656"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022mex\u0022 o=\u0022No s\u00E9, no me dijeron. Parece que cuando la polic\u00EDa tir\u00F3 la puerta abajo, \u00A1estaba repleto de bichos!\u0022 t=\u0022Dunno. Wouldn\u0027t tell me. Apparently, when the cops busted down the door, the whole floor was crawling!\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2218658893961465856"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

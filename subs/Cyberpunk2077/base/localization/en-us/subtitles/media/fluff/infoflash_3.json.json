@@ -1,0 +1,99 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9133530Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\infoflash_3.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey y\u0027all, welcome to Infoflash. Say, did ya hear Rosalind Myers is running for a fourth term?",
+              "maleVariant": "",
+              "stringId": "1793521051205804032"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yeah, she made the announcement at the last Militech shareholders\u0027 meeting... Ah-hahah... I mean Federalist Party convention.",
+              "maleVariant": "",
+              "stringId": "1811017756384673792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Now, this might seem to be unconstitutional...",
+              "maleVariant": "",
+              "stringId": "1811018041597345792"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And that\u0027s \u0027cause it is.",
+              "maleVariant": "",
+              "stringId": "1811018726661406720"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But Myers has compared herself to Franklin D. Roosevelt who also served as US Prez for four terms.",
+              "maleVariant": "",
+              "stringId": "1811018945687961600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And honestly, yeah, I can see the resemblance.",
+              "maleVariant": "",
+              "stringId": "1811019236554555392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Myers ended up choosing \u0022A Return to Unity\u0022 as her campaign slogan, but there were some real contenders... Like \u0022Arasaka, Return to Tokyo!\u0022 or \u0022To Hell With Texas.\u0022",
+              "maleVariant": "",
+              "stringId": "1811019752856600576"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She\u0027s promised her constituents to, quote, \u0022continue the effort to unify our United States.\u0022 Though, might wanna read that as \u0022hope y\u0027all are ready for another war!\u0022",
+              "maleVariant": "",
+              "stringId": "1811020065214808064"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "[pause]",
+              "maleVariant": "",
+              "stringId": "1811020216746622976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, you wanted a punchline? That wasn\u0027t a joke. We\u0027re all gonna die.",
+              "maleVariant": "",
+              "stringId": "1811020924191490048"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hahaha, gotcha! Of course, not all of us will. I own a bunker. I\u0027ll survive.",
+              "maleVariant": "",
+              "stringId": "1811021322532929536"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, on that note, that\u0027s it for today\u0027s Infoflash. Sleep tight, Night City.",
+              "maleVariant": "",
+              "stringId": "1811022084637966336"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

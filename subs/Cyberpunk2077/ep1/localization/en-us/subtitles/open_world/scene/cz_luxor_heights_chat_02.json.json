@@ -1,0 +1,63 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:33:54.6061100Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\ep1\\localization\\en-us\\subtitles\\open_world\\scene\\cz_luxor_heights_chat_02.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Funny story. My ex-wife won a week pass to the spa they were building here.",
+              "maleVariant": "",
+              "stringId": "3265044290200961024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My wife wouldn\u2019t shut up about it, either. None of it was worth a cup of warm cum.",
+              "maleVariant": "",
+              "stringId": "3369983597289492480"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "And the spa? The place is nothing but weeds and rubble now. Just like my marriage. Heh.",
+              "maleVariant": "",
+              "stringId": "3369985476874555392"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "She framed the pass and put it up on the wall. Far as I know, she still has it.",
+              "maleVariant": "",
+              "stringId": "3369989761909739520"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I remember that project! The things they promised in their PR campaign...",
+              "maleVariant": "",
+              "stringId": "3373866735002537984"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The crooks sold room bookings for months in advance. Some suckers started spending the eddies they thought they\u0027d win at the casino tables.",
+              "maleVariant": "",
+              "stringId": "3373871195258966016"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

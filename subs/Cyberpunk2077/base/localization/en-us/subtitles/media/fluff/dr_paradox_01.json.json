@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.1494102Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\media\\fluff\\dr_paradox_01.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hey, you! Yeah, you! Who you gonna vote for? Devolutionists or Federalists?",
+              "maleVariant": "",
+              "stringId": "1793611906960760832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "S\u0027OK, don\u0027t answer that. It doesn\u0027t matter. Your votes are useless, anyway.",
+              "maleVariant": "",
+              "stringId": "1804064276273152000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Both parties are pitchin\u0027 you the same ol\u0027 bullshit \u2013 cancer capitalism, a libertarian dystopia, a world without values, hope, basic empathy...",
+              "maleVariant": "",
+              "stringId": "1804064425254830080"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All they want\u0027s for you is to slave away till you drop dead. To be a cog in the machine till you forget you\u0027re even human.",
+              "maleVariant": "",
+              "stringId": "1804064640137412608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "They all say the same thing \u2013 that you, too, can be rich. That if you just work hard enough and take care of yourself, you\u0027ll make it to the top.",
+              "maleVariant": "",
+              "stringId": "1804064852436303872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Lies, lies and MORE lies. The American dream is dead! We\u0027re living in the American nightmare \u2013 a nightmare where you don\u0027t wake up! Behold! Poverty in every flavor of the rainbow, two-for-one discount on death!",
+              "maleVariant": "",
+              "stringId": "1804065071630630912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "My dear Night Citizens, it\u0027s time you stopped eating their lies. Time you knew there was another way.",
+              "maleVariant": "",
+              "stringId": "1804065258109386752"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The system cannot be changed. Only abolished \u2013 once and for all.",
+              "maleVariant": "",
+              "stringId": "1804065401688801280"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

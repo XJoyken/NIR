@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.8079583Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\metro\\ue_metro_03_generic_passengers_2.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Know what the worst thing is \u0027bout this place?",
+              "maleVariant": "",
+              "stringId": "4100083398771494912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hello. We want to report a kidnapping.",
+              "maleVariant": "",
+              "stringId": "4149229866369327104"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Us, of course\u2026 Two times\u2026 Last Friday and tomorrow at three\u2026 Well, they replaced us with an android, so nobody noticed.",
+              "maleVariant": "",
+              "stringId": "4149244263166812160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We will tell you who\u2026 Fairies\u2026 You can\u0027t hurt them\u2026 They\u0027re bad to the bone \u2026 Or aluminum\u2026 Ours was made of aluminum.",
+              "maleVariant": "",
+              "stringId": "4149244686070095872"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You\u0027ll never find them! Never!",
+              "maleVariant": "",
+              "stringId": "4149244870938238976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The crowds?",
+              "maleVariant": "",
+              "stringId": "4149296769393664000"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No. The fuckin\u0027 smell.",
+              "maleVariant": "",
+              "stringId": "4149296836099874816"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "True. Sweet it is not.",
+              "maleVariant": "",
+              "stringId": "4149296889216540672"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Choom, you could boil shit in piss, still smell better than this fuckin\u0027 dump.",
+              "maleVariant": "",
+              "stringId": "4149343373060382720"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

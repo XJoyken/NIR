@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:56.6663898Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\wbr_hill_chat_008.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You heard? James\u0027 brother just retired.",
+              "maleVariant": "",
+              "stringId": "1806803052031238144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "On what? Stocks?",
+              "maleVariant": "",
+              "stringId": "1806806565431926784"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No. Japantown. Casino. Everyone\u0027s saying he had a runner helpin\u0027 him, but I dunno. Prolly just a rumor.",
+              "maleVariant": "",
+              "stringId": "1806806700555624448"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Still damn lucky. What\u0027s he gonna do with all that cash?",
+              "maleVariant": "",
+              "stringId": "1806806869116313600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Apparently goin\u0027 to\u2026 where was it? Sicily? Some place called Modica.",
+              "maleVariant": "",
+              "stringId": "1806807055209193472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Where the hell\u0027s that?",
+              "maleVariant": "",
+              "stringId": "1806807222025052160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ha ha, how the hell should I know? Just said some shit about his great-grandpa or someone bein\u0027 from there\u2026",
+              "maleVariant": "",
+              "stringId": "1806807622010658816"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

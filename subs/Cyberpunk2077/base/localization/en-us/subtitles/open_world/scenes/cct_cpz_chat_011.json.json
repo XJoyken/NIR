@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6160604Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_cpz_chat_011.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen, can I trust you?",
+              "maleVariant": "",
+              "stringId": "2189738097226649600"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u3048\u3048\u3001\u3061\u3083\u3093\u3068\u3044\u3044\u30EC\u30B9\u30C8\u30E9\u30F3\u3092\u9078\u3076\u308F\u0022 t=\u0022To pick a good place for dinner?\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2189738845960245248"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027m serious.",
+              "maleVariant": "",
+              "stringId": "2189739208884981760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u6B8B\u5FF5\u3060\u3051\u3069\u3001\u4F55\u3082\u805E\u304D\u305F\u304F\u306A\u3044\u3002\u77E5\u308A\u305F\u304F\u306A\u3044\u306E\u0022 t=\u0022Mhm. Well so am I. Don\u0027t tell me a thing. I don\u0027t want to know.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2189739373167480832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I need your help.",
+              "maleVariant": "",
+              "stringId": "2189739615296262144"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u5ACC\u3088\u3002\u5DFB\u304D\u8FBC\u307E\u308C\u305F\u304F\u306A\u3044\u0022 t=\u0022No. I\u0027m not getting dragged into this.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2189739690189754368"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But I... I thought we could count on each other. After Tokyo.",
+              "maleVariant": "",
+              "stringId": "2189739910558486528"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u003Ckiroshi l=\u0022jpn\u0022 o=\u0022\u300C\u304A\u4E92\u3044\u983C\u308C\u308B\u300D\uFF1F \u300C\u4FE1\u7528\u3057\u3066\u308B\u300D\uFF1F \u4F55\u8A00\u3063\u3066\u308B\u306E\uFF1F \u52D8\u5F01\u3057\u3066\u3088\u0022 t=\u0022\\\u0022Count on each other?\\\u0022 \\\u0022Can I trust you?\\\u0022 Girl, seriously. Get a grip.\u0022 b=\u0022\u0022 a=\u0022\u0022/\u003E",
+              "maleVariant": "",
+              "stringId": "2189740906504359936"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

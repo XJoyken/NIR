@@ -1,0 +1,81 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.6637429Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\bls_east_031.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Maybe we could go to the city?",
+              "maleVariant": "",
+              "stringId": "2178316214208897024"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "See that guy about a braindance?",
+              "maleVariant": "",
+              "stringId": "2211347860069478400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No, he\u0027s out. They raided his place a few days ago.",
+              "maleVariant": "",
+              "stringId": "2211348495707860992"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Well, we could, but we still owe them for the paint, so...",
+              "maleVariant": "",
+              "stringId": "2211351166925860864"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit, you\u0027re right.",
+              "maleVariant": "",
+              "stringId": "2211352054893572096"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "So... What\u0027s the plan?",
+              "maleVariant": "",
+              "stringId": "2211410190715252736"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehhh... Nothing. We wait. Something\u0027s bound to happen.",
+              "maleVariant": "",
+              "stringId": "2211466342144602112"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh, sucks.",
+              "maleVariant": "",
+              "stringId": "2211469859202723840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "But... We could see if those Watson punks got some of those new turbocompressors?",
+              "maleVariant": "",
+              "stringId": "2211470115810242560"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

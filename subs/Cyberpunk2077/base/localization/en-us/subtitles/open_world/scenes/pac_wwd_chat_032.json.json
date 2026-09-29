@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.6122481Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\pac_wwd_chat_032.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, couldn\u0027ta been a sailfish. A real, live sailfish? Here? Come on.",
+              "maleVariant": "",
+              "stringId": "2179671749777022976"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Sure was fast enough. Goin\u0027 over sixty. Plus it had that fin, like in the pics.",
+              "maleVariant": "",
+              "stringId": "2211512237997355008"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nah, girl. Musta been a drone. Or a torpedo.",
+              "maleVariant": "",
+              "stringId": "2211512313176059904"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "No way. What they got shootin\u0027 torpedos in the Del Coronado?",
+              "maleVariant": "",
+              "stringId": "2212736922504327168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Listen to those podcasts I sent you, then we\u0027ll talk.",
+              "maleVariant": "",
+              "stringId": "2212737257780211712"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Whole bay is teemin\u0027 with Militech submarines.",
+              "maleVariant": "",
+              "stringId": "2212737754385805312"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Man, rather it was one badass sailfish cruisin\u0027 in that sludge.",
+              "maleVariant": "",
+              "stringId": "2212738161065521152"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

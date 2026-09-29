@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5869822Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_014.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh choom, it was craaaazy. Beautiful people. Preem drugs. Just a wide, open ocean of fucking.",
+              "maleVariant": "",
+              "stringId": "2172141492196061184"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Christ, I\u0027m still sore.",
+              "maleVariant": "",
+              "stringId": "2181036906707783680"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I mean, at one point, I couldn\u0027t even say where my body stopped and the others began.",
+              "maleVariant": "",
+              "stringId": "2181037123586854912"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We were like... like... Choom, it was primal. Hundreds of sweaty, entwined bodies... The rhythm, the smell, the desire...",
+              "maleVariant": "",
+              "stringId": "2181037272585310208"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It was like... Total ecstasy for hours and hours.",
+              "maleVariant": "",
+              "stringId": "2181037607039111168"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Holy shit, choom. How do I get in on that? I mean, I\u0027ll pay anything.",
+              "maleVariant": "",
+              "stringId": "2181045129657552896"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh, it\u0027s not a matter of money.",
+              "maleVariant": "",
+              "stringId": "2181046235343196160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Only Mordellini gets to choose who\u0027s in and who\u0027s out. He\u0027s got the final say on you, no way around it.",
+              "maleVariant": "",
+              "stringId": "2181047238486495232"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

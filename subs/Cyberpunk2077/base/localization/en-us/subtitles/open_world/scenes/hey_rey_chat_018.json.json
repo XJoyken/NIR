@@ -1,0 +1,75 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.9405814Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\hey_rey_chat_018.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, here too? You all straight gonked with these prices.",
+              "maleVariant": "",
+              "stringId": "2161828864410808320"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "What, you think I gotta choice? Barely makin\u0027 eds meet as it is.",
+              "maleVariant": "",
+              "stringId": "2221476507465125888"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027s the corps fault. They inflate \u0027em for shits \u0027n\u0027 giggles, and then who\u0027s left holdin\u0027 the tab? Us regular folk, that\u0027s who.",
+              "maleVariant": "",
+              "stringId": "2221477520003665920"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tsk... Maybe you\u0027re right. Fuel\u0027s up, too. Said they\u0027re ramping down production.",
+              "maleVariant": "",
+              "stringId": "2221477767501156352"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You know how it is. Say one thing, do another \u2013 but whatever it is, you always know it\u0027s gotta be about the eddies.",
+              "maleVariant": "",
+              "stringId": "2221480675210792960"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This stand ain\u0027t gettin\u0027 any cheaper either.",
+              "maleVariant": "",
+              "stringId": "2221484901710270464"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Tinos?",
+              "maleVariant": "",
+              "stringId": "2221485742986989568"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ehh, yeah... Leeches, everywhere. Nothin\u0027 for a poor man to do but bust his ass.",
+              "maleVariant": "",
+              "stringId": "2221485819742752768"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

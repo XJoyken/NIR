@@ -1,0 +1,69 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:58.5752396Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\open_world\\scenes\\cct_dtn_chat_033.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "You think they\u0027ll really pass it?",
+              "maleVariant": "",
+              "stringId": "2172284434747469824"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Hah, let the fuckers try! Goes against basic human rights.",
+              "maleVariant": "",
+              "stringId": "2180889295592341504"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "How can you make a passenger buy two tickets just \u0027cause she weighs more?",
+              "maleVariant": "",
+              "stringId": "2180889442946629632"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "\u0027Cause to them, we\u0027re not passengers, we\u0027re eddie signs.",
+              "maleVariant": "",
+              "stringId": "2180889604259561472"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Shit... Either I\u0027m gonna have to quit usin\u0027 the train, or I\u0027ma go broke! For real!",
+              "maleVariant": "",
+              "stringId": "2180889940609187840"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Pssht, yeah, go ahead and quit. You gonna just walk everywhere?",
+              "maleVariant": "",
+              "stringId": "2180890059526094848"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Ugh... Fucking NCART...",
+              "maleVariant": "",
+              "stringId": "2180890266775044096"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

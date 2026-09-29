@@ -1,0 +1,93 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-09-24T08:59:57.4059422Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "D:\\Downloads\\arhive\\source\\archive\\base\\localization\\en-us\\subtitles\\quest\\q108\\q108_15d_alley.json"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceSubtitleEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "All right, so who we gotta pull outta Arasaka?",
+              "maleVariant": "",
+              "stringId": "1200007122881781760"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Set up right under Arasaka\u0027s windows and crank it loud. Blast the panes out.",
+              "maleVariant": "",
+              "stringId": "1206612609291165696"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Nance. She\u0027ll know how to draw a crowd. Callin\u0027 her.",
+              "maleVariant": "",
+              "stringId": "1306653976123740160"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "It\u0027ll be a gig to remember.",
+              "maleVariant": "",
+              "stringId": "1512790130668408832"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Alt Cunningham. Netrunner from ITS.",
+              "maleVariant": "",
+              "stringId": "1740159501296640016"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Oh. Yeah\u2026",
+              "maleVariant": "",
+              "stringId": "1740161113570320400"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "The tower. Musta taken \u0027er there.",
+              "maleVariant": "",
+              "stringId": "1740161113570320416"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "This gets better by the minute. How you wanna play this? Either of you gonks got a plan?",
+              "maleVariant": "",
+              "stringId": "1740161113587097608"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "Yep. Distract \u0027em. Make some noise.",
+              "maleVariant": "",
+              "stringId": "1740161113587097624"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "We\u0027ll play a gig.",
+              "maleVariant": "",
+              "stringId": "2028233689973600260"
+            },
+            {
+              "$type": "localizationPersistenceSubtitleEntry",
+              "femaleVariant": "I\u0027ll call Nancy.",
+              "maleVariant": "",
+              "stringId": "2028260954191114240"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

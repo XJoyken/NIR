@@ -1,0 +1,57 @@
+import argparse
+import os
+
+import numpy as np
+import pandas as pd
+from cleanlab.filter import find_label_issues
+from sklearn.metrics import f1_score
+
+from common import *
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--tag", default="xlmr")
+ap.add_argument("--n_int", type=int, default=300)
+ap.add_argument("--n_sent", type=int, default=200)
+args = ap.parse_args()
+
+tv = encode(clean_text(read(Path(__file__).parent / "trainval_clean.csv")))
+Pi, Ps = np.load(Path(__file__).parent / f"oof_{args.tag}_int.npy"), np.load(Path(__file__).parent / f"oof_{args.tag}_sent.npy")
+m = ~tv.rule_drop.values
+yi, ys = tv.intent_id.values, tv.sent_id.values
+pred, conf = Pi.argmax(1), Pi.max(1)
+
+true = tv.intent[m]
+pr = pd.Series([INTENTS[i] for i in pred[m]], index=tv.index[m], name="pred")
+print("Строки — ваша метка, столбцы — предсказание модели:")
+print(pd.crosstab(true, pr))
+
+print("\nПорог | не-drop предсказаний | precision не-drop | macro-F1")
+for thr in [0.0, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]:
+    safe = np.where((pred != 0) & (conf < thr), 0, pred)
+    nd = (safe != 0) & m
+    prec = (safe[nd] == yi[nd]).mean() if nd.any() else float("nan")
+    f1 = f1_score(yi[m], safe[m], average="macro")
+    print(f"{thr:4.1f}  | {nd.sum():5d}               | {prec:.3f}             | {f1:.3f}")
+
+seen = set(read(Path(__file__).parent / "gold.csv").sub_id) if os.path.exists(Path(__file__).parent / "gold.csv") else set()
+COLS = ["sub_id", "english", "russian", "intent", "sentiment"]
+
+idx = np.where(m)[0]
+iss = find_label_issues(labels=yi[idx], pred_probs=Pi[idx], return_indices_ranked_by="self_confidence", n_jobs=1)
+iss = [idx[i] for i in iss if tv.sub_id.iloc[idx[i]] not in seen][:args.n_int]
+a = tv.iloc[iss][COLS].copy()
+a["pred_intent"] = [INTENTS[i] for i in pred[iss]]
+a["p_given"] = Pi[iss, yi[iss]].round(3)
+a["p_pred"] = conf[iss].round(3)
+a["fix_intent"], a["fix_sent"] = "", ""
+a.to_csv(Path(__file__).parent / "audit2_intent.csv", sep=SEP, index=False)
+
+idx_s = np.where(m & (ys >= 0))[0]
+iss_s = find_label_issues(labels=ys[idx_s], pred_probs=Ps[idx_s], return_indices_ranked_by="self_confidence", n_jobs=1)
+iss_s = [idx_s[i] for i in iss_s if tv.sub_id.iloc[idx_s[i]] not in seen][:args.n_sent]
+b = tv.iloc[iss_s][COLS].copy()
+b["pred_sent"] = [SENTS[i] for i in Ps[iss_s].argmax(1)]
+b["p_given"] = Ps[iss_s, ys[iss_s]].round(3)
+b["fix_sent"] = ""
+b.to_csv(Path(__file__).parent / "audit2_sent.csv", sep=SEP, index=False)
+print(f"\nсохранено: audit2_intent.csv ({len(a)}), audit2_sent.csv ({len(b)})")

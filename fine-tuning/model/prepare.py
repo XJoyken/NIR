@@ -24,8 +24,8 @@ if os.path.exists(Path(__file__).parent.parent / 'notebooks' / "audit_intent.csv
             d["gold_intent"] = v
         if s in SENTS or s == "none":
             d["gold_sent"] = s
-if os.path.exists(Path().cwd() / 'fine-tuning' / 'notebooks' / "audit_sent.csv"):
-    for r in read(Path().cwd() / 'fine-tuning' / 'notebooks' / "audit_sent.csv").itertuples():
+if os.path.exists(Path(__file__).parent.parent / 'notebooks' / "audit_sent.csv"):
+    for r in read(Path(__file__).parent.parent / 'notebooks' / "audit_sent.csv").itertuples():
         s = str(r.fix_sent).strip()
         d = gold.setdefault(r.sub_id, {})
         if s == "ok":

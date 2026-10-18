@@ -29,6 +29,7 @@ N = len(tv)
 yi, ys = tv.intent_id.values, tv.sent_id.values
 rule = tv.rule_drop.values.astype(bool)
 folds = tv.fold.values.astype(int)
+is_mined = tv.is_mined.values.astype(bool) if "is_mined" in tv.columns else np.zeros(N, bool)
 OOF_I, OOF_S = np.zeros((N, len(INTENTS)), np.float32), np.zeros((N, len(SENTS)), np.float32)
 done = np.zeros(N, bool)
 
@@ -79,11 +80,20 @@ for f in [int(x) for x in args.folds.split(",")]:
 
         Pi, Ps = predict(model, [ids[i] for i in va], pad, device=dev)
         ev = ~rule[va]
+        ev_orig = ev & ~is_mined[va]
         f_i = f1_score(yi[va][ev], Pi[ev].argmax(1), average="macro")
         ms = ev & (ys[va] >= 0)
-        f_s = f1_score(ys[va][ms], Ps[ms].argmax(1), average="macro")
-        score = f_i + f_s
-        print(f"fold {f} ep {ep + 1}: intent F1 {f_i:.3f} | sent F1 {f_s:.3f} | {time.time() - t0:.0f}s")
+        f_s = f1_score(ys[va][ms], Ps[ms].argmax(1), average="macro") if ms.any() else 0.0
+
+        if ev_orig.any():
+            f_i_orig = f1_score(yi[va][ev_orig], Pi[ev_orig].argmax(1), average="macro")
+            ms_orig = ev_orig & (ys[va] >= 0)
+            f_s_orig = f1_score(ys[va][ms_orig], Ps[ms_orig].argmax(1), average="macro") if ms_orig.any() else 0.0
+            score = f_i_orig + f_s_orig
+            print(f"fold {f} ep {ep + 1}: orig intent F1 {f_i_orig:.3f} | orig sent F1 {f_s_orig:.3f} (all: {f_i:.3f}/{f_s:.3f}) | {time.time() - t0:.0f}s")
+        else:
+            score = f_i + f_s
+            print(f"fold {f} ep {ep + 1}: intent F1 {f_i:.3f} | sent F1 {f_s:.3f} | {time.time() - t0:.0f}s")
         if score > best:
             best, best_P = score, (Pi, Ps)
             best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
@@ -98,10 +108,20 @@ np.save(Path(__file__).parent / f"oof_{args.tag}_int.npy", OOF_I)
 np.save(Path(__file__).parent / f"oof_{args.tag}_sent.npy", OOF_S)
 
 m = done & ~rule
-print("\n=== OOF (без rule_drop строк) ===")
+m_orig = m & ~is_mined
+if m_orig.any() and m_orig.sum() < m.sum():
+    print("\n=== OOF: ORIGINAL TrainVal (без rule_drop строк - сопоставимо с v2) ===")
+    print(f"intent macro-F1: {f1_score(yi[m_orig], OOF_I[m_orig].argmax(1), average='macro'):.3f}")
+    print(classification_report(yi[m_orig], OOF_I[m_orig].argmax(1), target_names=INTENTS, digits=3))
+    ms_orig = m_orig & (ys >= 0)
+    print(f"sentiment macro-F1: {f1_score(ys[ms_orig], OOF_S[ms_orig].argmax(1), average='macro'):.3f}")
+    print(classification_report(ys[ms_orig], OOF_S[ms_orig].argmax(1), target_names=SENTS, digits=3))
+
+print("\n=== OOF: ALL rows (Original + Mined, без rule_drop строк) ===")
 print(f"intent macro-F1: {f1_score(yi[m], OOF_I[m].argmax(1), average='macro'):.3f}")
 print(classification_report(yi[m], OOF_I[m].argmax(1), target_names=INTENTS, digits=3))
 ms = m & (ys >= 0)
-print(f"sentiment macro-F1: {f1_score(ys[ms], OOF_S[ms].argmax(1), average='macro'):.3f}")
-print(classification_report(ys[ms], OOF_S[ms].argmax(1), target_names=SENTS, digits=3))
+if ms.any():
+    print(f"sentiment macro-F1: {f1_score(ys[ms], OOF_S[ms].argmax(1), average='macro'):.3f}")
+    print(classification_report(ys[ms], OOF_S[ms].argmax(1), target_names=SENTS, digits=3))
 print("Примечание: эпоха выбрана по тому же фолду, поэтому цифры слегка оптимистичны.")

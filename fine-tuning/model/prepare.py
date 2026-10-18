@@ -17,6 +17,19 @@ assert tv.sub_id.is_unique, "sub_id в trainval не уникален"
 
 tv["orig_intent"] = tv["intent"]
 tv["orig_sentiment"] = tv["sentiment"]
+tv["is_mined"] = False
+
+mined_path = BASE_DIR / "mined_minority.csv"
+if mined_path.exists():
+    mined_df = clean_text(read(mined_path))
+    assert not mined_df.sub_id.isin(tv.sub_id).any(), "sub_id из mined_minority пересекается с trainval"
+    assert not mined_df.sub_id.isin(test.sub_id).any(), "sub_id из mined_minority пересекается с test"
+    mined_df["is_mined"] = True
+    for c in ("orig_intent", "orig_sentiment"):
+        if c not in mined_df.columns:
+            mined_df[c] = mined_df["intent"] if c == "orig_intent" else mined_df["sentiment"]
+    tv = pd.concat([tv, mined_df], ignore_index=True)
+    print(f"Добавлено {len(mined_df)} строк из {mined_path.name}. Итого trainval: {len(tv)}")
 
 gold = {}
 gold_path = BASE_DIR / "gold.csv"

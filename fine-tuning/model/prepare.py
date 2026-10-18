@@ -59,7 +59,9 @@ for p in audit_files:
             d["gold_intent"] = r.intent
         elif v in INTENTS:
             d["gold_intent"] = v
-        if s == "ok" and (r.sentiment in SENTS or r.sentiment == "none"):
+        if d.get("gold_intent") == "drop":
+            d["gold_sent"] = "none"
+        elif s == "ok" and (r.sentiment in SENTS or r.sentiment == "none"):
             d["gold_sent"] = r.sentiment
         elif s in SENTS or s == "none":
             d["gold_sent"] = s

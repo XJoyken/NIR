@@ -62,6 +62,7 @@ iss_s = [idx_s[i] for i in iss_s if tv.sub_id.iloc[idx_s[i]] not in seen_sent][:
 b = tv.iloc[iss_s][COLS].copy()
 b["pred_sent"] = [SENTS[i] for i in Ps[iss_s].argmax(1)]
 b["p_given"] = Ps[iss_s, ys[iss_s]].round(3)
-b["fix_sent"] = ""
+b["p_pred"] = Ps[iss_s].max(1).round(3)
+b["fix_intent"], b["fix_sent"] = "", ""
 b.to_csv(Path(__file__).parent / sent_out, sep=SEP, index=False)
 print(f"\nсохранено: {int_out} ({len(a)}), {sent_out} ({len(b)})")

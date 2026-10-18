@@ -83,7 +83,7 @@ Intent and sentiment are evaluated **independently**:
    * If the model's prediction is correct: enter the correct intent name (e.g. `trade`, `threat`, `drop`).
    * If the original dataset label was already correct: enter `ok`.
    * If the line is unclassifiable junk: enter `drop`.
-4. Open `fine-tuning/model/audit2_sent.csv` and similarly fill in `fix_sent` with `neutral`, `aggressive`, `friendly`, or `ok`.
+4. Open `fine-tuning/model/audit2_sent.csv` (or `audit3_sent.csv`) and fill in `fix_sent` with `neutral`, `aggressive`, `friendly`, `none`, or `ok` (and optionally `fix_intent` if the row's intent also needs correction or confirmation).
 5. Run `python prepare.py`: it will automatically merge verified entries into `gold.csv` and re-index `trainval_clean.csv`.
 
 ### 3.2 LLM-as-a-Judge Arbitration (`llm_judge.py`)

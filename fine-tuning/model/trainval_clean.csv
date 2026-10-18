@@ -24,8 +24,8 @@ skyrim_6043|No, my lord. It was just circling overhead when I left. I never ran 
 t31119_s67000_2_odvazlivec_brIp|For protection.|Для защиты.|none|drop|0|-100|3|drop|none|und||False
 skyrim_4015|It's the prophecy, don't you see? Only a Dragonborn can stop Alduin and avert the end of the world!|Это пророчество, ты понимаешь? Только Драконорожденный, Довакин, сможет победить Алдуина и предотвратить конец света!|none|drop|0|-100|0|drop|none|en||False
 t27172_s56288_1_duelant_zb_wyhU|Ah... yes.|А... Да.|none|drop|0|-100|1|drop|none|und||False
-skyrim_5991|Now go and make us some coin, lass!|Ну, иди и принеси нам деньжат, детка!|neutral|other|5|2|0|other|neutral|en||False
-skyrim_10220|Give those pirates what for!|Поддай-ка этим пиратам!|neutral|other|5|2|0|other|neutral|en||False
+skyrim_5991|Now go and make us some coin, lass!|Ну, иди и принеси нам деньжат, детка!|aggressive|other|5|1|0|other|neutral|en||False
+skyrim_10220|Give those pirates what for!|Поддай-ка этим пиратам!|none|drop|0|-100|0|other|neutral|en||False
 1769418798329597952|Alpha down!|Альфу пришили!|none|drop|0|-100|4|drop|none|und||False
 krad_owner_vid_hej_to_je__UIUJ|Hey, that's mine!|Эй, это мое!|neutral|other|5|2|4|other|neutral|en||False
 dial_michal_se_radsi_se_n_ACWB|Let's have a drink, shall we? To quiet our spirits.|Пойдем выпьем? Для успокоения духа.|friendly|other|5|0|1|other|friendly|en||False
@@ -198,7 +198,7 @@ cech_cechmistr_musim_posl_uqpH|Yesterday he sent word that, according to the dea
 jind_henry_krasnej_vranik_Vd0Y|A beautiful horse, black as charcoal.|Красавец конь. Словно уголь черный.|friendly|other|5|0|4|other|friendly|en||False
 otaz_pavlena_d_roman_okam_w1iH|He fell straight to the ground.|Тот сразу и повалился.|none|drop|0|-100|2|drop|none|en||False
 t35453_s73517_0_johanka_po_4rap|Haha! If he heard you, he'd have you clapped in the stocks!|Ха-ха-ха! Если бы он тебя услышал, приказал бы заковать в колодки!|neutral|other|5|2|2|other|neutral|en||False
-2212647982137012224|Right. And we're living in a simulation, too.|Ага. А ещё мы живём в Матрице.|neutral|other|5|2|4|other|aggressive|en||False
+2212647982137012224|Right. And we're living in a simulation, too.|Ага. А ещё мы живём в Матрице.|aggressive|other|5|1|4|other|aggressive|en||False
 ui_o_zivote__seq9_uwZK|Let's talk...|Давай поговорим...|neutral|other|5|2|2|other|neutral|und||False
 inga_kovar_tro_nechces_mi_I98u|Won't you send me one of your hands to the forge? I'm in need of a helper.|Может, пришлешь ко мне в кузницу кого-нибудь из своих батраков? Мне нужен помощник.|neutral|quest|6|2|2|quest|neutral|en||False
 1946115361051631620|Thaaaat's it, keep it going!|Во-о-от так, а теперь так и иди!|friendly|other|5|0|4|drop|none|en||False
@@ -285,7 +285,7 @@ s_be_kozeluh_b_prece_ji_n_oMlL|I couldn’t very well throw her out of her own h
 skyrim_35397|Tribe-kin stronger. You stay, help more.|Племя-наш сильнее. Ты оставаться, помогать больше.|neutral|other|5|2|3|other|neutral|en||False
 prvn_knihovnik_takze_soud_laxL|So you believe this illness is... a test for us?|Так ты веришь, что этот мор... нам в испытание?|neutral|other|5|2|0|other|neutral|en||False
 t24146_s47884_5_p_zebracka_BJk5|What would I do without your help?! Praise the Lord!|Что бы я делала без твоей помощи? Храни тебя Господь!|friendly|gratitude|2|0|3|gratitude|friendly|en||False
-jan__jan_ze_su_no_nechme__HmgP|The most important thing is it turned out well… But since you're here, I have a favour to ask of you.|Ну да что там, дело былое... Но коли уж ты тут, хочу просить тебя об одолжении.|friendly|quest|6|0|0|quest|friendly|en||False
+jan__jan_ze_su_no_nechme__HmgP|The most important thing is it turned out well… But since you're here, I have a favour to ask of you.|Ну да что там, дело былое... Но коли уж ты тут, хочу просить тебя об одолжении.|friendly|other|5|0|0|quest|friendly|en||False
 hosp_hospodsky_tak_jak_ch_ivAz|So, how does it taste?|So, how does it taste?|neutral|other|5|2|1|other|neutral|en||False
 zbor_cechmistr_chapes_tak_HOBV|You see what nonsense it was? I told him to get stuffed.|Видишь, какая ерунда ему в голову приходила? Я его сразу в задницу послал.|neutral|other|5|2|1|other|neutral|en||False
 t4996_s7088_3_henry_1_98GB|Eventhough I said I don't care about your lost things, I happened to find this hammer.|Хоть мне и было плевать на то, что ты там потерял, но я случайно наткнулся на вот этот молоток.|neutral|quest|6|2|0|quest|neutral|en||False
@@ -333,7 +333,7 @@ skyrim_43374|You'll need to build a pen for it first.|Тебе вначале н
 t20984_s40048_2_henry_0_MZ2V|No - I need someone who'll do it for me.|Нет - мне нужно, чтобы кто-нибудь сварил его для меня.|neutral|other|5|2|0|other|neutral|en||False
 ui_dialog_s__seq12_PLX1|You deserve to die! (Kill)|Ты заслужил смерти. (Убить)|aggressive|threat|7|1|3|threat|aggressive|en||False
 situ_situace_v__kdyz_jdu__5pxy|…When I go to a shop, the butcher gives me a lecture on oxtails…|...В лавке – мясник мне начинает про хвосты талдычить...|neutral|other|5|2|3|other|neutral|en||False
-2235077087974268932|Fuck, gotta watch your six, always! Search the area!|Бля, вот никогда нельзя расслабляться! Ищем!|neutral|other|5|2|1|other|neutral|en||False
+2235077087974268932|Fuck, gotta watch your six, always! Search the area!|Бля, вот никогда нельзя расслабляться! Ищем!|none|drop|0|-100|1|other|neutral|en||False
 toma_henry_znas_to_cesty__UMlO|Well, God moves in mysterious ways.|Ну, пути Господни неисповедимы.|neutral|other|5|2|2|other|neutral|en||False
 ui_vecere_u__pork_CFEf|What is porchetta?|Что такое поркетта?|neutral|lore|4|2|3|lore|neutral|en||False
 1825567536545927168|We are almost there. Why has she not called?|Мы почти приехали. Почему она не звонит?|neutral|other|5|2|2|other|neutral|en||False
@@ -351,7 +351,7 @@ skyrim_32260|I said, on your knees, Elf!|Я сказал, на колени, э�
 po_c_duely_cer_hodne_stes_jKXW|Good luck, Master Blacksmith.|Удачи тебе, мастер-кузнец.|friendly|farewell|1|0|2|farewell|friendly|en||False
 t26296_s54043_3_racek_koby_Nk9s|Politics. Make of it what you will. I for one can’t make head or tail of it most of the time.|Политика. Как хочешь, так и понимай. Лично я там мало что соображаю.|neutral|other|5|2|0|other|neutral|en||False
 vacl_dlc3_kama_a_kdyby_se_bHwj|And if he tries to wriggle out of it, or threatens you, I’ll gladly have a word with him myself.|А если он начнет юлить или стращать тебя, я с ним потолкую, это уж будь покойна.|none|drop|0|-100|1|drop|none|en||False
-t14444_s45776_10_p_fanouse_ApCi|Yessss!|Да-а-а!|friendly|other|5|0|2|other|friendly|und||False
+t14444_s45776_10_p_fanouse_ApCi|Yessss!|Да-а-а!|none|drop|0|-100|2|other|friendly|und||False
 skyrim_33845|Any Nord can learn the Way of the Voice by studying with the Greybeards, given enough ambition and dedication.|Любому норду под силу познать Путь Голоса, если учиться у Седобородых с должной настойчивостью и прилежанием.|none|drop|0|-100|1|drop|none|en||False
 1837486891045994496|Glad I got here in time. Are you OK? Did they do anything to you?|Вовремя я успела. Ты как тут? С тобой что-то сделали?|friendly|other|5|0|0|other|friendly|en||False
 1796949448014413824|The possessions and genetic material of seven other missing teens were also found in the car belonging to one Anthony Harris.|Личные вещи и генетический материал ещё семерых пропавших подростков были найдены в машине, принадлежащей некоему Энтони Харрису.|none|drop|0|-100|2|drop|none|en||False
@@ -413,7 +413,7 @@ skyrim_7153|I assure you, it is. The knowledge contained in the Lexicon created 
 3498230675193131008|She's dead because of you.|Она погибла по вашей вине.|aggressive|other|5|1|4|other|aggressive|en||False
 t30324_s62518_0_p_henry_he_x9OX|Oh, it's dug up alright. Freshly. And empty. I saw it with my own two eyes.|О, так она разрыта. Недавно. Пустая совсем. Видел своими собственными глазами.|neutral|other|5|2|4|other|neutral|en||False
 t20461_s38718_1_jaroslav_s_6d5J|Sir Hanush gave him the whole of Pirkstein for his use. He seems to be bearing up well considering all he's lost.|Пан Гануш ему весь замок Пиркштайн вручил. Справляется он неплохо, учитывая, сколько всего потерял.|none|drop|0|-100|2|drop|none|en||False
-jurk_jurko_jindro_jindro_MWia|Now, Henry! Now!|Давай, Индро! Бей!|neutral|other|5|2|3|other|aggressive|en||False
+jurk_jurko_jindro_jindro_MWia|Now, Henry! Now!|Давай, Индро! Бей!|none|drop|0|-100|3|other|aggressive|en||False
 jind_henry_zatracene_smol_KuT3|Hmm… That herdsboy really did see something... And the trail leads into the rocks.|Хм-м... Этот пастух и впрямь что-то видел... И след ведет в скалы.|none|drop|0|-100|1|other|neutral|en||False
 1976289205934641152|Still no new books.|Снова книг не привезли.|none|drop|0|-100|1|drop|none|en||False
 3459371458288066560|Adiós, Aguilar. It's been real.|Прощай, Агилар. Было круто.|friendly|farewell|1|0|2|farewell|friendly|en||False
@@ -450,7 +450,7 @@ t4989_s6557_1_blacksmith_1_u54h|No! If I could I would find it by myself, wouldn
 reak_kutnohors_nafedruj_h_0zuq|Cloot 'im with yer dreg!|Кайлом его дроби!|none|drop|0|-100|1|drop|none|tr||False
 idle_soldier_m_ich_mache__lHK4|Ich mache dich gerne fertig!|Ich mache dich gerne fertig!|none|drop|0|-100|4|drop|none|de|foreign|True
 1624106903935451136|Shit... Just wanted a little fun...|Блин, хотел оттянуться напоследок…|neutral|other|5|2|4|other|neutral|en||False
-kaba_podkoni_k_vis_co_tak_4uDE|You know what? Keep it and leave me in peace.|Знаешь что? Забирай их себе, а меня оставь в покое.|neutral|farewell|1|2|1|farewell|aggressive|en||False
+kaba_podkoni_k_vis_co_tak_4uDE|You know what? Keep it and leave me in peace.|Знаешь что? Забирай их себе, а меня оставь в покое.|neutral|other|5|2|1|farewell|aggressive|en||False
 1973280695447887872|Something strange is stewing in Pacifica... For several hours, connectivity in the district hit flat zero. Net, telecomms, local networks – everything. Poof. Data dead in the water.|Странные дела творятся в Пасифике… На несколько часов район полностью лишился средств коммуникации. Ни связи, ни локальных сетей — ничего. Глухо.|none|drop|0|-100|4|drop|none|en||False
 rozh_krejci_ba_skoda_ze_t_HPX7|Too bad I don't dye fabric much anymore…|Вот жалость, что я больше ткани не крашу...|neutral|other|5|2|3|other|neutral|en||False
 kapl_knez_bohu_sigillum_c_ZLqX|Sigillum confessionis applies to all! Even prisoners. And curiosity killed the cat, so…|Sigillum confessionis едина для всех! Даже для пленников. А любопытство есть похоть ума.|none|drop|0|-100|1|drop|none|en||False
@@ -513,9 +513,9 @@ odev_henry_no_nikoho_uz_n_LOEC|Well, let's just say those fellahs won't ever be 
 1896705196924870660|Speaking.|Слушаю.|none|drop|0|-100|3|drop|none|und||False
 t32593_s67177_2_p_johanka__U3Vb|But you had more important things to do than help save people's lives, didn't you?! And the whole village died from that pestilence.|Но у тебя нашлись более важные дела, чем спасать жизни людей, да?! И из-за этого вымерла целая деревня.|aggressive|other|5|1|4|other|aggressive|en||False
 1922870119503740928|SATAN HIMSELF!|САМ САТАНА!|none|drop|0|-100|0|drop|none|und||False
-modl_modlitba__andele_kri_6HXt|O Angel of Christ, holy guardian and protector of my soul and body, forgive me every transgression which I have committed this day.|Ангел Христов, святой мой хранитель и покровитель души и тела моего! Прости мне все, в чем я согрешил в прошедший день.|neutral|other|5|2|4|other|neutral|en||False
+modl_modlitba__andele_kri_6HXt|O Angel of Christ, holy guardian and protector of my soul and body, forgive me every transgression which I have committed this day.|Ангел Христов, святой мой хранитель и покровитель души и тела моего! Прости мне все, в чем я согрешил в прошедший день.|none|drop|0|-100|4|other|neutral|en||False
 1987927840117399552|If you belong to trade unions in Rancho Coronado, keep your wits sharp and your blades sharper. A militia has been targeting activists in the area.|Если вы входите в профсоюз на ранчо Коронадо, будьте осторожны. Активисты профсоюзов становятся жертвами вигилантов.|none|drop|0|-100|2|drop|none|en||False
-priv_albik_z_u_o_cem_WQ5V|Very well… I simply need an audience with King Sigismund - it’s about his brother’s health.|Очень хорошо. Мне просто нужно поговорить с глазу на глаз с королем Сигизмундом. Речь о здоровье его брата.|none|drop|0|-100|4|quest|neutral|en||False
+priv_albik_z_u_o_cem_WQ5V|Very well… I simply need an audience with King Sigismund - it’s about his brother’s health.|Очень хорошо. Мне просто нужно поговорить с глазу на глаз с королем Сигизмундом. Речь о здоровье его брата.|neutral|quest|6|2|4|quest|neutral|en||False
 skyrim_12744|Not sure I understand the question. The Legion's always been in Skyrim.|Не уверен, что понял вопрос. Легион был в Скайриме всегда.|neutral|other|5|2|3|drop|none|en||False
 t11938_s18965_2_henry_0_hz8d|Come now. You said you cared about those horses,  and now you won't help them because of some grudge?|Послушайте, вы сказали, что вы всегда жалели лошадей, а сейчас вы не хотите им помочь из-за глупой вражды?|neutral|other|5|2|4|other|neutral|en||False
 albi_henry_aaaaaa_dERM|How did you come to treat King Wenceslas?|Как так вышло, что ты стал Вацлава лечить?|neutral|lore|4|2|4|lore|neutral|en||False
@@ -593,7 +593,7 @@ jph__ptacek_vsak_mu_dej_p_9bDF|Give him a chance to prove himself and you'll see
 zave_henry_no_tak_to_mas__tNhQ|You can say that again!|И не говори!|neutral|other|5|2|4|other|neutral|en||False
 t19928_s37407_0_strazny_0_G3kR|You're the young fellow who came here from Skalitz half dead, aren't you?|Это же ты тот парень, что полумертвым прискакал из Скалицы, верно?|neutral|other|5|2|2|other|neutral|en||False
 tria_henry_tak_uz_mi_rekn_k7xA|So are you going to tell me what you’re talking about?|Может, ужо поведаете, об чем таком вы говорите?|neutral|other|5|2|2|other|neutral|en||False
-sluz_henry_rozumim_Mft6|I understand. Just one more thing, please, when was the last time you saw Nikvard? And where?|Понимаю. Напомни только, когда ты его последний раз видела? И где?|neutral|lore|4|2|2|lore|friendly|en||False
+sluz_henry_rozumim_Mft6|I understand. Just one more thing, please, when was the last time you saw Nikvard? And where?|Понимаю. Напомни только, когда ты его последний раз видела? И где?|neutral|quest|6|2|2|lore|friendly|en||False
 roza_henry_jak_jsi_nasla__XFk3|How did you find that secret passageway back then?|Как ты тогда смогла найти этот тайный проход?|neutral|lore|4|2|2|lore|neutral|en||False
 skyrim_11499|I understand. But you're being paranoid. I'm inspecting security, not charging off into battle. There's not a lot that can go wrong.|Я понимаю. Но ты преувеличиваешь. Я же отправляюсь проверять охрану, а не в битву скачу. Что может пойти не так?|neutral|other|5|2|2|other|neutral|en||False
 skyrim_28586|If only we'd stayed out of Saarthal.|И зачем мы только полезли в Саартал?|neutral|other|5|2|0|other|neutral|en||False
@@ -640,7 +640,7 @@ jan__jan_ze_su_to_bych_ra_i2Lx|Good idea. Do you have anything?|Хорошая �
 henr_dlc3_nast_delas_si_z_8V5u|Are you having a laugh? That was... That was kidnapping!|Ты... шутить вздумал? Это же похищение!|aggressive|other|5|1|2|other|aggressive|en||False
 1770515874926542848|Ah, you don't need to talk. Did more for her than anyone else.|Да что тут говорить. Ты и так сделала для неё больше всех.|friendly|other|5|0|4|other|friendly|en||False
 2231613069292871684|Kill the psycho!|Это психоз! Убить!|aggressive|other|5|1|0|other|aggressive|pt||False
-skyrim_30812|I'm not seeking advice right now, friend. Just send the message.|Сейчас я не прошу у тебя совета, дружище. Просто отправь сообщение.|neutral|quest|6|2|1|quest|neutral|en||False
+skyrim_30812|I'm not seeking advice right now, friend. Just send the message.|Сейчас я не прошу у тебя совета, дружище. Просто отправь сообщение.|neutral|other|5|2|1|quest|neutral|en||False
 3288118900146126848|Nah, always feels like I got a stick up my ass.|Нет, я больше люблю, когда ничего не давит.|neutral|other|5|2|3|other|neutral|en||False
 1959038322759213060|C'mon, time's short.|Давай, времени мало.|neutral|other|5|2|1|other|neutral|en||False
 podk_podkoni_m_mladej_sem_K47F|He belonged to a Transylvanian nobleman who besieged Kuttenberg with Sigismund.|Он принадлежал какому-то шляхтичу из Трансильвании, осаждавшему Кутна-Гору с Сигизмундом.|none|drop|0|-100|2|drop|none|en||False
@@ -658,7 +658,7 @@ skyrim_8699|Dibella, guide us.|Дибелла, направь нас.|none|drop|
 vyvr_henry_veliteli_mysli_7dAL|Commander? I think I found your men.|Сотник? Кажись, я твоих парней нашел.|neutral|quest|6|2|3|other|neutral|en||False
 3226347073101238272|Nope. Can't say I'm surprised, though.|Нет, но меня это как-то не удивляет.|neutral|other|5|2|2|other|neutral|en||False
 zprc_reditel_t_a_priste_u_zwtt|Next time, obey the tournament rules!|В другой раз соблюдай правила турнира!|none|drop|0|-100|1|drop|none|en||False
-dial_henry_jak_jste_se_se_2GvI|How did you and George get here?|Как вы со Стасом сюда попали?|neutral|lore|4|2|0|other|neutral|en||False
+dial_henry_jak_jste_se_se_2GvI|How did you and George get here?|Как вы со Стасом сюда попали?|neutral|other|5|2|0|other|neutral|en||False
 muci_zajatec_m_jasne_boze_F7l5|Of course... Bozhena!|Да, точно, Боженой!|none|drop|0|-100|0|drop|none|ceb||False
 1925820816947920896|Open endings suck.|Открытая концовка — отстой.|neutral|other|5|2|1|other|neutral|en||False
 t32227_s66384_2_henry_0_BhXM|I've changed my mind. If that offer of a horse is still open?|Я передумал. Предложение насчет лошади все еще в силе?|neutral|trade|8|2|4|trade|neutral|en||False
@@ -718,7 +718,7 @@ obso_gossip_v___pche_poto_0QEA|That bastard can go and fuck himself.|Да пош
 3334605851864227840|Black's my choice.|Ставлю на чёрное.|neutral|other|5|2|4|other|neutral|en||False
 t26879_s55447_4_p_rozhovor_Q2HH|Indeed. I couldn't believe it. But before I picked it up, I reckoned someone must be playing a trick on me and they were hiding in the bushes just to have a laugh. But not a soul anywhere!|Еще бы. Я глазам своим не поверил. Но прежде чем мошну поднять, я подумал - мало ли, кто-то меня разыгрывает и в кустах прячется, чтобы посмеяться вдоволь. Но нет, вокруг ни души не было!|neutral|other|5|2|2|other|neutral|en||False
 hled_henry_kolik_by_me_st_xxkr|How about you sell me the map?|А согласишься продать мне эту карту?|neutral|trade|8|2|1|trade|neutral|en||False
-skyrim_26854|Unless you intend to bury someone, this isn't the place you're looking for, traveler.|Тебе здесь нечего делать, гость - разве что ты хочешь кого-то похоронить.|none|drop|0|-100|3|greeting|neutral|en||False
+skyrim_26854|Unless you intend to bury someone, this isn't the place you're looking for, traveler.|Тебе здесь нечего делать, гость - разве что ты хочешь кого-то похоронить.|neutral|other|5|2|3|greeting|neutral|en||False
 1897919894508806148|Good bye.|Ладно, пока.|neutral|farewell|1|2|0|farewell|neutral|und||False
 jind_pokorny_r_smolicek_p_TOtF|Oh pray tell, I'm shaking all over.|Да что ты? Я весь дрожу.|aggressive|other|5|1|1|other|aggressive|en||False
 1741765489812443152|Know anything about satellites?|Ты разбираешься в спутниках?|neutral|other|5|2|3|other|neutral|en||False
@@ -761,7 +761,7 @@ skyrim_6810|Boring? That food is paying for everything. If we lose even a single
 t13946_s22904_0_henry_0_CTcC|I know this will sound like madness. But I'm one of the Vicar’s men.|Я знаю, что это звучит безумно, но я — один из слуг викария.|neutral|other|5|2|3|other|neutral|en||False
 skyrim_13562|This is no time for cold feet. I've put everything in your hands here, not least Malborn's life.|Поздно уже передумывать. Я все доверила тебе, даже жизнь Малборна.|neutral|other|5|2|1|quest|neutral|en||False
 stra_hrac_pote_co_vsini_v_wDQj|Only when a just verdict has been handed down can the condemned murderer be given up to the executioner, or the innocent man be freed.|И только после вынесения справедливого приговора осужденный убийца попадает в руки палача – или невиновный выходит на свободу.|none|drop|0|-100|4|drop|none|en||False
-2005321995620212740|You don't have to jump.|Тебе не нужно прыгать.|friendly|other|5|0|1|other|friendly|en||False
+2005321995620212740|You don't have to jump.|Тебе не нужно прыгать.|neutral|other|5|2|1|other|friendly|en||False
 ptac_ptacek_tak_delej_sak_2kF2|Hurry up, god damn it!|Скорее, ради всего святого!|neutral|other|5|2|4|other|aggressive|en||False
 skyrim_22339|Ah, good to see you again! How did that delivery go?|А, рад видеть тебя снова! Тебе удалось отнести посылку?|friendly|greeting|3|0|3|greeting|friendly|en||False
 po_k_kostkar_s_navic_jak__Dy2v|Besides, how would you even cook one? He wouldn’t even fit in the pot.|Да и потом – как его готовить-то? В котелок он не влезет...|neutral|other|5|2|2|other|neutral|en||False
@@ -865,7 +865,7 @@ lore_event_tab_to_vis_dne_UHDY|You know how it is. If you as much as stick your 
 t32408_s66778_1_ui|A real man should be a bit rough and ready.|Настоящий мужчина не обязан жить по чужим правилам.|neutral|other|5|2|2|other|neutral|en||False
 flor_florian_ten_chudak_m_er3b|I don't care about that simpleton - it's Littlehead who's making my blood boil.|Плевал я на этого простофилю. А вот Пальчика придушить мало.|aggressive|other|5|1|3|other|aggressive|en||False
 cest_henry_hm_myslim_ze_j_zC3z|Hmm… I think so. The hermit has him on a rope.|М-м-м... похоже, что так. Он сидит у отшельника на привязи.|neutral|other|5|2|1|other|neutral|en||False
-obch_event_poc_pozdrav_pa_tBZ6|Greetings. Can I interest you in my wares?|Приветствую. Хочешь посмотреть мои товары?|none|drop|0|-100|3|drop|none|en||False
+obch_event_poc_pozdrav_pa_tBZ6|Greetings. Can I interest you in my wares?|Приветствую. Хочешь посмотреть мои товары?|friendly|trade|8|0|3|drop|none|en||False
 stra_dlc3_stra_marta_napi_F0nF|Alright then. Hold on…|Ясно. Погоди-ка...|neutral|other|5|2|1|other|neutral|de||False
 obso_gossip_v__denne_od_r_PxVA|Every day, from dawn till dusk?|Цельными днями, с утра до вечера?|neutral|other|5|2|4|other|neutral|en||False
 t29878_s61706_3_alfonsuv_s_w2m8|Oh well, what's to be done? Thanks for trying anyway.|Ну что ж, ничего не поделать. Все равно я тебе благодарен за попытку.|friendly|gratitude|2|0|2|gratitude|neutral|en||False
@@ -873,7 +873,7 @@ vask_henry_zkusim_to_s_pa_4jXB|I'll give the mace a try.|Испытаю-ка я 
 1753402318679203840|The BD will be the death of us. Seriously.|Чувствую, этот брейнданс нас угробит. Я серьёзно.|neutral|other|5|2|0|other|neutral|en||False
 ras__henry_sanytrovou_kVz5|A saltpetre pit.|Селитряную.|none|drop|0|-100|1|drop|none|la||False
 ui_vyjednava_seq2_OUf3|I’ll buy him off you.|Я его выкуплю.|neutral|trade|8|2|3|trade|neutral|en||False
-jind_henry_vsak_jsem_mu_z_jAn3|Well, I gave him quite the beating for it.|Я ему за это знатную выволочку задал.|neutral|quest|6|2|3|other|neutral|en||False
+jind_henry_vsak_jsem_mu_z_jAn3|Well, I gave him quite the beating for it.|Я ему за это знатную выволочку задал.|none|drop|0|-100|3|other|neutral|en||False
 rych_henry_ale_ja_xIm2|It's not that, it's…|Да не в том дело, я...|none|drop|0|-100|2|drop|none|en||False
 t23585_s45771_0_p_borek_z__PX76|What about your wound? Is it healing?|Как твоя рана? Заживает?|friendly|other|5|0|2|other|friendly|en||False
 3223123839263727652|So Militech sank money into Dogtown, too?|«Милитех» тоже потерял деньги в Пёсьем городе?|neutral|lore|4|2|3|lore|neutral|en||False
@@ -884,7 +884,7 @@ goss_gossip_ob_uf_kdyz_by_u1qP|When he was little, he fit inside my hat. He was 
 tria_henry_podezrivam_nek_iSLy|I suspect one of the von Grolles.|Я подозреваю, что это кто-то из фон Гролле.|neutral|other|5|2|1|other|neutral|en||False
 2182477958462562304|Night City to the NUSA!|Найт-Сити в состав НСША!|none|drop|0|-100|3|drop|none|en||False
 3378124231341940736|Sorry, I really need to get back to work.|Извини, мне надо работать.|neutral|farewell|1|2|1|farewell|neutral|en||False
-bark_pecha_notak_strilej__52GW|Come on! Shoot! Give me the blessing!|Давай же! Стреляй! Благослови меня!|neutral|other|5|2|3|other|neutral|en||False
+bark_pecha_notak_strilej__52GW|Come on! Shoot! Give me the blessing!|Давай же! Стреляй! Благослови меня!|none|drop|0|-100|3|other|neutral|en||False
 t15630_s47660_2_henry_1_RT3g|I found the charcoal-burners who know about Ginger, but they wouldn't tell me anything. They don't believe I'm with the garrison.|Я нашел углежогов, которые знают, где Рыжий, но они не хотят ничего говорить. Они не верят, что я из гарнизона.|neutral|quest|6|2|0|quest|neutral|en||False
 3234887973174497280|Supposed to be a drug drop. At least that is what I hear.|Типа хотят скинуть наркоту. По крайней мере, мне так сказали.|none|drop|0|-100|0|drop|none|en||False
 mark_vsiva_mari_co_chces__RXgD|What do you want, you dirty dog?|Чего тебе нужно, пес вонючий?|aggressive|other|5|1|2|other|aggressive|en||False
@@ -1004,15 +1004,15 @@ dial_finale_jo_tak_ja_dou_Y4mZ|I hope we get our pay.|Лишь бы нам пе�
 t21513_s41123_18_p_souseds_sQHk|Never mind…|Пустяки…|none|drop|0|-100|3|drop|none|und||False
 se_z_zlodej_ze_nehces_jes_2Ns7|Do you want some more sauerkraut, since you liked it so much?|Хочешь еще квашеной капусты, раз она тебе так понравилась?|none|drop|0|-100|2|drop|none|en||False
 ph_z_zizka_a_taky_tu_nekd_3Qp8|Someone has to keep watch in case any uninvited guests come snooping around.|Мы должны оставить кого-то на страже – на случай, если незваные гости пожалуют.|none|drop|0|-100|2|drop|none|en||False
-ui_vzdavani_seq3_5nH8|Thank him|Поблагодарить его.||gratitude|2|-100|3|drop|none|und||False
-o_zi_hrobnik_i_a_to_me_va_gnkk|That really pissed me off, so I said fuck it. Why would I want to dig graves for people who don't appreciate my craft?|Ну я взбеленился, да и послал их всех по матушке! Стану я могилы копать для соплежуев, что мои таланты не ценят?||other|5|-100|1|drop|none|en||False
+ui_vzdavani_seq3_5nH8|Thank him|Поблагодарить его.|none|drop|0|-100|3|drop|none|und||False
+o_zi_hrobnik_i_a_to_me_va_gnkk|That really pissed me off, so I said fuck it. Why would I want to dig graves for people who don't appreciate my craft?|Ну я взбеленился, да и послал их всех по матушке! Стану я могилы копать для соплежуев, что мои таланты не ценят?|none|drop|0|-100|1|drop|none|en||False
 t15270_s25850_1_vojak_0_NSAu|Hey, how far is it? I never heard of no fucking Pribyslavitz!|Эй, а далеко нам? Я об этой драной Прибыславице и слыхом не слыхал!|aggressive|lore|4|1|0|lore|aggressive|en||False
 t24766_s49662_1_jan_zajic__aNvC|I was falsely accused of murder. Henry of Leipa visited Talmberg, and the morning after the banquet in his honour, one of his men was found dead.|Меня ошибочно обвинили в убийстве. Индржих из Липы приехал в Тальмберг с визитом, а наутро после торжественного приема в его честь один из его стражников был найден мертвым.|none|drop|0|-100|4|drop|none|en||False
 3536184619915649024|So? Can we move on?|Ну что, идём дальше?|neutral|other|5|2|3|other|neutral|en||False
 t26422_s54406_0_pytlak_kam_GuS6|I… I'm… a travelling butcher!|Я... Я... Странствующий мясник!|neutral|other|5|2|2|other|neutral|en||False
 1944611931521196032|No... No, I don't believe it. You hear me? Not a single word. You're lying.|Нет… Нет, я тебе не верю! Ни единому слову! Ты врёшь!|aggressive|other|5|1|3|other|aggressive|en||False
 s_al_henry_odpust_to_me_n_SfYo|Actually, on the way back I asked Brother Librarian about the cross as well.|Честно говоря, по дороге сюда я брата библиотекаря про этот крест спросил.|neutral|quest|6|2|2|quest|neutral|en||False
-sved_dlc3_elias_hmmm_to_j_LUj0|Mmm... that’s the stuff.|М-м-м... вот это дело.|neutral|other|5|2|4|other|friendly|en||False
+sved_dlc3_elias_hmmm_to_j_LUj0|Mmm... that’s the stuff.|М-м-м... вот это дело.|none|drop|0|-100|4|other|friendly|en||False
 hanu_ptacek_uvidime_az_se_j0l7|We'll see once I'm married, eh?|Поглядим, когда я женюсь, да?|neutral|other|5|2|1|other|neutral|en||False
 npc__npc_vidi__to_tady_mu_HF18|You've picked a bad time to be strolling about here. Don't you know what's been going on here recently?|Плохое ты выбрал время, чтобы тут прогуливаться. Не знаешь разве, что в округе последние дни неспокойно?|none|drop|0|-100|3|drop|none|en||False
 ptac_henry_hm_hned_jak_se_kdNH|Alright, but the moment things are sorted out, I'll go looking for him.|Ладно, но как с делами разберемся, я на поиски отправлюсь.|neutral|quest|6|2|1|quest|neutral|en||False
@@ -1076,7 +1076,7 @@ po_c_henry_mockrat_ti_dek_88w4|Many thanks.|Премного благодаре�
 t10128_s15611_2_henry_3_U7aQ|She's no harlot!|Никакая она не шлюха!|aggressive|other|5|1|2|other|aggressive|en||False
 dial_vojak_u_b_ja_nejsem__w1M4|You think you can bribe me?!|Решил меня подкупить?|aggressive|other|5|1|3|other|aggressive|en||False
 1856103425266802692|Maintain your distance.|Соблюдайте дистанцию.|none|drop|0|-100|3|drop|none|en||False
-inga_vojak_aul_kdo_vi_kol_vVEu|Who knows how many came with that Jew!|Кто знает, сколько их с тем юдеем пришло!|neutral|other|5|2|3|other|aggressive|en||False
+inga_vojak_aul_kdo_vi_kol_vVEu|Who knows how many came with that Jew!|Кто знает, сколько их с тем юдеем пришло!|none|drop|0|-100|3|other|aggressive|en||False
 ui_reditel_v_seq214_WmBs|Introduction to the fight - Henry already participated in the longsword discipline today and won.|Introduction to the fight - Henry already participated in the longsword discipline today and won.|none|drop|0|-100|2|drop|none|en||False
 skyrim_38684|How many is that today?|Ну и сколько сегодня?|neutral|other|5|2|4|other|neutral|en||False
 dial_kucharka__jo_toho_he_pf0X|For that handsome young man? I'll go and get it, and you can forget about that ninny Katherine!|Это для того красавчика? Давай я сама схожу, и ну ее, эту дуру!|aggressive|other|5|1|1|other|aggressive|en||False
@@ -1097,7 +1097,7 @@ ui_ohledani__seq30_i9F7|(Check the bruises)|Изучить синяки.|none|dr
 t34091_s70097_2_stepan_let_2pZM|Well, Henry? Reckon you can keep up with us?|Ну что, Индро? Сможешь от нас не отставать?|neutral|other|5|2|0|other|neutral|en||False
 zada_kovar_tro_pak_se_ale_4l32|But don't be surprised when one of the demons comes back to bite you in the arse!|Только не удивляйся тогда, если тебя черт по заднице кочергой отходит.|aggressive|other|5|1|2|other|aggressive|en||False
 skyrim_22337|I merely wish to talk to you.|Я просто хочу с тобой поговорить.|neutral|greeting|3|2|1|greeting|neutral|en||False
-gear_henry_prisel_jsem_si_ymRy|I came to get my gear for the next duels.|Я пришел снаряжение для поединков получить.|neutral|quest|6|2|3|other|neutral|en||False
+gear_henry_prisel_jsem_si_ymRy|I came to get my gear for the next duels.|Я пришел снаряжение для поединков получить.|neutral|other|5|2|3|other|neutral|en||False
 t32756_s67511_0_henry_0_C5xn|Kuno, your men are robbing the dead!|Куно, твои люди грабят мертвецов!|aggressive|other|5|1|0|other|aggressive|en||False
 vyst_vozka_voz_za_nic_tak_CF3p|Don't mention it. See you again sometime.|Не на чем. Авось еще свидимся.|friendly|farewell|1|0|3|farewell|friendly|en||False
 skyrim_19795|This is last time we speak of this.|Больше не будем говорить об этом.|neutral|other|5|2|0|other|neutral|en||False
@@ -1114,7 +1114,7 @@ goss_dlc3_goss_za_chvili__7Vjj|Soon enough, the dead will come back to life, and
 rozh_henry_jeste_si_muze__1Q6B|D-don't provoke me, or I'll really do it.|Н-не дразни меня, а не то я и правда крикну.|neutral|threat|7|2|0|threat|neutral|en||False
 npc__npc_stabi_nechtel_js_w4OT|You weren't looking to steal something, were you? I'd better keep a closer eye on you.|Ты часом не надумал тут что-то украсть, а? Присмотрю-ка я за тобой получше.|aggressive|other|5|1|1|other|aggressive|en||False
 skyrim_29503|You and Madanach are animals, and I'll see you both rot to death in Cidhna Mine for this.|Вы с Маданахом - просто животные, и вы у меня оба за это в Сидне сгниете!|aggressive|threat|7|1|3|threat|aggressive|en||False
-oset_cverk_ale_osetris_me_ePKw|But you'll still treat me, right?|Но ты ж мне все равно поможешь?|neutral|quest|6|2|4|trade|neutral|en||False
+oset_cverk_ale_osetris_me_ePKw|But you'll still treat me, right?|Но ты ж мне все равно поможешь?|neutral|other|5|2|4|trade|neutral|en||False
 t29701_s61313_2_henry_0_Q9Gt|Arruuummrrruumrmrm... Arruuummrrruumrmrm!|Оу-у-у-грх! О-о-у-у-ргх!|none|drop|0|-100|4|drop|none|und||False
 t30313_s62494_0_henry_2_eKcF|That ought to make up for past wrongs.|И тем искупим былые грехи.|neutral|other|5|2|4|other|neutral|en||False
 prvn_henry_po_skalici_WV9a|After Skalitz?|После Скалицы?|none|drop|0|-100|0|drop|none|und||False
@@ -1152,12 +1152,12 @@ berg_ota_z_ber_tak_mily_u_fDSo|Well, my dear Ulrich, what shall we start with?|�
 gree_pozdrav_m_boze_muj_n_zDxB|Christ, can't you wash up before going out in public?|Господи Боже! Ты бы хоть помылся, прежде чем в люди выходить.|aggressive|other|5|1|1|other|aggressive|en||False
 skyrim_25282|But that old bellyacher just fed me some nonsense about light ruining his mixtures and being close to the water... agh.|Но этот старый зануда принялся плести чушь о том, что свет для его настоек губителен и что ему надо быть ближе к воде... тьфу.|none|drop|0|-100|4|drop|none|en||False
 skyrim_15478|Thank you for sticking by me.|Спасибо, что остался со мной.|friendly|gratitude|2|0|3|gratitude|friendly|en||False
-assa_npc_bylo__ta_svine_m_6kah|That mongrel bit me!|Эта дворняга меня укусила!|neutral|other|5|2|3|other|aggressive|en||False
+assa_npc_bylo__ta_svine_m_6kah|That mongrel bit me!|Эта дворняга меня укусила!|none|drop|0|-100|3|other|aggressive|en||False
 tria_henry_pockej_chci_se_ylZx|I need to go over something again.|Я готов еще разок это обсудить.|neutral|other|5|2|4|drop|none|en||False
 kold_henry_ten_koho_budou_R1Qq|But that poacher is innocent!|Но ведь дичекрад ни в чем не виноват!|neutral|other|5|2|3|other|neutral|en||False
 3302875067256541192|What the hell could you possibly know about Reed, Alex – their relationship…?|Только не говори, что ты по одному разговору понял, в каких отношениях Алекс и Рид.|aggressive|other|5|1|3|other|aggressive|en||False
 t26657_s55003_1_p_henry_he_VzUT|I am Mirek… Mirek the… eh… Terrible!|Я Мирек… Мирек… э-э… Ужасный!|none|drop|0|-100|4|drop|none|de||False
-npc__npc_zjist_do_prdele__Olf0|Damn it! They robbed me!|Твою мать! Меня обчистили!|neutral|other|5|2|3|other|aggressive|en||False
+npc__npc_zjist_do_prdele__Olf0|Damn it! They robbed me!|Твою мать! Меня обчистили!|none|drop|0|-100|3|other|aggressive|en||False
 1672108415405219840|Need to talk to her. It's important.|Мне надо её найти. Это важно.|neutral|other|5|2|0|other|neutral|en||False
 t34505_s71437_0_prezivsi_s_Joz6|No... but... what the hell am I to do now?|Нет… но… что же мне теперь делать?|neutral|other|5|2|3|other|neutral|en||False
 1756572961147211776|When Augustus came out on the porch the blue pigs were eating a rattlesnake – not a very big one.|«Когда Август вышел на веранду, свиньи жрали гремучку, довольно маленькую по размеру».|none|drop|0|-100|3|drop|none|en||False
@@ -1204,7 +1204,7 @@ dver_henry_studoval_jsem__0Q05|I've read many scholarly books.|Я много у�
 1807202533596532740|Whose decision was this?|Чьё это было решение?|neutral|other|5|2|1|other|neutral|en||False
 piti_vasko_ze_jen_loupime_6zbh|People talk a lot.|Люди много сказывают.|none|drop|0|-100|1|drop|none|en||False
 skyrim_20026|The decision whether or not to help you is not mine to make.|Не мне принимать решение, помогать тебе или нет.|neutral|other|5|2|2|other|neutral|en||False
-t19278_s36012_1_ui|I’ll get ready to leave.|Я готов к отъезду.|neutral|farewell|1|2|2|other|neutral|en||False
+t19278_s36012_1_ui|I’ll get ready to leave.|Я готов к отъезду.|neutral|other|5|2|2|other|neutral|en||False
 skyrim_18828|Keep a sharp eye out. There's no telling what we might run into in here.|Гляди в оба. Неизвестно, на что мы можем тут наткнуться.|neutral|other|5|2|3|other|neutral|en||False
 deba_hejtman_s_za_chvili__JXJv|I don't want you poisoning the air with the shit you spout.|Нечего воздух своими речами дерьмовыми поганить.|aggressive|other|5|1|0|other|aggressive|en||False
 ui_s_cervena_seq8_AiRj|I suppose I'd be afraid.|Думаю, я бы испугался.|neutral|other|5|2|1|other|neutral|en||False
@@ -1289,7 +1289,7 @@ s_ce_raubritte_dobre_ze_j_8ifO|I'm glad the fucker's dead. Did you bring me a so
 cin__hospodska_hmmm_CTdw|Hmmm.|Хм-м...|none|drop|0|-100|0|drop|none|und||False
 1772017931577630720|Whaddup, Night City! How we feelin' today, 'cause I feel a-maaaa-zing!|Привет, Найт-Сити! Ну что, как дела? Лично у меня — офигенно!|friendly|greeting|3|0|1|greeting|friendly|en||False
 skyrim_11688|Tell you what. I'll give you a share right now if you forget the whole thing.|Вот, что я тебе скажу. Могу прямо сейчас тебе дать твой кусок, если ты про все забудешь.|neutral|other|5|2|0|other|neutral|en||False
-se_s_strazny_u_no_to_je_j_1lBM|Well... that's something else. Full-flavoured, full-bodied… and the edge to it, my word!|О... вот это и правда что-то. Полнотелое, насыщенное... и пьянит как надо!|friendly|other|5|0|2|other|friendly|en||False
+se_s_strazny_u_no_to_je_j_1lBM|Well... that's something else. Full-flavoured, full-bodied… and the edge to it, my word!|О... вот это и правда что-то. Полнотелое, насыщенное... и пьянит как надо!|none|drop|0|-100|2|other|friendly|en||False
 1560671309340008448|Now for some fun. This here's why you came in the first place.|Теперь самое интересное. Собственно, то, зачем ты пришла.|none|drop|0|-100|0|drop|none|en||False
 skyrim_35909|I used to be a miner, a good one too. I made more gold digging up ore in a month than some people earn in a lifetime.|Раньше я была шахтером, и хорошим шахтером. За месяц в шахте я зарабатывала больше, чем некоторые люди за всю жизнь.|none|drop|0|-100|4|drop|none|en||False
 3328793845144326144|In fact, my family's built its reputation on it. These are my sons, my heads of, er… security. Experts in keeping the peace.|Про мою семью это все знают. Вот мои сыновья, они… э-э-э… заведуют безопасностью. Настоящие спецы.|none|drop|0|-100|1|drop|none|en||False
@@ -1302,7 +1302,7 @@ t14494_s24005_0_ui|That's scandalous.|Какой стыд!|neutral|other|5|2|3|o
 1872174590749962240|There. I sent a program to your netrunner's shard. Once inside Mikoshi, use it.|Я переслала на щепку твоего нетраннера программу. Тебе нужно будет запустить её в «Микоси».|none|drop|0|-100|4|drop|none|en||False
 ui_se_zachar_seq1_ql0o|I'm looking for Albich.|Я Альбикуса ищу.|neutral|quest|6|2|0|lore|neutral|en||False
 ui_dialog_s__seq67_irpm|Is it true what your apprentice told me?|Твой подмастерье мне правду сказал?|neutral|other|5|2|4|other|neutral|en||False
-1812720544704495616|Pathetic.|Мерзость.|aggressive|other|5|1|1|other|aggressive|und||False
+1812720544704495616|Pathetic.|Мерзость.|none|drop|0|-100|1|other|aggressive|und||False
 1949178641466908676|I never hurt you!|Я тебя не трогала!|neutral|other|5|2|4|other|neutral|en||False
 3325978854321135616|So you know now how the Japanese tie their neckties. Do you know the Colombian way?|Как завязывают галстук японцы, ты видел. А знаешь, как это делают в Колумбии?|none|drop|0|-100|2|drop|none|en||False
 3033295375948759044|What did you do?|И что ты сделала?|neutral|other|5|2|3|other|neutral|en||False
@@ -1349,7 +1349,7 @@ mlyn_mlynar_kr_jak_uz_jse_x5ia|As I said, we're about to have our last supper on
 t25351_s51305_5_penezokaze_AvJa|We haven’t done too well for ourselves, have we? Do you remember how Sir Jezhek sent three men here on that “special” mission?|"Не повезло нам, да? Помнишь как пан Ежек отправил трех человек в город с ""особым"" поручением?"|neutral|other|5|2|4|other|neutral|en||False
 t21107_s40257_1_henry_0_QsJK|Here's half the purse.|Вот половина грошей.|neutral|trade|8|2|3|trade|neutral|en||False
 rozh_henry_s_kym_se_ve_ve_2Vbe|Does she have friends here? Who does she talk with in the village?|А друзья у нее есть? С кем она из деревенских общается?|neutral|lore|4|2|4|lore|neutral|en||False
-npc__npc_resi__kam_ses_po_Z0NQ|Where did you run off to, you beast…?|Вот скотина. Куда ж ты убежала?..|aggressive|other|5|1|1|other|neutral|en||False
+npc__npc_resi__kam_ses_po_Z0NQ|Where did you run off to, you beast…?|Вот скотина. Куда ж ты убежала?..|none|drop|0|-100|1|other|neutral|en||False
 1811099400708870144|Let's help the others first. That gate's not going anywhere.|Сначала помоги остальным. Шлюз никуда не убежит.|neutral|other|5|2|1|other|neutral|en||False
 1651889319216635904|But you're desperate, writing's on your face.|Но ты в отчаянии. У тебя это на лице написано.|neutral|other|5|2|2|other|neutral|en||False
 tria_hornicky__jenze_mari_KOME|A priest who forbade us from bringing the offerings. And now you can both see where that's got us!|Священник, что запретил нам чертей умасливать. Вот и поглядите вы оба, чем оно обернулось.|neutral|other|5|2|4|other|neutral|en||False
@@ -1364,7 +1364,7 @@ t32494_s66960_3_p_ptacek_p_gPHT|Well, that's nice for you, congratulations! But 
 o_zi_henry_aha_moudrej_mu_5Zc3|Oh, wise men... How’re things today? How, how are we, eh?|О, мудрейший... Как что сегодня? И как, как мы?|neutral|greeting|3|2|2|greeting|neutral|en||False
 trez_alchymie__nezapomnel_Up4S|Did I forget to grind that St. John's wort?|Я часом не забыл ли измельчить зверобой?|none|drop|0|-100|0|drop|none|en||False
 2003776803054534656|I wonder if this bestseller has made the Maelstrom book club's reading list.|Интересно, попал ли этот бестселлер в список рекомендованной литературы для членов «Мальстрёма».|none|drop|0|-100|2|drop|none|en||False
-deba_zbrane_pa_nikdy_nevi_YJM5|You never know what might happen, friend. Much bigger and stronger fellahs than you tried to wring my neck before.|Дружище, никто не знает, как все обернется. Мне пытались свернуть шею парни покрепче и поздоровее тебя.|aggressive|other|5|1|1|other|aggressive|en||False
+deba_zbrane_pa_nikdy_nevi_YJM5|You never know what might happen, friend. Much bigger and stronger fellahs than you tried to wring my neck before.|Дружище, никто не знает, как все обернется. Мне пытались свернуть шею парни покрепче и поздоровее тебя.|aggressive|threat|7|1|1|other|aggressive|en||False
 skyrim_38220|You are the true Dragonborn.|Ты истинный Довакин.|friendly|other|5|0|2|other|friendly|en||False
 1790619351721402372|OK. We can start.|Ладно, давай начинать.|none|drop|0|-100|4|drop|none|en||False
 t21036_s40089_1_o_morru_ev_Dcql|Go where you want - it's your life on the line, not mine.|Иди куда хочешь, умник.|aggressive|other|5|1|1|other|aggressive|en||False
@@ -1412,7 +1412,7 @@ dial_olbram_no_to_bych_ze_rTfG|I'd thay! Arnothtek ith one of a kind.|Ну, эт
 vyje_henry_v_takovy_chvil_h40F|In that case, best get rid of the machine while you still can.|Так что лучше избавиться от этого устройства, пока можешь.|none|drop|0|-100|3|drop|none|en||False
 s_ku_henry_krejzl_ti_nabi_kVhf|Kreyzl's offering enough to buy a little cottage.|Крейзель обещал, что на маленький домик хватит.|neutral|other|5|2|2|other|neutral|en||False
 rozl_muz_mej_se_pekne_00pB|I'll see you later. God be with you.|Мы еще свидимся. Бог тебе в помощь.|friendly|farewell|1|0|4|farewell|friendly|en||False
-skyrim_12960|I should very much like to see you try it, my dear steward.|О, хотела бы посмотреть, как у тебя получится, любезный управитель.|friendly|other|5|0|3|other|aggressive|en||False
+skyrim_12960|I should very much like to see you try it, my dear steward.|О, хотела бы посмотреть, как у тебя получится, любезный управитель.|aggressive|other|5|1|3|other|aggressive|en||False
 1246154759014154240|Hey, what's all that racket upstairs? I passed by a second ago – eardrums almost burst... What, some kinda party?|Что там наверху за бардак? Мимо не пройдёшь, по ушам долбит… Тусовка какая-то?|neutral|other|5|2|4|other|neutral|en||False
 1948841681435533316|Get out of here. Now! Go, go!|Убирайся. Давай! Давай, живо!|aggressive|farewell|1|1|3|farewell|aggressive|en||False
 skyrim_29606|Glory to the repulsive!|Да восславлены будут уродливые!|neutral|other|5|2|2|other|neutral|en||False
@@ -1461,7 +1461,7 @@ t23260_s44643_0_henry_0_nOt5|Tell me, Captain, how come this Wolflin is attackin
 skyrim_17475|You better not be here to stir up any trouble.|Смотри, чтоб без без фокусов тут.|neutral|other|5|2|0|other|neutral|en||False
 t9586_s14526_0_vojak_alpha_IGLc|Ale for a hero!|Пива герою!|friendly|other|5|0|3|other|friendly|pt||False
 ui_prodejce__seq16_msgN|You’re not even bothering with a story.|Ты даже историю не удосужился придумать.|neutral|other|5|2|4|other|neutral|en||False
-3267740288519041032|Retreat immediately!|Покинь территорию.|neutral|farewell|1|2|3|other|neutral|und||False
+3267740288519041032|Retreat immediately!|Покинь территорию.|neutral|other|5|2|3|other|neutral|und||False
 s_mu_musa_z_ma_a_co_je_ho_U6YO|What is a lot? Even one death is more than enough.|Что есть много? Одна смерть – это уже много.|neutral|other|5|2|2|other|neutral|en||False
 skyrim_29101|I ought to get back to work before I'm missed, but... did anyone else escape? Did Ulfric...|Мне надо возвращаться к работе, пока меня не хватились, но... кто-нибудь еще спасся? Ульфрик... он... не...|neutral|other|5|2|1|other|neutral|en||False
 ui_moravaci__seq1_vktO|It's the guard's fault.|Это стражник виноват.|neutral|other|5|2|2|other|neutral|en||False
@@ -1515,7 +1515,7 @@ incl_henry_nekecej_proc_b_0KcI|Rubbish! Why would you keep something like that t
 goss_gossip_na_nezapomela_gxCS|Did I remember to put out the fire back home?|Я не забыла дома огонь в печи погасить?|neutral|other|5|2|2|other|neutral|en||False
 dial_henry_diky_uz_pujdu_zYrp|Thanks. I'll be off now.|Спасибо. Мне пора идти.|neutral|farewell|1|2|1|farewell|neutral|en||False
 svep_henry_hele_vole_tu_v_1jEZ|Listen, arsehole, I picked that up because I intend to keep it.|Слышь, сучье вымя, я эту штуку взял не для того, чтобы взад отдавать.|aggressive|other|5|1|4|other|aggressive|en||False
-t29831_s61579_2_ambroz_1_qHNw|I'm in! I reckon I've got a lucky hand today. Heheh!|Я в игре! Сегодня мне везет. Ха-ха!|friendly|other|5|0|4|other|friendly|en||False
+t29831_s61579_2_ambroz_1_qHNw|I'm in! I reckon I've got a lucky hand today. Heheh!|Я в игре! Сегодня мне везет. Ха-ха!|neutral|other|5|2|4|other|friendly|en||False
 1662008165429219328|I would've... if somebody hadn't flatlined me. Sorry, but lost the heart to do anything after that.|Не успела. Меня кое-кто обнулил. Прости, после этого рабочее настроение как-то пропало.|neutral|other|5|2|3|other|neutral|en||False
 skyrim_17764|By Sithis, you slew everyone! Well, except for that one you kept alive, to serve as witness. Does your wickedness, or your skill, know no bounds?|Но, во имя Ситиса, перебить всех - это же надо! И одного оставить в живых, чтобы были свидетели. Есть ли границы у твоего таланта и коварства?|friendly|other|5|0|1|other|friendly|en||False
 2251646316474200064|I remember his smile every time he sensed the world rocking, on the verge of collapse. He'd be smilin' today.|Я помню, он улыбался каждый раз, когда мир начинал рушиться, как карточный домик. Он бы сейчас улыбался.|neutral|other|5|2|3|other|neutral|en||False
@@ -1566,7 +1566,7 @@ rozh_viktorka_utirala_jse_YDmy|I wiped off the blood with an apron and my skirt,
 poly_henry_tusis_kde_ti_v_WxX1|Do you at least know where you lost it?|Ты хоть знаешь, где он мог выпасть?|neutral|other|5|2|4|other|neutral|en||False
 ryti_dlc3_goss_to_zni_jak_pIjJ|That sounds beautiful.|Как красиво!|friendly|other|5|0|2|other|friendly|en||False
 t35496_s73601_0_p_henry_he_eM1t|Sure, that really wouldn't be a good idea.|Да, это была бы не самая удачная мысль.|neutral|other|5|2|0|other|neutral|en||False
-1954878079744778240|I remain conscious, yet unable to move. How wonderful.|Я по-прежнему в сознании, но не могу двигаться. Великолепно…|neutral|other|5|2|4|other|aggressive|en||False
+1954878079744778240|I remain conscious, yet unable to move. How wonderful.|Я по-прежнему в сознании, но не могу двигаться. Великолепно…|none|drop|0|-100|4|other|aggressive|en||False
 t33614_s69201_0_ui|It's not your fault.|Ты не виновата.|friendly|other|5|0|1|other|friendly|en||False
 dial_adamovy_l_penize_nab_ggwv|Doesn’t matter anyway, I still don’t have anything else to tell you. Bellissimo’s just a drunk, a lecher and a slob.|А и ладно, мне тебе все равно больше неча добавить. Беллиссимо – есть пьяница, охальник и свинья.|none|drop|0|-100|1|drop|none|en||False
 ui_dialog_s__kdokoliv_pJwy|It could be anyone.|Кто угодно мог быть.|neutral|other|5|2|2|other|neutral|en||False
@@ -1598,7 +1598,7 @@ t34371_s71786_0_p_tereza_t_Yle6|I suppose so... But Johanka was my friend.|На�
 1831687823622266880|Little bit of horror, little bit sci-fi. Perfect combo.|Такой хоррор с примесью научной фантастики. Идеально.|neutral|other|5|2|2|other|neutral|en||False
 1869504636360613888|You knew countless people would die. Don't kid yourself.|Ты знал, что будут тысячи жертв. Не обманывай себя.|aggressive|other|5|1|1|other|aggressive|en||False
 3098750108322414592|No-no-no, we checked you before. Now I just tease.|Нет-нет-нет, это мы сделали перед встречей. Я просто дразню вас.|neutral|other|5|2|4|other|neutral|en||False
-hrac_henry_pockej_ja_si_d_pcZ9|Hold on, I'll go and get something better.|Погодь, я чего-нибудь получше найду.|neutral|farewell|1|2|4|drop|none|en||False
+hrac_henry_pockej_ja_si_d_pcZ9|Hold on, I'll go and get something better.|Погодь, я чего-нибудь получше найду.|neutral|other|5|2|4|drop|none|en||False
 2060575063773044736|You do not know my family, not in the least.|Не притворяйся, что знаешь что-то о моей семье.|aggressive|other|5|1|4|other|aggressive|en||False
 t7348_s10488_0_p_ptacek_pt_dodJ|I'm yanking your pizzle, you dolt! Thank you for rescuing me!|Да я тебя дразню, болван! Спасибо, что выручил.|friendly|gratitude|2|0|0|gratitude|aggressive|en||False
 tria_adam_maji_ale_ale_be_mqWN|Betty! What a lovely surprise!|Бета! Какой чудесный сюрприз!|friendly|greeting|3|0|1|greeting|friendly|en||False
@@ -1613,7 +1613,7 @@ t18496_s34739_1_ulrich_2_A44J|If you were, you would not have told me how you ca
 menh_menhart_z_genau_vyst_0OCI|Genau! Hanging the sword means a challenge!|Genau! Повесить меч – это значит поединок!|none|drop|0|-100|1|drop|none|en||False
 kore_korenar_b_vadi_ale_a_8cR9|It does, but at least they don't threaten to burn my hut down.|Да, но зато хоть больше не грозят красного петуха пустить.|neutral|other|5|2|2|other|neutral|en||False
 t17757_s33145_1_p_konrad_k_GprZ|That's a long story. I was a little… more than a little critical of Sigismund's efforts at Nicopolis.|Это долгая история. Я слегка… увлекся, когда критиковал действия Сигизмунда под Никополем.|neutral|other|5|2|0|other|neutral|en||False
-skyrim_18632|Skyrim is the birth place of the Empire. We won't let a bunch of thugs rob her of her lineage.|Скайрим - колыбель Империи. И жалкая шайка грабителей не лишит его этой чести.|aggressive|other|5|1|0|other|aggressive|en||False
+skyrim_18632|Skyrim is the birth place of the Empire. We won't let a bunch of thugs rob her of her lineage.|Скайрим - колыбель Империи. И жалкая шайка грабителей не лишит его этой чести.|neutral|other|5|2|0|other|aggressive|en||False
 3092936265136037888|Patient's fully sedated.|Пациентка под наркозом.|none|drop|0|-100|4|drop|none|en||False
 s_ja_statkar_j_kriste_pro_uEi8|Jesus Christ…! Why would they do something like that?|Господи Иисусе... Ну зачем же они так?|neutral|other|5|2|2|other|neutral|en||False
 3544873950067691520|Still can’t figure you out, Reed. Tryin' to stay true to both the FIA and your friend... Could be recipe for failure.|Не понимаю я тебя, Рид. Ты пытаешься быть и верным агентом, и верным другом. Это может плохо кончиться.|neutral|other|5|2|4|other|neutral|en||False
@@ -1768,7 +1768,7 @@ skyrim_29803|Stop. Turn around. And go back the way you came. Astrid is waiting 
 s_re_henry_ale_houby_ja_j_7V8f|You saw a fellah asleep. That's all.|Спящего парня ты видал. Боле ничего.|none|drop|0|-100|3|drop|none|en||False
 skyrim_35616|I can see that is no idle threat. Very well, we will depart the island once we have loaded the ship.|Я вижу, что это не пустая угроза. Ну хорошо, мы покинем остров, как только погрузим все на корабль.|neutral|other|5|2|2|other|neutral|en||False
 1856143656359682052|Go! Keep it up!|Так держать!|friendly|other|5|0|0|other|friendly|en||False
-2231693307838341124|Fuckin' flea spiked up my eyes!|Она мне глаза поломала!|aggressive|other|5|1|0|other|neutral|en||False
+2231693307838341124|Fuckin' flea spiked up my eyes!|Она мне глаза поломала!|none|drop|0|-100|0|other|neutral|en||False
 ui_ruthard___seq32_UXSM|One more thing about politics...|Еще кое-что о политике...|neutral|lore|4|2|3|lore|neutral|en||False
 t30502_s62841_2_henry_0_532M|Just make sure no one sees you.|Смотри, чтобы вас никто не заметил.|none|drop|0|-100|4|drop|none|en||False
 dial_posluchac_ale_myslim_0pZc|But the easiest way to put that right would be to go and find her.|Лучше всего будет нам пойти и ее отыскать.|none|drop|0|-100|3|drop|none|en||False
@@ -1864,7 +1864,7 @@ prvn_vasko_to_nema_smysl__xMLB|There is no point in this. Come, drink instead.|�
 3337362674535469056|Do I need another passphrase to get anything outta you?|Нужен ещё какой-то пароль, чтобы ты мне рассказала о себе?|neutral|other|5|2|1|other|neutral|en||False
 skyrim_39458|Hmm... well, you can pick up where I left off. My notes should still be in my journal, if you can read it.|Ну, ты можешь начать с того, на чем я остановилась. Заметки в моем дневнике, если ты в состоянии его прочесть.|none|drop|0|-100|2|drop|none|en||False
 vinc_dlc3_vinc_dobre_rekn_7ufy|But you have to promise me you won't speak of it in front of the others.|Только побожись, что ни полслова про то никому не скажешь.|neutral|other|5|2|2|other|neutral|en||False
-2231551611129438208|Barely breathin'! Give 'er all you got!|Уже еле дышит! Ну, поднажмём!|neutral|other|5|2|4|other|neutral|en||False
+2231551611129438208|Barely breathin'! Give 'er all you got!|Уже еле дышит! Ну, поднажмём!|none|drop|0|-100|4|other|neutral|en||False
 t29989_s61925_0_p_prachos__gG8v|I woke up in the early hours and had to run to the outhouse - spewing from both ends, I was. I was burning up so much you could light a torch off me!|Проснулся я ранним утром из-за того, что мне приспичило в сортир, туда я и побежал - лилось с обоих концов. Жгло так, что об меня можно было факел разжечь!|none|drop|0|-100|2|drop|none|en||False
 dial_henry_muze_se_odsud__xzZC|Can any silver go missing from here?|А может тут серебро потеряться?|neutral|other|5|2|2|other|neutral|en||False
 skyrim_30555|If you find that ring, bring it here.|Если найдешь это кольцо, принеси его мне.|neutral|other|5|2|3|drop|none|en||False
@@ -1933,7 +1933,7 @@ t15053_s25420_0_lapka_0_1llH|I heard Runt strangled one of the horses at that fa
 bff__zizka_zdr_kdyz_prsi__bqhz|When it's raining, I'm glad to have a roof above my head. I suppose I'm getting older, but fuck camping on wet nights!|Люблю, когда дождь, чтоб была крыша над головою. Старею, видать. Но ставить лагерь, когда льет, у меня уже в печенках.|neutral|other|5|2|3|other|neutral|en||False
 bff__komar_zdr_czesc_jind_xp9y|Hi, Henry!|Здравствуй, Индро!|friendly|greeting|3|0|4|greeting|friendly|und||False
 poke_pavlikova_ze_benesov_H5Vs|Benesh will end up on the gallows?|Бенешу виселица грозит?|neutral|other|5|2|3|other|neutral|en||False
-petr_petr_z_pi_to_je_dira_mS0v|What a huge fucking hole!|Ни хера себе дырень!|neutral|other|5|2|1|other|neutral|en||False
+petr_petr_z_pi_to_je_dira_mS0v|What a huge fucking hole!|Ни хера себе дырень!|none|drop|0|-100|1|other|neutral|en||False
 skyrim_32517|Being a Jarl isn't something I ever wanted, but if I can help these people, then I will.|Я никогда не думал о том, чтобы стать ярлом, но если я могу как-то помочь населению, я это сделаю.|neutral|other|5|2|0|other|neutral|en||False
 1876310087272243204|It's WHO you work for, not for how much. ...khe... cheap joytoy… khe...|Важно не то, сколько тебе платят, а на кого ты работаешь. Кхе… Дешёвка. Кхе-кхе.|aggressive|other|5|1|3|other|aggressive|en||False
 hrob_henry_dalsi_neoznace_X4J8|Another unmarked grave. Who knows, maybe I'll end up in one like this myself.|Вот еще безымянная могила. Кто знает, не ждет ли и меня такая ж.|neutral|other|5|2|4|other|neutral|en||False
@@ -1993,14 +1993,14 @@ skyrim_33013|Bah. You're always working. Why else would I spend so much time her
 1730347484425580544|Yorinobu murdered my father and exploited his death to justify his warmongering.|Ёринобу убил моего отца и воспользовался его смертью, чтобы развязать свою войну.|none|drop|0|-100|2|other|neutral|en||False
 t34853_s72287_0_p_henry_he_1vFG|It couldn't be the Devil...|Это не может быть дьявол...|neutral|other|5|2|2|other|neutral|en||False
 zada_jan_parler_tak_co_je_ZMLj|So then? You said you have a thunderstone, so where is it?|Ну и что? Ты говорил, у тебя гром-камень есть – где же он?|neutral|quest|6|2|2|quest|neutral|en||False
-tria_jan_zizka_to_je_od_t_ZDOV|That's nice of you. But leave us alone now.|Очень любезно. А пока что оставь нас.|neutral|farewell|1|2|2|farewell|neutral|en||False
+tria_jan_zizka_to_je_od_t_ZDOV|That's nice of you. But leave us alone now.|Очень любезно. А пока что оставь нас.|neutral|other|5|2|2|farewell|neutral|en||False
 dial_velitel_p_a_jestli_j_eqo2|And if that's true, and Grozav brings him here, then we're all up to our ears in the shit.|И если то правда, и Грозав его сюда приведет, то мы все по уши в дерьме.|neutral|other|5|2|0|other|neutral|en||False
 anna_anna_z_va_bud_na_nas_M7uY|You either ignore us or slander us…|Нам от вас то пренебрежение, то сплетни...|aggressive|other|5|1|2|other|aggressive|en||False
 skyrim_1685|Go on, leave me alone...|Оставь меня в покое.|neutral|farewell|1|2|2|farewell|neutral|en||False
 1932869497342513152|No, no Trauma card. Pretty sure he didn't bring it on purpose.|Карты «Травмы» при себе нет. Думаю, он намеренно её где-то оставил.|none|drop|0|-100|3|drop|none|en||False
 s_bu_cechmistr_to_je_hezk_TgGz|That's nice, but not required.|Это хорошо, но больше по желанию.|neutral|other|5|2|2|other|neutral|en||False
 ruth_roza_ruth_mela_jsem__pXlb|Was I supposed to just watch that toady of Sigismund's humiliate you?|Надо было стоять и смотреть, как Сигизмундов лизоблюд тебя унижает?|aggressive|other|5|1|3|other|aggressive|en||False
-skyrim_17200|Wretched Dark Elves. It's just my luck I ended up working under one of them.|Проклятые темные эльфы. Вот повезло, пахать на них.|aggressive|other|5|1|3|other|aggressive|en||False
+skyrim_17200|Wretched Dark Elves. It's just my luck I ended up working under one of them.|Проклятые темные эльфы. Вот повезло, пахать на них.|neutral|other|5|2|3|other|aggressive|en||False
 skyrim_18435|Don't worry about me. I know how to lay low.|За меня не беспокойся. Я умею быть незаметным.|neutral|other|5|2|2|other|neutral|en||False
 skyrim_7968|When your debt to Nocturnal has been paid, we'll embrace once again.|Когда твой долг перед Ноктюрнал будет оплачен, мы снова будем вместе.|none|drop|0|-100|1|drop|none|en||False
 skyrim_36097|We'll clean up here. You go with Bujold.|Мы здесь все приберем. Тебе нужно идти с Буйольд.|none|drop|0|-100|1|drop|none|en||False
@@ -2008,10 +2008,10 @@ vajd_vajda_mam_svou_cest__Aakl|I feel like sad old rukono. You better leave me a
 npc__npc_truch_at_ji_svat_kPeB|May Saint Peter open the pearly gates for her. The poor girl…|Пусть святой Петр отопрет ей райские врата. Бедняжка…|friendly|other|5|0|1|other|friendly|en||False
 t31456_s64721_0_tereza_0_YVAi|Henry... do you think sometimes about how it was in Skalitz?|Индро… ты вспоминаешь иногда нашу жизнь в Скалице?|friendly|other|5|0|1|other|friendly|en||False
 zada_zdenek_hu_nereknu_vo_kxcY|No, I will not. Ask your mother, that's her job.|Не стану. Мамашу свою попроси, это ее забота.|aggressive|other|5|1|0|other|aggressive|en||False
-1643395341425008640|Really need your help.|Мне очень нужна твоя помощь.|neutral|quest|6|2|3|quest|neutral|en||False
+1643395341425008640|Really need your help.|Мне очень нужна твоя помощь.|neutral|other|5|2|3|quest|neutral|en||False
 po_d_henry_osetrim_se_a_h_hqSc|I'll tend to my wounds and be right back.|Обработаю раны и тотчас вернусь.|neutral|farewell|1|2|1|farewell|neutral|en||False
 skyrim_17044|And I see them all. The ones in Sovngarde. The ones trapped with me in Hircine's realm.|А я вижу всех. Тех, что в Совнгарде. И тех, что вместе со мной томятся в царстве Хирсина.|none|drop|0|-100|4|other|neutral|en||False
-1796883814319898628|Excuse you.|Аккуратнее.|friendly|other|5|0|2|other|aggressive|und||False
+1796883814319898628|Excuse you.|Аккуратнее.|neutral|other|5|2|2|other|aggressive|und||False
 2008503592434868224|You have yet to see. As do they all.|Нет, пока не понимаешь. Как и все они.|neutral|other|5|2|4|other|neutral|en||False
 stra_dlc3_stra_ne_nemam_t_WfzB|No. But I can’t get rid of the bloody thing. I tried to kick it, but the mangy beast is fast on its feet.|Не-а. Но я от нее избавиться не могу. Уж и пинка ей дать пытался, да больно шустра, волчья сыть.|neutral|other|5|2|3|other|neutral|en||False
 s_ku_henry_semin_jsou_vyh_spIp|The stables in Semine are renowned. The groom will certainly show you the finest horses they have.|Семин своими конюшнями славится. Конюх тебе беспременно самых лучших лошадей покажет.|none|drop|0|-100|1|drop|none|en||False
@@ -2053,7 +2053,7 @@ suk__hejtman_s_no_to_vis__MKSB|I'm no spring chicken, but I'm as spry as ever!|�
 ui_dialog_s__seq3_Pmi3|You’ll drop that job, or else I’ll hurt you.|Брось эту работу, не то я тебя покалечу.|aggressive|threat|7|1|1|threat|aggressive|en||False
 skyrim_30246|What would you have me do, then? Nothing?|И что, по-твоему, я должен делать? Ничего?|neutral|other|5|2|4|other|neutral|en||False
 s_ry_henry_tak_jak_to_dop_R21S|So how did things turn out with Adela?|Ну, как у тебя все прошло с Аделой?|neutral|other|5|2|4|other|neutral|en||False
-npc__npc_vzdav_hm_ten_pos_r5hD|Hm, the little shit must've taken off. No point in looking for him.|М-м, сдается мне, что говнюка уже и след простыл. Нет смысла искать.|neutral|other|5|2|1|other|aggressive|en||False
+npc__npc_vzdav_hm_ten_pos_r5hD|Hm, the little shit must've taken off. No point in looking for him.|М-м, сдается мне, что говнюка уже и след простыл. Нет смысла искать.|none|drop|0|-100|1|other|aggressive|en||False
 ui_polylog_s_seq8_HhWH|That's enough. (Back)|Довольно. (Назад)|none|drop|0|-100|0|drop|none|und||False
 zada_strelnice_samozrejme_LVVm|We've got three competition levels, from beginner up to master.|У нашего состязания три уровня: от новичка до мастера.|none|drop|0|-100|0|drop|none|en||False
 ptac_henry_dik_ale_priste_m3Yv|Thanks, but next time ask her to help someone else. I know how to take care of myself.|Спасибо, но в другой раз проси за кого-нибудь еще. Я за себя сам постоять могу.|neutral|gratitude|2|2|0|gratitude|neutral|en||False
@@ -2081,7 +2081,7 @@ sved_svedek_vi_kriste_ten_6OMe|Christ! That dog bit him!|Иисусе! Эта п
 1806795000108408832|Wh-what? What're you...? No. No, man, I can't.... Please. I got the eddies right here, like always.|Что-что?! Ты серьёзно?.. Нет. Нет, я не могу… Не проси. Я принесла эдди, всё как всегда.|neutral|other|5|2|2|other|neutral|en||False
 1939027027790270464|How's the career switch? When's our new private detective startin' up?|Как новая работа? Когда уже своё агентство откроешь?|friendly|other|5|0|2|other|friendly|en||False
 s_kn_knihovnik_ano_je_v_j_Tyyd|Yes, it’s in one of the chapel naves. It depicts several scenes from Bavor’s alleged adventures.|Да, это фреска в одном из нефов со сценами его приключений – с его слов.|none|drop|0|-100|1|drop|none|en||False
-reak_kutnohors_otiku_pytl_OMgg|Karel, you barrel, don't lose the quarrel!|Карел-рубака, по плечу любая драка!|friendly|other|5|0|2|other|friendly|en||False
+reak_kutnohors_otiku_pytl_OMgg|Karel, you barrel, don't lose the quarrel!|Карел-рубака, по плечу любая драка!|none|drop|0|-100|2|other|friendly|en||False
 1811345193687539712|Hold it, V.|Подожди, Ви.|neutral|other|5|2|2|other|neutral|en||False
 svep_svepomoc__tak_delej__vAk2|Do you want me to go for the guards? Apologise and pay up, right now!|Хочешь, чтоб я за стражей сбегала? Покайся да возмести ущерб!|aggressive|threat|7|1|1|threat|aggressive|en||False
 dial_rabin_pog_jestli_se__sOZH|If they managed to get all the way here, it is all over!|Если им удалось и сюда добраться, то все кончено!|neutral|other|5|2|1|other|neutral|en||False
@@ -2097,7 +2097,7 @@ samu_samuel_vis_co_az_se__ZL6V|You know what? Come back when you are sure you wa
 2212648243341488128|Seriously. Some sorta drug for chrome tolerance. Slows down the cyberpsycho in all of us.|Я серьёзно. Это какое-то лекарство от восприимчивости к имплантам. Замедляет киберпсихоз.|neutral|other|5|2|3|other|neutral|en||False
 skyrim_14145|I'm sorry, were you about to say something?|Извините, вы хотели что-то сказать?|friendly|other|5|0|2|other|friendly|en||False
 1953131329563471876|Open up his room for me.|Открой мне его комнату.|neutral|other|5|2|1|other|neutral|en||False
-skyrim_17623|Be careful where you step in the mine. Don't want to cover up some valuable ore, or gems, or... Or something...|В шахте надо быть внимательным. Не то пропустим руду, минералы или... э-э, в общем, что-нибудь ценное.|none|drop|0|-100|3|other|neutral|en||False
+skyrim_17623|Be careful where you step in the mine. Don't want to cover up some valuable ore, or gems, or... Or something...|В шахте надо быть внимательным. Не то пропустим руду, минералы или... э-э, в общем, что-нибудь ценное.|neutral|other|5|2|3|other|neutral|en||False
 olbr_henry_tak_dobje_pojd_Q44c|Shut up, old man! No one can understand a word you say anyway!|Умолкни, старый пень. Все равно же ни слова не понятно!|aggressive|other|5|1|4|other|aggressive|en||False
 vybe_kubenka_a_poradne_na_bSOg|If you want me to go, that is.|Ну, ежели хочешь меня послать, конечно.|neutral|other|5|2|2|other|neutral|en||False
 stra_dlc3_stra_sakra_ty_u_uzs1|Damn, so you’ve heard too...? They told me not to speak about it with anyone.|Да пропади оно пропадом, ты уж слыхал? Мне велено язык за зубами держать.|neutral|other|5|2|2|other|neutral|en||False
@@ -2112,7 +2112,7 @@ npc__npc_prest_do_prdele__sWu2|Shit… what am I supposed to do with you?|Кур
 t16313_s28834_1_ui|I'll finish you here and now!|Я покончу с тобой прямо сейчас!|aggressive|threat|7|1|4|threat|aggressive|en||False
 ui_trialog_s_seq15_spBa|We're all here.|Мы все в сборе.|neutral|other|5|2|0|other|neutral|en||False
 rych_rychtaruv_tak_delaj__ZBbS|So they play hard to get, string you along, and then you look like an idiot when they finally tell you to fuck off.|Так что строят из себя недотрог, водят тебя за нос – а потом ты выглядишь полным идиотом, когда они тебя наконец к черту шлют.|neutral|other|5|2|1|other|neutral|en||False
-cika_henry_co_je_ti_po_to_jX59|Does it matter? Just tell me how you shoe those horses of yours, will you?|Тебе-то что? Говори, как ты свои подковы делаешь, и дело с концом.|neutral|lore|4|2|2|lore|neutral|en||False
+cika_henry_co_je_ti_po_to_jX59|Does it matter? Just tell me how you shoe those horses of yours, will you?|Тебе-то что? Говори, как ты свои подковы делаешь, и дело с концом.|aggressive|lore|4|1|2|lore|neutral|en||False
 s_mo_henry_vidis_i_krivak_UPFw|You see? Even a crooked bastard can change his ways if you give him a chance.|Вот видишь? Даже продажный ублюдок может поменяться, если дать ему шанс.|neutral|other|5|2|1|other|neutral|en||False
 skyrim_5257|Looks like you had no trouble.|Похоже, у тебя не было особых трудностей.|neutral|other|5|2|0|other|neutral|en||False
 pobi_henry_o_tom_vsem_co__KwK9|About everything that happened here?|Обо всем, что тут произошло.|neutral|lore|4|2|0|lore|neutral|en||False
@@ -2246,10 +2246,10 @@ odev_strazny_u_dlouho_jim_p3JZ|It won't last them long, but they can be glad to 
 2251160959367421960|Let's keep it quiet.|Давай без шума.|neutral|other|5|2|2|other|neutral|en||False
 arne_arne_nemec_fick_dich_eNNB|Fick dich! Du verstehst verdammt noch mal nichts!|Fick dich! Du verstehst verdammt noch mal nichts!|none|drop|0|-100|1|drop|none|de|foreign|True
 skyrim_7831|It's not luck, it's mead I'm cursing.|Везение здесь ни при чем, а вот медовуха - зло.|neutral|other|5|2|3|other|neutral|en||False
-vyst_henry_tady_si_vystou_FFD2|I'll get off here.|Я вот тут сойду.|neutral|farewell|1|2|3|other|neutral|en||False
+vyst_henry_tady_si_vystou_FFD2|I'll get off here.|Я вот тут сойду.|neutral|other|5|2|3|other|neutral|en||False
 mark_henry_co_tu_delas_1Ncf|Ah, what's this now? Is this where your seamstress lives? Not a great spot for business.|О, а кто это тут? Тут белошвейка живет? Так себе местечко для мастерской.|neutral|other|5|2|1|other|neutral|en||False
 t16612_s29828_2_novic_1_K7LP|Work, prayer, work, prayer… As if you didn't know. We serve God and that's the central truth of our lives.|Работа, молитва, работа, молитва… Да ты и сам знаешь. Мы служим Господу, вся наша жизнь строится на этом.|none|drop|0|-100|2|drop|none|en||False
-kona_henry_diky_si_schove_I9Pd|Save your thanks for when I bring it to you.|Оставь свою благодарность до того времени, когда я камень принесу.|neutral|farewell|1|2|0|other|neutral|en||False
+kona_henry_diky_si_schove_I9Pd|Save your thanks for when I bring it to you.|Оставь свою благодарность до того времени, когда я камень принесу.|neutral|quest|6|2|0|other|neutral|en||False
 t15658_s26785_0_neuhof_uhl_qWuR|Just see to it they can't cause any trouble here. And then I'll tell you everything I know.|Просто сделать так, чтобы они никому здесь не смогли причинить вреда. А потом я расскажу тебе все, что знаю.|none|drop|0|-100|4|drop|none|en||False
 ui_shield_cuman_round_23_decal|Noble|Шляхтич|none|drop|0|-100|3|drop|none|und||False
 skyrim_34640|Gods. Another mouth to feed? You've picked the wrong town to settle, outlander.|Боги. Еще один лишний рот? Не стоило тебе наш город выбирать.|aggressive|other|5|1|3|other|aggressive|en||False
@@ -2358,7 +2358,7 @@ dial_rychtaruv_moje_sestr_oQgE|Aye, that's true. My sister is marrying young Lor
 t31311_s64422_0_henry_6_Axrp|Oh, great! You can retire right away. I hope it's worth your immortal soul to you?|О, отлично! Можешь хоть сейчас отправляться на покой. Надеюсь, твоя бессмертная душа того стоила.|aggressive|other|5|1|1|other|aggressive|en||False
 ui_s_borutem_seq13_hwFV|Do you think that will be enough?|А этого хватит?|none|drop|0|-100|1|drop|none|en||False
 mouc_standa_mo_mel_jsem_t_rOLn|I… fell on some hard times as of late, so I borrowed some money from one of the guards here. I had to sign a contract with him.|Я... поиздержался в последнее время. Вот и занял грошей у одного из стражников. Расписку пришлось сделать.|none|drop|0|-100|0|drop|none|en||False
-povi_lovci_vos_ale_dost_u_swEc|But enough talk, Henry. Thanks for sitting here with me.|Но хватит разговоров, Индржих. Спасибо, что не отказался посидеть.|friendly|gratitude|2|0|3|farewell|friendly|en||False
+povi_lovci_vos_ale_dost_u_swEc|But enough talk, Henry. Thanks for sitting here with me.|Но хватит разговоров, Индржих. Спасибо, что не отказался посидеть.|friendly|farewell|1|0|3|farewell|friendly|en||False
 komo_komori_tr_tak_kde_je_Y5Xw|Where is that woman?|Где эта дура-баба?|aggressive|lore|4|1|4|lore|aggressive|en||False
 ph_r_roza_ruth_hmm_jestli_FVSv|You can tell if there's a cavity behind the wall by the sound it makes. The gallery is also damp, so the spot might be a different colour!|Коли за одной из стенок пустота, ты это по звуку поймешь. А еще в штольне сыро, там может быть пятно иного цвета!|none|drop|0|-100|0|drop|none|en||False
 kone_henry_nesu_prst_d3FS|I managed to get that gemstone from the bailiff. Here you are.|Сумел я самоцвет у рихтаржа забрать. Вот, держи.|neutral|quest|6|2|0|quest|neutral|en||False
@@ -2476,18 +2476,18 @@ barn_henry_ver_mi_nejlip__GgMn|Trust me, you're better off getting hired elsewhe
 hejt_hejtman_f_vyhrali_js_fJak|We won!|Мы победили!|neutral|other|5|2|1|other|neutral|und||False
 t8838_s13096_0_borek_z_tal_gsHi|Hmph. When you're done you can sleep in the bedchamber of the courtyard lodge. And don't forget to take off those filthy boots before getting into bed!|Хм-м. Когда закончишь, можешь поспать в спальне сторожки во дворе. И не забудь снять свои грязные сапоги, прежде чем забраться в постель.|none|drop|0|-100|2|drop|none|en||False
 gree_pozdrav_m_pal_soste__xZqC|Pal soste djal?|Pal soste djal?|none|drop|0|-100|4|drop|none|pt||False
-1905554834918481924|Uh-huh… Yeah… Sure, sounds great…! I love those fights…! Mm.|Ага. Да. Конечно, супер!.. Люблю такие бои.|friendly|other|5|0|3|other|aggressive|en||False
+1905554834918481924|Uh-huh… Yeah… Sure, sounds great…! I love those fights…! Mm.|Ага. Да. Конечно, супер!.. Люблю такие бои.|neutral|other|5|2|3|other|aggressive|en||False
 t35843_s74297_1_p_ambroz_a_M76N|I know what'll help you, lad! There's nothing to it... It's easy... It's... what was it...? Ah, yes - booze! Let's drink!|Я знаю, чем тебе подсобить, парень! Ничего тут такого... Это просто... Это... О чем я, стало быть?.. А, точно - выпивка! Давай-ка выпьем!|none|drop|0|-100|2|drop|none|en||False
 tuto_henry_to_zas_tolik_n_4fCB|No problem, I can manage a different way.|Без проблем. Я по-другому справлюсь.|neutral|other|5|2|4|other|neutral|en||False
 skyrim_27851|The people here are still plagued with nightmares. It's... unnatural.|Местные жители все еще страдают от ночных кошмаров. Это... противоестественно.|none|drop|0|-100|1|drop|none|en||False
 skyrim_21693|I bet we have rabbit again. I'm getting sick of rabbit.|Спорим, сегодня опять кролик. Меня тошнит от крольчатины.|neutral|other|5|2|1|other|neutral|en||False
 goss_gossip_ob_to_si_toho_YI9y|Without anyone noticing?|И никто его не заметил?|neutral|other|5|2|0|other|neutral|en||False
 rych_lazebnice_pak_to_vse_rwAh|So it doesn't look like such a pigsty.|А то тут настоящий свинарник.|none|drop|0|-100|3|drop|none|en||False
-jan__jan_ze_su_a_kdo_ti_t_B7px|Hmm, Who told you that? One of Farkas's men?|Хм. Кто это говорит? Один из людей Фаркаша?|neutral|other|5|2|3|other|neutral|en||False
+jan__jan_ze_su_a_kdo_ti_t_B7px|Hmm, Who told you that? One of Farkas's men?|Хм. Кто это говорит? Один из людей Фаркаша?|neutral|quest|6|2|3|other|neutral|en||False
 goss_gossip_ob_abych_prav_AEnL|I envy you sometimes. You're not always traipsing off somewhere, nothing but peace and quiet zu Hause.|Иногда я тебе завидовать. Тебе не нужно все время куда-то ездить, ты наслаждаться мир и покой zu Hause.|friendly|other|5|0|4|other|friendly|en||False
 zich_henry_vidim_ze_mate__hli0|Rough day by the looks of it, eh?|Тяжелый выдался день, как я погляжу?|friendly|other|5|0|1|other|friendly|en||False
 jind_kovar_tac_prijd_az_b_iIGN|Come back during the day when I'm at work.|Днем приходи, когда я работаю.|neutral|farewell|1|2|1|farewell|neutral|en||False
-miku_mikulas_p_ale_bud_uj_splW|And you can be sure the law will catch up with you.|И можешь не сомневаться, что закон тебя покарает.|neutral|other|5|2|1|other|aggressive|en||False
+miku_mikulas_p_ale_bud_uj_splW|And you can be sure the law will catch up with you.|И можешь не сомневаться, что закон тебя покарает.|neutral|threat|7|2|1|other|aggressive|en||False
 lore_brabant_ale_to_je_pr_XSoz|That is simple: my compatriots called me that because I am originally from Brabant province, and the name stuck.|Это просто: сам я из земли Брабант, мои компатриоты меня так прозвали, а имя взяло и прилепилось.|none|drop|0|-100|1|drop|none|en||False
 podk_podkoni_k_a_esli_mas_Ro6e|So the answer is yes.|Иными словами, да.|none|drop|0|-100|1|drop|none|en||False
 vybe_henry_beru_te_JgBb|I'm choosing men for a raid on the trenches.|Я людей подбираю для вылазки во вражий стан.|neutral|other|5|2|1|other|neutral|en||False
@@ -2531,7 +2531,7 @@ skyrim_1573|Step into the light, and your test begins.|Шагни в свет, �
 goss_vesnicank_ale_dej_mi_o7ae|Ah, give it a rest!|Да ладно, прекрати!|neutral|other|5|2|1|other|aggressive|en||False
 1222488279239823360|Looking now! All exits covered?|Ищем. Выходы перекрыты?|neutral|other|5|2|1|other|neutral|en||False
 poly_semin_jun_a_kdy_chce_5qQF|When does von Bergow want to attack Nebakov?|Когда Бергов собирается идти на Небаков?|neutral|lore|4|2|0|lore|neutral|en||False
-1864637340365479940|Fuck! This shit ain't for me!|Я на такую хуйню не подписывалась!|aggressive|other|5|1|1|other|neutral|en||False
+1864637340365479940|Fuck! This shit ain't for me!|Я на такую хуйню не подписывалась!|neutral|other|5|2|1|other|neutral|en||False
 sam__samuel_po_ja_mu_musi_UCiU|I have to help him! Bring Ma here!|Я таки должен ему помочь! Приведи сюда mame!|neutral|other|5|2|2|other|neutral|en||False
 utik_soldier_u_oh_mein_go_U921|Oh, mein Gott, Jungs …|Ох, mein Gott, Jungs…|none|drop|0|-100|0|drop|none|de||False
 skyrim_28691|Let me show you the operation, then you can ask your questions.|Давай я введу тебя в курс дела, а потом будешь задавать вопросы.|none|drop|0|-100|0|drop|none|en||False
@@ -2560,7 +2560,7 @@ skyrim_1223|Figures -- I doubt you have sufficient knowledge to harm the Phial e
 t27267_s56505_0_p_henry_he_mnb1|And what's His Majesty doing here without his armies?|А что его величество делает здесь без своей армии?|neutral|other|5|2|3|other|neutral|en||False
 t35195_s72974_6_p_ambroz_a_t83F|I'll never drink again... Aaah!|Никогда больше не буду пить... А-а-а!|none|drop|0|-100|0|drop|none|en||False
 souv_prodavac__rekni_mu_o_uoKd|Tell him about the dice game. That should work.|Ты про игру в кости расскажи. Тогда точно выгорит.|none|drop|0|-100|2|drop|none|en||False
-1816909236477796352|Sure. What's your name?|Конечно. Как тебя зовут?|neutral|greeting|3|2|0|other|neutral|en||False
+1816909236477796352|Sure. What's your name?|Конечно. Как тебя зовут?|neutral|other|5|2|0|other|neutral|en||False
 bohu_bohuta_pl_co_rves_ch_pxdA|Stop shouting! Do you want an arrow in the throat?|Не ори! Давно стрелу в башку не получал?|aggressive|threat|7|1|2|threat|aggressive|en||False
 gree_pozdrav_m_du_stinkst_gv0G|Du stinkst ganz schön, weißt du das?|Du stinkst ganz schön, weißt du das?|none|drop|0|-100|0|drop|none|de|foreign|True
 ui_jost__aud_seq6_Vf7C|Not only for Capon!|И не только он один!|none|drop|0|-100|2|drop|none|en||False
@@ -2627,10 +2627,10 @@ skyrim_18076|Aela said we would need a Hagraven's head. I already have one of th
 s_ry_syn_lovci_mama_rika__h3xt|Ma's afraid he got lost. She didn't even come to the wedding because of it.|Мама боялась, что он потерялся. Она из-за того даже на свадьбу не пошла.|none|drop|0|-100|4|drop|none|en||False
 1863567655708516356|Uhhh... Well, let's go check it out...|А-а… Пошли проверим.|neutral|other|5|2|0|other|neutral|en||False
 1885215483988037632|Sure you're not being a little dramatic?|Тебе не кажется, что ты драматизируешь?|neutral|other|5|2|4|other|neutral|en||False
-3489883390785511424|Stage is off limits. Step away, please.|Вход на сцену закрыт. Пожалуйста, отойдите.|friendly|farewell|1|0|1|drop|none|en||False
+3489883390785511424|Stage is off limits. Step away, please.|Вход на сцену закрыт. Пожалуйста, отойдите.|friendly|other|5|0|1|drop|none|en||False
 ui_ph_roza___seq70_ahYT|Better to try something else. (Back)|Лучше что-то другое попробовать. (Назад)|none|drop|0|-100|2|drop|none|en||False
 skyrim_35628|Bilgemuck follow you. Bilgemuck know strength.|Грязнобрюх идти за тобой. Грязнобрюх знать сила.|none|drop|0|-100|1|drop|none|en||False
-jimr_jimram_re_tak_zacni__1yFl|So start talking.|Так что давай, рассказывай.|none|drop|0|-100|4|lore|neutral|en||False
+jimr_jimram_re_tak_zacni__1yFl|So start talking.|Так что давай, рассказывай.|neutral|other|5|2|4|lore|neutral|en||False
 goss_gossip_sp_tak_aspon__RKO6|Good, I can't afford any more stupid rumours.|Вот и славно. А то пойдут опять толки.|neutral|other|5|2|4|other|neutral|en||False
 zach_dlc3_zach_jestli_bud_SKcI|What do you want me to say? That I'll go to the Abbot and say it's in everyone's best interest for the monks to walk around bare-arsed?|А чего ты от меня ждешь? Что я пойду к аббату и скажу, мол, отныне общественный интерес в том, чтобы монахи голожопыми ходили?|aggressive|other|5|1|4|other|aggressive|en||False
 t14456_s23920_0_p_johanka__vWMF|And it's been like that since the beginning.|Помощь нам нужна постоянно…|none|drop|0|-100|0|drop|none|en||False
@@ -2657,7 +2657,7 @@ berg_ota_z_ber__ale_pokud_7sDw|… but if you want to try and get something out 
 zavo_vezenska__ted_zpatky_R4Pv|Now back to the fortress!|А теперь назад в крепость!|neutral|other|5|2|2|other|neutral|en||False
 o_zi_hospodsky_buresovy_h_oIwl|The silverworks are operating at full capacity, and the stables are doing well too, from what I've heard.|Плавильни работают в полную силу. Да и в конюшнях, слыхал, неплохо идут дела.|none|drop|0|-100|3|drop|none|en||False
 1529827798621650948|[Stand] You're the one brought me in from Watson?|[Встать.] Это ты меня забрал из Уотсона?|neutral|other|5|2|1|other|neutral|en||False
-t9027_s13479_0_ptacek_2_gFi2|Good God! You'd do that to such a fragile flower? Who I paid for, by the way.|Боже правый! Ты мог бы раздеть такой прелестный цветок? Между прочим, за который я заплатил…|aggressive|other|5|1|1|other|aggressive|en||False
+t9027_s13479_0_ptacek_2_gFi2|Good God! You'd do that to such a fragile flower? Who I paid for, by the way.|Боже правый! Ты мог бы раздеть такой прелестный цветок? Между прочим, за который я заплатил…|neutral|other|5|2|1|other|aggressive|en||False
 npc__npc_repor_videla_jse_B2Rh|I saw something horrible! A dog gone wild! It's killing people!|Я такую жуть видала! Собака вконец озверела! Людей грызет!|none|drop|0|-100|2|drop|none|en||False
 vyje_henry_ukradeny_srdce_kqlD|The stolen heart of the Kuttenberg clock. Not some ancient relic – just a component.|Это украденное сердце кутногорских часов. Не древняя реликвия, а похищенная деталь.|none|drop|0|-100|0|quest|neutral|en||False
 2179674277432385536|Yeah, everything's all right. Can't complain.|Да всё нормально. Не жалуюсь.|neutral|other|5|2|2|other|neutral|en||False
@@ -2712,7 +2712,7 @@ skyrim_17515|When Ulfric unleashed such fury, my husband he... he simply ceased 
 1867783857296809984|What are you doing here?|Что ты тут делаешь?|neutral|other|5|2|4|other|neutral|en||False
 goss_gossip_ob_no_to_mu_t_SC1X|You think I don't know that? It's just that my husband takes ages to get anything done.|А ты думаешь, я не знаю? Просто муженек мой вечно по три года собирается.|neutral|other|5|2|4|other|neutral|en||False
 skyrim_24526|Bye, now.|Пока-пока.|neutral|farewell|1|2|1|farewell|neutral|und||False
-1650460531121106944|You'll have a written report on your desk... Of course, end of the week it is.|Вы получите письменный рапорт… Само собой… К концу недели.|neutral|other|5|2|1|quest|neutral|en||False
+1650460531121106944|You'll have a written report on your desk... Of course, end of the week it is.|Вы получите письменный рапорт… Само собой… К концу недели.|neutral|quest|6|2|1|quest|neutral|en||False
 3233361161006592000|Heh, doubted we'd talk again, ever.|Не думала, что снова тебя услышу.|friendly|greeting|3|0|1|greeting|friendly|en||False
 t32432_s66864_2_henry_0_gDFI|My sins are troubling me, Father. That's why I'm here - to pray for forgiveness.|Мои грехи тяготят меня, отче. Затем я и здесь - чтобы помолиться о прощении.|neutral|other|5|2|2|other|neutral|en||False
 t10123_s16870_2_ales_vudce_6uFF|I'll talk to them myself and send them to meet you in front of the Rathaus, so they'll all be in one place. It'll take me a while though.|Я сам поговорю с ними и  скажу, чтобы они все собрались в одном месте - перед ратушей. Но на это понадобится время.|none|drop|0|-100|0|drop|none|en||False
@@ -2759,7 +2759,7 @@ t35364_s73289_0_henry_0_AtKZ|I know someone like that. There's this charlatan wh
 skyrim_14044|Ah, I have a pretty staff. Help me find Petra, wring her neck, pluck her eyes. Take my prize staff, I just want my tower back!|У меня есть красивый посох. Помоги мне найти Петру, сверни ей шею, выдави глаза. Заберешь себе посох в награду, а мне только башня нужна!|none|drop|0|-100|2|drop|none|en||False
 odha_dlc3_zach_prines_mi__bxFs|Once you’ve got the relic and the records, come to the church. We’ll meet there.|Добудешь реликвию и записи – приходи в церковь. Я буду ждать тебя там.|none|drop|0|-100|4|drop|none|en||False
 skyrim_43380|I found something for you. It... sounds like things have been bad lately, so... I hope this cheers you up.|У меня для тебя есть подарочек. Похоже... дела шли не очень в последнее время... Может, это тебя порадует.|friendly|other|5|0|2|trade|friendly|en||False
-ui_dialog_s__seq70_Vd8E|My patience is waning!|Мое терпение на исходе!|aggressive|other|5|1|3|other|aggressive|en||False
+ui_dialog_s__seq70_Vd8E|My patience is waning!|Мое терпение на исходе!|aggressive|threat|7|1|3|other|aggressive|en||False
 t14643_s24312_0_klaster_ra_EPvp|No… but please help me… I can't stay here!|Нет… но, пожалуйста, помоги мне… я не могу здесь оставаться!|friendly|other|5|0|1|other|friendly|en||False
 skyrim_38866|Now all that's left are these Black Books. It's a shame I haven't located any more. So much more to be learned.|Теперь остались только эти Черные книги. Как жаль, что я больше ни одной не смог найти. Столько всего можно было бы узнать.|none|drop|0|-100|3|drop|none|en||False
 zlod_henry_zavri_klapacku_2dQP|Shut your trap and get lost, or else!|Хлебало захлопни и проваливай, пока цел!|aggressive|threat|7|1|0|threat|aggressive|en||False
@@ -2909,11 +2909,11 @@ skyrim_17687|They say a priest of Mara is visiting the Windpeak Inn. Says the Di
 rozh_hospodsky_mozna_nech_nxzH|Maybe there're more things you don't understand, but that ain't my problem.|Ты многое можешь не понимать, да только не моя это забота.|aggressive|other|5|1|3|other|aggressive|en||False
 skyrim_2806|What decision is there to be made? I allowed him to live here. I stand by that.|Что тут решать? Я разрешила ему здесь жить. Так и будет.|neutral|other|5|2|4|other|neutral|en||False
 skyrim_37707|Today, you return the All-Maker!|Сегодня ты вернешься к Все-Создателю!|aggressive|threat|7|1|4|threat|aggressive|en||False
-prih_menhart_z_promin_hei_G1dL|Sorry Heinrich, but you still have not returned gear from last time. I cannot let you participate in tournament until you do, those are rules.|Прости, Хайнрих, но мы не получайт от тебя то снаряжение, которое в прошлый раз. Когда ты его вернуть, тогда я мочь тебя записать.|friendly|other|5|0|0|other|friendly|en||False
+prih_menhart_z_promin_hei_G1dL|Sorry Heinrich, but you still have not returned gear from last time. I cannot let you participate in tournament until you do, those are rules.|Прости, Хайнрих, но мы не получайт от тебя то снаряжение, которое в прошлый раз. Когда ты его вернуть, тогда я мочь тебя записать.|none|drop|0|-100|0|other|friendly|en||False
 podk_henry_neuspesne_smlo_qgpd|Sorry, but Soldier is worth more than that.|Извини, но Солдат задарма не продается.|neutral|trade|8|2|3|trade|neutral|en||False
 hans_hans_z_uh_je_to_moj__I5Xc|My secret recipe! Six kind of spice!|Мой тайний рецепт! Шести специев!|none|drop|0|-100|4|drop|none|en||False
 1761859765829242880|Take your time.|Сиди на здоровье.|friendly|other|5|0|0|other|friendly|en||False
-ui_prvni_dia_penize_na_ce_dTx6|That much for beer?|Это на пиво?|none|drop|0|-100|3|drop|none|en||False
+ui_prvni_dia_penize_na_ce_dTx6|That much for beer?|Это на пиво?|neutral|other|5|2|3|drop|none|en||False
 t28663_s59399_1_divis_z_ta_iAUy|Apart from anything else, I've got no one else as qualified as him to do the job. Nothing must happen to him!|Помимо всего прочего, у меня нет никого столь же опытного, как он, человека для выполнения подобной работы. Он должен остаться цел!|none|drop|0|-100|0|drop|none|en||False
 goss_gossip_na_jak_staral_X9SO|What do you mean, took care of them?|Ты это об чем – позаботился?|neutral|other|5|2|2|other|neutral|en||False
 2329299338828750848|V, I need you to acquire something. Only me, no client – so I expect quick and clean results.|Ви, мне нужна одна вещь. Именно мне, не клиенту, поэтому отнесись к работе со всей серьёзностью.|none|drop|0|-100|4|drop|none|en||False
@@ -3004,11 +3004,11 @@ skyrim_4203|The god Arkay was once like us, bound to winding mortality.|Когд
 3005553960507871232|Whole lotta horseshit, but we're out of options. Carve away.|Врут, конечно, но у нас нет выхода. Режь.|neutral|other|5|2|4|other|neutral|en||False
 skyrim_38966|We will test ourselves. May the All-Maker not find us wanting.|Мы хотим испытать себя. Да поможет нам Все-Создатель.|neutral|other|5|2|3|other|neutral|en||False
 1863329467006050308|You're a threat.|Хо-хо-хо, ты угрожаешь порядку.|neutral|other|5|2|2|other|neutral|en||False
-olbr_henry_alsik_pekne_up_BL1v|Alshik ran like the wind after I slipped him that specialty of yours.|Алшик как ветер до кустов мчался, когда я ему твою отраву сыпанул.|none|drop|0|-100|0|quest|neutral|en||False
+olbr_henry_alsik_pekne_up_BL1v|Alshik ran like the wind after I slipped him that specialty of yours.|Алшик как ветер до кустов мчался, когда я ему твою отраву сыпанул.|neutral|quest|6|2|0|quest|neutral|en||False
 t21604_s41328_0_henry_0_P4qk|You survived. That's something to thank God for.|Вы выжили. И за это нужно благодарить Бога.|friendly|other|5|0|3|other|friendly|en||False
 bals_jan_balsa_ses_si_jis_5KO1|Are you sure you can manage a thing like that?|Уверен, что потянешь такое дело?|neutral|other|5|2|4|other|neutral|en||False
 1773356398372769792|Please. We're surrounded by ICE. Even if something punched through, my controllers would have…|Не гони. Нас окружает лёд. Если его что и пробьёт, то мои контроллеры сразу же…|neutral|other|5|2|2|other|neutral|en||False
-stra_straz_rea_no_jo_ja_h_KnoX|Alright, I'll pull him off that horse!|Ну хорошо же! Сейчас я его с лошади стащу!|neutral|other|5|2|4|other|aggressive|en||False
+stra_straz_rea_no_jo_ja_h_KnoX|Alright, I'll pull him off that horse!|Ну хорошо же! Сейчас я его с лошади стащу!|none|drop|0|-100|4|other|aggressive|en||False
 1520059669000732672|Preem tech. Guessin' nothing here's factory-made?|Крутая штука. Там хоть что-то фабричное осталось?|neutral|other|5|2|3|other|neutral|en||False
 odev_henry_a_kdo_mi_v_tom_90vE|And who's to stop me?|И кто мне помешает?|aggressive|other|5|1|4|other|aggressive|en||False
 t14574_s24178_1_henry_0_aojs|If you really need money, then carrying out... helping the knacker is paid better.|Если тебе так нужны гроши, тогда… помоги выносить дерьмо из отхожих мест. За это больше платят.|none|drop|0|-100|3|drop|none|en||False
@@ -3045,7 +3045,7 @@ tria_henry_tezko_muzu_pri_uI0i|Unfortunately I have no idea what this is about.|
 prvn_fridus_ku_s_panem_bo_osri|Go with God, and thanks again for your help.|Ну, с Богом. И еще раз спасибо за помощь.|friendly|farewell|1|0|4|farewell|friendly|en||False
 ras__prodavac__hrm_2K6g|Hmm… God be with you then.|Хм-м... ну, помогай тебе Бог.|friendly|farewell|1|0|4|farewell|friendly|en||False
 idle_soldier_m_tahni_do_p_EZPg|To hell with you, you scum!|Отправляйся в ад, говнюк!|aggressive|other|5|1|2|other|aggressive|en||False
-situ_situace_o_eeee_a_ty__1Xjo|Ehhh, and who might you be?|Э-э-э? А ты, собсно, хто?|neutral|greeting|3|2|1|greeting|aggressive|en||False
+situ_situace_o_eeee_a_ty__1Xjo|Ehhh, and who might you be?|Э-э-э? А ты, собсно, хто?|neutral|other|5|2|1|greeting|aggressive|en||False
 dial_henry_dobre_jak_chce_1BBH|Damn it! Sorry, I don't have time for this.|Да чтоб тебя! Недосуг мне ждать!|aggressive|farewell|1|1|1|farewell|neutral|en||False
 1724201522659463168|It is I who thank you, V.|Это тебе спасибо, Ви.|friendly|gratitude|2|0|3|gratitude|friendly|en||False
 stra_straz_vyz_neslysis_p_UJqs|You hear me? Search!|Ты меня слышал? Обыск!|none|drop|0|-100|3|drop|none|en||False
@@ -3066,7 +3066,7 @@ t25166_s50733_2_henry_0_J9Kr|What do you think of Sigismund?|Что ты дум�
 ui_reakce_na_seq27_UR9H|Karel Kmier|Карел Кудысь|none|drop|0|-100|1|drop|none|und||False
 t20475_s38712_1_rvac_vostr_NLdz|And like we agreed, we'll find another place, maybe another quarry where it's flat and we won't bother anyone. So if you ever feel like a bit of fisticuffs, don't be shy and stop by.|Что ж, как договаривались, мы уйдем в другое место. Найдем пустую каменоломню, где некому будет жаловаться. Если захочешь кулаками помахать, приходи.|none|drop|0|-100|4|drop|none|en||False
 ui_pisar__kd_seq67_PXa0|Where do you keep books in the castle?|Где в замке хранятся книги?|neutral|lore|4|2|4|lore|neutral|en||False
-s_mu_musa_z_ma_placeholde_BMl4|It is a miracle! Since meeting you I've been taken prisoner, shot, almost executed, starved to death.|И это просто чудо. После встречи с тобой меня брали в плен, стреляли, почти казнили, морили голодом.|neutral|other|5|2|0|other|neutral|en||False
+s_mu_musa_z_ma_placeholde_BMl4|It is a miracle! Since meeting you I've been taken prisoner, shot, almost executed, starved to death.|И это просто чудо. После встречи с тобой меня брали в плен, стреляли, почти казнили, морили голодом.|aggressive|other|5|1|0|other|neutral|en||False
 1822649940114530308|Give 'em hell!|Ща размажем!|neutral|other|5|2|1|other|neutral|en||False
 1766525063711264768|Hem her ass in!|Бери в кольцо!|neutral|other|5|2|4|other|neutral|tr||False
 t21746_s41611_0_bratr_knih_m2kO|Absolutely! Eustice's wits weren't the sharpest, so I'm sure he didn't destroy any of the pages.|Точно! Юстас был не очень сообразительным, поэтому я уверен, что он не уничтожил ни одну из страниц.|neutral|other|5|2|3|other|neutral|en||False
@@ -3153,7 +3153,7 @@ skyrim_37393|No more!|Хватит!|none|drop|0|-100|3|drop|none|und||False
 zada_hospodsky_sakra_chla_ELz0|Damn, lad! You're not pulling my leg, are you?|Курва, парень! Ты надо мной насмешничаешь?|aggressive|other|5|1|2|other|aggressive|en||False
 t17844_s33209_0_ui|And now they're mine.|Теперь они мои.|none|drop|0|-100|1|drop|none|en||False
 poke_kovar_tac_delas_si_p_swvU|Are you yanking my pizzle? Offer someone a hand and they take the whole arm!|Ну что за народ пошел! Дай им палец, они всю руку откусят!|aggressive|other|5|1|4|other|aggressive|en||False
-skyrim_2452|You'll need to do better than that.|Тебе придется поднапрячься.|aggressive|other|5|1|2|other|aggressive|en||False
+skyrim_2452|You'll need to do better than that.|Тебе придется поднапрячься.|neutral|other|5|2|2|other|aggressive|en||False
 rozh_henry_a_ty_si_s_jeho_6cOn|And you had nothing to do with his death?|И ты не имел к этому отношения?|neutral|other|5|2|2|other|neutral|en||False
 t20916_s39823_1_novic_jodo_xHde|No, but he could give some advice, or maybe get some lock picks to open the gate. You’ll figure something out!|Нет, но он мог бы помочь советом или достать отмычки, чтобы мы открыли ворота. Ты что-нибудь придумаешь!|none|drop|0|-100|3|drop|none|en||False
 t19360_s36213_0_ui|Alright, I'll do that.|Ладно, я этим займусь.|neutral|quest|6|2|4|quest|neutral|en||False
@@ -3163,7 +3163,7 @@ zave_rychtaruv_podivejme__RLH0|Would you look at that! The return of the prodiga
 vyje_mestan_de_p_nechces__qG4Q|You know my price. I won’t haggle.|Ты мою цену знаешь. Торг неуместен.|neutral|trade|8|2|3|trade|neutral|en||False
 1695148174926802944|Hell no. He's lying.|Ни хрена. Врёшь, сука!|aggressive|other|5|1|0|other|aggressive|en||False
 skyrim_18787|Incredible! Uh... sir, you have no idea how long I have waited for such an opportunity!|Невероятно! Эх... господин, вы не представляете, как долго я ждал такой возможности!|friendly|other|5|0|2|other|friendly|en||False
-1989391332790747136|What's your money on, Night City? Deadly manhunt or shady cover-up?|Что думаешь, Найт-Сити? Там ловят преступника? Или пытаются скрыть преступление?|neutral|lore|4|2|0|drop|none|en||False
+1989391332790747136|What's your money on, Night City? Deadly manhunt or shady cover-up?|Что думаешь, Найт-Сити? Там ловят преступника? Или пытаются скрыть преступление?|neutral|other|5|2|0|drop|none|en||False
 ui_special_c_poprve_o_uce_2P0t|What are you doing at Trosky?|Что ты делаешь в Тросках?|neutral|other|5|2|0|other|neutral|en||False
 1946045042905108480|Yeah, looks that way. Caught him in the VIP room with some chick. Ordered champagne.|Похоже на то. Застукала его с девкой в вип-комнате. Шампанского заказали.|none|drop|0|-100|3|drop|none|en||False
 stra_hrac_jestli_me_chces_lc7O|if you think you can just give me a whipping, then you'll be defying the law of the land and you'll suffer the consequences!|Если ты просто велишь устроить мне порку, то нарушишь закон этой страны и сам понесешь наказание!|aggressive|threat|7|1|3|threat|aggressive|en||False
@@ -3313,7 +3313,7 @@ prvn_henry_asi_mas_v_plan_IqGe|The amount you're looking for, it sounds like you
 umir_henry_no_tak_dobra_cvOj|Right... right then…|Э... так...|none|drop|0|-100|0|drop|none|en||False
 3291177382475644928|As you can see, it yet lives. Chatterbox…|Как видишь, всё-таки довели. Болтунья.|none|drop|0|-100|4|drop|none|en||False
 t23219_s44559_0_pnzkzc_zaj_hSHG|Please… mercy!|Пожалуйста… не надо…|friendly|other|5|0|3|other|friendly|und||False
-aran_henry_ja_ale_nechci__gdBV|But I don't want to poison the creature!|Но я не хочу ее травить!|neutral|quest|6|2|1|quest|neutral|en||False
+aran_henry_ja_ale_nechci__gdBV|But I don't want to poison the creature!|Но я не хочу ее травить!|neutral|other|5|2|1|quest|neutral|en||False
 skyrim_30994|I spent years looking for what became of the ship, but I ended up empty-handed.|Я долгие годы пытался разузнать, что сталось с тем кораблем, но все тщетно.|none|drop|0|-100|2|other|neutral|en||False
 t17504_s32574_3_bratr_knih_DNxk|...and from the fourth hour until about the sixth let them apply themselves to reading. After the sixth hour, having left the table, let them rest on their beds in perfect silence; or if anyone may perhaps want to read, let him read to himself in such a way as not to disturb anyone else.|…а с четвертого часа до шестого посвящать себя чтению. После шестого часа, вставши из-за стола, надлежит им покоиться в постелях в абсолютном молчании; или, ежели кто пожелает читать, пусть читает про себя так, чтобы не беспокоить других.|none|drop|0|-100|4|drop|none|en||False
 laze_lazebnice_no_jo_tak__aQpa|Oh aye, run along then.|А, ну тогда ступай.|neutral|farewell|1|2|0|farewell|neutral|en||False
@@ -3380,12 +3380,12 @@ ui_s_nadrize_pokoj_2x9y|Where does she sleep?|Где она спит?|neutral|lo
 t30602_s63024_0_henry_6_2Wwa|Of course. We can go right away.|Конечно. Можем отправиться прямо сейчас.|neutral|other|5|2|4|other|neutral|en||False
 skyrim_29465|Personally, I've always found Argonians to be incredibly unpredictable opponents. Especially near water.|Обычно аргониане - невероятно непредсказуемые противники. Особенно возле воды.|neutral|other|5|2|3|other|neutral|en||False
 1924436682752090112|These suspicions of yours… wouldn't have anything to do with the upcoming election, would they?|У меня вопрос. Эти ваши подозрения… как-то связаны с грядущими выборами мэра?|neutral|other|5|2|0|other|neutral|en||False
-2172121682833817600|If it bothers you so much, go get some cochlear plugs.|«Если вам мешает, установите шумоподавляющие импланты».|aggressive|other|5|1|4|other|aggressive|en||False
+2172121682833817600|If it bothers you so much, go get some cochlear plugs.|«Если вам мешает, установите шумоподавляющие импланты».|neutral|other|5|2|4|other|aggressive|en||False
 1774983621578199064|Perhaps soon I shall ask him. In person.|Я постараюсь его спросить. Лично.|neutral|other|5|2|1|drop|none|en||False
 skyrim_33063|Your mistake, Companion.|Большая ошибка, Соратник.|neutral|threat|7|2|4|threat|neutral|en||False
 1932841949789442048|Then you tell him either he pays my due, or I scratch McAdams off the map for good.|Короче, или он заплатит сколько сказано, или МакАдамс исчезнет навсегда.|neutral|threat|7|2|0|threat|neutral|en||False
 spec_henry_bojujes_se_sud_2Pe0|Can you fight with a polearm? Could you show me something?|А древковым оружием ты владеешь? Можешь научить?|neutral|other|5|2|4|other|neutral|en||False
-skyrim_1612|This is the best news I've ever gotten!|Вот здорово!|neutral|other|5|2|2|other|friendly|en||False
+skyrim_1612|This is the best news I've ever gotten!|Вот здорово!|none|drop|0|-100|2|other|friendly|en||False
 1837403045247078400|You outta your fuckin' mind with the pool?|Объясни, нахера ты это сделал с бассейном?|aggressive|other|5|1|4|other|aggressive|en||False
 t8654_s23827_3_ui|I really don't know where else to look.|Я уже не знаю, где искать.|neutral|other|5|2|2|drop|none|en||False
 incl_henry_kdo_je_hanka_pS85|Who's Hanka?|Что за Ханка?|neutral|lore|4|2|1|lore|neutral|und||False
@@ -3431,7 +3431,7 @@ skyrim_11221|A citizen of Whiterun has asked for our help.|В Вайтране �
 1509844606782902272|No no, leave it! Some go for that extra kick.|Не-не-не, оставь! Некоторым как раз нравится!|neutral|other|5|2|3|other|neutral|en||False
 2182497593157214208|Equality for all!|Равенство для всех!|neutral|other|5|2|4|other|neutral|en||False
 2959969261848006656|C'mon, shit ain't gonna kill ya. It's Paco's ramblin' that might get ya without it.|Да ладно тебе, это ж просто «нырок». Ты скорее от скуки умрёшь, если не пыхнешь.|friendly|other|5|0|1|other|friendly|en||False
-cs___henry_denesi_rNav|Denes!|Денек!|none|drop|0|-100|4|greeting|neutral|und||False
+cs___henry_denesi_rNav|Denes!|Денек!|neutral|greeting|3|2|4|greeting|neutral|und||False
 skyrim_26048|Everything's for sale, my friend. Everything. If I had a sister, I'd sell her in a second.|Все продается, дружок. Все. Была б у меня сестра - в миг бы ее продал.|neutral|other|5|2|1|drop|none|en||False
 popr_henry_nejdriv_mi_pov_ivKL|First tell me exactly what this is about. Menhard said it was fairly unusual.|Сперва расскажи, в чем тут суть. Менхард намекнул, что дело затейливое.|neutral|quest|6|2|2|quest|neutral|en||False
 cin__erik_od_tech_zidu_ho_grGo|I'll drag him out of that Jewish den with my own two hands! Count on me, sir!|Я его своими руками из Еврейского квартала вытащу! Пан, положись на меня!|neutral|quest|6|2|2|quest|neutral|en||False
@@ -3551,7 +3551,7 @@ stat_statecny__a_doprdele_X7ne|Oh, shit! I think some guards are coming this way
 bonk_bonka_pod_sem_se_ale_kuZ9|But none of them has dared to come down here.|Но никто из них не осмеливается сюда спуститься.|none|drop|0|-100|1|drop|none|en||False
 goss_gossip_ob_ze_to_je_c_3jSR|Not at all. I told him it was a shuttle.|Да не. Я ему сказала, это челнок.|neutral|other|5|2|3|other|neutral|en||False
 skyrim_36325|You should ask around at The Retching Netch.|Спроси лучше в Пьяном нетче.|none|drop|0|-100|4|drop|none|en||False
-rozl_francek_jo_ale_zfedr_MIXy|Aye, but ya done reet well, nae fash…|Да не, все справно сделал, без толоки...|neutral|other|5|2|3|other|friendly|en||False
+rozl_francek_jo_ale_zfedr_MIXy|Aye, but ya done reet well, nae fash…|Да не, все справно сделал, без толоки...|friendly|other|5|0|3|other|friendly|en||False
 skyrim_30334|This woman has endured, has challenged, and has shown her valor.|Эта женщина была испытана, бросила вызов и показала свою доблесть.|none|drop|0|-100|3|drop|none|en||False
 1691093759957790720|But not today. I'm beat.|Но не сегодня, я просто падаю с ног.|neutral|other|5|2|3|other|neutral|en||False
 1897900869397520388|Here!|Ага!|none|drop|0|-100|1|drop|none|und||False
@@ -3658,7 +3658,7 @@ barn_event_tab_taky_si_my_8l4H|The feeling's mutual, just mind your own business
 tibo_tibor_zdrhame_yzRw|We'll run for it!|Бежим отсюда, э!|neutral|other|5|2|2|other|neutral|en||False
 skyrim_30822|Qostiid sahlo aak. Just because you can do a thing, does not always mean you should.|Квостид сало ак. То, что ты можешь что-то сделать, не всегда значит, что нужно это делать.|none|drop|0|-100|1|drop|none|en||False
 s_pt_ptacek_ale_jsme_to_v_7WA5|We are. Of course we are.|Друзья. Еще какие.|neutral|other|5|2|4|other|neutral|en||False
-kost_kostky_pr_kuuurva_ze_oRcx|Kurva…! Why do I even play?|Курва... Зачем я вообще играть села?|neutral|other|5|2|2|other|aggressive|en||False
+kost_kostky_pr_kuuurva_ze_oRcx|Kurva…! Why do I even play?|Курва... Зачем я вообще играть села?|none|drop|0|-100|2|other|aggressive|en||False
 s_ku_henry_zpivat_nemusis_VfZm|You don't have to sing. Or even say much. All you have to do is behave like a lady.|Петь не придется. Даже говорить. Только за благородную панночку себя выдавать.|none|drop|0|-100|0|drop|none|en||False
 1878037816384430084|Where are you headed?|Ты куда это?|neutral|other|5|2|0|other|neutral|en||False
 1959307926576230400|Things flow differently out here. Keep your head on, city kid.|Главное, помни: тут тебе не город. Будь осторожна.|friendly|other|5|0|2|drop|none|en||False
@@ -3863,7 +3863,7 @@ skyrim_34260|Hmmph. Another wanderer. I suppose you'll be wanting potions, just 
 mich_michal_dobry_zamer_z_jx6l|A good intention spoiled by a lack of talent!|Похвальное намерение испорчено отсутствием таланта!|aggressive|other|5|1|2|other|aggressive|en||False
 t35815_s74246_0_ui|The dead in the mine...|Трупы в шахте...|none|drop|0|-100|2|drop|none|en||False
 zada_henry_ja_uz_jsem_mat_H0qL|I already found Matthew. We can forget about him.|Я уже нашел Матуша. Можно о нем забыть.|neutral|quest|6|2|1|quest|neutral|en||False
-obje_henry_pivo_z_toho_by_eutf|Beer! They'll be happy about this back at Sigismund's camp.|Пиво! В Сигизмундовом лагере несказанно рады будут.|neutral|other|5|2|4|other|neutral|en||False
+obje_henry_pivo_z_toho_by_eutf|Beer! They'll be happy about this back at Sigismund's camp.|Пиво! В Сигизмундовом лагере несказанно рады будут.|none|drop|0|-100|4|other|neutral|en||False
 cele_henry_ale_no_tak_nem_SKVF|Don't tell me, they stink of sulphur and eat stray children.|А, ну конечно. Что от них серой несет, и что детей они едят.|aggressive|other|5|1|4|other|aggressive|en||False
 1954532099326255108|No no no no no no no no no!|Нет-нет-нет-нет-нет-нет-нет!|none|drop|0|-100|3|drop|none|es||False
 kapi_kapitan_v_ah_pansky__lTjG|Ah, the way of the nobles, not something I know much about, but you do, it seems.|Ага, стало быть, ваши панские манцы, в которых я не шибко силен.|neutral|other|5|2|3|other|neutral|en||False
@@ -3885,7 +3885,7 @@ skyrim_37701|With me? What's the matter with you?|Со мной? Что с то�
 t13010_s21179_0_p_ptacek_b_kpU9|Hey, you! You sodomite! What's it like to be fucked by a horse, eh?|Эй, содомит! А правда, что вы и с лошадьми тоже?|aggressive|other|5|1|1|other|aggressive|en||False
 kupec_henry_dobre_v_tom_p_Cdp8|Alright, in that case we each know the other’s secret...|Вот и славно. Выходит, мы все знаем по чужой тайне...|neutral|other|5|2|2|other|neutral|en||False
 1896723934593277956|Party's over.|Погуляли и хватит.|neutral|other|5|2|4|other|neutral|und||False
-1806655371273703424|Well, you got the perfect life, a prominent husband. You don't lack for a thing.|У тебя прекрасная жизнь, известный муж, ты ни в чём не нуждаешься.|friendly|other|5|0|4|other|neutral|en||False
+1806655371273703424|Well, you got the perfect life, a prominent husband. You don't lack for a thing.|У тебя прекрасная жизнь, известный муж, ты ни в чём не нуждаешься.|neutral|other|5|2|4|other|neutral|en||False
 t14026_s23045_0_ui|Is Alois still haunting you?|Алоис все еще преследует вас?|neutral|other|5|2|0|other|neutral|en||False
 zizk_jan_zizka_hlavne_odr_1X8H|Fend off those ladders!|Валите лестницы!|neutral|other|5|2|2|other|neutral|en||False
 jind_henry_jenze_me_spis__FYkf|But I'm more interested in what secrets it conceals now.|Но сейчас мне интереснее, что он скрывает.|none|drop|0|-100|2|drop|none|en||False
@@ -3921,7 +3921,7 @@ t14483_s23980_2_p_mistni_o_LN0Q|A horse race! Will men never learn? There's sure
 skyrim_4452|If you're heading to Kynesgrove, stick to the road. Some pretty dangerous caves between here and there.|Если хочешь добраться до Рощи Кин, не сходи с дороги. По пути есть несколько опасных пещер.|none|drop|0|-100|0|drop|none|en||False
 t20437_s38598_0_henry_2_LgiS|Do you still have them?|Они до сих пор у тебя?|neutral|other|5|2|3|drop|none|en||False
 zjed_hrac_no_joo_jak_sem__F8GQ|You know how it is… Easy come, easy go!|Ты знаешь, как это... Как нажито, так и прожито.|neutral|other|5|2|1|other|neutral|en||False
-1883889893318086656|Seem hell-bent on this Biotechnica contract – why?|Ты так рвёшься работать на «Биотехнику». Почему?|neutral|lore|4|2|0|quest|neutral|en||False
+1883889893318086656|Seem hell-bent on this Biotechnica contract – why?|Ты так рвёшься работать на «Биотехнику». Почему?|neutral|quest|6|2|0|quest|neutral|en||False
 koco_kocovnice_nikdy_sem__3sJi|I never saw Marika so happy. Thank you, Henry!|Марика сияет со счастья. Спасибо тебе, Индро!|friendly|gratitude|2|0|2|gratitude|friendly|en||False
 2208344379104149504|She doesn't look a day over forty but she's currently pushing her eighth decade.|Она выглядит максимум на сорок, хотя ей скоро пойдёт восьмой десяток.|neutral|other|5|2|3|other|neutral|en||False
 o_zp_albik_z_u_presne_tak_9hyp|I’m glad we understand each other.|Рад, что мы друг друга поняли.|neutral|other|5|2|3|other|neutral|en||False
@@ -4008,7 +4008,7 @@ t32285_s66506_0_ui|xxx|xxx|none|drop|0|-100|4|drop|none|und||False
 t31058_s63870_3_ui|He cursed God...|Он проклял Господа…|none|drop|0|-100|4|drop|none|en||False
 t4991_s6549_1_blacksmith_1_xk2d|Please forgive my insolence. Those nerves of mine...|Прошу прощения за свою грубость. Я просто так нервничаю...|friendly|other|5|0|2|other|friendly|en||False
 2236547377300381700|Shit! I'm callin' reinforcements!|Вызываю подкрепление!|none|drop|0|-100|1|drop|none|en||False
-1936146125575380992|Shut it down? Before or after Mayor Rhyne died?|Закрыли? До смерти мэра Райна, или после?|neutral|other|5|2|0|other|aggressive|en||False
+1936146125575380992|Shut it down? Before or after Mayor Rhyne died?|Закрыли? До смерти мэра Райна, или после?|neutral|quest|6|2|0|other|aggressive|en||False
 tria_adam_maji_brzo_budu__5m3U|I'm having a steam day in my bathhouse soon.|У меня в купальне скоро парная будет.|neutral|other|5|2|3|drop|none|en||False
 okra_event_kap_treba_se_j_5U5V|Thanks for the advice. Here's hoping I find it and everything will be alright.|Спасибо за совет. Надеюсь, все еще образуется.|neutral|gratitude|2|2|1|gratitude|neutral|en||False
 forc_vojak_pta_aha_tak_to_6vpm|I see. But that's a bit of a problem, gentlemen. Because in this camp we're the hunters!|Понятно. Но в этом-то и загвоздка, панове. В этом лагере мы охотники!|neutral|threat|7|2|3|threat|neutral|en||False
@@ -4016,7 +4016,7 @@ forc_vojak_pta_aha_tak_to_6vpm|I see. But that's a bit of a problem, gentlemen. 
 mlyn_mlynar_kr_za_nejakej_TV5o|But for a few groschen we could discuss the art on a more, let's say… theoretical level.|Но за несколько грошей мы можем обсудить это искусство на более... теоретическом уровне.|none|drop|0|-100|0|drop|none|en||False
 1989373892472356864|If they notice you – BANG! No more thief.|Если они тебя заметят — бам, и нет воровки.|none|drop|0|-100|3|drop|none|en||False
 ui_mucici_di_seq105_GMYL|About your camp…|Насчет вашего лагеря...|none|drop|0|-100|3|drop|none|en||False
-zada_henry_videl_jsem_tvo_Widl|Not at all. I saw your men and knew straight away it wouldn’t be much of a challenge.|Никак нет. Я как твоих парней увидал, сразу понял, что одной левой их одолею.|neutral|other|5|2|3|other|aggressive|en||False
+zada_henry_videl_jsem_tvo_Widl|Not at all. I saw your men and knew straight away it wouldn’t be much of a challenge.|Никак нет. Я как твоих парней увидал, сразу понял, что одной левой их одолею.|aggressive|other|5|1|3|other|aggressive|en||False
 t12514_s20090_0_ui|You could be burnt at the stake for what you're doing.|Вас могут сжечь заживо.|neutral|other|5|2|4|other|neutral|en||False
 1783639476553129988|Popped the gunner!|Я сняла стрелка!|none|drop|0|-100|0|drop|none|en||False
 dial_kuchar_vl_hm_myslel__FP92|Hmm... I thought he might like the roast, but he's so skinny. Maybe the plum pudding?|Хм... Я бы сказал, что жаркое, но уж больно он худосочный. Сливовый пудинг?|neutral|other|5|2|3|other|neutral|en||False
@@ -4042,7 +4042,7 @@ lovc_lovcova_z_to_vosta_t_3pQQ|Neither is Vostatek. But fear can be useful.|Ка
 gree_pozdrav_n_sakra_chla_sXfN|Bloody hell, lad! Don't you have a shred of decency?!|Черт возьми, парень! У тебя совсем стыда не осталось?!|aggressive|other|5|1|0|other|aggressive|en||False
 zada_procek_pujdeme_ted_n_BYBU|We'll get into a huge argument and then start punching each other in the gob!|Мы сначала будем друг на друга орать и ругаться, а потом морды бить начнем!|aggressive|other|5|1|3|other|aggressive|en||False
 skyrim_26682|Worse still, he uses the power stored within my own token to fuel his foul deeds.|Хуже того, силу для своих преступлений он берет из моего источника.|none|drop|0|-100|4|drop|none|en||False
-rozh_pecha_karel_rikal_ze_6Jzs|Karel just said it made him unbeatable. And now this… fuck!|Карел говорил, что с ней он неуязвим. А теперь... Курва!|neutral|other|5|2|4|other|aggressive|en||False
+rozh_pecha_karel_rikal_ze_6Jzs|Karel just said it made him unbeatable. And now this… fuck!|Карел говорил, что с ней он неуязвим. А теперь... Курва!|none|drop|0|-100|4|other|aggressive|en||False
 3367940115989139456|Nah, just a lil' dust allergy…|Нет, из-за аллергии на пыль…|neutral|other|5|2|1|other|neutral|en||False
 dial_henry_nech_to_na_me__NtQa|What if we do it like this? I'll make them, Martha will sell them, you get the money! And everyone will be happy.|А если так: я тебе их скую, Марта продаст, а гроши получишь ты? И все будут довольны!|neutral|trade|8|2|1|trade|neutral|en||False
 mart_martin_od_my_o_certu_WdRj|Speaking of the devil… Come here!|Помяни черта... Иди-ка сюда!|neutral|other|5|2|1|other|neutral|en||False
@@ -4286,7 +4286,7 @@ vyje_mestan_de_teufel_ode_KATc|Schlag ein oder lass es, I can’t let it go for 
 s_lo_henry_tak_jak_to_jde_yOd9|How's that leg of yours?|Ну и как твоя нога?|friendly|other|5|0|3|other|friendly|en||False
 1714306590706290688|You're the best of the best, Vik. Why can't you help me?|Ты же лучший из лучших, Вик. Почему ты не можешь мне помочь?|friendly|other|5|0|0|quest|friendly|en||False
 npc__npc_utika_scheisse_i_Ughp|Scheiße, nichts wie weg!|Scheiße, nichts wie weg!|none|drop|0|-100|2|drop|none|de|foreign|True
-ui_polylog_s_seq3_R7O0|To victory.|За победу.|neutral|other|5|2|1|other|friendly|und||False
+ui_polylog_s_seq3_R7O0|To victory.|За победу.|none|drop|0|-100|1|other|friendly|und||False
 kova_kovar_osi_tak_co_tad_69uF|Then what are you gaping at here? Get to work!|Тогда чего уставился? Иди, работай!|aggressive|other|5|1|4|other|aggressive|en||False
 t11632_s18260_2_henry_0_NOE4|It doesn't matter. I'm just glad things turned out alright for everyone.|Не имеет значения. Я рад, что для всех все хорошо закончилось.|friendly|other|5|0|1|other|friendly|en||False
 s_fa_fabrizio_nastesti_js_vaFd|Luckily I noticed the machines they used in the treadmills were hopelessly outdated. So I suggested an improvement.|Но на счастье я увидел, что их горняческие устройства очень устарелые. И предложил их улучшать.|none|drop|0|-100|0|drop|none|en||False
@@ -4301,7 +4301,7 @@ skyrim_25640|I doubt the Forsworn would risk holding this mine a second time. Th
 skyrim_6444|And you'll be trampled to death!|И тебя затопчут насмерть!|aggressive|threat|7|1|3|threat|aggressive|en||False
 t22757_s43745_1_henry_6_YqyS|So he did have something to do with the skull! I knew it!|Значит, он имеет какое-то отношение к черепу! Я так и знал!|neutral|other|5|2|2|other|neutral|en||False
 1814353839535595520|Alpha Centauri agents kidnapped our prophet!|Агенты Альфы Центавра похитили нашего пророка!|none|drop|0|-100|0|drop|none|en||False
-skyrim_29264|At long last. An ancient evil is avenged. The shades of many Blades salute you this day.|Наконец-то отмщение постигло древнее зло. Тени многих Клинков славят тебя сегодня.|none|drop|0|-100|1|gratitude|friendly|en||False
+skyrim_29264|At long last. An ancient evil is avenged. The shades of many Blades salute you this day.|Наконец-то отмщение постигло древнее зло. Тени многих Клинков славят тебя сегодня.|friendly|other|5|0|1|gratitude|friendly|en||False
 vask_vasko_jak_chces_tak__XG3a|As you wish. Shall we get cracking?|Как скажешь. Ну что, начнем?|neutral|other|5|2|3|other|neutral|en||False
 neme_udo_aus_t_klar_bVpD|Klar! For me too.|Klar! Я тебя тоже.|neutral|other|5|2|1|other|neutral|en||False
 pach_pacholek__nejdriv_se_Us1n|First strip all the way down to your shirt, then we can start.|Сперва скинь все до рубахи, тогда и начнем.|none|drop|0|-100|3|drop|none|en||False
@@ -4388,12 +4388,12 @@ gree_pozdrav_m_hezkej_den_HKbF|Good day to you, what would you like?|День д
 ryti_dlc3_neme_ale_snazit_gnJL|But trying to lie to His Grace wasn’t wise, even if you had a good reason.|Но неразумно было пытаться лгать господину аббату, даже с благой целью.|neutral|other|5|2|2|other|neutral|en||False
 t12098_s21056_1_henry_5_DHMi|Right. Kornelius and King Charles.|Хорошо. Корнелиус и король Карл.|none|drop|0|-100|3|drop|none|en||False
 dobr_pecha_driv_to_byl_ta_HJxg|He used to be a walkin disaster, always sick, injured all the time.|Раньше он был ну прям напасть ходячая – вечно больной да раненый.|none|drop|0|-100|2|drop|none|en||False
-t25646_s52241_0_henry_2_UT32|ENOUGH! What happened here?!|ХВАТИТ! Что здесь произошло?!|aggressive|other|5|1|1|other|aggressive|en||False
+t25646_s52241_0_henry_2_UT32|ENOUGH! What happened here?!|ХВАТИТ! Что здесь произошло?!|aggressive|quest|6|1|1|other|aggressive|en||False
 ui_polylog_1_seq7_aeF9|You want me to bring you Florian's ring?|Значит, тебе надо принести Флорианово кольцо?|neutral|quest|6|2|1|quest|neutral|en||False
 2066237066245165060|Tight bites?|Фастфуд?|none|drop|0|-100|4|drop|none|und||False
 t18494_s34734_0_henry_2_ASCp|I'll wager you've enough money to live on. Or you can enter the monastery and do penance for your sins.|Я готов поспорить, что у вас хватит грошей на безбедную жизнь. Или вы можете уйти в монастырь и замаливать свои грехи.|neutral|other|5|2|4|other|neutral|en||False
 chat_opily_kum_azok_a_mel_rIbI|Azok a mély erdők... félelmetesek.|Azok a mély erdők... félelmetesek.|none|drop|0|-100|4|drop|none|hu|foreign|True
-brab_brabant_zabte_ho_jak_u8hs|Kill him first!|Сначала его убейте!|neutral|other|5|2|3|other|aggressive|en||False
+brab_brabant_zabte_ho_jak_u8hs|Kill him first!|Сначала его убейте!|none|drop|0|-100|3|other|aggressive|en||False
 skyrim_29312|Will she put aside her personal hatred for me, and her misplaced love for the Emperor and his coin, so that the suffering of our people will end?|Забудет ли она свою ненависть ко мне, свою слепую любовь к императору и его деньгам, так, чтобы прекратились страдания нашего народа?|none|drop|0|-100|4|drop|none|en||False
 skyrim_26264|That's the best I can offer.|На большее даже не рассчитывай.|neutral|trade|8|2|2|trade|neutral|en||False
 t31065_s63873_0_henry_2_DLGQ|Whatever he did, don't you think he deserves some peace?|Что бы он ни совершил, не думаешь ли ты, что он заслужил немного покоя?|neutral|other|5|2|2|other|neutral|en||False
@@ -4417,7 +4417,7 @@ obec_krysa_ale_ted_to_ma__5KLD|But now I'm doing it for a higher purpose, becaus
 cp_z_opat_jan___y9eD|Maybe you're right. Maybe we have been clinging too strictly to things that are not really important.|Твоя правда. Видать мы слишком крепко цепляемся за то, в чем никакой надобности нет.|neutral|other|5|2|1|other|neutral|en||False
 t19272_s35990_0_racek_koby_N0Nt|And how secure is their camp?|А насколько хорошо защищен лагерь?|neutral|lore|4|2|1|lore|neutral|en||False
 t11732_s18525_4_sarlatan_1_UVTb|I knew you'd be interested.|Так и знал, что тебе станет любопытно.|neutral|other|5|2|3|other|neutral|en||False
-1627465537222447104|Thaaaat's right. Do what daddy says.|Молодец. Делай как тётя сказала.|friendly|other|5|0|3|other|aggressive|en||False
+1627465537222447104|Thaaaat's right. Do what daddy says.|Молодец. Делай как тётя сказала.|aggressive|other|5|1|3|other|aggressive|en||False
 s_ba_henry_kde_presne_Sh2m|Where exactly did you come across them?|Где ты на них наткнулся?|neutral|lore|4|2|1|lore|neutral|en||False
 stra_straz_pat_kde_kurva__uSZa|Where the fuck is he? He couldn't have run away with the body!|Где он, сучий потрох? Не мог же он вместе с трупом сбежать!|aggressive|other|5|1|4|other|aggressive|en||False
 tria_velitel_d_a_to_je_ch_sUZv|And you want to sell them, do you? Hmm?|И ты хочешь продать такую ценность? Хм-м...|neutral|trade|8|2|4|trade|neutral|en||False
@@ -4464,7 +4464,7 @@ rozh_henry_budes_mit_zas__AJp7|You'll have peace and quiet again once they're go
 t7805_s12293_2_herman_3_RRiX|Only for Rattay, you dolt, not for the executioner.|Только для Ратае, умник, но не для палача.|aggressive|other|5|1|0|other|aggressive|en||False
 t31691_s65235_0_odvazlivci_44uF|God almighty! It's not safe here!|Господь всемогущий! Здесь небезопасно!|none|drop|0|-100|2|drop|none|en||False
 1790077290761523200|I'll get it.|Я займусь.|neutral|other|5|2|3|other|neutral|en||False
-t20256_s38603_2_rvac_mezi__21Qj|Back again? My tooth's still loose from last time.|Опять ты? У меня с прошлого раза зуб шатается.|aggressive|other|5|1|4|greeting|aggressive|en||False
+t20256_s38603_2_rvac_mezi__21Qj|Back again? My tooth's still loose from last time.|Опять ты? У меня с прошлого раза зуб шатается.|aggressive|greeting|3|1|4|greeting|aggressive|en||False
 s_ja_henry_ale_bylo_to_te_4BLg|It was close.|Я едва не проиграл.|neutral|other|5|2|2|other|neutral|en||False
 t26067_s53502_4_p_patrani__5ess|Mi volt ez a hang?|Mi volt ez a hang?|none|drop|0|-100|3|drop|none|hu|foreign|True
 zada_henry_asi_nemam_zajem_d7uB|I'm not doing this. It's below me.|Не стану я этого делать. Это ниже моего достоинства.|neutral|other|5|2|4|other|neutral|en||False
@@ -4509,7 +4509,7 @@ skyrim_4921|Perhaps you could spare a tomato for a priest of the Divines?|Пож
 bark_event_rva_stacilo_hm_DgQA|Do you want more!? Eh!?|Еще хочешь? А?!|aggressive|threat|7|1|4|threat|aggressive|en||False
 1786870465443278848|How much to take it off your hands?|Я его у вас куплю. Сколько?|neutral|trade|8|2|2|trade|neutral|en||False
 kona_kona_grun_dobre_deku_nGpc|Alright, thank you, so listen...|Ладно, спасибо тебе. Слушай...|neutral|gratitude|2|2|2|gratitude|neutral|en||False
-ui_dialog_s__seq37_5d8j|I haven’t got enough coin.|У меня не хватит денег.|neutral|trade|8|2|1|other|neutral|en||False
+ui_dialog_s__seq37_5d8j|I haven’t got enough coin.|У меня не хватит денег.|neutral|other|5|2|1|other|neutral|en||False
 skyrim_20331|Most of the city's residents live in the Wind District, which is the middle of the three.|Большинство горожан живет в Ветреном районе - он находится посередине.|none|drop|0|-100|4|drop|none|en||False
 t13813_s22606_0_henry_0_z720|So what about the debt then?|Так что насчет долга?|neutral|quest|6|2|2|quest|neutral|en||False
 skyrim_17755|We really must discuss the security here in Dragonsreach. Perhaps we could limit patrols in the city, and retain more guards here?|Нам очень нужно обсудить охрану Драконьего Предела. Может быть, урезать патрули в городе и перебросить больше стражи сюда?|neutral|other|5|2|3|other|neutral|en||False
@@ -4565,9 +4565,9 @@ poly_kozlik__jo_na_suchdo_T9dN|Aye, to Pisek at Suchdol fortress.|Да, Петр
 jind_henry_klik_rekni_jin_Sa7w|<click> Say Henry!|<щелк> Скажи: «Индро»!|none|drop|0|-100|4|drop|none|und||False
 t10193_s15733_0_korenarka__P9JP|You'll have to brew them. I had none left at home, but it's easy. Look in the herbarium. Everything is written down there - how to brew everything and where to find the herbs.|Тебе их, скорее всего, самому сделать придется, дома у меня уже ничего не осталось. Но там все просто. Посмотри в травнике, там все написано. И как их варить, и где травы искать.|none|drop|0|-100|3|drop|none|en||False
 1724141103741456384|Huhhh...|Фу-у-у-у…|none|drop|0|-100|3|drop|none|und||False
-deni_muz_suchd_tahni_s_ti_SZQQ|Piss off! You think I'm not hungry?|Отвали! Думаешь, я не голодный?|aggressive|farewell|1|1|4|farewell|aggressive|en||False
+deni_muz_suchd_tahni_s_ti_SZQQ|Piss off! You think I'm not hungry?|Отвали! Думаешь, я не голодный?|aggressive|other|5|1|4|farewell|aggressive|en||False
 ui_s_ptackem_seq17_ClAj|Young Lord Semine.|Молодого пана Семина.|none|drop|0|-100|2|drop|none|en||False
-skyrim_40762|Craven fool. This isn't over.|Бессмысленная трусость! Еще ничего не кончено.|none|drop|0|-100|1|threat|aggressive|en||False
+skyrim_40762|Craven fool. This isn't over.|Бессмысленная трусость! Еще ничего не кончено.|aggressive|threat|7|1|1|threat|aggressive|en||False
 skyrim_9598|I'm bored, Benor. Nobody wants to have any fun with me.|Мне скучно, Бенор. Никто не хочет со мной веселиться.|neutral|other|5|2|4|other|neutral|en||False
 kate_ptacek_to_je_ale_kra_sraz|What a silly idea!|Глупость какая!|aggressive|other|5|1|1|other|neutral|en||False
 t35573_s73791_0_p_johanka__MNNB|I think he's getting better. It looks like his fever's fallen.|Кажется, ему становится лучше. Лихорадка проходит.|none|drop|0|-100|1|drop|none|en||False
@@ -4603,7 +4603,7 @@ rozh_henry_pomoct_jak_kde_2azJ|Help? How?|Помочь? Как?|neutral|quest|6|
 skyrim_22882|Your mother seems to have taken to her seat quite well.|Твоя мать неплохо освоилась на новом месте, как я погляжу.|neutral|other|5|2|1|other|neutral|en||False
 t21874_s41910_0_henry_0_hmFm|I turned the screws on them. They'll leave you alone now.|Я их прижал. Они отстанут от тебя.|neutral|other|5|2|0|other|neutral|en||False
 t15046_s25357_4_ui|I destroyed the palisade gate.|Я уничтожил ворота частокола.|neutral|quest|6|2|3|quest|neutral|en||False
-obvi_henry_v_municaku_a_c_Gway|In the ammunition store? What would anyone be doing there?|На оружейном складе? А что там шарить-то?|neutral|quest|6|2|3|quest|neutral|en||False
+obvi_henry_v_municaku_a_c_Gway|In the ammunition store? What would anyone be doing there?|На оружейном складе? А что там шарить-то?|neutral|other|5|2|3|quest|neutral|en||False
 uvod_henry_vis_ja_uz_jsem_aujF|You know, I already went to see Emmeram about that sword.|Знаешь, я уже ходил к Имраму за этим мечом.|neutral|quest|6|2|4|quest|neutral|en||False
 skyrim_23965|Perfect. Melting this down will give me plenty of gold for those necklaces I started.|Превосходно. Я его расплавлю, и тогда мне точно хватит золота на начатые ожерелья.|none|drop|0|-100|0|drop|none|en||False
 t25541_s51903_2_oblehani_v_d7t9|Bollocks. There's not enough of us for that. And we can't starve them out either, they got more grub than we do… the poxy bastards! And then there's the hostages.|Чушь. Нас слишком мало. Да и осадой их не взять - у них там жратвы больше, чем у нас... Вот же паршивые ублюдки! Да и заложники у них.|neutral|other|5|2|1|other|neutral|en||False
@@ -4671,7 +4671,7 @@ bonk_zink_nez_michat_tohle_DF6o|Instead of mixing… this stuff?!|Чем сме�
 goss_gossip_ob_i_buh_aspo_Rttx|Even our Lord rested at the end of the week!|Даже Господь наш на седьмой день отдыхал!|neutral|other|5|2|0|other|neutral|en||False
 skyrim_33071|I'll wager it was Ulfric himself that started the rumor. Maybe he thought it would bolster recruitment.|Наверняка сам Ульфрик и распускает эти слухи. Может, думает, что так привлечет новых сторонников.|none|drop|0|-100|1|drop|none|en||False
 t19058_s35581_0_henry_4_xAT0|You throw me to those bastards and then look me in the eye like nothing happened!?|Ты бросил меня на расправу к этим ублюдкам и теперь смотришь мне в глаза, будто ничего не случилось!?|aggressive|other|5|1|4|other|aggressive|en||False
-t20924_s39844_2_henry_0_t903|I need to get some wine.|Мне нужно достать вина.|neutral|quest|6|2|4|other|neutral|en||False
+t20924_s39844_2_henry_0_t903|I need to get some wine.|Мне нужно достать вина.|neutral|other|5|2|4|other|neutral|en||False
 skyrim_15256|...the Emperor.|...императора.|none|drop|0|-100|0|drop|none|und||False
 lore_event_tab_co_by_byl__7ubH|I was paying my respects to my brother Oswald in Kuttenberg when I was called away on a case.|Я гостил у своего брата, Освальда, в Кутна-Горе, но меня вызвали по одному делу.|neutral|other|5|2|0|other|neutral|en||False
 skyrim_8584|Why am I fighting?|Зачем я дерусь?|neutral|other|5|2|4|other|neutral|en||False
@@ -4725,7 +4725,7 @@ slec_kristyna__treba_pomu_BpcP|Perhaps worldly powers will come to our aid once 
 ui_s_mluvcim_rekni_vic_2_12r1|What else do you have for me?|Есть еще что-нибудь для меня?|neutral|quest|6|2|3|quest|neutral|en||False
 1958788733300940804|The fuck you doin' with that?! Huh!|Ну куда ты с этим? Куда?|aggressive|other|5|1|3|other|aggressive|en||False
 skyrim_33703|No need to bother with giants right now. Just keep your distance.|Не стоит сейчас отвлекаться на великанов. Просто держись подальше.|neutral|other|5|2|1|other|neutral|en||False
-1949099728506052612|Leave before my husband sees you.|Проваливай, пока муж не увидел.|aggressive|farewell|1|1|4|threat|neutral|en||False
+1949099728506052612|Leave before my husband sees you.|Проваливай, пока муж не увидел.|aggressive|threat|7|1|4|threat|neutral|en||False
 bff__cert_zdra_cista_loz__HfSh|A damn sight less than you!|Безмерно меньше, чем от тебя!|aggressive|other|5|1|2|other|aggressive|en||False
 jind_hejtman_f_musite_vsi_7hZZ|Must you all talk about food? It's all I can think about right now. Ich habe voll Kohldampf, damn it!|Обязательно все говорят о еде? Это все, о чем я сейчас могу думать. Ich habe voll Kohldampf, курва!|neutral|other|5|2|3|other|neutral|en||False
 bedu_event_poc_tohle_neza_jsrI|I can't keep this quiet…|Такое не утаишь...|neutral|other|5|2|3|other|neutral|en||False
@@ -4761,7 +4761,7 @@ fina_aulitz_ted_spis_citi_FfgM|The only thing that torments me now is that I am 
 t34630_s71670_0_johanka_2_IUM2|That's a pity. But it's his gift and his decision.|Жаль. Но это ведь его дар, так что ему решать.|neutral|other|5|2|1|other|neutral|en||False
 t13502_s22010_0_henry_8_QOIt|He said you’re looking for heretics.|Он сообщил, что вы разыскиваете еретиков.|neutral|quest|6|2|3|quest|neutral|en||False
 t15090_s29646_1_ui|About Ginger again…|Я снова по поводу Рыжего…|none|drop|0|-100|3|drop|none|en||False
-1837457554338988032|And all the while, they mocked me... How can you do this to a fellow human being and still mock them?|И они насмехались надо мной… Как можно так поступить с живым человеком, а потом насмехаться?!|neutral|other|5|2|1|other|neutral|en||False
+1837457554338988032|And all the while, they mocked me... How can you do this to a fellow human being and still mock them?|И они насмехались надо мной… Как можно так поступить с живым человеком, а потом насмехаться?!|none|drop|0|-100|1|other|neutral|en||False
 zavi_opilec_za_no_jo_no_j_PM2Z|Yeah, yeah. Fine.|Ладно, ладно. Годится.|neutral|other|5|2|3|other|neutral|en||False
 skyrim_17514|Not if I get it first.|Нет, я первая.|neutral|other|5|2|0|other|neutral|en||False
 dial_zena_byla_prislo_mi__QN4S|I found it odd they were going somewhere at night. I overheard them mentioning a crossroads near Mesoles.|Я еще подивилась, куда они на ночь глядя собрались. Подслушала, что к развилке подле Межолез.|none|drop|0|-100|3|drop|none|en||False
@@ -4783,7 +4783,7 @@ temp_vazoun_ty_vsivej_par_cAeW|You lousy bastard!|Ах ты мразота!|aggr
 t23037_s44275_0_bernard____ZytB|Hmm… No, I'm sorry to say I haven't.|Хм-м… нет, к сожалению, у меня такого нет.|none|drop|0|-100|2|drop|none|en||False
 3118976885556690944|I need an in with Le Collectif.|Я хочу войти в «Ле коллектиф».|neutral|quest|6|2|1|quest|neutral|en||False
 ui_hrac_se_l_seq5_kFfw|Rescuing him from prison wasn't enough?|Мало ему, что его из темницы вызволили?|neutral|other|5|2|1|other|neutral|en||False
-2192529383956516864|OK, Gen Zero.|Окей, дедуля.|neutral|other|5|2|0|other|aggressive|it||False
+2192529383956516864|OK, Gen Zero.|Окей, дедуля.|aggressive|other|5|1|0|other|aggressive|it||False
 eich_henry_pokud_to_bude__X74c|I'd be happy to if I'm able. What is this about, Master?|Чем могу – помогу. А в чем проблемы?|friendly|quest|6|0|4|quest|friendly|en||False
 band_event_cri_panenkomar_4m8K|Thank you, Holy Mary! What a lucky fellow I am!|Спасибочки, Матерь Божья! Вот я везунчик!|friendly|gratitude|2|0|3|gratitude|friendly|en||False
 redi_reditel_t_jindro_del_aLiD|Henry! You're making a fool of yourself! Get out of the arena!|Индржих! Не строй из себя пугало огородное! Убирайся с арены!|aggressive|other|5|1|4|other|aggressive|en||False
@@ -4791,7 +4791,7 @@ uvod_malir_myslis_ze_jsem_6uyB|You think I haven’t tried that? But without the
 1856269497421078528|I do. But I also recall what we spoke of that day.|Конечно. А ещё я помню, о чём мы потом говорили.|neutral|other|5|2|3|other|neutral|en||False
 odev_spizovaci_to_urcite__xgFb|Aye, right. If you don't want to share, I'll take it myself!|Да, как же. Коли делиться не хочешь, то я сам заберу!|aggressive|threat|7|1|1|threat|aggressive|en||False
 mlad_mlada_pec_proto_ti_t_isyF|That's why I can't give you anything else as a reward right now. But believe me, I'll spread the word of how you helped us around the village.|Потому больше никакой награды дать я тебе не смогу. Но я всем селянам расскажу, как ты нас от беды спас.|friendly|other|5|0|1|drop|none|en||False
-menh_menhart_z_ale_co_z_t_XQXF|But you see for yourself what has of this bekommt. Verdammt!|Но ты сам фидеть, что из этого bekommt. Verdammt!|neutral|other|5|2|3|other|neutral|en||False
+menh_menhart_z_ale_co_z_t_XQXF|But you see for yourself what has of this bekommt. Verdammt!|Но ты сам фидеть, что из этого bekommt. Verdammt!|none|drop|0|-100|3|other|neutral|en||False
 1398199208052908032|Iris Tanner? S'posed to get you outta here.|Ирис Таннер? Я пришла тебя вытащить.|neutral|other|5|2|2|other|neutral|en||False
 deba_hanus_z_l_chapu_jind_3z5y|Henry, I realise you're not familiar with the business of arranged marriages among the nobility.|Индро, вижу тебе невдомек, как у шляхты браки меж семьями заключают.|none|drop|0|-100|4|drop|none|en||False
 1844402996923731968|Ugh… I'll be fine.|Ух, всё нормально.|neutral|other|5|2|1|other|neutral|en||False
@@ -4805,7 +4805,7 @@ skyrim_13633|Posh. I'm not paying for it. Put it on Bolli's account if you pleas
 t20057_s37668_1_hledani_ho_fquz|How should I know? I'm an honest innkeeper, not a man-at-arms! They could be meeting at another inn. They could be meeting in the woods by the light of the moon for all I know!|Откуда мне знать? Я корчмарь, а не воин. Может в другой корчме. Может в лесах под луной, мне они не докладывают!|none|drop|0|-100|4|drop|none|en||False
 3438779645913075712|Thermic control systems deactivated.|Система терморегулирования отключена.|none|drop|0|-100|0|drop|none|en||False
 brad_henry_pospes_budou_z_njqN|Hurry up, there's some fights to be fought! The whole tavern is waiting for you.|Давай побыстрее, нас поединки ждут! Вся корчма уже без тебя изнывает.|neutral|other|5|2|3|other|neutral|en||False
-skyrim_27587|Please, milady, it was only because he threatened me. He said he'd have me thrown in the prisons if I didn't give him what he wanted!|Прошу вас, госпожа, понимаете, он мне угрожал. Он сказал, что бросит меня в тюрьму, если я ему не дам то, чего он хочет!|neutral|other|5|2|4|other|friendly|en||False
+skyrim_27587|Please, milady, it was only because he threatened me. He said he'd have me thrown in the prisons if I didn't give him what he wanted!|Прошу вас, госпожа, понимаете, он мне угрожал. Он сказал, что бросит меня в тюрьму, если я ему не дам то, чего он хочет!|friendly|other|5|0|4|other|friendly|en||False
 zaty_henry_ja_tu_jdu_resi_3mAH|Calm down, I was sent from the Miskowitz smithy. I'm bringing horseshoes.|Да не разоряйся ты, меня кузнец с Мышковиц послал. Я подковы несу.|neutral|quest|6|2|0|quest|neutral|en||False
 henr_lichtenst_mozna_ale__q1Gd|No, Henry, I played and I lost. Now it's up to the rest of you.|Нет, Индро. Я сделал ставку – и проиграл. Дальше вам самим играть придется.|neutral|other|5|2|2|other|neutral|en||False
 1959005045402935300|Don't waste my time.|Не трать моё время.|aggressive|other|5|1|3|other|aggressive|en||False
@@ -4858,7 +4858,7 @@ t24941_s50242_0_henry_2_mScs|But why would you want to disappear? Nemoy isn't he
 star_semin_a_piva_je_dost_sUQA|Is there enough beer?|Что, пива у нас в достатке?|neutral|other|5|2|3|other|neutral|en||False
 t23771_s46516_5_kostkar_mu_HWVJ|Now I'm for the chop!|Ну, теперь-то мне конец!|neutral|other|5|2|0|other|neutral|en||False
 gree_pozdrav_m_guten_abend_APbV|Guten Abend!|Guten Abend!|none|drop|0|-100|0|drop|none|und||False
-krys_dlc3_mnic_sfgd_F6rP|Are you revelling in your success, brother Crispin?|Ну что, брат Криспин, доволен ты своим успехом?|friendly|other|5|0|1|other|aggressive|en||False
+krys_dlc3_mnic_sfgd_F6rP|Are you revelling in your success, brother Crispin?|Ну что, брат Криспин, доволен ты своим успехом?|neutral|other|5|2|1|other|aggressive|en||False
 cin__henry_uh_uff_uf_MyUY|Oof… ugh… oof.|Ох... уф!|none|drop|0|-100|2|drop|none|hy||False
 tibo_tibor_je_tam_nad_ska_zIKO|There is a nice clearing there. I will go ahead and wait for you. I will dig a hole while I wait.|Там красивая поляна будет. Я первым пойду, подожду тебя там. Заодно могилу вырою, э.|none|drop|0|-100|2|other|neutral|en||False
 henr_kurtizana_tak_co_to__UVrq|What are you trying to pull?!|Тогда что ты здес делаеш?!|aggressive|other|5|1|3|other|aggressive|en||False
@@ -4870,7 +4870,7 @@ hand_konsky_ha_musis_teda_qhn4|For a bit of coin, that is.|За маленкую
 skyrim_40142|A handful of soul gem shards, some finely-ground bone meal, a good bit of purified void salts...|Горсть осколков камней душ, немного костной муки мелкого помола, изрядную щепоть очищенных солей пустоты...|none|drop|0|-100|2|drop|none|en||False
 skyrim_49|Yeah, yeah, dog gets master, master gets cosmic axe, everyone's happy. Just get over here, mutt.|Да-да, у собаки есть хозяин, у хозяина есть колоссальный топор, все счастливы. Иди сюда, шавка.|aggressive|other|5|1|4|other|aggressive|en||False
 3270806557490868224|Mh. Questions without answers. About summed up my whole life there.|Хм. Вопросы без ответов. Буквально описание всей моей жизни.|neutral|other|5|2|4|other|neutral|en||False
-leka_henry_az_sezenu_dost_7cqB|Once I get enough coin for this daylight robbery.|Как только скоплю на это вымогательство.|neutral|other|5|2|1|other|aggressive|en||False
+leka_henry_az_sezenu_dost_7cqB|Once I get enough coin for this daylight robbery.|Как только скоплю на это вымогательство.|none|drop|0|-100|1|other|aggressive|en||False
 t7064_s9988_2_pytlaci_rumo_aTjh|No one really knows. They say he’s hiding in secret tunnels beneath the castle, but that’s all fairy tales. It’s been years. As I see it, he’s underground all right - six feet down and cold.|Никто на деле не знает. Говорят, он прячется в тайных подкопах под замком, но это все сказочки. Прошло уже много лет. По моему разумению, он давно уже не жилец - усоп и лежит себе в земле.|none|drop|0|-100|4|drop|none|en||False
 s_ti_henry_no_jo_no_jo_uv_HJvk|Yeah, yeah, I know… Let's see how the second round turns out!|Да, да, помню... Еше поглядим, как сложится второе состязание!|neutral|other|5|2|0|other|neutral|en||False
 3243160664403189760|Shiet, my ass'll fits 'em all the same.|Моей жопе в любой будет удобно.|none|drop|0|-100|3|drop|none|en||False
@@ -4881,7 +4881,7 @@ lore_event_tab_kazdou_chv_ym9H|Here and there. All over the place. Times are har
 mali_malir_tak_jednoduchy_S0qs|It’s not that simple. I want to try something out…|Не все так просто. Мне охота кое-что испробовать...|neutral|other|5|2|4|other|neutral|en||False
 v_la_lazebnice_to_bych_s__4g2b|I'd go with him twice if that's all it was!|Будь в этом дело, я б к нему бегом побежала!|neutral|other|5|2|4|other|neutral|en||False
 t32479_s66925_3_odvazlivci_ATN7|He who laughs last, laughs loudest! Hahaha!|Хорошо смеется тот, кто смеется последним! Ха-ха-ха!|aggressive|other|5|1|1|other|aggressive|en||False
-1908072368972505092|Go back to your own neighborhood.|Не шарься по нашему району.|aggressive|farewell|1|1|2|farewell|aggressive|en||False
+1908072368972505092|Go back to your own neighborhood.|Не шарься по нашему району.|aggressive|other|5|1|2|farewell|aggressive|en||False
 1877872788505346048|Anything else? Unusual behavior?|Что-нибудь необычное заметили?|neutral|quest|6|2|4|drop|none|en||False
 cene_cenek_a_kdyz_to_rozd_wRla|And if you get through that alive, come back here and we'll talk.|Коли жив останешься, возвращайся сюда, потолкуем.|neutral|farewell|1|2|1|drop|none|en||False
 1844360214955216896|No problem. Go get 'em, tiger.|Не за что. Жги дальше, жеребец.|friendly|other|5|0|2|other|friendly|en||False
@@ -4972,7 +4972,7 @@ t8656_s12744_2_adam_pachol_vmkq|So many? That's a whole company. But all of you 
 t12051_s19180_1_ui|Silver is always welcome.|Серебро всегда пригодится.|none|drop|0|-100|2|drop|none|en||False
 jind_henry_jeste_ze_se_to_1Ckn|… Thank God my mother didn't live to see this…|...Слава Богу, хоть мать не дожила увидеть...|none|drop|0|-100|3|drop|none|en||False
 s_ko_kozlik_jsem_moc_mrst_Meei|Thanks for asking. Those fuckers were no match for me. I got a few, I reckon they won't be walking it off. Heheh!|Спасибо, что спросил. Я этим ублюдкам не по зубам. Нескольких положил, своими ногами точно не уйдут. Хе-хе!|neutral|other|5|2|3|gratitude|neutral|en||False
-jan__jan_ze_su_a_az_vsech_uK9q|Once you arrange everything, let's meet at the Inn by the Oak outside of Kuttenberg. I'll not risk my neck anymore on these roads.|Когда все уладишь, найди меня на постоялом дворе «Под дубом» возле Кутна-Горы. Я больше на дороге головой рисковать не хочу.|neutral|farewell|1|2|4|drop|none|en||False
+jan__jan_ze_su_a_az_vsech_uK9q|Once you arrange everything, let's meet at the Inn by the Oak outside of Kuttenberg. I'll not risk my neck anymore on these roads.|Когда все уладишь, найди меня на постоялом дворе «Под дубом» возле Кутна-Горы. Я больше на дороге головой рисковать не хочу.|neutral|other|5|2|4|drop|none|en||False
 skyrim_27094|All it takes is one taste, and the effects are quite immediate. The Emperor will be serving Sithis before he even knows he's dead.|Хватит одной ложечки, смерть наступит почти мгновенно. Император будет служить Ситису прежде, чем поймет, что умер.|none|drop|0|-100|0|drop|none|en||False
 1912542714396155908|Hop to it.|А теперь беги.|none|drop|0|-100|4|drop|none|en||False
 1815567314731573248|V... That last letter I got was a bomb. Security got to it first, of course, but... Ehh, you see what I'm dealing with?|Ви… В очередном послании была бомба. Охрана обезвредила, но… Теперь понимаешь, насколько всё серьёзно?|none|drop|0|-100|1|drop|none|en||False

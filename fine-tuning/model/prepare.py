@@ -49,22 +49,25 @@ audit_files = sorted(
 for p in audit_files:
     df_a = read(p)
     has_int = "fix_intent" in df_a.columns
+    overwrite = p.parent == BASE_DIR
     for r in df_a.itertuples():
         v = str(r.fix_intent).strip() if has_int else ""
         s = str(r.fix_sent).strip()
         if not v and not s:
             continue
         d = gold.setdefault(r.sub_id, {})
-        if v == "ok" and r.intent in INTENTS:
-            d["gold_intent"] = r.intent
-        elif v in INTENTS:
-            d["gold_intent"] = v
+        if overwrite or "gold_intent" not in d:
+            if v == "ok" and r.intent in INTENTS:
+                d["gold_intent"] = r.intent
+            elif v in INTENTS:
+                d["gold_intent"] = v
         if d.get("gold_intent") == "drop":
             d["gold_sent"] = "none"
-        elif s == "ok" and (r.sentiment in SENTS or r.sentiment == "none"):
-            d["gold_sent"] = r.sentiment
-        elif s in SENTS or s == "none":
-            d["gold_sent"] = s
+        elif overwrite or "gold_sent" not in d:
+            if s == "ok" and (r.sentiment in SENTS or r.sentiment == "none"):
+                d["gold_sent"] = r.sentiment
+            elif s in SENTS or s == "none":
+                d["gold_sent"] = s
 
 g = pd.DataFrame([{"sub_id": k, **v} for k, v in gold.items() if v])
 if len(g):

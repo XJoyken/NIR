@@ -1,4 +1,4 @@
-import os, re, copy, time, pickle
+import os, re, copy, time, pickle, sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -14,12 +14,35 @@ from sklearn.linear_model import LogisticRegression
 import compress_fasttext
 from gensim.models import FastText
 
-def main(version="v1", csv_path="code/gold-ds.csv"):
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from version_utils import get_next_version, normalize_version, save_model_version
+
+def main(version="auto", csv_path=None, epochs=10, subset=None, skip_grid=False):
+    if version is None or str(version).strip().lower() in ("auto", "next", ""):
+        version = get_next_version()
+    else:
+        version = normalize_version(version)
+
+    if csv_path is None:
+        csv_path = SCRIPT_DIR / "gold-ds.csv"
+    else:
+        csv_path = Path(csv_path)
+        if not csv_path.exists() and (SCRIPT_DIR / csv_path.name).exists():
+            csv_path = SCRIPT_DIR / csv_path.name
+
     SEP = "|"
     TEXT_COL = "russian"
-    FT_PATH = "code/geowac_small.bin"
-    if not os.path.exists(FT_PATH):
-        FT_PATH = "geowac_small.bin"
+    FT_PATH = SCRIPT_DIR / "geowac_small.bin"
+    if not FT_PATH.exists():
+        FT_PATH = Path("geowac_small.bin")
+    if not FT_PATH.exists():
+        print(f"Downloading FastText model to {FT_PATH}...")
+        import urllib.request
+        FT_URL = "https://github.com/avidale/compress-fasttext/releases/download/gensim-4-draft/geowac_tokens_sg_300_5_2020-100K-20K-100.bin"
+        urllib.request.urlretrieve(FT_URL, str(FT_PATH))
 
     device = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
     print(f"=== Starting NIR Classification Training ({version}) on {device} ===")
@@ -27,6 +50,9 @@ def main(version="v1", csv_path="code/gold-ds.csv"):
 
     df = pd.read_csv(csv_path, sep=SEP, low_memory=False)
     df = df.dropna(subset=[TEXT_COL, "intent_pred", "sentiment_pred"]).reset_index(drop=True)
+    if subset is not None and subset < len(df):
+        print(f"Subsetting dataset to {subset:,} rows for fast verification run")
+        df = df.sample(subset, random_state=42).reset_index(drop=True)
 
     intent2id = {n: i for i, n in enumerate(sorted(df.intent_pred.unique()))}
     sent2id   = {n: i for i, n in enumerate(sorted(df.sentiment_pred.unique()))}
@@ -48,7 +74,7 @@ def main(version="v1", csv_path="code/gold-ds.csv"):
 
     # FastText
     print(f"\nLoading FastText vectors from {FT_PATH}...")
-    wv = compress_fasttext.models.CompressedFastTextKeyedVectors.load(FT_PATH)
+    wv = compress_fasttext.models.CompressedFastTextKeyedVectors.load(str(FT_PATH))
     EMB_DIM = wv.vector_size
 
     def tokenize(s):
@@ -171,6 +197,8 @@ def main(version="v1", csv_path="code/gold-ds.csv"):
                 il, sl = model(x.to(device), L)
                 pi += il.argmax(1).cpu().tolist(); ps += sl.argmax(1).cpu().tolist()
                 ti += yi.tolist(); ts += ys.tolist()
+        if not ti:
+            return 0.0, 0.0
         f_i = f1_score(ti, pi, average="macro", zero_division=0)
         f_s = f1_score(ts, ps, average="macro", zero_division=0)
         return f_i, f_s
@@ -214,29 +242,32 @@ def main(version="v1", csv_path="code/gold-ds.csv"):
         return best
 
     # Variant exploration on 50k / 20k subset
-    print("\n=== Running Architectural Variants Grid (50k train / 20k val, 8 epochs) ===")
-    sub_train = train_df.sample(min(50_000, len(train_df)), random_state=0)
-    sub_val = val_df.sample(min(20_000, len(val_df)), random_state=0)
     grid_rows = []
-    for variant in ["random", "ready_frozen", "ready_ft", "own_frozen", "own_ft"]:
-        for encoder in ["lstm", "cnn"]:
-            t0 = time.time()
-            r = run_training(variant, encoder, 0, epochs=8, batch_size=256, train_data=sub_train, val_data=sub_val, verbose=False)
-            dt = time.time() - t0
-            grid_rows.append({
-                "variant": variant,
-                "encoder": encoder,
-                "intent_f1": round(r["intent_f1"], 4),
-                "sent_f1": round(r["sent_f1"], 4),
-                "epoch": r["epoch"],
-                "time_sec": round(dt, 1)
-            })
-            print(f"{variant:13s} {encoder:4s} | intent F1: {r['intent_f1']:.4f} | sent F1: {r['sent_f1']:.4f} | best epoch: {r['epoch']} | {dt:.1f}s")
+    if not skip_grid:
+        print("\n=== Running Architectural Variants Grid (50k train / 20k val, 8 epochs) ===")
+        sub_train = train_df.sample(min(50_000, len(train_df)), random_state=0)
+        sub_val = val_df.sample(min(20_000, len(val_df)), random_state=0)
+        for variant in ["random", "ready_frozen", "ready_ft", "own_frozen", "own_ft"]:
+            for encoder in ["lstm", "cnn"]:
+                t0 = time.time()
+                r = run_training(variant, encoder, 0, epochs=8, batch_size=256, train_data=sub_train, val_data=sub_val, verbose=False)
+                dt = time.time() - t0
+                grid_rows.append({
+                    "variant": variant,
+                    "encoder": encoder,
+                    "intent_f1": round(r["intent_f1"], 4),
+                    "sent_f1": round(r["sent_f1"], 4),
+                    "epoch": r["epoch"],
+                    "time_sec": round(dt, 1)
+                })
+                print(f"{variant:13s} {encoder:4s} | intent F1: {r['intent_f1']:.4f} | sent F1: {r['sent_f1']:.4f} | best epoch: {r['epoch']} | {dt:.1f}s")
+    else:
+        print("\n=== Skipping Architectural Variants Grid (--skip-grid) ===")
 
     # Full Model Training
-    print("\n=== Training Full Model (ready_ft + Bi-LSTM, 10 epochs, Full Data) ===")
+    print(f"\n=== Training Full Model (ready_ft + Bi-LSTM, {epochs} epochs, Full Data) ===")
     t0 = time.time()
-    full = run_training("ready_ft", "lstm", 0, epochs=10, batch_size=256, verbose=True)
+    full = run_training("ready_ft", "lstm", 0, epochs=epochs, batch_size=256, verbose=True)
     full_train_time = time.time() - t0
     print(f"Full training finished in {full_train_time:.1f}s | Best epoch: {full['epoch']}")
 
@@ -295,19 +326,18 @@ def main(version="v1", csv_path="code/gold-ds.csv"):
     print(f"With <unk>    -> Intent F1: {f_i_unk:.4f} | Sent F1: {f_s_unk:.4f}")
     print(f"Without <unk> -> Intent F1: {f_i_nounk:.4f} | Sent F1: {f_s_nounk:.4f}")
 
-    # Save artifacts
-    model_save_path = "code/npc_model.pt"
-    meta_save_path = "code/npc_meta.pkl"
-    torch.save(full["model"].state_dict(), model_save_path)
-    with open(meta_save_path, "wb") as f:
-        pickle.dump({"vocab": full["vocab"], "intent2id": intent2id, "sent2id": sent2id}, f)
+    # Save artifacts strictly into versioned folder (no root copy)
+    meta_dict = {"vocab": full["vocab"], "intent2id": intent2id, "sent2id": sent2id}
+    saved_ver, model_save_path, meta_save_path = save_model_version(
+        full["model"], meta_dict, version=version, keep_root_alias=False
+    )
     print(f"\nSaved model weights to {model_save_path}")
     print(f"Saved metadata to {meta_save_path}")
 
     # Compile result bundle
     results = {
         "version": version,
-        "dataset_path": csv_path,
+        "dataset_path": str(csv_path),
         "total_rows": len(df),
         "train_rows": len(train_df),
         "val_rows": len(val_df),
@@ -330,7 +360,9 @@ def main(version="v1", csv_path="code/gold-ds.csv"):
         }
     }
 
-    out_json = f"code/versions/results_{version}.json"
+    out_dir = SCRIPT_DIR / "versions"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_json = out_dir / f"results_{version}.json"
     with open(out_json, "w", encoding="utf-8") as f:
         import json
         json.dump(results, f, indent=2, ensure_ascii=False)
@@ -338,8 +370,58 @@ def main(version="v1", csv_path="code/gold-ds.csv"):
     return results
 
 if __name__ == "__main__":
-    import sys
-    ver = sys.argv[1] if len(sys.argv) > 1 else "v1"
-    path = sys.argv[2] if len(sys.argv) > 2 else "code/gold-ds.csv"
-    main(ver, path)
+    import argparse
+    parser = argparse.ArgumentParser(description="Run NIR dialogue classification training experiment")
+    parser.add_argument(
+        "pos_version",
+        nargs="?",
+        default=None,
+        help="Optional positional target version (e.g. 3, v3). Overridden by -v/--version if provided."
+    )
+    parser.add_argument(
+        "pos_csv",
+        nargs="?",
+        default=None,
+        help="Optional positional path to gold dataset CSV. Overridden by --csv if provided."
+    )
+    parser.add_argument(
+        "-v", "--version",
+        default=None,
+        help="Target version to save (e.g. 'auto' for next number, or 3, v3). Default is auto (+1 from max existing)."
+    )
+    parser.add_argument(
+        "--csv",
+        default=None,
+        help="Path to training gold dataset CSV."
+    )
+    parser.add_argument(
+        "--epochs",
+        type=int,
+        default=10,
+        help="Number of epochs for full model training (default: 10)."
+    )
+    parser.add_argument(
+        "--subset",
+        type=int,
+        default=None,
+        help="Subsample dataset to N rows for fast verification/testing."
+    )
+    parser.add_argument(
+        "--skip-grid",
+        action="store_true",
+        help="Skip the 10-configuration architectural grid search and proceed directly to full model training."
+    )
+
+    args = parser.parse_args()
+    target_version = args.version or args.pos_version or "auto"
+    target_csv = args.csv or args.pos_csv
+    main(
+        version=target_version,
+        csv_path=target_csv,
+        epochs=args.epochs,
+        subset=args.subset,
+        skip_grid=args.skip_grid
+    )
+
+
 

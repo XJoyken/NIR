@@ -85,7 +85,7 @@ Evaluating both versions on their respective holdout validation sets demonstrate
 ## 3. Detailed Class-by-Class Performance (v2 Full Validation Split: `20,699` rows)
 
 ### 3.1 Intent Classification (8 classes)
-Evaluated at Best Epoch 4 (`code/npc_model.pt`):
+Evaluated at Best Epoch 4 (`code/model-versions/v2/npc_model.pt`):
 
 | Class | Precision (v2) | Recall (v2) | F1-Score (v2) | F1 Delta vs. v1 | Support | Key Improvements & Analysis |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -144,7 +144,7 @@ The model's resilience to OOV words improved significantly in v2 (with `<unk>` I
 * `code/gold-ds.csv`: Active v2 cleaned dialogue dataset (`103,494` lines, `sep='|'`).
 * `code/clean-ds.ipynb`: Fully executable data preparation and profiling notebook.
 * `code/fasttext_experiment.ipynb`: Updated classification notebook configured to load `gold-ds.csv` with safe non-interactive handlers.
-* `code/npc_model.pt`: Serialized PyTorch state dict for the trained v2 `MultiHeadTextModel` (Bi-LSTM, `8` intent heads, `3` sentiment heads).
-* `code/npc_meta.pkl`: Serialized metadata dictionary containing vocabulary mapping (`len=22,481`), `intent2id` (8 classes), and `sent2id` (3 classes).
+* `code/model-versions/v2/npc_model.pt`: Serialized PyTorch state dict for the trained v2 `MultiHeadTextModel` (Bi-LSTM, `8` intent heads, `3` sentiment heads).
+* `code/model-versions/v2/npc_meta.pkl`: Serialized metadata dictionary containing vocabulary mapping (`len=22,481`), `intent2id` (8 classes), and `sent2id` (3 classes).
 * `code/versions/results_v2.json`: Machine-readable results and classification reports for v2.
 

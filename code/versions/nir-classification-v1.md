@@ -86,7 +86,7 @@ Benchmarked across 5 embedding strategies and 2 encoder backbones on RTX 3080:
 ## 3. Detailed Class-by-Class Performance (v1 Full Validation Split: `23,693` rows)
 
 ### 3.1 Intent Classification (8 classes)
-Evaluated at Best Epoch 4 (Checkpoint weights stored in `code/npc_model.pt`):
+Evaluated at Best Epoch 4 (Checkpoint weights stored in `code/model-versions/v1/npc_model.pt`):
 
 | Class | Precision | Recall | F1-Score | Support (Count) | Assessment |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -143,7 +143,7 @@ Even with unknown words, the subword / contextual embeddings in Bi-LSTM preserve
 
 * `code/gold-ds.csv`: Filtered dialogue dataset (`118,463` lines, `sep='|'`).
 * `code/clean-ds.ipynb`: Cleaning and distribution profiling notebook.
-* `code/npc_model.pt`: Serialized PyTorch state dict for `MultiHeadTextModel` (Bi-LSTM, `8` intent heads, `3` sentiment heads).
-* `code/npc_meta.pkl`: Serialized metadata dictionary containing vocabulary mapping (`len=24,556`), `intent2id` (8 classes), and `sent2id` (3 classes).
+* `code/model-versions/v1/npc_model.pt`: Serialized PyTorch state dict for `MultiHeadTextModel` (Bi-LSTM, `8` intent heads, `3` sentiment heads).
+* `code/model-versions/v1/npc_meta.pkl`: Serialized metadata dictionary containing vocabulary mapping (`len=24,556`), `intent2id` (8 classes), and `sent2id` (3 classes).
 * `code/versions/results_v1.json`: Machine-readable results and classification reports.
 

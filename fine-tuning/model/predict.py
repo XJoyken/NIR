@@ -1,12 +1,8 @@
 import argparse
 
-import numpy as np
-import pandas as pd
-import torch
+from common import *
 from sklearn.metrics import classification_report, f1_score
 from transformers import AutoTokenizer
-
-from common import *
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--tag", default="xlmr")
@@ -28,17 +24,17 @@ Ui = np.zeros((len(unl), len(INTENTS)), np.float32)
 Us = np.zeros((len(unl), len(SENTS)), np.float32)
 
 for f in folds:
-    model = MT(pretrained=False).to("cuda")
-    model.load_state_dict(torch.load(Path(__file__).parent / f"models/{args.tag}_fold{f}.pt"))
-    a, b = predict(model, ids_t, pad)
+    model = MT(pretrained=False).to(DEVICE)
+    model.load_state_dict(torch.load(Path(__file__).parent / f"models/{args.tag}_fold{f}.pt", map_location="cpu"))
+    a, b = predict(model, ids_t, pad, device=DEVICE)
     Ti += a / len(folds)
     Ts += b / len(folds)
-    a, b = predict(model, ids_u, pad)
+    a, b = predict(model, ids_u, pad, device=DEVICE)
     Ui += a / len(folds)
     Us += b / len(folds)
     print(f"fold {f} готов")
     del model
-    torch.cuda.empty_cache()
+    empty_cache(DEVICE)
 
 
 def finalize(df, Pi, Ps, thr):

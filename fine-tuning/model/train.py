@@ -2,13 +2,9 @@ import argparse
 import os
 import time
 
-import numpy as np
-import torch
-import torch.nn as nn
+from common import *
 from sklearn.metrics import classification_report, f1_score
 from transformers import AutoTokenizer, get_linear_schedule_with_warmup
-
-from common import *
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--epochs", type=int, default=5)
@@ -21,8 +17,9 @@ ap.add_argument("--seed", type=int, default=42)
 ap.add_argument("--tag", default="xlmr")
 args = ap.parse_args()
 
-dev = "cuda"
-os.makedirs("models", exist_ok=True)
+dev = DEVICE
+print(f"device: {dev}")
+os.makedirs(Path(__file__).parent / "models", exist_ok=True)
 tv = encode(clean_text(read(Path(__file__).parent / "trainval_clean.csv")))
 tok = AutoTokenizer.from_pretrained(MODEL_NAME)
 pad = tok.pad_token_id
@@ -68,7 +65,7 @@ for f in [int(x) for x in args.folds.split(",")]:
         for s in range(0, len(perm), args.bs):
             b = perm[s:s + args.bs]
             x, att, yib, ysb = collate([(ids[i], yi[i], ys[i]) for i in b], pad)
-            with torch.autocast("cuda", dtype=torch.bfloat16):
+            with torch.autocast(device_type=dev, dtype=torch.bfloat16):
                 li, ls = model(x.to(dev), att.to(dev))
             loss = loss_i(li.float(), yib.to(dev))
             m = ysb != -100                           # sentiment только там, где он определён
@@ -80,7 +77,7 @@ for f in [int(x) for x in args.folds.split(",")]:
             sched.step()
             opt.zero_grad(set_to_none=True)
 
-        Pi, Ps = predict(model, [ids[i] for i in va], pad)
+        Pi, Ps = predict(model, [ids[i] for i in va], pad, device=dev)
         ev = ~rule[va]
         f_i = f1_score(yi[va][ev], Pi[ev].argmax(1), average="macro")
         ms = ev & (ys[va] >= 0)
@@ -95,7 +92,7 @@ for f in [int(x) for x in args.folds.split(",")]:
     OOF_I[va], OOF_S[va] = best_P
     done[va] = True
     del model, opt, best_state
-    torch.cuda.empty_cache()
+    empty_cache(dev)
 
 np.save(Path(__file__).parent / f"oof_{args.tag}_int.npy", OOF_I)
 np.save(Path(__file__).parent / f"oof_{args.tag}_sent.npy", OOF_S)

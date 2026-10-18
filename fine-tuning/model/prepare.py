@@ -1,12 +1,17 @@
 import os
+import re
 from pathlib import Path
 import pandas as pd
 
 from common import *
-print(Path(__file__).parent.parent / 'notebooks' / 'audit_intent.csv')
-tv = clean_text(read(Path(__file__).parent.parent / 'notebooks' / "trainval.csv"))
-test = clean_text(read(Path(__file__).parent.parent / 'notebooks' / "test_holdout.csv"))
-unl = clean_text(read(Path().cwd() / 'subs' / 'subs_clean_copy.csv'))
+
+BASE_DIR = Path(__file__).parent
+NB_DIR = BASE_DIR.parent / 'notebooks'
+ROOT_DIR = BASE_DIR.parent.parent
+
+tv = clean_text(read(NB_DIR / "trainval.csv"))
+test = clean_text(read(NB_DIR / "test_holdout.csv"))
+unl = clean_text(read(ROOT_DIR / 'subs' / 'subs_clean_copy.csv'))
 
 assert tv.sub_id.is_unique, "sub_id в trainval не уникален"
 
@@ -14,23 +19,49 @@ tv["orig_intent"] = tv["intent"]
 tv["orig_sentiment"] = tv["sentiment"]
 
 gold = {}
-if os.path.exists(Path(__file__).parent.parent / 'notebooks' / "audit_intent.csv"):
-    for r in read(Path(__file__).parent.parent / 'notebooks' / "audit_intent.csv").itertuples():
-        v, s = str(r.fix_intent).strip(), str(r.fix_sent).strip()
+gold_path = BASE_DIR / "gold.csv"
+if gold_path.exists():
+    for r in read(gold_path).itertuples():
         d = gold.setdefault(r.sub_id, {})
-        if v == "ok":
+        gi = str(getattr(r, "gold_intent", "")).strip()
+        gs = str(getattr(r, "gold_sent", "")).strip()
+        if gi in INTENTS:
+            d["gold_intent"] = gi
+        if gs in SENTS or gs == "none":
+            d["gold_sent"] = gs
+
+
+def _wave_key(p: Path):
+    m = re.search(r"audit(\d+)_", p.name)
+    wave = int(m.group(1)) if m else 1
+    is_sent = 1 if p.name.endswith("_sent.csv") else 0
+    return (wave, is_sent, str(p))
+
+
+audit_files = sorted(
+    list(NB_DIR.glob("audit*_intent.csv"))
+    + list(NB_DIR.glob("audit*_sent.csv"))
+    + list(BASE_DIR.glob("audit*_intent.csv"))
+    + list(BASE_DIR.glob("audit*_sent.csv")),
+    key=_wave_key,
+)
+
+for p in audit_files:
+    df_a = read(p)
+    has_int = "fix_intent" in df_a.columns
+    for r in df_a.itertuples():
+        v = str(r.fix_intent).strip() if has_int else ""
+        s = str(r.fix_sent).strip()
+        if not v and not s:
+            continue
+        d = gold.setdefault(r.sub_id, {})
+        if v == "ok" and r.intent in INTENTS:
             d["gold_intent"] = r.intent
         elif v in INTENTS:
             d["gold_intent"] = v
-        if s in SENTS or s == "none":
-            d["gold_sent"] = s
-if os.path.exists(Path(__file__).parent.parent / 'notebooks' / "audit_sent.csv"):
-    for r in read(Path(__file__).parent.parent / 'notebooks' / "audit_sent.csv").itertuples():
-        s = str(r.fix_sent).strip()
-        d = gold.setdefault(r.sub_id, {})
-        if s == "ok":
+        if s == "ok" and (r.sentiment in SENTS or r.sentiment == "none"):
             d["gold_sent"] = r.sentiment
-        elif s in SENTS:
+        elif s in SENTS or s == "none":
             d["gold_sent"] = s
 
 g = pd.DataFrame([{"sub_id": k, **v} for k, v in gold.items() if v])
@@ -41,8 +72,9 @@ if len(g):
             g[c] = ""
         g[c] = g[c].fillna("")
     g.loc[g.gold_intent == "drop", "gold_sent"] = "none"
+    g.loc[(g.gold_intent != "") & (g.gold_intent != "drop") & (g.gold_sent == "none"), "gold_sent"] = ""
     g = g.merge(tv[["sub_id", "english", "russian", "orig_intent", "orig_sentiment"]], on="sub_id")
-    g.to_csv(Path(__file__).parent / "gold.csv", sep=SEP, index=False)
+    g.to_csv(gold_path, sep=SEP, index=False)
     print(f"gold: {len(g)} строк | intent: {(g.gold_intent != '').sum()} | sentiment: {(g.gold_sent != '').sum()}")
 
     gi = tv.sub_id.map(g.set_index("sub_id").gold_intent).fillna("")

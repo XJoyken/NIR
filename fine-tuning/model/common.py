@@ -1,13 +1,18 @@
 """Общий код: метки, правила для очевидного drop, модель, токенизация, предсказание."""
 import os
 import re
+from pathlib import Path
+
+_HF_CACHE = Path(__file__).parent.parent.parent / ".hf_cache"
+os.environ.setdefault("HF_HOME", str(_HF_CACHE))
+if (_HF_CACHE / "hub" / "models--xlm-roberta-base").exists():
+    os.environ.setdefault("HF_HUB_OFFLINE", "1")
 
 import numpy as np
 import pandas as pd
 import torch
 import torch.nn as nn
 from transformers import AutoConfig, AutoModel
-from pathlib import Path
 
 SEP = "|"
 INTENTS = ["drop", "farewell", "gratitude", "greeting", "lore", "other", "quest", "threat", "trade"]
@@ -16,6 +21,24 @@ I2ID = {k: i for i, k in enumerate(INTENTS)}
 S2ID = {k: i for i, k in enumerate(SENTS)}
 MODEL_NAME = "xlm-roberta-base"
 MAX_LEN = 128
+
+
+def get_device():
+    if torch.cuda.is_available():
+        return "cuda"
+    if hasattr(torch.backends, "mps") and torch.backends.mps.is_available():
+        return "mps"
+    return "cpu"
+
+
+DEVICE = get_device()
+
+
+def empty_cache(device=DEVICE):
+    if device == "cuda":
+        torch.cuda.empty_cache()
+    elif device == "mps" and hasattr(torch, "mps"):
+        torch.mps.empty_cache()
 
 
 def read(path):
@@ -45,11 +68,14 @@ def residual(s):
     return re.sub(r"\s+", " ", s).strip(" .,!?…-—–\"'«»")
 
 _LID_PATH = Path(__file__).parent / "lid.176.bin"
+_LID_URL = "https://dl.fbaipublicfiles.com/fasttext/supervised-models/lid.176.bin"
 def _lid(path=_LID_PATH):
     global _LID
     if _LID is None:
         if not os.path.exists(path):
-            raise FileNotFoundError(f"Нет {path}")
+            import urllib.request
+            print(f"Скачиваю {path.name} из {_LID_URL}...")
+            urllib.request.urlretrieve(_LID_URL, str(path))
         import fasttext
         _LID = fasttext.load_model(str(path))
     return _LID
@@ -125,7 +151,7 @@ def collate(batch, pad_id):
 
 
 @torch.no_grad()
-def predict(model, ids_list, pad_id, bs=256, device="cuda"):
+def predict(model, ids_list, pad_id, bs=256, device=DEVICE):
     model.eval()
     order = np.argsort([len(x) for x in ids_list])
     Pi = np.zeros((len(ids_list), len(INTENTS)), np.float32)
@@ -133,7 +159,7 @@ def predict(model, ids_list, pad_id, bs=256, device="cuda"):
     for s in range(0, len(order), bs):
         idx = order[s:s + bs]
         ids, att, _, _ = collate([(ids_list[i], 0, 0) for i in idx], pad_id)
-        with torch.autocast("cuda", dtype=torch.bfloat16):
+        with torch.autocast(device_type=device, dtype=torch.bfloat16):
             li, ls = model(ids.to(device), att.to(device))
         Pi[idx] = torch.softmax(li.float(), -1).cpu().numpy()
         Ps[idx] = torch.softmax(ls.float(), -1).cpu().numpy()

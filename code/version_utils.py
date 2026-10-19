@@ -24,12 +24,31 @@ def get_model_versions_dir() -> Path:
     return d
 
 
-def list_available_versions(only_valid: bool = True) -> List[int]:
+def normalize_lang(lang: Optional[str]) -> str:
+    """
+    Normalizes a language identifier to canonical 'ru' or 'en'.
+    Accepts: 'ru', 'en', 'russian', 'english', 'rus', 'eng' (case-insensitive).
+    Defaults to 'ru' if lang is None or empty.
+    """
+    if lang is None:
+        return "ru"
+    s = str(lang).strip().lower()
+    if s in ("", "ru", "russian", "rus"):
+        return "ru"
+    if s in ("en", "english", "eng"):
+        return "en"
+    raise ValueError(f"Unsupported language '{lang}'. Supported languages are 'ru' and 'en'.")
+
+
+def list_available_versions(only_valid: bool = True, lang: Optional[str] = "ru") -> List[int]:
     """
     Scans model-versions/ and returns a sorted list of integer version numbers.
     E.g. if v1 and v2 exist, returns [1, 2].
-    
-    If only_valid is True, requires both npc_model.pt and npc_meta.pkl to exist.
+
+    If only_valid is True:
+      - If lang is specified (e.g. 'ru' or 'en'), requires nir_model_{lang}.pt and nir_meta_{lang}.pkl to exist.
+        (For 'ru', legacy npc_model.pt and npc_meta.pkl are accepted as fallback).
+      - If lang is None, returns versions that have at least one valid language model.
     """
     vdir = get_model_versions_dir()
     versions = []
@@ -38,20 +57,36 @@ def list_available_versions(only_valid: bool = True) -> List[int]:
             if entry.is_dir():
                 m = re.match(r"^v(\d+)$", entry.name, re.IGNORECASE)
                 if m:
-                    if only_valid:
-                        if (entry / "npc_model.pt").exists() and (entry / "npc_meta.pkl").exists():
-                            versions.append(int(m.group(1)))
+                    ver_num = int(m.group(1))
+                    if not only_valid:
+                        versions.append(ver_num)
+                        continue
+
+                    if lang is not None:
+                        l = normalize_lang(lang)
+                        has_nir = (entry / f"nir_model_{l}.pt").exists() and (entry / f"nir_meta_{l}.pkl").exists()
+                        has_legacy_ru = (l == "ru") and (entry / "npc_model.pt").exists() and (entry / "npc_meta.pkl").exists()
+                        if has_nir or has_legacy_ru:
+                            versions.append(ver_num)
                     else:
-                        versions.append(int(m.group(1)))
+                        has_ru = (entry / "nir_model_ru.pt").exists() and (entry / "nir_meta_ru.pkl").exists()
+                        has_en = (entry / "nir_model_en.pt").exists() and (entry / "nir_meta_en.pkl").exists()
+                        has_legacy = (entry / "npc_model.pt").exists() and (entry / "npc_meta.pkl").exists()
+                        if has_ru or has_en or has_legacy:
+                            versions.append(ver_num)
     return sorted(versions)
 
 
-def get_latest_version() -> str:
+def get_latest_version(lang: Optional[str] = "ru") -> str:
     """
-    Returns the latest available valid version string (e.g. 'v2').
+    Returns the latest available valid version string (e.g. 'v2') for the given language.
     Raises FileNotFoundError if no valid version folders exist.
     """
-    versions = list_available_versions(only_valid=True)
+    lang_norm = normalize_lang(lang) if lang is not None else None
+    versions = list_available_versions(only_valid=True, lang=lang_norm)
+    if not versions:
+        # Fallback to any valid version
+        versions = list_available_versions(only_valid=True, lang=None)
     if not versions:
         raise FileNotFoundError(f"No valid model versions found in {get_model_versions_dir()}")
     return f"v{max(versions)}"
@@ -69,31 +104,33 @@ def get_next_version() -> str:
     return f"v{max(versions) + 1}"
 
 
-def normalize_version(version_arg: Optional[Any]) -> str:
+def normalize_version(version_arg: Optional[Any], default_lang: Optional[str] = "ru") -> str:
     """
     Normalizes a version argument (e.g. 1, '1', 'v1', 'V1', 'version 1', None, 'latest', 'auto',
     or a path string/Path like 'model-versions/v2' or legacy 'code/npc_model.pt')
     into a canonical version string like 'v1', 'v2', etc.
     """
+    norm_lang = normalize_lang(default_lang) if default_lang is not None else "ru"
     if version_arg is None:
-        return get_latest_version()
+        return get_latest_version(lang=norm_lang)
 
     s = str(version_arg).strip().strip("/\\")
     s_clean = s.lower().replace("\\", "/")
 
     if s_clean in ("", "latest", "default"):
-        return get_latest_version()
+        return get_latest_version(lang=norm_lang)
 
     if s_clean in ("auto", "next"):
         return get_next_version()
 
-    # Legacy root weights/metadata references resolve directly to latest version
-    if s_clean.endswith("npc_model.pt") or s_clean.endswith("npc_meta.pkl"):
-        parent_name = Path(s).parent.name
-        m_parent = re.match(r"^(?:version\s*|v)?(\d+)$", parent_name, re.IGNORECASE)
-        if m_parent:
-            return f"v{int(m_parent.group(1))}"
-        return get_latest_version()
+    # Legacy or direct weights/metadata references resolve directly to version
+    for fname in ("nir_model_ru.pt", "nir_model_en.pt", "nir_meta_ru.pkl", "nir_meta_en.pkl", "npc_model.pt", "npc_meta.pkl"):
+        if s_clean.endswith(fname):
+            parent_name = Path(s).parent.name
+            m_parent = re.match(r"^(?:version\s*|v)?(\d+)$", parent_name, re.IGNORECASE)
+            if m_parent:
+                return f"v{int(m_parent.group(1))}"
+            return get_latest_version(lang=norm_lang)
 
     # If it is a directory path like 'model-versions/v2' or 'code/model-versions/v2'
     path_name = Path(s).name
@@ -109,7 +146,7 @@ def normalize_version(version_arg: Optional[Any]) -> str:
     return s if s.startswith("v") else f"v{s}"
 
 
-def resolve_model_paths(version: Optional[Any] = None) -> Tuple[Path, Path, str]:
+def resolve_model_paths(version: Optional[Any] = None, lang: str = "ru") -> Tuple[Path, Path, str]:
     """
     Resolves model weights path, metadata path, and version name directly from
     model-versions/v{version}/ (defaulting to latest available).
@@ -118,50 +155,86 @@ def resolve_model_paths(version: Optional[Any] = None) -> Tuple[Path, Path, str]
     Returns:
         (model_path, meta_path, version_name)
     """
+    lang = normalize_lang(lang)
+
     # If version points directly to an existing file or directory
     if isinstance(version, (str, Path)):
         try:
             p = Path(version).resolve()
-            if p.is_file() and p.name in ("npc_model.pt", "npc_meta.pkl") and p.exists():
+            if p.is_file():
+                # Detect language from filename if possible
+                if "_en." in p.name:
+                    file_lang = "en"
+                elif "_ru." in p.name or "npc_" in p.name:
+                    file_lang = "ru"
+                else:
+                    file_lang = lang
+
                 vdir = p.parent
-                return vdir / "npc_model.pt", vdir / "npc_meta.pkl", vdir.name
-            if p.is_dir() and (p / "npc_model.pt").exists() and (p / "npc_meta.pkl").exists():
-                return p / "npc_model.pt", p / "npc_meta.pkl", p.name
+                cand_model = vdir / f"nir_model_{file_lang}.pt"
+                cand_meta = vdir / f"nir_meta_{file_lang}.pkl"
+                if not cand_model.exists() and file_lang == "ru":
+                    cand_model = vdir / "npc_model.pt"
+                if not cand_meta.exists() and file_lang == "ru":
+                    cand_meta = vdir / "npc_meta.pkl"
+
+                if cand_model.exists() and cand_meta.exists():
+                    return cand_model, cand_meta, vdir.name
+
+            if p.is_dir():
+                cand_model = p / f"nir_model_{lang}.pt"
+                cand_meta = p / f"nir_meta_{lang}.pkl"
+                if not cand_model.exists() and lang == "ru":
+                    cand_model = p / "npc_model.pt"
+                if not cand_meta.exists() and lang == "ru":
+                    cand_meta = p / "npc_meta.pkl"
+                if cand_model.exists() and cand_meta.exists():
+                    return cand_model, cand_meta, p.name
         except Exception:
             pass
 
-    ver = normalize_version(version)
+    ver = normalize_version(version, default_lang=lang)
     vdir = get_model_versions_dir() / ver
-    model_path = vdir / "npc_model.pt"
-    meta_path = vdir / "npc_meta.pkl"
+
+    model_path = vdir / f"nir_model_{lang}.pt"
+    meta_path = vdir / f"nir_meta_{lang}.pkl"
+
+    # Fallback to legacy npc_ if ru
+    if not model_path.exists() and lang == "ru" and (vdir / "npc_model.pt").exists():
+        model_path = vdir / "npc_model.pt"
+    if not meta_path.exists() and lang == "ru" and (vdir / "npc_meta.pkl").exists():
+        meta_path = vdir / "npc_meta.pkl"
 
     if not model_path.exists() or not meta_path.exists():
-        available = [f"v{v}" for v in list_available_versions(only_valid=True)]
+        available = [f"v{v}" for v in list_available_versions(only_valid=True, lang=lang)]
         available_str = ", ".join(available) if available else "none"
         raise FileNotFoundError(
-            f"Model version '{ver}' not found at {vdir}.\n"
-            f"Available valid versions in {get_model_versions_dir()}: [{available_str}]"
+            f"Model version '{ver}' for language '{lang}' not found at {vdir}.\n"
+            f"Expected files: {model_path.name} and {meta_path.name}\n"
+            f"Available valid versions for '{lang}' in {get_model_versions_dir()}: [{available_str}]"
         )
 
     return model_path, meta_path, ver
 
 
-def sync_root_alias(version: Optional[Any] = None) -> Tuple[Path, Path]:
+def sync_root_alias(version: Optional[Any] = None, lang: str = "ru") -> Tuple[Path, Path]:
     """
     Deprecated / No-op: Root aliases are no longer copied into code/ to avoid clutter and duplicates.
     Directly returns the resolved versioned paths without creating root files.
     """
-    mpath, metapath, _ = resolve_model_paths(version)
+    lang = normalize_lang(lang)
+    mpath, metapath, _ = resolve_model_paths(version, lang=lang)
     return mpath, metapath
 
 
 def load_model_and_meta(
     version: Optional[Any] = None,
+    lang: str = "ru",
     device: Optional[str] = None
 ) -> Tuple[MultiHeadTextModel, Dict[str, Any], str]:
     """
     Loads MultiHeadTextModel and its associated metadata (vocab, intent2id, sent2id)
-    for the specified version (or latest if None).
+    for the specified version and language (or latest ru if None).
 
     Returns:
         (model, meta_dict, version_name)
@@ -169,7 +242,8 @@ def load_model_and_meta(
     if device is None:
         device = "cuda" if torch.cuda.is_available() else "cpu"
 
-    model_path, meta_path, ver = resolve_model_paths(version)
+    lang = normalize_lang(lang)
+    model_path, meta_path, ver = resolve_model_paths(version, lang=lang)
 
     with open(meta_path, "rb") as f:
         meta = pickle.load(f)
@@ -211,27 +285,30 @@ def save_model_version(
     model_or_state: Any,
     meta_dict: Dict[str, Any],
     version: Optional[Any] = None,
+    lang: str = "ru",
     keep_root_alias: bool = False
 ) -> Tuple[str, Path, Path]:
     """
     Saves a newly trained model checkpoint and metadata dictionary strictly into
-    model-versions/v{N}/. Root copies are not created.
+    model-versions/v{N}/ as nir_model_{lang}.pt and nir_meta_{lang}.pkl.
+    Root copies are not created.
 
     If version is None or 'auto', automatically uses get_next_version().
 
     Returns:
         (version_name, saved_model_path, saved_meta_path)
     """
+    lang = normalize_lang(lang)
     if version is None or str(version).strip().lower() in ("auto", "next", ""):
         ver = get_next_version()
     else:
-        ver = normalize_version(version)
+        ver = normalize_version(version, default_lang=lang)
 
     target_dir = get_model_versions_dir() / ver
     target_dir.mkdir(parents=True, exist_ok=True)
 
-    model_path = target_dir / "npc_model.pt"
-    meta_path = target_dir / "npc_meta.pkl"
+    model_path = target_dir / f"nir_model_{lang}.pt"
+    meta_path = target_dir / f"nir_meta_{lang}.pkl"
 
     state_dict = (
         model_or_state.state_dict()
@@ -244,4 +321,3 @@ def save_model_version(
         pickle.dump(meta_dict, f)
 
     return ver, model_path, meta_path
-

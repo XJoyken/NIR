@@ -117,8 +117,11 @@ To mine new clean training instances from the 305k unlabeled corpus:
    ]
 ```
 3. Sample 150–250 rows per minority class.
-4. Spot-check the sample to ensure none are NPC speech or stage directions.
-5. Append validated rows to `subs/subs_sample_labeled.csv` or directly into `trainval_clean.csv`.
+4. Run automated candidate extraction and NPC-speech filtering:
+   ```bash
+   python mine_minority.py --n_per_class 200 --min_p_intent 0.85
+   ```
+5. `prepare.py` will automatically load `mined_minority.csv`, verify split integrity against holdout test, and merge into `trainval_clean.csv`.
 
 ---
 
@@ -129,6 +132,9 @@ Whenever new audit corrections, rules, or mined samples are ready, execute the p
 ```bash
 cd fine-tuning/model
 
+# Step 0 (Optional): Mine high-confidence minority classes from unl_pred.csv
+python mine_minority.py --n_per_class 200
+
 # Step 1: Update gold dataset, apply deterministic rules, rebuild clean splits
 python prepare.py
 
@@ -136,7 +142,7 @@ python prepare.py
 python train.py --epochs 5 --bs 32 --lr 2e-5 --tag xlmr
 
 # Step 3: Run Cleanlab on new OOF predictions to generate the next audit wave
-python audit.py --tag xlmr --n_int 300 --n_sent 200
+python audit.py --tag xlmr --wave 4 --n_int 300 --n_sent 200
 
 # Step 4: Run ensemble inference on holdout test set and full 305k corpus
 python predict.py --tag xlmr --thr 0.6

@@ -231,9 +231,10 @@ def load_model_and_meta(
     version: Optional[Any] = None,
     lang: str = "ru",
     device: Optional[str] = None
-) -> Tuple[MultiHeadTextModel, Dict[str, Any], str]:
+) -> Tuple[Any, Dict[str, Any], str]:
     """
-    Loads MultiHeadTextModel and its associated metadata (vocab, intent2id, sent2id)
+    Loads model (MultiHeadTextModel or MultiHeadTransformer) and its associated metadata
+    (vocab, intent2id, sent2id, and optional architecture/tokenizer metadata)
     for the specified version and language (or latest ru if None).
 
     Returns:
@@ -254,7 +255,84 @@ def load_model_and_meta(
 
     state = torch.load(model_path, map_location=device, weights_only=True)
 
+    arch = meta.get("arch", None)
+    is_transformer = (
+        arch == "transformer"
+        or any(k.startswith("encoder.embeddings.") for k in state.keys())
+    )
+
+    if is_transformer:
+        try:
+            from transformer_model_def import MultiHeadTransformer, get_hf_cache_dir
+        except ImportError:
+            from .transformer_model_def import MultiHeadTransformer, get_hf_cache_dir
+
+        default_hf = (
+            "cointegrated/rubert-tiny2"
+            if lang == "ru"
+            else "sentence-transformers/all-MiniLM-L6-v2"
+        )
+        hf_model_name = meta.get("hf_model_name", default_hf)
+        hf_config = meta.get("hf_config", None)
+        pooling = meta.get("pooling", "cls")
+        dropout = float(meta.get("dropout", 0.2))
+
+        model = MultiHeadTransformer(
+            model_name=hf_model_name,
+            n_intent=len(intent2id),
+            n_sent=len(sent2id),
+            dropout=dropout,
+            pooling=pooling,
+            hf_config=hf_config,
+            from_pretrained=(hf_config is None),
+            cache_dir=get_hf_cache_dir(),
+        )
+        model.load_state_dict(state)
+        model.to(device)
+        model.eval()
+
+        # Attach tokenizer for seamless inference
+        model._tokenizer_type = "transformer"
+        model._max_length = int(meta.get("max_length", 64))
+        tok_json = meta.get("tokenizer_json", None)
+        if tok_json is not None:
+            from tokenizers import Tokenizer
+            tok_obj = Tokenizer.from_str(tok_json)
+            tok_obj.no_padding()
+            tok_obj.enable_truncation(max_length=model._max_length)
+            model._tokenizer_obj = tok_obj
+            model._unk_token_id = int(meta.get("unk_token_id", vocab.get("[UNK]", 100)))
+        else:
+            from transformers import AutoTokenizer
+            cache_dir = get_hf_cache_dir()
+            try:
+                hf_tok = AutoTokenizer.from_pretrained(
+                    hf_model_name, cache_dir=cache_dir, local_files_only=True
+                )
+            except Exception:
+                hf_tok = AutoTokenizer.from_pretrained(
+                    hf_model_name, cache_dir=cache_dir
+                )
+            tok_obj = hf_tok.backend_tokenizer
+            tok_obj.no_padding()
+            tok_obj.enable_truncation(max_length=model._max_length)
+            model._tokenizer_obj = tok_obj
+            model._unk_token_id = int(hf_tok.unk_token_id or 100)
+
+        return model, meta, ver
+
     emb_dim = state["embedding.weight"].shape[1] if "embedding.weight" in state else 300
+    use_attention = bool(
+        meta.get("use_attention", False)
+        or arch in ("bilstm_attn", "lstm_attn")
+        or ("attention.proj.weight" in state)
+    )
+    attn_dim = (
+        state["attention.proj.weight"].shape[0]
+        if "attention.proj.weight" in state
+        else int(meta.get("attn_dim", 64))
+    )
+
     if "lstm.weight_ih_l0" in state:
         hidden = state["lstm.weight_ih_l0"].shape[0] // 4
         encoder = "lstm"
@@ -271,14 +349,27 @@ def load_model_and_meta(
         n_sent=len(sent2id),
         emb_dim=emb_dim,
         hidden=hidden,
-        encoder=encoder
+        encoder=encoder,
+        use_attention=use_attention,
+        attn_dim=attn_dim,
     )
 
     model.load_state_dict(state)
     model.to(device)
     model.eval()
 
+    tokenizer_type = meta.get("tokenizer_type", "word")
+    model._tokenizer_type = tokenizer_type
+    if tokenizer_type == "bpe" and "tokenizer_json" in meta:
+        from tokenizers import Tokenizer
+        tok_obj = Tokenizer.from_str(meta["tokenizer_json"])
+        tok_obj.no_padding()
+        model._tokenizer_obj = tok_obj
+    else:
+        model._tokenizer_obj = None
+
     return model, meta, ver
+
 
 
 def save_model_version(

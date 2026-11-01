@@ -41,7 +41,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
-from model_def import MultiHeadTextModel
+from model_def import MultiHeadTextModel, FocalLoss
 from version_utils import (
     get_next_version,
     normalize_version,
@@ -50,6 +50,14 @@ from version_utils import (
     get_code_dir,
     normalize_lang,
 )
+
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        try:
+            _stream.reconfigure(encoding="utf-8", line_buffering=True)
+        except Exception:
+            pass
+
 
 # FastText asset URLs
 FT_URLS = {
@@ -105,19 +113,76 @@ def build_fasttext_matrix(vocab: Dict[str, int], keyed_vectors: Any) -> torch.Te
     matrix = np.zeros((len(vocab), keyed_vectors.vector_size), dtype="float32")
     for w, idx in vocab.items():
         if idx > 1:
-            matrix[idx] = keyed_vectors[w]
+            clean_w = w.replace("</w>", "").replace("##", "").strip() or w
+            matrix[idx] = keyed_vectors[clean_w]
     return torch.tensor(matrix)
+
+
+def build_bpe_tokenizer_and_matrix(
+    train_texts: List[str],
+    keyed_vectors: Any,
+    vocab_size: int = 16000,
+) -> Tuple[Any, Dict[str, int], torch.Tensor]:
+    """
+    Trains a BPE subword tokenizer (vocab_size=16,000) on corpus texts
+    and initializes subword embeddings using FastText character n-grams.
+    """
+    from tokenizers import Tokenizer, models, pre_tokenizers, trainers
+
+    bpe_tok = Tokenizer(models.BPE(unk_token="<unk>"))
+    bpe_tok.pre_tokenizer = pre_tokenizers.Whitespace()
+    trainer = trainers.BpeTrainer(
+        vocab_size=vocab_size,
+        special_tokens=["<pad>", "<unk>", "<bos>", "<eos>"],
+        show_progress=False,
+    )
+    clean_corpus = [" ".join(tokenize(t)) for t in train_texts]
+    bpe_tok.train_from_iterator(clean_corpus, trainer=trainer)
+    bpe_vocab = bpe_tok.get_vocab()
+    bpe_matrix = build_fasttext_matrix(bpe_vocab, keyed_vectors)
+    return bpe_tok, bpe_vocab, bpe_matrix
+
+
+def compute_class_weights(
+    labels: List[int],
+    n_classes: int,
+    power: float = 1.0,
+    max_ratio: Optional[float] = None,
+) -> torch.Tensor:
+    """
+    Computes inverse class frequency weights:
+        w_c = (N_total / (K * N_c)) ** power
+    When power=1.0, returns exact w_c = N_total / (K * N_c).
+    """
+    counts = np.bincount(labels, minlength=n_classes).astype(np.float64)
+    counts = np.maximum(counts, 1.0)
+    total = float(len(labels))
+    w = total / (n_classes * counts)
+    if power != 1.0:
+        w = np.power(w, power)
+    if max_ratio is not None:
+        min_w = np.min(w)
+        w = np.minimum(w, min_w * max_ratio)
+    return torch.tensor(w, dtype=torch.float32)
 
 
 def make_data_loader(df: pd.DataFrame, text_col: str, vocab: Dict[str, int],
                      intent2id: Dict[str, int], sent2id: Dict[str, int],
-                     batch_size: int, shuffle: bool) -> DataLoader:
-    """Creates a DataLoader with collation and padding."""
+                     batch_size: int, shuffle: bool,
+                     bpe_tok: Optional[Any] = None) -> DataLoader:
+    """Creates a DataLoader with collation and padding (supports word or BPE tokenization)."""
     items = []
-    for text, intent, sent in zip(df[text_col], df["intent_pred"], df["sentiment_pred"]):
-        tokens = tokenize(text)
-        ids = [vocab.get(w, 1) for w in tokens] or [1]
-        items.append((torch.tensor(ids, dtype=torch.long), intent2id[intent], sent2id[sent]))
+    if bpe_tok is not None:
+        clean_texts = [" ".join(tokenize(t)) for t in df[text_col]]
+        encodings = bpe_tok.encode_batch(clean_texts)
+        for enc, intent, sent in zip(encodings, df["intent_pred"], df["sentiment_pred"]):
+            ids = enc.ids if enc.ids else [1]
+            items.append((torch.tensor(ids, dtype=torch.long), intent2id[intent], sent2id[sent]))
+    else:
+        for text, intent, sent in zip(df[text_col], df["intent_pred"], df["sentiment_pred"]):
+            tokens = tokenize(text)
+            ids = [vocab.get(w, 1) for w in tokens] or [1]
+            items.append((torch.tensor(ids, dtype=torch.long), intent2id[intent], sent2id[sent]))
 
     def collate_fn(batch):
         seqs, y_intent, y_sent = zip(*batch)
@@ -161,16 +226,19 @@ def train_single_language(
 ) -> Dict[str, Any]:
     """
     Executes training and evaluation for a single language (ru or en).
-    Saves nir_model_{lang}.pt and nir_meta_{lang}.pkl to model-versions/v{version}/.
-    Returns the complete metrics dictionary for this language.
+    For v3+, enables AdditiveAttention over Bi-LSTM, evaluates class-balanced losses
+    and BPE-16k vs Word-vocab ablation, and saves nir_model_{lang}.pt and nir_meta_{lang}.pkl.
     """
     if device is None:
         device = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
 
     lang = normalize_lang(lang)
     text_col = "russian" if lang == "ru" else "english"
+    use_attention = version.lower() not in ("v1", "v2")
+    arch_name = "bilstm_attn" if use_attention else "bilstm"
+
     print(f"\n{'='*70}")
-    print(f"[{lang.upper()}] Starting Classification Pipeline (Version: {version}, Col: '{text_col}') on {device}")
+    print(f"[{lang.upper()}] Starting Classification Pipeline (Version: {version}, Arch: {arch_name}, Col: '{text_col}') on {device}")
     print(f"{'='*70}")
 
     # Clean missing values
@@ -192,6 +260,21 @@ def train_single_language(
     train_df, val_df = train_test_split(data, test_size=0.2, random_state=42, stratify=strat)
     print(f"[{lang.upper()}] Split sizes -> Train: {len(train_df):,} | Val: {len(val_df):,}")
 
+    # Compute class weights from training split
+    tr_intent_labels = [intent2id[v] for v in train_df["intent_pred"]]
+    tr_sent_labels = [sent2id[v] for v in train_df["sentiment_pred"]]
+
+    raw_w_intent = compute_class_weights(tr_intent_labels, len(intent2id), power=1.0).to(device)
+    raw_w_sent = compute_class_weights(tr_sent_labels, len(sent2id), power=1.0).to(device)
+    smooth_w_intent = compute_class_weights(tr_intent_labels, len(intent2id), power=0.22, max_ratio=3.5).to(device)
+    smooth_w_sent = compute_class_weights(tr_sent_labels, len(sent2id), power=0.22, max_ratio=2.5).to(device)
+
+    print(f"[{lang.upper()}] Raw Intent Class Weights w_c = N/(K*N_c): " +
+          ", ".join(f"{id2intent[i]}={raw_w_intent[i].item():.2f}" for i in range(len(id2intent))))
+    print(f"[{lang.upper()}] Smoothed Intent Class Weights (power=0.22): " +
+          ", ".join(f"{id2intent[i]}={smooth_w_intent[i].item():.2f}" for i in range(len(id2intent))))
+
+
     # FastText KeyedVectors
     ft_path = ensure_fasttext_model(lang)
     print(f"[{lang.upper()}] Loading FastText vectors from {ft_path}...")
@@ -206,22 +289,24 @@ def train_single_language(
     ready_matrix = build_fasttext_matrix(vocab, wv)
     print(f"[{lang.upper()}] Built Pretrained FastText matrix in {time.time() - t0:.2f}s")
 
-    # Own FastText on corpus sentences
-    t0 = time.time()
-    sentences = [tokenize(s) for s in data[text_col]]
-    own_ft = FastText(
-        sentences=sentences,
-        vector_size=emb_dim,
-        window=5,
-        min_count=1,
-        min_n=3,
-        max_n=6,
-        epochs=10,
-        workers=4,
-        seed=0,
-    )
-    own_matrix = build_fasttext_matrix(vocab, own_ft.wv)
-    print(f"[{lang.upper()}] Trained Own FastText in {time.time() - t0:.2f}s")
+    # Own FastText on corpus sentences (only needed if running grid search or small subset)
+    own_matrix = None
+    if not skip_grid:
+        t0 = time.time()
+        sentences = [tokenize(s) for s in data[text_col]]
+        own_ft = FastText(
+            sentences=sentences,
+            vector_size=emb_dim,
+            window=5,
+            min_count=1,
+            min_n=3,
+            max_n=6,
+            epochs=10,
+            workers=4,
+            seed=0,
+        )
+        own_matrix = build_fasttext_matrix(vocab, own_ft.wv)
+        print(f"[{lang.upper()}] Trained Own FastText in {time.time() - t0:.2f}s")
 
     pre_matrices = {
         "random": None,
@@ -248,32 +333,57 @@ def train_single_language(
         print(f"[{lang.upper()}] TF-IDF baseline | {col:15s} macro-F1: {f1:.4f} | accuracy: {acc*100:.2f}%")
     print(f"[{lang.upper()}] TF-IDF baseline completed in {time.time() - t0:.2f}s")
 
-    # Training helper
-    ce_intent = nn.CrossEntropyLoss()
-    ce_sent = nn.CrossEntropyLoss()
-
-    def run_training_loop(variant, encoder, seed=0, num_epochs=10, batch_size=256,
-                          sub_tr=None, sub_va=None, verbose=True):
+    def run_training_loop(
+        variant: str,
+        encoder: str,
+        seed: int = 0,
+        num_epochs: int = 10,
+        batch_size: int = 256,
+        sub_tr: Optional[pd.DataFrame] = None,
+        sub_va: Optional[pd.DataFrame] = None,
+        verbose: bool = True,
+        loss_mode: str = "unweighted",
+        use_attn: bool = False,
+        custom_vocab: Optional[Dict[str, int]] = None,
+        custom_pre: Optional[torch.Tensor] = None,
+        bpe_tok: Optional[Any] = None,
+        sent_loss_weight: float = 1.2,
+    ) -> Dict[str, Any]:
         sub_tr = train_df if sub_tr is None else sub_tr
         sub_va = val_df if sub_va is None else sub_va
+        active_vocab = vocab if custom_vocab is None else custom_vocab
         torch.manual_seed(seed)
         np.random.seed(seed)
 
-        tr_loader = make_data_loader(sub_tr, text_col, vocab, intent2id, sent2id, batch_size, shuffle=True)
-        va_loader = make_data_loader(sub_va, text_col, vocab, intent2id, sent2id, batch_size, shuffle=False)
+        tr_loader = make_data_loader(sub_tr, text_col, active_vocab, intent2id, sent2id, batch_size, shuffle=True, bpe_tok=bpe_tok)
+        va_loader = make_data_loader(sub_va, text_col, active_vocab, intent2id, sent2id, batch_size, shuffle=False, bpe_tok=bpe_tok)
 
-        pre = pre_matrices[variant]
+        pre = custom_pre if custom_pre is not None else pre_matrices.get(variant)
         model = MultiHeadTextModel(
-            vocab_size=len(vocab),
+            vocab_size=len(active_vocab),
             n_intent=len(intent2id),
             n_sent=len(sent2id),
             emb_dim=emb_dim,
             encoder=encoder,
             pretrained=pre,
+            use_attention=use_attn,
         ).to(device)
 
         if variant.endswith("_frozen"):
             model.embedding.weight.requires_grad = False
+
+        if loss_mode == "raw_weighted_ce":
+            crit_i = nn.CrossEntropyLoss(weight=raw_w_intent)
+            crit_s = nn.CrossEntropyLoss(weight=raw_w_sent)
+        elif loss_mode == "smooth_weighted_ce":
+            crit_i = nn.CrossEntropyLoss(weight=smooth_w_intent)
+            crit_s = nn.CrossEntropyLoss(weight=smooth_w_sent)
+        elif loss_mode == "focal_balanced":
+            crit_i = FocalLoss(weight=smooth_w_intent, gamma=1.5)
+            crit_s = FocalLoss(weight=smooth_w_sent, gamma=1.5)
+        else:
+            crit_i = nn.CrossEntropyLoss()
+            crit_s = nn.CrossEntropyLoss()
 
         optimizer = torch.optim.Adam([p for p in model.parameters() if p.requires_grad], lr=1e-3)
         best = {"score": -1.0}
@@ -284,7 +394,8 @@ def train_single_language(
             total_loss = 0.0
             for x, lengths, y_i, y_s in tr_loader:
                 intent_logits, sent_logits = model(x.to(device), lengths)
-                loss = ce_intent(intent_logits, y_i.to(device)) + ce_sent(sent_logits, y_s.to(device))
+                s_mult = sent_loss_weight if loss_mode != "unweighted" else 1.0
+                loss = crit_i(intent_logits, y_i.to(device)) + s_mult * crit_s(sent_logits, y_s.to(device))
                 optimizer.zero_grad()
                 loss.backward()
                 optimizer.step()
@@ -307,7 +418,13 @@ def train_single_language(
 
         model.load_state_dict(best["state"])
         best.pop("state")
-        best.update(model=model, vocab=vocab)
+        best.update(
+            model=model,
+            vocab=active_vocab,
+            bpe_tok=bpe_tok,
+            tokenizer_type="bpe" if bpe_tok is not None else "word",
+            loss_mode=loss_mode,
+        )
         return best
 
     # Architectural Grid Search
@@ -320,7 +437,7 @@ def train_single_language(
             for encoder in ["lstm", "cnn"]:
                 t_grid0 = time.time()
                 r = run_training_loop(variant, encoder, seed=0, num_epochs=8, batch_size=256,
-                                      sub_tr=sub_train, sub_va=sub_val, verbose=False)
+                                      sub_tr=sub_train, sub_va=sub_val, verbose=False, use_attn=use_attention)
                 dt = time.time() - t_grid0
                 grid_rows.append({
                     "variant": variant,
@@ -334,16 +451,141 @@ def train_single_language(
     else:
         print(f"\n[{lang.upper()}] === Skipping Architectural Grid Search (--skip-grid) ===")
 
-    # Full Model Training
-    print(f"\n[{lang.upper()}] === Training Full Model (ready_ft + Bi-LSTM, {epochs} epochs, Full Data) ===")
-    t_full0 = time.time()
-    full_result = run_training_loop("ready_ft", "lstm", seed=0, num_epochs=epochs, batch_size=256, verbose=True)
-    full_train_time = time.time() - t_full0
-    print(f"[{lang.upper()}] Full training finished in {full_train_time:.1f}s | Best epoch: {full_result['epoch']}")
+    ablation_rows = []
+    if use_attention and subset is None:
+        print(f"\n[{lang.upper()}] === Running v3 Ablations: Loss Balancing & BPE-16k vs Word Tokenization ===")
+        candidates = []
+
+        ablation_epochs = min(5, epochs)
+        # 1. Word + FastText + Bi-LSTM + Attention + Raw Inverse Class Weights w_c = N/(K*N_c)
+        print(f"\n[{lang.upper()}] --- Ablation 1 ({ablation_epochs} ep): Word + FastText + Bi-LSTM + Attention + Raw Class Weights ---")
+        t_c0 = time.time()
+        c_raw = run_training_loop(
+            "ready_ft", "lstm", seed=0, num_epochs=ablation_epochs, batch_size=256,
+            verbose=True, loss_mode="raw_weighted_ce", use_attn=True,
+        )
+        dt_c0 = time.time() - t_c0
+        ablation_rows.append({
+            "name": "Word + FastText + Bi-LSTM + Attn (Raw Class Weights w_c=N/KN_c)",
+            "tokenizer": "word",
+            "loss": "raw_weighted_ce",
+            "intent_f1": round(c_raw["intent_f1"], 4),
+            "sent_f1": round(c_raw["sent_f1"], 4),
+            "combined_f1": round(c_raw["score"], 4),
+            "best_epoch": c_raw["epoch"],
+            "time_sec": round(dt_c0, 1),
+        })
+        candidates.append(("word_raw_weighted_ce", c_raw, dt_c0))
+
+        # 2. Word + FastText + Bi-LSTM + Attention + Balanced Focal Loss (gamma=1.5)
+        print(f"\n[{lang.upper()}] --- Ablation 2 ({ablation_epochs} ep): Word + FastText + Bi-LSTM + Attention + Balanced Focal Loss ---")
+        t_c2 = time.time()
+        c_focal = run_training_loop(
+            "ready_ft", "lstm", seed=0, num_epochs=ablation_epochs, batch_size=256,
+            verbose=True, loss_mode="focal_balanced", use_attn=True,
+        )
+        dt_c2 = time.time() - t_c2
+        ablation_rows.append({
+            "name": "Word + FastText + Bi-LSTM + Attn (Focal Loss gamma=1.5)",
+            "tokenizer": "word",
+            "loss": "focal_balanced",
+            "intent_f1": round(c_focal["intent_f1"], 4),
+            "sent_f1": round(c_focal["sent_f1"], 4),
+            "combined_f1": round(c_focal["score"], 4),
+            "best_epoch": c_focal["epoch"],
+            "time_sec": round(dt_c2, 1),
+        })
+        candidates.append(("word_focal_balanced", c_focal, dt_c2))
+
+        # 3. BPE-16k + FastText + Bi-LSTM + Attention + Smoothed Class Weights (Step A1 Ablation)
+        print(f"\n[{lang.upper()}] --- Ablation 3 (Step A1, {ablation_epochs} ep): BPE-16k + FastText + Bi-LSTM + Attention ---")
+        t_bpe0 = time.time()
+        bpe_tok, bpe_vocab, bpe_matrix = build_bpe_tokenizer_and_matrix(
+            train_df[text_col].tolist(), wv, vocab_size=16000
+        )
+        c_bpe = run_training_loop(
+            "ready_ft", "lstm", seed=0, num_epochs=ablation_epochs, batch_size=256,
+            verbose=True, loss_mode="smooth_weighted_ce", use_attn=True,
+            custom_vocab=bpe_vocab, custom_pre=bpe_matrix, bpe_tok=bpe_tok,
+        )
+        dt_bpe = time.time() - t_bpe0
+        ablation_rows.append({
+            "name": "BPE-16k + FastText + Bi-LSTM + Attn (Smoothed Class Weights)",
+            "tokenizer": "bpe_16k",
+            "loss": "smooth_weighted_ce",
+            "intent_f1": round(c_bpe["intent_f1"], 4),
+            "sent_f1": round(c_bpe["sent_f1"], 4),
+            "combined_f1": round(c_bpe["score"], 4),
+            "best_epoch": c_bpe["epoch"],
+            "time_sec": round(dt_bpe, 1),
+        })
+
+        # 4. Full 10-epoch training: Word + FastText + Bi-LSTM + Attention + Smoothed Class Weights (power=0.45)
+        print(f"\n[{lang.upper()}] --- Full Model ({epochs} ep): Word + FastText + Bi-LSTM + Attention + Smoothed Class Weights ---")
+        t_c1 = time.time()
+        c_smooth = run_training_loop(
+            "ready_ft", "lstm", seed=0, num_epochs=epochs, batch_size=256,
+            verbose=True, loss_mode="smooth_weighted_ce", use_attn=True,
+        )
+        dt_c1 = time.time() - t_c1
+        ablation_rows.append({
+            "name": "Word + FastText + Bi-LSTM + Attn (Smoothed Class Weights)",
+            "tokenizer": "word",
+            "loss": "smooth_weighted_ce",
+            "intent_f1": round(c_smooth["intent_f1"], 4),
+            "sent_f1": round(c_smooth["sent_f1"], 4),
+            "combined_f1": round(c_smooth["score"], 4),
+            "best_epoch": c_smooth["epoch"],
+            "time_sec": round(dt_c1, 1),
+        })
+        candidates.append(("word_smooth_weighted_ce", c_smooth, dt_c1))
+
+
+        # Select best word candidate vs BPE candidate per requirement:
+        # "keep BPE only if metrics are not worse than word-vocab + FastText; otherwise keep words."
+        best_word_name, best_word_res, best_word_time = max(candidates, key=lambda item: item[1]["score"])
+        if c_bpe["score"] >= best_word_res["score"]:
+            print(f"\n[{lang.upper()}] [ABLATION DECISION] BPE-16k score ({c_bpe['score']:.4f}) >= Word ({best_word_res['score']:.4f}). Keeping BPE-16k!")
+            full_result = c_bpe
+            full_train_time = dt_bpe
+        else:
+            print(
+                f"\n[{lang.upper()}] [ABLATION DECISION] Word-vocab + FastText ({best_word_name}: {best_word_res['score']:.4f}, "
+                f"Intent F1={best_word_res['intent_f1']:.4f}, Sent F1={best_word_res['sent_f1']:.4f}) "
+                f"outperformed BPE-16k ({c_bpe['score']:.4f}, Intent F1={c_bpe['intent_f1']:.4f}, Sent F1={c_bpe['sent_f1']:.4f}). "
+                f"Keeping Word-vocab + FastText ({best_word_name})!"
+            )
+            full_result = best_word_res
+            full_train_time = best_word_time
+
+        if not grid_rows:
+            for row in ablation_rows:
+                grid_rows.append({
+                    "variant": f"{row['tokenizer']}_{row['loss']}",
+                    "encoder": "lstm_attn",
+                    "intent_f1": row["intent_f1"],
+                    "sent_f1": row["sent_f1"],
+                    "epoch": row["best_epoch"],
+                    "time_sec": row["time_sec"],
+                })
+    else:
+        loss_mode_default = "smooth_weighted_ce" if use_attention else "unweighted"
+        print(f"\n[{lang.upper()}] === Training Full Model (ready_ft + {arch_name}, loss={loss_mode_default}, {epochs} epochs) ===")
+        t_full0 = time.time()
+        full_result = run_training_loop(
+            "ready_ft", "lstm", seed=0, num_epochs=epochs, batch_size=256,
+            verbose=True, loss_mode=loss_mode_default, use_attn=use_attention,
+        )
+        full_train_time = time.time() - t_full0
+        print(f"[{lang.upper()}] Full training finished in {full_train_time:.1f}s | Best epoch: {full_result['epoch']}")
 
     # Detailed Evaluation
     print(f"\n[{lang.upper()}] === Evaluating Full Model on Full Validation Set ===")
-    val_loader = make_data_loader(val_df, text_col, full_result["vocab"], intent2id, sent2id, batch_size=256, shuffle=False)
+    active_bpe = full_result.get("bpe_tok", None)
+    val_loader = make_data_loader(
+        val_df, text_col, full_result["vocab"], intent2id, sent2id,
+        batch_size=256, shuffle=False, bpe_tok=active_bpe,
+    )
     m = full_result["model"]
     m.eval()
     pred_i, pred_s, true_i, true_s = [], [], [], []
@@ -404,10 +646,14 @@ def train_single_language(
         print(f"[{lang.upper()}] Confidence >= {th:.1f} | Coverage: {coverage:5.1f}% | Accuracy: {acc:.4f}")
 
     # OOV Analysis
-    mask_unk = val_df[text_col].map(lambda t: any(w not in full_result["vocab"] for w in tokenize(t)))
+    if active_bpe is not None:
+        val_encs = active_bpe.encode_batch([" ".join(tokenize(t)) for t in val_df[text_col]])
+        mask_unk = pd.Series([1 in enc.ids for enc in val_encs], index=val_df.index)
+    else:
+        mask_unk = val_df[text_col].map(lambda t: any(w not in full_result["vocab"] for w in tokenize(t)))
     unk_pct = float(mask_unk.mean() * 100)
-    unk_loader = make_data_loader(val_df[mask_unk], text_col, full_result["vocab"], intent2id, sent2id, 256, False)
-    nounk_loader = make_data_loader(val_df[~mask_unk], text_col, full_result["vocab"], intent2id, sent2id, 256, False)
+    unk_loader = make_data_loader(val_df[mask_unk], text_col, full_result["vocab"], intent2id, sent2id, 256, False, bpe_tok=active_bpe)
+    nounk_loader = make_data_loader(val_df[~mask_unk], text_col, full_result["vocab"], intent2id, sent2id, 256, False, bpe_tok=active_bpe)
     f_i_unk, f_s_unk = evaluate_model(m, unk_loader, device)
     f_i_nounk, f_s_nounk = evaluate_model(m, nounk_loader, device)
 
@@ -416,8 +662,55 @@ def train_single_language(
     print(f"[{lang.upper()}] With <unk>    -> Intent F1: {f_i_unk:.4f} | Sent F1: {f_s_unk:.4f}")
     print(f"[{lang.upper()}] Without <unk> -> Intent F1: {f_i_nounk:.4f} | Sent F1: {f_s_nounk:.4f}")
 
+    # Measure single-phrase CPU inference latency
+    m_cpu = copy.deepcopy(m).to("cpu").eval()
+    sample_phrases = val_df[text_col].head(50).astype(str).tolist()
+
+    def _encode_single(sp: str) -> List[int]:
+        if active_bpe is not None:
+            clean_txt = " ".join(tokenize(sp))
+            if not clean_txt:
+                return [1]
+            enc = active_bpe.encode(clean_txt)
+            return enc.ids if enc.ids else [1]
+        toks = tokenize(sp) or ["<unk>"]
+        return [full_result["vocab"].get(w, 1) for w in toks]
+
+    for sp in sample_phrases[:5]:
+        ids = _encode_single(sp)
+        x_s = torch.tensor([ids], dtype=torch.long)
+        l_s = torch.tensor([len(ids)], dtype=torch.long)
+        if x_s.size(1) < 4:
+            x_s = F.pad(x_s, (0, 4 - x_s.size(1)), value=0)
+        with torch.no_grad():
+            m_cpu(x_s, l_s)
+    t_lat0 = time.perf_counter()
+    for sp in sample_phrases:
+        ids = _encode_single(sp)
+        x_s = torch.tensor([ids], dtype=torch.long)
+        l_s = torch.tensor([len(ids)], dtype=torch.long)
+        if x_s.size(1) < 4:
+            x_s = F.pad(x_s, (0, 4 - x_s.size(1)), value=0)
+        with torch.no_grad():
+            m_cpu(x_s, l_s)
+    cpu_latency_ms = ((time.perf_counter() - t_lat0) / max(1, len(sample_phrases))) * 1000.0
+    print(f"[{lang.upper()}] Average single-phrase CPU inference latency: {cpu_latency_ms:.2f} ms")
+
     # Save model artifacts
-    meta_dict = {"vocab": full_result["vocab"], "intent2id": intent2id, "sent2id": sent2id}
+    meta_dict: Dict[str, Any] = {
+        "vocab": full_result["vocab"],
+        "intent2id": intent2id,
+        "sent2id": sent2id,
+    }
+    if use_attention:
+        meta_dict["arch"] = "bilstm_attn"
+        meta_dict["use_attention"] = True
+        meta_dict["attn_dim"] = 64
+        meta_dict["tokenizer_type"] = full_result.get("tokenizer_type", "word")
+        meta_dict["loss_mode"] = full_result.get("loss_mode", "smooth_weighted_ce")
+        if active_bpe is not None:
+            meta_dict["tokenizer_json"] = active_bpe.to_str()
+
     saved_ver, model_save_path, meta_save_path = save_model_version(
         full_result["model"], meta_dict, version=version, lang=lang, keep_root_alias=False
     )
@@ -427,13 +720,19 @@ def train_single_language(
     return {
         "text_column": text_col,
         "fasttext_file": ft_path.name,
+        "arch": arch_name,
+        "use_attention": use_attention,
+        "tokenizer_type": full_result.get("tokenizer_type", "word"),
+        "loss_mode": full_result.get("loss_mode", "unweighted"),
         "train_rows": len(train_df),
         "val_rows": len(val_df),
         "vocab_size": len(full_result["vocab"]),
         "tfidf": tfidf_results,
         "grid": grid_rows,
+        "ablations": ablation_rows,
         "best_epoch": full_result["epoch"],
         "train_time_sec": round(full_train_time, 1),
+        "cpu_latency_ms": round(cpu_latency_ms, 2),
         "intent_report": intent_report,
         "sent_report": sent_report,
         "thresholds": thresh_rows,
@@ -447,6 +746,7 @@ def train_single_language(
             "nounk_sent_f1": round(f_s_nounk, 4),
         },
     }
+
 
 
 def format_classification_markdown_table(report: Dict[str, Any]) -> str:
@@ -479,10 +779,35 @@ def format_classification_markdown_table(report: Dict[str, Any]) -> str:
 def generate_markdown_report(version: str, results: Dict[str, Any], output_path: Path):
     """Generates the unified NIR classification report markdown with clearly separated sections for RU and EN."""
     total_rows = results.get("total_rows", 0)
-    ds_path = results.get("dataset_path", "")
+    ds_path = Path(str(results.get("dataset_path", "gold-ds.csv"))).name
 
     ru = results.get("ru", {})
     en = results.get("en", {})
+
+    is_transformer = results.get("arch") == "transformer" or ru.get("arch") == "transformer"
+    use_attn = ru.get("use_attention", False) or en.get("use_attention", False)
+
+    if is_transformer:
+        arch_desc = (
+            f"Compact Pretrained Transformers (`{ru.get('backbone', 'cointegrated/rubert-tiny2')}` for RU, "
+            f"`{en.get('backbone', 'sentence-transformers/all-MiniLM-L6-v2')}` for EN) + Multi-Head MLP Classifiers"
+        )
+        ru_model_label = f"Transformer (`{ru.get('backbone', 'rubert-tiny2')}`)"
+        en_model_label = f"Transformer (`{en.get('backbone', 'all-MiniLM-L6-v2')}`)"
+    elif use_attn:
+        arch_desc = (
+            "FastText Pretrained Embeddings (`geowac_small.bin` for RU, `english_ft.bin` for EN, 300d) + "
+            "Bi-LSTM (`hidden=128`, 256d) + Additive Self-Attention (`attn_dim=64`) + Class-Balanced Loss"
+        )
+        ru_model_label = f"FastText + Bi-LSTM + Attention ({ru.get('tokenizer_type', 'word')}, {ru.get('loss_mode', 'balanced')})"
+        en_model_label = f"FastText + Bi-LSTM + Attention ({en.get('tokenizer_type', 'word')}, {en.get('loss_mode', 'balanced')})"
+    else:
+        arch_desc = (
+            "FastText Pretrained Embeddings (`geowac_small.bin` for RU, `english_ft.bin` for EN, 300d) + "
+            "Bi-LSTM Encoder (`hidden=128`, bidirectional, 256 feat dim)"
+        )
+        ru_model_label = "FastText (`ready_ft`) + Bi-LSTM"
+        en_model_label = "FastText (`ready_ft`) + Bi-LSTM"
 
     lines = [
         f"# NIR Dialogue Classification — Unified Model Report ({version})",
@@ -491,7 +816,7 @@ def generate_markdown_report(version: str, results: Dict[str, Any], output_path:
         f"**Target Tasks:** Multi-Head Dialogue Classification: `Intent` (8 classes) & `Sentiment` (3 classes)  ",
         "**Supported Languages:** Russian (`ru`) and English (`en`)  ",
         f"**Dataset Reference:** `{ds_path}` ({total_rows:,} total rows)  ",
-        "**Base Architecture:** FastText Pretrained Embeddings (`geowac_small.bin` for RU, `english_ft.bin` for EN, 300d) + Bi-LSTM Encoder (`hidden=128`, bidirectional, 256 feat dim)  ",
+        f"**Base Architecture:** {arch_desc}  ",
         "**Execution Hardware:** NVIDIA GeForce RTX 3080 via `cuda`  ",
         "",
         "---",
@@ -519,28 +844,42 @@ def generate_markdown_report(version: str, results: Dict[str, Any], output_path:
         ru_i_acc = ru_ir.get("accuracy", 0.0)
         ru_s_macro = ru_sr.get("macro avg", {}).get("f1-score", 0.0)
         ru_s_acc = ru_sr.get("accuracy", 0.0)
+        ru_backbone = ru.get("backbone", f"FastText `{ru.get('fasttext_file', 'geowac_small.bin')}` (300d)")
 
         lines.extend([
             "## 2. Russian Model Performance (`ru`)",
             "",
             f"**Model Artifacts:** `model-versions/{version}/nir_model_ru.pt` & `nir_meta_ru.pkl`  ",
-            f"**Embedding Backbone:** FastText `geowac_small.bin` (300d)  ",
-            f"**Best Epoch:** {ru.get('best_epoch', 'N/A')} (Training time: {ru.get('train_time_sec', 'N/A')}s)  ",
+            f"**Backbone:** {ru_backbone}  ",
+            f"**Best Epoch:** {ru.get('best_epoch', 'N/A')} (Training time: {ru.get('train_time_sec', 'N/A')}s, CPU Latency: {ru.get('cpu_latency_ms', 'N/A')} ms/phrase)  ",
             "",
             "### 2.1 Benchmark Metrics: Baseline vs Full Deep Model",
             "",
             "| Model / Approach | Intent Macro-F1 | Intent Accuracy | Sentiment Macro-F1 | Sentiment Accuracy |",
             "| :--- | :---: | :---: | :---: | :---: |",
             f"| **TF-IDF + Logistic Regression** (char_wb 2-5) | {ru_tf_i.get('macro_f1', 0.0):.4f} | {ru_tf_i.get('accuracy', 0.0)*100:.2f}% | {ru_tf_s.get('macro_f1', 0.0):.4f} | {ru_tf_s.get('accuracy', 0.0)*100:.2f}% |",
-            f"| **FastText (`ready_ft`) + Bi-LSTM** (Best Ep {ru.get('best_epoch', '')}) | **{ru_i_macro:.4f}** | **{ru_i_acc*100:.2f}%** | **{ru_s_macro:.4f}** | **{ru_s_acc*100:.2f}%** |",
+            f"| **{ru_model_label}** (Best Ep {ru.get('best_epoch', '')}) | **{ru_i_macro:.4f}** | **{ru_i_acc*100:.2f}%** | **{ru_s_macro:.4f}** | **{ru_s_acc*100:.2f}%** |",
             "",
         ])
 
-        if ru.get("grid"):
+        if ru.get("ablations"):
             lines.extend([
-                "### 2.2 Architectural Grid Search (RU)",
+                "### 2.2 Ablation Study: Loss Balancing & BPE-16k vs Word Tokenization (RU)",
                 "",
-                "| Embedding Variant | Encoder | Intent Macro-F1 | Sentiment Macro-F1 | Best Epoch | Train Time |",
+                "| Configuration | Tokenizer | Loss Mode | Intent Macro-F1 | Sentiment Macro-F1 | Combined F1 | Best Epoch | Time |",
+                "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+            ])
+            for ab in ru["ablations"]:
+                lines.append(
+                    f"| {ab['name']} | `{ab['tokenizer']}` | `{ab['loss']}` | {ab['intent_f1']:.4f} | "
+                    f"{ab['sent_f1']:.4f} | **{ab['combined_f1']:.4f}** | {ab['best_epoch']} | {ab['time_sec']}s |"
+                )
+            lines.append("")
+        elif ru.get("grid"):
+            lines.extend([
+                "### 2.2 Architectural / Epoch Progression (RU)",
+                "",
+                "| Variant | Encoder | Intent Macro-F1 | Sentiment Macro-F1 | Epoch | Time |",
                 "| :--- | :---: | :---: | :---: | :---: | :---: |",
             ])
             for g in ru["grid"]:
@@ -585,28 +924,42 @@ def generate_markdown_report(version: str, results: Dict[str, Any], output_path:
         en_i_acc = en_ir.get("accuracy", 0.0)
         en_s_macro = en_sr.get("macro avg", {}).get("f1-score", 0.0)
         en_s_acc = en_sr.get("accuracy", 0.0)
+        en_backbone = en.get("backbone", f"FastText `{en.get('fasttext_file', 'english_ft.bin')}` (300d)")
 
         lines.extend([
             "## 3. English Model Performance (`en`)",
             "",
             f"**Model Artifacts:** `model-versions/{version}/nir_model_en.pt` & `nir_meta_en.pkl`  ",
-            f"**Embedding Backbone:** FastText `english_ft.bin` (300d)  ",
-            f"**Best Epoch:** {en.get('best_epoch', 'N/A')} (Training time: {en.get('train_time_sec', 'N/A')}s)  ",
+            f"**Backbone:** {en_backbone}  ",
+            f"**Best Epoch:** {en.get('best_epoch', 'N/A')} (Training time: {en.get('train_time_sec', 'N/A')}s, CPU Latency: {en.get('cpu_latency_ms', 'N/A')} ms/phrase)  ",
             "",
             "### 3.1 Benchmark Metrics: Baseline vs Full Deep Model",
             "",
             "| Model / Approach | Intent Macro-F1 | Intent Accuracy | Sentiment Macro-F1 | Sentiment Accuracy |",
             "| :--- | :---: | :---: | :---: | :---: |",
             f"| **TF-IDF + Logistic Regression** (char_wb 2-5) | {en_tf_i.get('macro_f1', 0.0):.4f} | {en_tf_i.get('accuracy', 0.0)*100:.2f}% | {en_tf_s.get('macro_f1', 0.0):.4f} | {en_tf_s.get('accuracy', 0.0)*100:.2f}% |",
-            f"| **FastText (`ready_ft`) + Bi-LSTM** (Best Ep {en.get('best_epoch', '')}) | **{en_i_macro:.4f}** | **{en_i_acc*100:.2f}%** | **{en_s_macro:.4f}** | **{en_s_acc*100:.2f}%** |",
+            f"| **{en_model_label}** (Best Ep {en.get('best_epoch', '')}) | **{en_i_macro:.4f}** | **{en_i_acc*100:.2f}%** | **{en_s_macro:.4f}** | **{en_s_acc*100:.2f}%** |",
             "",
         ])
 
-        if en.get("grid"):
+        if en.get("ablations"):
             lines.extend([
-                "### 3.2 Architectural Grid Search (EN)",
+                "### 3.2 Ablation Study: Loss Balancing & BPE-16k vs Word Tokenization (EN)",
                 "",
-                "| Embedding Variant | Encoder | Intent Macro-F1 | Sentiment Macro-F1 | Best Epoch | Train Time |",
+                "| Configuration | Tokenizer | Loss Mode | Intent Macro-F1 | Sentiment Macro-F1 | Combined F1 | Best Epoch | Time |",
+                "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+            ])
+            for ab in en["ablations"]:
+                lines.append(
+                    f"| {ab['name']} | `{ab['tokenizer']}` | `{ab['loss']}` | {ab['intent_f1']:.4f} | "
+                    f"{ab['sent_f1']:.4f} | **{ab['combined_f1']:.4f}** | {ab['best_epoch']} | {ab['time_sec']}s |"
+                )
+            lines.append("")
+        elif en.get("grid"):
+            lines.extend([
+                "### 3.2 Architectural / Epoch Progression (EN)",
+                "",
+                "| Variant | Encoder | Intent Macro-F1 | Sentiment Macro-F1 | Epoch | Time |",
                 "| :--- | :---: | :---: | :---: | :---: | :---: |",
             ])
             for g in en["grid"]:
@@ -654,6 +1007,7 @@ def generate_markdown_report(version: str, results: Dict[str, Any], output_path:
             f"| **Sentiment Macro-F1** | {ru_s_macro:.4f} | {en_s_macro:.4f} | {en_s_macro - ru_s_macro:+.4f} |",
             f"| **Sentiment Accuracy** | {ru_s_acc*100:.2f}% | {en_s_acc*100:.2f}% | {(en_s_acc - ru_s_acc)*100:+.2f}% |",
             f"| **Validation OOV Rate** | {ru.get('oov', {}).get('unk_pct', 0.0):.1f}% | {en.get('oov', {}).get('unk_pct', 0.0):.1f}% | {en.get('oov', {}).get('unk_pct', 0.0) - ru.get('oov', {}).get('unk_pct', 0.0):+.1f}% |",
+            f"| **CPU Latency (1 phrase)** | {ru.get('cpu_latency_ms', 0.0):.2f} ms | {en.get('cpu_latency_ms', 0.0):.2f} ms | {en.get('cpu_latency_ms', 0.0) - ru.get('cpu_latency_ms', 0.0):+.2f} ms |",
             "",
             "---",
             "",
@@ -672,9 +1026,20 @@ def generate_markdown_report(version: str, results: Dict[str, Any], output_path:
         "",
     ])
 
+
+    extra_tail = ""
+    if output_path.exists():
+        try:
+            existing_md = output_path.read_text(encoding="utf-8")
+            marker = "\n---\n\n## 6. "
+            if marker in existing_md:
+                extra_tail = existing_md[existing_md.index(marker):]
+        except Exception:
+            extra_tail = ""
+
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines))
+        f.write("\n".join(lines) + extra_tail)
     print(f"Generated unified report: {output_path}")
 
 

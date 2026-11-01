@@ -42,9 +42,10 @@ for stream in (sys.stdout, sys.stderr):
             pass
 if hasattr(sys.stdin, "reconfigure"):
     try:
-        sys.stdin.reconfigure(errors="replace")
+        sys.stdin.reconfigure(encoding="utf-8", errors="replace")
     except Exception:
         pass
+
 
 # Ensure current script directory is in sys.path
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -69,7 +70,7 @@ def tokenize(text: str) -> List[str]:
 
 def predict_phrase(
     phrase: str,
-    model: MultiHeadTextModel,
+    model: Any,
     vocab: Dict[str, int],
     id2intent: Dict[int, str],
     id2sent: Dict[int, str],
@@ -77,34 +78,81 @@ def predict_phrase(
     top_k: int = 3,
 ) -> Dict[str, Any]:
     """
-    Predicts intent and sentiment for a single phrase.
+    Predicts intent and sentiment for a single phrase across word, BPE, and transformer models.
 
     Returns a dictionary containing:
         phrase, tokens, oov_tokens,
         intent, intent_prob, top_intents,
         sentiment, sent_prob, top_sentiments
     """
-    tokens = tokenize(phrase)
-    if not tokens:
-        tokens = ["<unk>"]
+    tok_type = getattr(model, "_tokenizer_type", "word")
+    tok_obj = getattr(model, "_tokenizer_obj", None)
 
-    oov_tokens = [w for w in tokens if w not in vocab]
-    token_ids = [vocab.get(w, 1) for w in tokens]  # 1 is <unk>
-
-    x = torch.tensor([token_ids], dtype=torch.long)
-    lengths = torch.tensor([len(token_ids)], dtype=torch.long)
-
-    # Pad to length 4 if shorter (matches training collation requirement)
-    if x.size(1) < 4:
-        x = F.pad(x, (0, 4 - x.size(1)), value=0)
-
-    x = x.to(device)
     model.eval()
+    if tok_type == "transformer" and tok_obj is not None:
+        phrase_str = str(phrase)
+        enc = tok_obj.encode(phrase_str)
+        token_ids = enc.ids if enc.ids else [getattr(model, "_unk_token_id", 100)]
+        attn_mask = enc.attention_mask if enc.attention_mask else [1] * len(token_ids)
+        raw_tokens = enc.tokens if enc.tokens else ["[UNK]"]
+        offsets = getattr(enc, "offsets", None) or [(0, 0)] * len(raw_tokens)
+        unk_id = getattr(model, "_unk_token_id", 100)
+        special_set = {"[CLS]", "[SEP]", "[PAD]", "<s>", "</s>", "<pad>"}
+        tokens = [t for t in raw_tokens if t not in special_set] or ["[UNK]"]
+        oov_tokens = []
+        for t, tid, (s_off, e_off) in zip(raw_tokens, token_ids, offsets):
+            if tid == unk_id:
+                span = phrase_str[s_off:e_off].strip() if (0 <= s_off < e_off <= len(phrase_str)) else ""
+                oov_tokens.append(span if span else t)
 
-    with torch.no_grad():
-        intent_logits, sent_logits = model(x, lengths)
-        intent_probs = F.softmax(intent_logits, dim=-1)[0].cpu()
-        sent_probs = F.softmax(sent_logits, dim=-1)[0].cpu()
+        x = torch.tensor([token_ids], dtype=torch.long, device=device)
+        m_tensor = torch.tensor([attn_mask], dtype=torch.long, device=device)
+        with torch.no_grad():
+            intent_logits, sent_logits = model(x, m_tensor)
+            intent_probs = F.softmax(intent_logits, dim=-1)[0].cpu()
+            sent_probs = F.softmax(sent_logits, dim=-1)[0].cpu()
+    elif tok_type == "bpe" and tok_obj is not None:
+        clean_words = re.findall(r"\w+", str(phrase).lower())
+        clean_text = " ".join(clean_words)
+        if clean_text:
+            enc = tok_obj.encode(clean_text)
+            tokens = enc.tokens if enc.tokens else ["<unk>"]
+            token_ids = enc.ids if enc.ids else [1]
+        else:
+            tokens = ["<unk>"]
+            token_ids = [1]
+        oov_tokens = [t for t, tid in zip(tokens, token_ids) if tid == 1]
+
+        x = torch.tensor([token_ids], dtype=torch.long)
+        lengths = torch.tensor([len(token_ids)], dtype=torch.long)
+        if x.size(1) < 4:
+            x = F.pad(x, (0, 4 - x.size(1)), value=0)
+        x = x.to(device)
+        with torch.no_grad():
+            intent_logits, sent_logits = model(x, lengths)
+            intent_probs = F.softmax(intent_logits, dim=-1)[0].cpu()
+            sent_probs = F.softmax(sent_logits, dim=-1)[0].cpu()
+    else:
+        tokens = tokenize(phrase)
+        if not tokens:
+            tokens = ["<unk>"]
+
+        oov_tokens = [w for w in tokens if w not in vocab]
+        token_ids = [vocab.get(w, 1) for w in tokens]  # 1 is <unk>
+
+        x = torch.tensor([token_ids], dtype=torch.long)
+        lengths = torch.tensor([len(token_ids)], dtype=torch.long)
+
+        # Pad to length 4 if shorter (matches training collation requirement)
+        if x.size(1) < 4:
+            x = F.pad(x, (0, 4 - x.size(1)), value=0)
+
+        x = x.to(device)
+        with torch.no_grad():
+            intent_logits, sent_logits = model(x, lengths)
+            intent_probs = F.softmax(intent_logits, dim=-1)[0].cpu()
+            sent_probs = F.softmax(sent_logits, dim=-1)[0].cpu()
+
 
     # Top predictions
     k_intent = min(top_k, len(intent_probs))

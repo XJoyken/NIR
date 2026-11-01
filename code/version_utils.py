@@ -206,6 +206,17 @@ def resolve_model_paths(version: Optional[Any] = None, lang: str = "ru") -> Tupl
         meta_path = vdir / "npc_meta.pkl"
 
     if not model_path.exists() or not meta_path.exists():
+        try:
+            try:
+                from download_weights import download_version
+            except ImportError:
+                from .download_weights import download_version
+            print(f"[INFO] Model version '{ver}' ({lang.upper()}) not found locally. Auto-downloading from Hugging Face...")
+            download_version(ver, lang=lang)
+        except Exception:
+            pass
+
+    if not model_path.exists() or not meta_path.exists():
         available = [f"v{v}" for v in list_available_versions(only_valid=True, lang=lang)]
         available_str = ", ".join(available) if available else "none"
         raise FileNotFoundError(

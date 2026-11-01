@@ -28,3 +28,10 @@ agent-scan/
 .hf_cache/
 lid.176.bin
 models/
+
+# Model weights (hosted on Hugging Face: XJoyken/nir-classification-models)
+*.pt
+*.pth
+*.pkl
+*.pkl
+

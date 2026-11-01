@@ -67,17 +67,42 @@ def test_model(version: str = None, lang: str = "ru", device: str = None):
     else:
         test_phrase = "Привет, путник! Есть ли для меня задания?"
 
-    tokens = [w.lower() for w in re.findall(r"\w+", test_phrase) if w]
-    ids = [vocab.get(w, 1) for w in tokens]
-    x = torch.tensor([ids], dtype=torch.long)
-    lengths = torch.tensor([len(ids)], dtype=torch.long)
-    if x.size(1) < 4:
-        x = F.pad(x, (0, 4 - x.size(1)), value=0)
+    tok_type = getattr(model, "_tokenizer_type", "word")
+    tok_obj = getattr(model, "_tokenizer_obj", None)
+    if tok_type == "transformer" and tok_obj is not None:
+        enc = tok_obj.encode(test_phrase)
+        t_ids = enc.ids if enc.ids else [getattr(model, "_unk_token_id", 100)]
+        a_mask = enc.attention_mask if enc.attention_mask else [1] * len(t_ids)
+        x = torch.tensor([t_ids], dtype=torch.long, device=device)
+        m_tensor = torch.tensor([a_mask], dtype=torch.long, device=device)
+        with torch.no_grad():
+            il, sl = model(x, m_tensor)
+            pi = F.softmax(il, dim=-1)[0].cpu()
+            ps = F.softmax(sl, dim=-1)[0].cpu()
+    elif tok_type == "bpe" and tok_obj is not None:
+        clean_text = " ".join(re.findall(r"\w+", test_phrase.lower()))
+        enc = tok_obj.encode(clean_text) if clean_text else None
+        ids = (enc.ids if enc and enc.ids else None) or [1]
+        x = torch.tensor([ids], dtype=torch.long)
+        lengths = torch.tensor([len(ids)], dtype=torch.long)
+        if x.size(1) < 4:
+            x = F.pad(x, (0, 4 - x.size(1)), value=0)
+        with torch.no_grad():
+            il, sl = model(x.to(device), lengths)
+            pi = F.softmax(il, dim=-1)[0].cpu()
+            ps = F.softmax(sl, dim=-1)[0].cpu()
+    else:
+        tokens = [w.lower() for w in re.findall(r"\w+", test_phrase) if w] or ["<unk>"]
+        ids = [vocab.get(w, 1) for w in tokens]
+        x = torch.tensor([ids], dtype=torch.long)
+        lengths = torch.tensor([len(ids)], dtype=torch.long)
+        if x.size(1) < 4:
+            x = F.pad(x, (0, 4 - x.size(1)), value=0)
 
-    with torch.no_grad():
-        il, sl = model(x.to(device), lengths)
-        pi = F.softmax(il, dim=-1)[0].cpu()
-        ps = F.softmax(sl, dim=-1)[0].cpu()
+        with torch.no_grad():
+            il, sl = model(x.to(device), lengths)
+            pi = F.softmax(il, dim=-1)[0].cpu()
+            ps = F.softmax(sl, dim=-1)[0].cpu()
 
     pred_intent = id2intent[pi.argmax().item()]
     pred_sent = id2sent[ps.argmax().item()]
@@ -86,6 +111,7 @@ def test_model(version: str = None, lang: str = "ru", device: str = None):
     print(f"Predicted Intent    : {pred_intent} ({pi.max().item()*100:.1f}%)")
     print(f"Predicted Sentiment : {pred_sent} ({ps.max().item()*100:.1f}%)")
     print("[SUCCESS] Model forward pass and decoding verified.")
+
 
 
 def main():

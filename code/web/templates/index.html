@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIR + DDM: Интерактивная Песочница Решений NPC</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <!-- Top Navigation Header -->
+  <header>
+    <div class="header-title">
+      <div class="header-icon">🤖</div>
+      <div>
+        <h1>NIR + DDM: Песочница Решений NPC</h1>
+        <div class="subtitle">Intent Router v5 + Decision Diffuser Model (DDM INT8 CPU)</div>
+      </div>
+    </div>
+    <div class="badge-runtime">ONNX Runtime INT8 • ~3-6 мс</div>
+  </header>
+
+  <!-- Input & Controls Panel -->
+  <section class="panel">
+    <div class="input-section">
+      <!-- Player Utterance (Required) -->
+      <div class="form-group">
+        <label for="utterance">
+          <span>Реплика игрока в диалоге<span class="required-tag">* Обязательное поле</span></span>
+          <span class="optional-hint">Нажмите Ctrl+Enter для мгновенного расчета</span>
+        </label>
+        <textarea id="utterance" rows="2" placeholder="Введите слова игрока...">Здравствуйте! У вас есть интересные товары на продажу?</textarea>
+      </div>
+
+      <!-- Decorative NPC Name -->
+      <div class="form-group">
+        <label for="npc_name">
+          <span>Имя / Архетип NPC</span>
+          <span class="optional-hint">(для вашего удобства, можно изменить)</span>
+        </label>
+        <input type="text" id="npc_name" value="Городской стражник / Лидия">
+      </div>
+
+      <!-- Archetype Quick Presets -->
+      <div class="presets-bar">
+        <label>Быстрые пресеты архетипов:</label>
+        <div class="preset-buttons">
+          <button type="button" class="btn-preset" data-preset="merchant">🛒 Торговец</button>
+          <button type="button" class="btn-preset active" data-preset="guard">🛡️ Стражник</button>
+          <button type="button" class="btn-preset" data-preset="boss">👑 Дерзкий босс</button>
+          <button type="button" class="btn-preset" data-preset="bandit">🗡️ Бандит</button>
+          <button type="button" class="btn-preset" data-preset="civilian">🌾 Мирный горожанин</button>
+        </div>
+      </div>
+
+      <!-- Two Parameter Columns -->
+      <div class="params-grid">
+        <!-- Column 1: Physics & World -->
+        <div class="param-column">
+          <div class="col-header">
+            <span>🌍</span> Колонка 1: Физическое состояние и мир
+          </div>
+
+          <!-- Distance -->
+          <div class="slider-row">
+            <div class="slider-label-val">
+              <span>Дистанция до игрока:</span>
+              <span class="slider-val" id="val_distance">3.0 м</span>
+            </div>
+            <input type="range" id="distance" min="0.5" max="20.0" step="0.1" value="3.0">
+          </div>
+
+          <!-- NPC Health -->
+          <div class="slider-row">
+            <div class="slider-label-val">
+              <span>Здоровье NPC:</span>
+              <span class="slider-val" id="val_npc_health">100%</span>
+            </div>
+            <input type="range" id="npc_health" min="1" max="100" step="1" value="100">
+          </div>
+
+          <!-- Player Health -->
+          <div class="slider-row">
+            <div class="slider-label-val">
+              <span>Здоровье игрока:</span>
+              <span class="slider-val" id="val_player_health">100%</span>
+            </div>
+            <input type="range" id="player_health" min="1" max="100" step="1" value="100">
+          </div>
+
+          <!-- Player Armed Toggle -->
+          <div class="toggle-row">
+            <div class="toggle-info">
+              <span class="toggle-title">Игрок вооружен</span>
+              <span class="toggle-desc">Держит ли игрок оружие в руках</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="is_player_armed">
+              <span class="slider-switch"></span>
+            </label>
+          </div>
+
+          <!-- Safe Zone Toggle -->
+          <div class="toggle-row">
+            <div class="toggle-info">
+              <span class="toggle-title">Безопасная зона</span>
+              <span class="toggle-desc">Город / охраняемая стражей зона</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="in_safe_zone" checked>
+              <span class="slider-switch"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Column 2: Personality & Combat Readiness -->
+        <div class="param-column">
+          <div class="col-header">
+            <span>🧠</span> Колонка 2: Характер и боеготовность
+          </div>
+
+          <!-- NPC Armed Toggle -->
+          <div class="toggle-row">
+            <div class="toggle-info">
+              <span class="toggle-title">NPC вооружен</span>
+              <span class="toggle-desc">Есть ли у персонажа оружие</span>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="is_npc_armed" checked>
+              <span class="slider-switch"></span>
+            </label>
+          </div>
+
+          <!-- Courage -->
+          <div class="slider-row">
+            <div class="slider-label-val">
+              <span>Храбрость (Трус → Берсерк):</span>
+              <span class="slider-val" id="val_npc_courage">0.85</span>
+            </div>
+            <input type="range" id="npc_courage" min="0.0" max="1.0" step="0.01" value="0.85">
+          </div>
+
+          <!-- Aggression -->
+          <div class="slider-row">
+            <div class="slider-label-val">
+              <span>Агрессивность (Мирный → Задира):</span>
+              <span class="slider-val" id="val_npc_aggression">0.40</span>
+            </div>
+            <input type="range" id="npc_aggression" min="0.0" max="1.0" step="0.01" value="0.40">
+          </div>
+
+          <!-- Sociability -->
+          <div class="slider-row">
+            <div class="slider-label-val">
+              <span>Общительность (Замкнутый → Экстраверт):</span>
+              <span class="slider-val" id="val_npc_sociability">0.50</span>
+            </div>
+            <input type="range" id="npc_sociability" min="0.0" max="1.0" step="0.01" value="0.50">
+          </div>
+
+          <!-- Reputation -->
+          <div class="slider-row">
+            <div class="slider-label-val">
+              <span>Отношение к игроку (Враг → Друг):</span>
+              <span class="slider-val" id="val_reputation">0.00</span>
+            </div>
+            <input type="range" id="reputation" min="-1.0" max="1.0" step="0.01" value="0.0">
+          </div>
+        </div>
+      </div>
+
+      <!-- Error Alert Banner -->
+      <div id="error-banner" style="display: none; background: rgba(255, 51, 102, 0.15); border: 1px solid var(--accent-red); border-radius: var(--radius-sm); padding: 12px 16px; color: #ff85a1; font-size: 13px; line-height: 1.5; white-space: pre-line;"></div>
+
+      <!-- Green Predict Button -->
+      <button type="button" class="btn-calc" id="btn-predict">
+        <span>▶ Рассчитать решение NPC</span>
+        <span class="calc-shortcut">Ctrl + Enter</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Output Results Panel -->
+  <section class="panel results-container" id="results-panel">
+    <!-- Latency Timings Bar -->
+    <div class="timings-bar">
+      <span>⚡ Задержка выполнения:</span>
+      <div class="timing-pill">NLU: <span id="timing-nlu">—</span></div>
+      <div class="timing-pill">DDM: <span id="timing-ddm">—</span></div>
+      <div class="timing-pill total">Всего: <span id="timing-total">—</span></div>
+    </div>
+
+    <!-- Fallback Notice (conditional) -->
+    <div class="fallback-banner" id="fallback-notice" style="display: none;">
+      <span>⚠️ <strong>Сработал защитный протокол (Fallback):</strong> Речь не распознана с достаточной уверенностью. Выполняется безопасный сценарий поведения.</span>
+    </div>
+
+    <!-- NLU Recognition Card -->
+    <div class="nlu-card">
+      <div class="nlu-header">
+        <label>Блок 1: Распознавание Речи (NLU Router v5)</label>
+        <div id="drop-status-badge" class="badge-drop-valid">Ожидание расчета</div>
+      </div>
+      <div class="nlu-badges-row">
+        <div>Интент: <span id="badge-intent" class="pill-badge badge-intent-other">—</span></div>
+        <div>Сентимент: <span id="badge-sentiment" class="pill-badge badge-sent-neutral">—</span></div>
+        <div>Язык: <span id="badge-lang" class="pill-badge" style="background: rgba(255,255,255,0.05); color:#fff;">—</span></div>
+        <div style="font-size: 13px; color: var(--text-muted);">Margin: <strong id="val-margin" style="color:#fff;">—</strong></div>
+      </div>
+    </div>
+
+    <!-- DDM 4-Step Trajectory Block -->
+    <div class="trajectory-section">
+      <label>Блок 2: 4-шаговая тактическая траектория DDM (Horizon = 4)</label>
+      <div class="traj-steps-grid" id="trajectory-grid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    NPC Intent Router & Decision Diffuser Model • FastAPI & ONNX Runtime INT8
+  </footer>
+</div>
+
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>
+

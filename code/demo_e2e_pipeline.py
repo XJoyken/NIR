@@ -322,9 +322,15 @@ class NIRDecisionPipeline:
         raw_actions = [NPCAction(idx) for idx in raw_action_ids]
 
         # 4. Transition Validator & Action Masking
+        # NOTE: ddm_out is already a normalized probability distribution from UnrolledDDIMTrajectoryGenerator.
+        # Previously: action_probs=softmax(ddm_out, axis=-1)  <-- double softmax caused probabilities to compress to ~10%.
+        # Keeping previous line commented for easy rollback if needed:
+        # action_probs = softmax(ddm_out, axis=-1)
+        action_probs = ddm_out
+
         steps, is_fallback = TransitionValidator.validate_and_mask_plan(
             raw_actions=raw_actions,
-            action_probs=softmax(ddm_out, axis=-1),
+            action_probs=action_probs,
             game_state=game_state,
             nlu_confidence=nlu_conf,
             confidence_threshold=confidence_threshold,
@@ -340,6 +346,8 @@ class NIRDecisionPipeline:
             "detected_sentiment": sentiment_name,
             "sentiment_confidence": nlu_res["sentiment_prob"],
             "nlu_confidence": nlu_conf,
+            "intent_probs": nlu_res["intent_probs"],
+            "sent_probs": nlu_res["sent_probs"],
             "is_fallback": is_fallback,
             "steps": steps,
             "raw_actions": [a.name for a in raw_actions],
@@ -349,6 +357,9 @@ class NIRDecisionPipeline:
                 "total_latency": round(total_latency_ms, 2),
             },
         }
+
+    # Alias for web API and external integration
+    generate_decision = generate_plan
 
 
 # ==============================================================================

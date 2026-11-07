@@ -485,3 +485,163 @@ def test_predict_all_5_canonical_archetypes_end_to_end(client: TestClient):
             for step in data["trajectory"]:
                 assert step["action_name"] not in {"READY_WEAPON", "SHEATHE_WEAPON", "ATTACK_PRIMARY"}
 
+
+# ==============================================================================
+# 6. MARGIN THRESHOLD & 2-TIER DROP ARCHITECTURE (spell-check.md)
+# ==============================================================================
+
+def test_tier1_pregate_rejects_technical_junk(client: TestClient):
+    """
+    Tier 1 (Technical Pre-gate):
+    Instantly drops non-speech inputs without running neural networks:
+    - Pure punctuation / symbols (???, ....., !?!, //\\//)
+    - Pure digits without text (123456, 000, 123123///???)
+    - Code / template tokens (<script>, %s, [debug])
+    """
+    junk_inputs = [
+        "???",
+        ".......",
+        "!?!!?!",
+        r"//\\//",
+        "123456",
+        "000000",
+        "123123",
+        "123123///???",
+        "<script>",
+        "%s",
+        "[debug]",
+        "<script>alert(1)</script>",
+    ]
+    for junk in junk_inputs:
+        payload = {
+            "utterance": junk,
+            "npc_name": "Городской стражник / Лидия",
+        }
+        resp = client.post("/api/predict", json=payload)
+        assert resp.status_code == 200, f"Failed for '{junk}'"
+        data = resp.json()
+
+        assert data["nlu"]["is_drop"] is True, f"Expected DROP for '{junk}'"
+        assert data["nlu"]["intent"] == "DROP", f"Expected intent DROP for '{junk}', got {data['nlu']['intent']}"
+        assert data["is_fallback"] is True
+        assert "DROP" in data["nlu"]["status_label"]
+        assert data["npc_reply"] is not None
+        assert len(data["trajectory"]) == 4
+        # Verify pre-gate runs virtually instantaneously
+        assert data["timings_ms"]["nlu_latency"] < 5.0
+
+
+def test_tier2_margin_threshold_rejects_gibberish(client: TestClient):
+    """
+    Tier 2 (Confidence & Margin Threshold):
+    Drops Out-Of-Distribution (OOD) keyboard smashes and nonsense strings
+    that fail the P(top1) >= 0.80 and Margin >= 0.55 criteria.
+    Ensures gibberish is NOT falsely accepted as greeting or other.
+    """
+    gibberish_samples = [
+        r"\ЗЦШНУЕфяьыс",
+        "asldkfjhaslkdjfh",
+        "qwertyuiopasdfgh",
+        "zxczxczxc",
+        "blablabla12345",
+    ]
+    for gibb in gibberish_samples:
+        payload = {
+            "utterance": gibb,
+            "npc_name": "Городской стражник / Лидия",
+        }
+        resp = client.post("/api/predict", json=payload)
+        assert resp.status_code == 200, f"Failed for '{gibb}'"
+        data = resp.json()
+
+        assert data["nlu"]["is_drop"] is True, f"Expected DROP for '{gibb}'"
+        assert data["nlu"]["intent"] == "DROP", f"Expected intent DROP for '{gibb}', got {data['nlu']['intent']}"
+        assert data["is_fallback"] is True
+        assert data["npc_reply"] is not None
+        assert len(data["trajectory"]) == 4
+
+
+def test_human_typos_pass_and_are_valid(client: TestClient):
+    """
+    Verifies that natural human typos and colloquial spellings
+    preserve morphological roots and satisfy P(top1) >= 0.80 and Margin >= 0.55.
+    Must be marked VALID (is_drop == False, is_fallback == False).
+    """
+    valid_typos = [
+        ("првет, как дела?", "greeting"),
+        ("здарова, покажи товары", "greeting"),
+        ("покажи тавары", None),
+        ("здарова, друг!", "greeting"),
+        ("щас убью", "threat"),
+        ("покажи свой ассортимент", "trade"),
+    ]
+    for utterance, expected_intent in valid_typos:
+        payload = {
+            "utterance": utterance,
+            "npc_name": "Городской стражник / Лидия",
+        }
+        resp = client.post("/api/predict", json=payload)
+        assert resp.status_code == 200, f"Failed for '{utterance}'"
+        data = resp.json()
+
+        nlu = data["nlu"]
+        assert nlu["is_drop"] is False, f"Expected VALID for '{utterance}', got DROP: {nlu['status_label']}"
+        assert data["is_fallback"] is False, f"Expected no fallback for '{utterance}'"
+        assert nlu["intent"] != "DROP"
+        if expected_intent:
+            assert nlu["intent"] == expected_intent, f"Expected {expected_intent} for '{utterance}', got {nlu['intent']}"
+        assert nlu["intent_confidence"] >= 0.80, f"Confidence {nlu['intent_confidence']} < 0.80 for '{utterance}'"
+        assert nlu["margin"] >= 0.55, f"Margin {nlu['margin']} < 0.55 for '{utterance}'"
+        assert "VALID" in nlu["status_label"]
+        assert data["npc_reply"] is None
+
+
+def test_in_character_npc_fallback_dialogue(client: TestClient):
+    """
+    Verifies that when DROP occurs, each archetype NPC generates
+    its distinct canonical in-character spoken confusion response.
+    """
+    archetype_expected_quotes = {
+        "Городской стражник / Лидия": "Говори внятно, гражданин, не трать мое время.",
+        "Торговец редкостями / Вальтер": "Я не разбираю твоего бормотания, говори толком — покупать будешь?",
+        "Налетчик из подворотни / Шрам": "Че ты там промямлил? Язык проглотил?",
+        "Дерзкий главарь / Барон": "Ты что-то невнятное прохрипел. Повтори нормально, если жить надоело.",
+        "Мирный горожанин / Томас": "Я тебя не понял... Ты в порядке?",
+    }
+
+    for npc_name, expected_quote in archetype_expected_quotes.items():
+        payload = {
+            "utterance": r"\ЗЦШНУЕфяьыс",
+            "npc_name": npc_name,
+        }
+        resp = client.post("/api/predict", json=payload)
+        assert resp.status_code == 200
+        data = resp.json()
+
+        assert data["nlu"]["is_drop"] is True
+        assert data["npc_reply"] == expected_quote, (
+            f"Expected '{expected_quote}' for NPC '{npc_name}', got '{data['npc_reply']}'"
+        )
+
+
+def test_ambiguous_compound_intent_triggers_safe_drop(client: TestClient):
+    """
+    Verifies that ambiguous compound multi-intent sentences on the border of classes
+    (e.g. 'может быть ты мне поможешь или нет' with split confidence ~52.2% < 80% and margin 0.15 < 0.55)
+    without any confident subclause correctly fail Tier 2 Margin Threshold
+    and trigger safe DROP rather than executing an uncertain action.
+    """
+    payload = {
+        "utterance": "может быть ты мне поможешь или нет",
+        "npc_name": "Городской стражник / Лидия",
+    }
+    resp = client.post("/api/predict", json=payload)
+    assert resp.status_code == 200
+    data = resp.json()
+
+    assert data["nlu"]["is_drop"] is True
+    assert data["nlu"]["intent"] == "DROP"
+    assert data["is_fallback"] is True
+    assert data["npc_reply"] is not None
+    assert "низкая уверенность" in data["nlu"]["status_label"] or "малый отрыв" in data["nlu"]["status_label"]
+

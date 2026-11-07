@@ -15,6 +15,7 @@ Tests and validates the 5 canonical roleplay scenarios specified in plan/v4-to-u
 """
 
 import sys
+import re
 import time
 import pickle
 import argparse
@@ -171,6 +172,52 @@ class TransitionValidator:
         return steps
 
 
+THETA_CONF = 0.80
+THETA_MARGIN = 0.55
+
+
+def validate_speech(text: str) -> Tuple[bool, str]:
+    """
+    Tier 1 (Technical Pre-gate):
+    Instantly filters obvious non-speech inputs without running neural networks:
+    1. Empty or whitespace-only
+    2. Pure punctuation or symbols (e.g. "???", "!...", "---", "/\\//")
+    3. Pure digits without text (e.g. "123456", "000", "123123///???")
+    4. Code / template tokens / engine tags (e.g. "<script>", "%s", "[debug]", "{{var}}")
+    5. Stray single non-word character (e.g. "1", "z", "ж")
+    
+    Any input containing meaningful text/letters proceeds to Tier 2.
+    Returns (is_drop, reason_str).
+    """
+    clean_text = (text or "").strip()
+    if not clean_text:
+        return True, "DROP: Пустая реплика (отсутствует текст)"
+
+    has_letters = any(c.isalpha() for c in clean_text)
+    if not has_letters:
+        has_digits = any(c.isdigit() for c in clean_text)
+        if has_digits:
+            return True, "DROP: Числовой ввод без текста"
+        return True, "DROP: Бессмысленный набор символов (только знаки препинания / символы)"
+
+    valid_single_chars = {"я", "и", "а", "о", "у", "в", "с", "к", "i", "a"}
+    if len(clean_text) == 1 and clean_text.lower() not in valid_single_chars:
+        return True, "DROP: Непонятная речь (одиночный символ без контекста)"
+
+    lower_text = clean_text.lower()
+    if (
+        (lower_text.startswith("<") and lower_text.endswith(">"))
+        or (lower_text.startswith("[") and lower_text.endswith("]"))
+        or (lower_text.startswith("{{") and lower_text.endswith("}}"))
+        or (lower_text.startswith("${") and lower_text.endswith("}"))
+        or bool(re.fullmatch(r"%\w+", lower_text))
+        or "<script" in lower_text
+    ):
+        return True, "DROP: Служебные теги движка / программный код"
+
+    return False, ""
+
+
 class NIRDecisionPipeline:
     """
     End-to-End Autonomous NPC Decision-Making Pipeline.
@@ -235,8 +282,8 @@ class NIRDecisionPipeline:
                 return "ru"
         return "en"
 
-    def predict_nlu(self, text: str, lang: Optional[str] = None) -> Dict[str, Any]:
-        """Runs NLU Intent & Sentiment prediction using INT8 ONNX session."""
+    def predict_nlu_raw(self, text: str, lang: Optional[str] = None) -> Dict[str, Any]:
+        """Runs raw NLU Intent & Sentiment prediction using INT8 ONNX session."""
         if lang is None:
             lang = self.detect_language(text)
 
@@ -271,16 +318,155 @@ class NIRDecisionPipeline:
         top_i_id = int(np.argmax(intent_probs))
         top_s_id = int(np.argmax(sent_probs))
 
+        sorted_intent_probs = sorted(intent_probs, reverse=True)
+        confidence_margin = float(sorted_intent_probs[0] - sorted_intent_probs[1]) if len(sorted_intent_probs) > 1 else 1.0
+
         return {
             "lang": lang,
             "intent": id2intent[top_i_id],
+            "raw_intent": id2intent[top_i_id],
             "intent_prob": float(intent_probs[top_i_id]),
             "sentiment": id2sent[top_s_id],
+            "raw_sentiment": id2sent[top_s_id],
             "sentiment_prob": float(sent_probs[top_s_id]),
             "intent_probs": {id2intent[i]: float(intent_probs[i]) for i in range(len(intent_probs))},
             "sent_probs": {id2sent[i]: float(sent_probs[i]) for i in range(len(sent_probs))},
+            "confidence_margin": round(confidence_margin, 4),
             "latency_ms": latency_ms,
         }
+
+    def evaluate_drop(self, text: str, nlu_raw: Dict[str, Any]) -> Tuple[bool, str, Dict[str, Any]]:
+        """
+        Evaluates 2-tier DROP status according to plan/spell-check.md:
+          VALID if P(top1) >= 0.80 and Margin = (P(top1) - P(top2)) >= 0.55.
+          DROP otherwise.
+        Also evaluates constituent subclauses for compound multi-intent sentences.
+        Returns: (is_drop, status_label, final_nlu_dict)
+        """
+        clean_text = (text or "").strip()
+
+        # Tier 1 Pre-gate
+        is_t1_drop, t1_reason = validate_speech(clean_text)
+        if is_t1_drop:
+            dropped = dict(nlu_raw)
+            dropped["raw_intent"] = dropped.get("intent", "none")
+            dropped["raw_sentiment"] = dropped.get("sentiment", "none")
+            dropped["intent"] = "DROP"
+            dropped["sentiment"] = "none"
+            dropped["is_drop"] = True
+            dropped["confidence_margin"] = 0.0
+            dropped["status_label"] = t1_reason
+            return True, t1_reason, dropped
+
+        # Check for pure unknown tokens across entire content
+        lang = nlu_raw.get("lang") or self.detect_language(clean_text)
+        tok = self.tokenizers.get(lang)
+        if tok is not None:
+            enc = tok.encode(clean_text)
+            content_tokens = [t for t in enc.tokens if t not in ("[CLS]", "[SEP]", "<s>", "</s>")]
+            if content_tokens and all(t in ("[UNK]", "<unk>") for t in content_tokens):
+                reason = "DROP: Неизвестные токены / OOV (слова не из словаря модели)"
+                dropped = dict(nlu_raw)
+                dropped["raw_intent"] = dropped.get("intent", "none")
+                dropped["raw_sentiment"] = dropped.get("sentiment", "none")
+                dropped["intent"] = "DROP"
+                dropped["sentiment"] = "none"
+                dropped["is_drop"] = True
+                dropped["status_label"] = reason
+                return True, reason, dropped
+
+        # Tier 2 Thresholds on full utterance
+        intent_probs = nlu_raw.get("intent_probs", {})
+        sorted_probs = sorted(intent_probs.values(), reverse=True) if intent_probs else [0.0, 0.0]
+        top1 = sorted_probs[0] if len(sorted_probs) > 0 else 0.0
+        top2 = sorted_probs[1] if len(sorted_probs) > 1 else 0.0
+        margin = float(top1 - top2)
+
+        if top1 >= THETA_CONF and margin >= THETA_MARGIN:
+            status_label = f"Внятная речь (VALID, уверенность {top1 * 100:.1f}%, отрыв {margin * 100:.1f}%)"
+            valid_dict = dict(nlu_raw)
+            valid_dict["is_drop"] = False
+            valid_dict["status_label"] = status_label
+            valid_dict["confidence_margin"] = round(margin, 4)
+            return False, status_label, valid_dict
+
+        # Check subclauses for compound utterances (e.g. 'здарова, покажи товары')
+        clauses = [c.strip() for c in re.split(r"[,;!?]+", clean_text) if len(c.strip()) >= 2]
+        if len(clauses) > 1:
+            passing_clauses = []
+            for c in clauses:
+                c_drop, _ = validate_speech(c)
+                if c_drop:
+                    continue
+                c_raw = self.predict_nlu_raw(c, lang=lang)
+                c_probs = sorted(c_raw["intent_probs"].values(), reverse=True)
+                c_top1 = c_probs[0] if len(c_probs) > 0 else 0.0
+                c_top2 = c_probs[1] if len(c_probs) > 1 else 0.0
+                c_margin = float(c_top1 - c_top2)
+                if c_top1 >= THETA_CONF and c_margin >= THETA_MARGIN:
+                    passing_clauses.append((c, c_raw, c_top1, c_margin))
+
+            if passing_clauses:
+                # Prioritize specialized gameplay actions / aggressive sentiment, then top confidence
+                def rank_clause(item):
+                    _, c_raw, c_top1, _ = item
+                    intent_weight = 2.0 if c_raw["intent"] not in ("greeting", "other") else (
+                        1.0 if c_raw["sentiment"] == "aggressive" else 0.0
+                    )
+                    return (intent_weight, c_top1)
+
+                passing_clauses.sort(key=rank_clause, reverse=True)
+                best_c, best_raw, best_top1, best_margin = passing_clauses[0]
+                status_label = f"Внятная речь (VALID, уверенность {best_top1 * 100:.1f}%, отрыв {best_margin * 100:.1f}%)"
+                valid_dict = dict(best_raw)
+                valid_dict["is_drop"] = False
+                valid_dict["status_label"] = status_label
+                valid_dict["confidence_margin"] = round(best_margin, 4)
+                return False, status_label, valid_dict
+
+        # DROP triggered
+        if top1 < THETA_CONF and margin < THETA_MARGIN:
+            reason = f"DROP: Непонятная речь (низкая уверенность {top1 * 100:.1f}% < 80% и малый отрыв {margin * 100:.1f}% < 55%)"
+        elif top1 < THETA_CONF:
+            reason = f"DROP: Непонятная речь (низкая уверенность NLU: {top1 * 100:.1f}% < 80.0%)"
+        else:
+            reason = f"DROP: Непонятная речь (недостаточный отрыв от второго класса: {margin * 100:.1f}% < 55.0%)"
+
+        dropped = dict(nlu_raw)
+        dropped["raw_intent"] = dropped.get("intent", "none")
+        dropped["raw_sentiment"] = dropped.get("sentiment", "none")
+        dropped["intent"] = "DROP"
+        dropped["sentiment"] = "none"
+        dropped["is_drop"] = True
+        dropped["status_label"] = reason
+        dropped["confidence_margin"] = round(margin, 4)
+        return True, reason, dropped
+
+    def predict_nlu(self, text: str, lang: Optional[str] = None) -> Dict[str, Any]:
+        """Runs NLU Intent & Sentiment prediction with 2-tier DROP detection."""
+        clean_text = (text or "").strip()
+        is_t1_drop, t1_reason = validate_speech(clean_text)
+        if is_t1_drop:
+            detected_lang = lang or self.detect_language(clean_text)
+            return {
+                "lang": detected_lang,
+                "intent": "DROP",
+                "raw_intent": "none",
+                "intent_prob": 0.0,
+                "sentiment": "none",
+                "raw_sentiment": "none",
+                "sentiment_prob": 0.0,
+                "intent_probs": {},
+                "sent_probs": {},
+                "confidence_margin": 0.0,
+                "is_drop": True,
+                "status_label": t1_reason,
+                "latency_ms": 0.05,
+            }
+
+        raw_nlu = self.predict_nlu_raw(clean_text, lang=lang)
+        _, _, final_nlu = self.evaluate_drop(clean_text, raw_nlu)
+        return final_nlu
 
     def generate_plan(
         self,
@@ -292,23 +478,54 @@ class NIRDecisionPipeline:
         """
         Executes end-to-end plan generation:
           Utterance -> NLU ONNX -> c in R^21 -> DDM ONNX -> 4-step Action Sequence -> Validation.
+        When input is marked as DROP, DDM is bypassed and safe fallback is generated.
         """
         total_t0 = time.perf_counter()
 
-        # 1. NLU Inference
+        # 1. NLU Inference with 2-tier DROP architecture
         nlu_res = self.predict_nlu(utterance, lang=lang)
+        is_drop = bool(nlu_res.get("is_drop", False))
+
+        # 2. DROP Handling: DDM is NOT called when speech is dropped (plan/spell-check.md)
+        if is_drop:
+            fallback_steps = TransitionValidator.build_safe_fallback(game_state)
+            total_latency_ms = (time.perf_counter() - total_t0) * 1000.0
+            return {
+                "utterance": utterance,
+                "detected_lang": nlu_res["lang"],
+                "detected_intent": "DROP",
+                "raw_intent": nlu_res.get("raw_intent", "none"),
+                "intent_confidence": nlu_res["intent_prob"],
+                "detected_sentiment": "none",
+                "sentiment_confidence": nlu_res["sentiment_prob"],
+                "nlu_confidence": 0.0,
+                "confidence_margin": nlu_res.get("confidence_margin", 0.0),
+                "intent_probs": nlu_res["intent_probs"],
+                "sent_probs": nlu_res["sent_probs"],
+                "is_fallback": True,
+                "is_drop": True,
+                "status_label": nlu_res["status_label"],
+                "steps": fallback_steps,
+                "raw_actions": [s["action_name"] for s in fallback_steps],
+                "timings_ms": {
+                    "nlu_latency": round(nlu_res["latency_ms"], 2),
+                    "ddm_latency": 0.0,
+                    "total_latency": round(total_latency_ms, 2),
+                },
+            }
+
         intent_name = nlu_res["intent"]
         sentiment_name = nlu_res["sentiment"]
         nlu_conf = min(nlu_res["intent_prob"], nlu_res["sentiment_prob"])
 
-        # 2. Conditioning Vector Construction
+        # 3. Conditioning Vector Construction
         cond_vec = build_condition_vector(
             intent=intent_name,
             sentiment=sentiment_name,
             game_state=game_state,
         )
 
-        # 3. DDM Inference (Single-step call into unrolled 6-step DDIM graph)
+        # 4. DDM Inference (Single-step call into unrolled 6-step DDIM graph)
         ddm_t0 = time.perf_counter()
         initial_noise = np.zeros((1, HORIZON, NUM_ACTIONS), dtype=np.float32)
         ddm_inputs = {
@@ -321,11 +538,7 @@ class NIRDecisionPipeline:
         raw_action_ids = np.argmax(ddm_out, axis=-1)
         raw_actions = [NPCAction(idx) for idx in raw_action_ids]
 
-        # 4. Transition Validator & Action Masking
-        # NOTE: ddm_out is already a normalized probability distribution from UnrolledDDIMTrajectoryGenerator.
-        # Previously: action_probs=softmax(ddm_out, axis=-1)  <-- double softmax caused probabilities to compress to ~10%.
-        # Keeping previous line commented for easy rollback if needed:
-        # action_probs = softmax(ddm_out, axis=-1)
+        # 5. Transition Validator & Action Masking
         action_probs = ddm_out
 
         steps, is_fallback = TransitionValidator.validate_and_mask_plan(
@@ -342,13 +555,18 @@ class NIRDecisionPipeline:
             "utterance": utterance,
             "detected_lang": nlu_res["lang"],
             "detected_intent": intent_name,
+            "raw_intent": nlu_res.get("raw_intent", intent_name),
             "intent_confidence": nlu_res["intent_prob"],
             "detected_sentiment": sentiment_name,
+            "raw_sentiment": nlu_res.get("raw_sentiment", sentiment_name),
             "sentiment_confidence": nlu_res["sentiment_prob"],
             "nlu_confidence": nlu_conf,
+            "confidence_margin": round(nlu_res["confidence_margin"], 4),
             "intent_probs": nlu_res["intent_probs"],
             "sent_probs": nlu_res["sent_probs"],
             "is_fallback": is_fallback,
+            "is_drop": False,
+            "status_label": nlu_res["status_label"],
             "steps": steps,
             "raw_actions": [a.name for a in raw_actions],
             "timings_ms": {
@@ -360,6 +578,7 @@ class NIRDecisionPipeline:
 
     # Alias for web API and external integration
     generate_decision = generate_plan
+    validate_speech = staticmethod(validate_speech)
 
 
 # ==============================================================================

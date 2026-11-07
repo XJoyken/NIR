@@ -251,34 +251,67 @@
     document.getElementById("timing-ddm").textContent = (data.timings_ms.ddm_latency || 0) + " мс";
     document.getElementById("timing-total").textContent = (data.timings_ms.total_latency || 0) + " мс";
 
-    // 2. Fallback notice
-    const fallbackBanner = document.getElementById("fallback-notice");
-    fallbackBanner.style.display = data.is_fallback ? "flex" : "none";
-
-    // 3. NLU Block
+    // 2. NLU Block & DROP Status Card
     const nlu = data.nlu;
+    const isDrop = Boolean(nlu.is_drop);
+
+    // Fallback notice (shown only when fallback triggered without DROP card)
+    const fallbackBanner = document.getElementById("fallback-notice");
+    fallbackBanner.style.display = (data.is_fallback && !isDrop) ? "flex" : "none";
+
+    // Prominent DROP Warning Card handling
+    const dropCard = document.getElementById("drop-alert-card");
+    if (dropCard) {
+      if (isDrop) {
+        dropCard.style.display = "flex";
+        const reasonEl = document.getElementById("drop-alert-reason");
+        if (reasonEl) reasonEl.textContent = nlu.status_label || "Низкая уверенность / малый отрыв от второго класса";
+
+        const speakerEl = document.getElementById("drop-npc-speaker");
+        if (speakerEl) speakerEl.textContent = data.npc_name || "Реакция NPC";
+
+        const quoteEl = document.getElementById("drop-npc-quote");
+        const replyText = data.npc_reply || nlu.npc_reply || "Чего ты там бубнишь? Говори нормально.";
+        if (quoteEl) quoteEl.textContent = `«${replyText}»`;
+      } else {
+        dropCard.style.display = "none";
+      }
+    }
+
     const intentBadge = document.getElementById("badge-intent");
     const intentUpper = (nlu.intent || "other").toUpperCase();
     const intentConf = ((nlu.intent_confidence || 0) * 100).toFixed(1);
-    intentBadge.textContent = `${intentUpper} (${intentConf}%)`;
-    intentBadge.className = `pill-badge badge-intent-${(nlu.intent || "other").toLowerCase()}`;
+
+    if (isDrop) {
+      intentBadge.textContent = "DROP (ОТКЛОНЕНО)";
+      intentBadge.className = "pill-badge badge-intent-drop";
+    } else {
+      intentBadge.textContent = `${intentUpper} (${intentConf}%)`;
+      intentBadge.className = `pill-badge badge-intent-${(nlu.intent || "other").toLowerCase()}`;
+    }
 
     const sentBadge = document.getElementById("badge-sentiment");
-    const sentUpper = (nlu.sentiment || "neutral").toUpperCase();
-    const sentConf = ((nlu.sentiment_confidence || 0) * 100).toFixed(1);
-    sentBadge.textContent = `${sentUpper} (${sentConf}%)`;
-    sentBadge.className = `pill-badge badge-sent-${(nlu.sentiment || "neutral").toLowerCase()}`;
+    if (isDrop) {
+      sentBadge.textContent = "NONE";
+      sentBadge.className = "pill-badge badge-sent-neutral";
+    } else {
+      const sentUpper = (nlu.sentiment || "neutral").toUpperCase();
+      const sentConf = ((nlu.sentiment_confidence || 0) * 100).toFixed(1);
+      sentBadge.textContent = `${sentUpper} (${sentConf}%)`;
+      sentBadge.className = `pill-badge badge-sent-${(nlu.sentiment || "neutral").toLowerCase()}`;
+    }
 
     document.getElementById("badge-lang").textContent = (nlu.detected_lang || "RU").toUpperCase();
-    document.getElementById("val-margin").textContent = (nlu.margin || 0).toFixed(3);
+    document.getElementById("val-margin").textContent = (nlu.margin !== undefined ? Number(nlu.margin).toFixed(3) : "—");
 
     const dropBadge = document.getElementById("drop-status-badge");
-    if (nlu.is_drop) {
+    if (isDrop) {
       dropBadge.className = "badge-drop-warn";
-      dropBadge.textContent = `⚠️ [${nlu.status_label || "DROP: Непонятная речь"}]`;
+      dropBadge.textContent = `⚠️ DROP: Отклонено (OOD / Мусор)`;
     } else {
+      const marginPct = ((nlu.margin || 0) * 100).toFixed(1);
       dropBadge.className = "badge-drop-valid";
-      dropBadge.textContent = `✅ [${nlu.status_label || "Внятная речь (VALID)"}]`;
+      dropBadge.textContent = `✅ VALID • Уверенность: ${intentConf}% • Отрыв: ${marginPct}%`;
     }
 
     // 4. Trajectory Steps

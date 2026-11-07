@@ -30,7 +30,7 @@
           <span>Реплика игрока в диалоге<span class="required-tag">* Обязательное поле</span></span>
           <span class="optional-hint">Нажмите Ctrl+Enter для мгновенного расчета</span>
         </label>
-        <textarea id="utterance" rows="2" placeholder="Введите слова игрока...">Здравствуйте! У вас есть интересные товары на продажу?</textarea>
+        <textarea id="utterance" rows="2" placeholder="Введите слова игрока...">Приветствую, служивый. Как обстановка в городе?</textarea>
       </div>
 
       <!-- Decorative NPC Name -->
@@ -194,6 +194,30 @@
     <!-- Fallback Notice (conditional) -->
     <div class="fallback-banner" id="fallback-notice" style="display: none;">
       <span>⚠️ <strong>Сработал защитный протокол (Fallback):</strong> Речь не распознана с достаточной уверенностью. Выполняется безопасный сценарий поведения.</span>
+    </div>
+
+    <!-- Prominent DROP Warning Card (Shown when input is gibberish or OOD) -->
+    <div class="drop-alert-card" id="drop-alert-card" style="display: none;">
+      <div class="drop-alert-header">
+        <div class="drop-alert-badge">⚠️ СТАТУС: DROP (ОТКЛОНЕНО)</div>
+        <div class="drop-alert-sub">Граница применимости модели (Out-of-Distribution / OOD)</div>
+      </div>
+      <div class="drop-alert-body">
+        <div class="drop-alert-reason-row">
+          <span class="drop-alert-label">Причина отсечения:</span>
+          <span class="drop-alert-reason" id="drop-alert-reason">—</span>
+        </div>
+        <div class="drop-npc-dialog-box">
+          <div class="drop-npc-header">
+            <span class="drop-npc-avatar">💬</span>
+            <span class="drop-npc-speaker" id="drop-npc-speaker">NPC</span>:
+          </div>
+          <div class="drop-npc-quote" id="drop-npc-quote">«...»</div>
+        </div>
+        <div class="drop-thresholds-hint" id="drop-thresholds-hint">
+          Критерии допуска Tier 2: Уверенность P(top1) ≥ 80.0% и Отрыв (P₁ - P₂) ≥ 55.0%
+        </div>
+      </div>
     </div>
 
     <!-- NLU Recognition Card -->

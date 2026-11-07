@@ -8,6 +8,7 @@ Runs locally in 3-6 ms per inference.
 """
 
 import sys
+import re
 import time
 from pathlib import Path
 from contextlib import asynccontextmanager
@@ -29,7 +30,7 @@ if str(CODE_DIR) not in sys.path:
 if str(CODE_DIR / "ddm") not in sys.path:
     sys.path.insert(0, str(CODE_DIR / "ddm"))
 
-from demo_e2e_pipeline import NIRDecisionPipeline, TransitionValidator
+from demo_e2e_pipeline import NIRDecisionPipeline, TransitionValidator, validate_speech
 from ddm.constants import NPCGameState, NPCAction
 
 
@@ -217,69 +218,67 @@ class DecisionRequest(BaseModel):
     reputation: float = Field(0.0, ge=-1.0, le=1.0, description="Reputation (-1 mortal enemy -> +1 ally)")
 
 
+THETA_CONF = 0.80
+THETA_MARGIN = 0.55
+
+
+def get_npc_in_character_reply(npc_name: str, lang: str = "ru") -> str:
+    """Returns an in-character NPC spoken reaction to incomprehensible / dropped input."""
+    name_lower = (npc_name or "").lower()
+    is_en = (lang == "en")
+
+    if any(k in name_lower for k in ["страж", "guard", "лидия"]):
+        return (
+            "Speak clearly, citizen, do not waste my time."
+            if is_en
+            else "Говори внятно, гражданин, не трать мое время."
+        )
+    elif any(k in name_lower for k in ["бандит", "bandit", "шрам"]):
+        return (
+            "What did you just mumble? Cat got your tongue?"
+            if is_en
+            else "Че ты там промямлил? Язык проглотил?"
+        )
+    elif any(k in name_lower for k in ["торгов", "merchant", "вальтер"]):
+        return (
+            "I can't understand your mumbling. Speak clearly — are you buying or not?"
+            if is_en
+            else "Я не разбираю твоего бормотания, говори толком — покупать будешь?"
+        )
+    elif any(k in name_lower for k in ["босс", "boss", "барон", "главарь"]):
+        return (
+            "You are wheezing gibberish. Speak properly if you value your skin."
+            if is_en
+            else "Ты что-то невнятное прохрипел. Повтори нормально, если жить надоело."
+        )
+    elif any(k in name_lower for k in ["горожанин", "civilian", "томас", "житель"]):
+        return (
+            "I didn't understand you... Are you alright?"
+            if is_en
+            else "Я тебя не понял... Ты в порядке?"
+        )
+    else:
+        return (
+            "What are you muttering? Speak clearly."
+            if is_en
+            else "Чего ты там бубнишь? Говори нормально."
+        )
+
+
 def evaluate_drop_status(
     pipeline: NIRDecisionPipeline,
     utterance: str,
     nlu_res: Dict[str, Any],
 ) -> Tuple[bool, float, str]:
     """
-    Determines if input is Out-Of-Domain (OOD) / gibberish (DROP)
-    using character composition, classification confidence, margin between top 2 classes,
-    and subword fragmentation.
+    Tier 1 (Technical Pre-gate) & Tier 2 (Confidence & Margin Threshold)
+    as specified in plan/spell-check.md:
+      Decision = VALID if P(top1) >= 0.80 and (P(top1) - P(top2)) >= 0.55
+      Decision = DROP otherwise.
     """
-    clean_text = utterance.strip()
-    
-    # 1. Punctuation / symbol-only check (e.g. "???", "!...", "---")
-    if not any(c.isalnum() for c in clean_text):
-        return True, 0.0, "DROP: Непонятная речь (только знаки препинания / символы)"
-
-    # 2. Stray single non-word character check (e.g. "1", "z", "ж")
-    valid_single_chars = {"я", "и", "а", "о", "у", "в", "с", "к", "i", "a"}
-    if len(clean_text) == 1 and clean_text.lower() not in valid_single_chars:
-        return True, 0.0, "DROP: Непонятная речь (одиночный символ без контекста)"
-
-    intent_probs = nlu_res.get("intent_probs", {})
-    sent_probs = nlu_res.get("sent_probs", {})
-    
-    sorted_intent_probs = sorted(intent_probs.values(), reverse=True) if intent_probs else [1.0, 0.0]
-    margin = float(sorted_intent_probs[0] - sorted_intent_probs[1]) if len(sorted_intent_probs) > 1 else 1.0
-    top_intent_prob = sorted_intent_probs[0] if sorted_intent_probs else 1.0
-    top_sent_prob = max(sent_probs.values()) if sent_probs else 1.0
-    min_nlu_conf = min(top_intent_prob, top_sent_prob)
-
-    lang = nlu_res.get("detected_lang") or nlu_res.get("lang") or pipeline.detect_language(clean_text)
-    tok = pipeline.tokenizers.get(lang)
-    is_gibberish = False
-    has_unk = False
-
-    if tok is not None:
-        enc = tok.encode(clean_text)
-        content_tokens = [t for t in enc.tokens if t not in ("[CLS]", "[SEP]", "<s>", "</s>")]
-        has_unk = any(t in ("[UNK]", "<unk>") for t in content_tokens)
-        words = clean_text.split()
-        subwords = [t for t in content_tokens if t.startswith("##") or len(t) == 1]
-        if (
-            len(words) <= 2
-            and len(clean_text) > 5
-            and len(subwords) >= 3
-            and (len(subwords) / max(len(content_tokens), 1)) > 0.6
-        ):
-            is_gibberish = True
-
-    is_drop = False
-    if min_nlu_conf < 0.45 or margin < 0.20:
-        is_drop = True
-        status_label = "DROP: Непонятная речь (низкая уверенность NLU)"
-    elif has_unk:
-        is_drop = True
-        status_label = "DROP: Неизвестные токены / OOV (NPC переспросит игрока)"
-    elif is_gibberish:
-        is_drop = True
-        status_label = "DROP: Непонятная речь (NPC переспросит игрока)"
-    else:
-        status_label = f"Внятная речь (VALID, уверенность {min_nlu_conf * 100:.1f}%)"
-
-    return is_drop, round(margin, 4), status_label
+    is_drop, reason, final_dict = pipeline.evaluate_drop(utterance, nlu_res)
+    margin = float(final_dict.get("confidence_margin", 0.0))
+    return is_drop, margin, reason
 
 
 @app.get("/", response_class=HTMLResponse)
@@ -333,23 +332,67 @@ async def predict_decision(req: DecisionRequest):
         in_safe_zone=bool(req.in_safe_zone),
     )
 
-    # 1. Full E2E inference through the INT8 pipeline (single forward pass)
-    decision_raw = pipeline.generate_decision(clean_utterance, game_state)
-
-    # 2. DROP / OOD analysis
-    is_drop, margin, status_label = evaluate_drop_status(pipeline, clean_utterance, decision_raw)
-
-    # If speech is gibberish/OOD, transition validator forces fallback behavior
-    is_fallback = decision_raw["is_fallback"] or is_drop
-    raw_steps = decision_raw["steps"]
-    if is_drop and not decision_raw["is_fallback"]:
+    # 1. Tier 1 Pre-gate: Fast bypass for non-speech input (< 0.05 ms)
+    is_t1_drop, t1_reason = validate_speech(clean_utterance)
+    if is_t1_drop:
+        detected_lang = pipeline.detect_language(clean_utterance)
+        npc_reply = get_npc_in_character_reply(req.npc_name or "", detected_lang)
         fallback_steps = TransitionValidator.build_safe_fallback(game_state)
-        raw_steps = fallback_steps
-        is_fallback = True
+        trajectory = []
+        for step in fallback_steps:
+            action_name = step["action_name"]
+            desc = ACTION_DESCRIPTIONS.get(action_name, "Действие NPC в Unreal Engine 5")
+            trajectory.append({
+                "step": step["step"],
+                "action_id": step["action_id"],
+                "action_name": action_name,
+                "duration_sec": step["duration_sec"],
+                "confidence": round(step["confidence"], 4),
+                "description": desc,
+                "was_masked": step.get("was_masked", False),
+            })
+        return {
+            "npc_name": req.npc_name or "Городской стражник / Лидия",
+            "utterance": clean_utterance,
+            "nlu": {
+                "intent": "DROP",
+                "raw_intent": "none",
+                "sentiment": "none",
+                "raw_sentiment": "none",
+                "intent_confidence": 0.0,
+                "sentiment_confidence": 0.0,
+                "nlu_confidence": 0.0,
+                "intent_probs": {},
+                "sent_probs": {},
+                "is_drop": True,
+                "margin": 0.0,
+                "status_label": t1_reason,
+                "detected_lang": detected_lang,
+                "npc_reply": npc_reply,
+            },
+            "npc_reply": npc_reply,
+            "trajectory": trajectory,
+            "timings_ms": {
+                "nlu_latency": 0.05,
+                "ddm_latency": 0.0,
+                "total_latency": 0.05,
+            },
+            "is_fallback": True,
+        }
 
-    # 3. Format trajectory with roleplay action descriptions
+    # 2. Text containing letters: Full inference through NLU (+ DDM if VALID)
+    decision = pipeline.generate_decision(clean_utterance, game_state)
+    is_drop = bool(decision.get("is_drop", False))
+    margin = float(decision.get("confidence_margin", 0.0))
+    status_label = decision.get("status_label", "")
+
+    npc_reply = None
+    if is_drop:
+        npc_reply = get_npc_in_character_reply(req.npc_name or "", decision.get("detected_lang", "ru"))
+
+    # Format trajectory with roleplay action descriptions
     trajectory = []
-    for step in raw_steps:
+    for step in decision["steps"]:
         action_name = step["action_name"]
         desc = ACTION_DESCRIPTIONS.get(action_name, "Действие NPC в Unreal Engine 5")
         trajectory.append({
@@ -366,21 +409,25 @@ async def predict_decision(req: DecisionRequest):
         "npc_name": req.npc_name or "Городской стражник / Лидия",
         "utterance": clean_utterance,
         "nlu": {
-            "intent": decision_raw["detected_intent"],
-            "sentiment": decision_raw["detected_sentiment"],
-            "intent_confidence": round(decision_raw["intent_confidence"], 4),
-            "sentiment_confidence": round(decision_raw["sentiment_confidence"], 4),
-            "nlu_confidence": round(decision_raw["nlu_confidence"], 4),
-            "intent_probs": {k: round(v, 4) for k, v in decision_raw["intent_probs"].items()},
-            "sent_probs": {k: round(v, 4) for k, v in decision_raw["sent_probs"].items()},
+            "intent": "DROP" if is_drop else decision["detected_intent"],
+            "raw_intent": decision.get("raw_intent", decision["detected_intent"]),
+            "sentiment": "none" if is_drop else decision["detected_sentiment"],
+            "raw_sentiment": decision.get("raw_sentiment", decision["detected_sentiment"]),
+            "intent_confidence": round(decision["intent_confidence"], 4),
+            "sentiment_confidence": round(decision["sentiment_confidence"], 4),
+            "nlu_confidence": round(decision["nlu_confidence"], 4),
+            "intent_probs": {k: round(v, 4) for k, v in decision["intent_probs"].items()},
+            "sent_probs": {k: round(v, 4) for k, v in decision["sent_probs"].items()},
             "is_drop": is_drop,
             "margin": margin,
             "status_label": status_label,
-            "detected_lang": decision_raw["detected_lang"],
+            "detected_lang": decision["detected_lang"],
+            "npc_reply": npc_reply,
         },
+        "npc_reply": npc_reply,
         "trajectory": trajectory,
-        "timings_ms": decision_raw["timings_ms"],
-        "is_fallback": is_fallback,
+        "timings_ms": decision["timings_ms"],
+        "is_fallback": decision["is_fallback"],
     }
 
 

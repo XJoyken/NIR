@@ -91,7 +91,8 @@ FNPCPlan FNPCDiffusionWorker::ComputeTrajectoryInternal()
 	const float Courage = GameState.NPCCourage;
 	const float Aggression = GameState.NPCAggression;
 	const float Sociability = GameState.NPCSociability;
-	const float Distance = GameState.DistanceToPlayer;
+	const float RawDistance = GameState.DistanceToPlayer;
+	const float DistMeters = (RawDistance > 20.0f) ? (RawDistance / 100.0f) : RawDistance;
 
 	TArray<ENPCActionType> Sequence;
 	Sequence.SetNum(4);
@@ -103,24 +104,40 @@ FNPCPlan FNPCDiffusionWorker::ComputeTrajectoryInternal()
 			// Armed defender / guard reaction
 			Sequence[0] = ENPCActionType::READY_WEAPON;
 			Sequence[1] = ENPCActionType::WARN_THREATEN;
-			Sequence[2] = (Distance > 4.0f) ? ENPCActionType::APPROACH : ENPCActionType::STEP_BACK;
+			Sequence[2] = (DistMeters > 4.0f) ? ENPCActionType::APPROACH : ENPCActionType::STEP_BACK;
 			Sequence[3] = ENPCActionType::ATTACK_PRIMARY;
 		}
-		else if (Courage < 0.4f || !bNPCArmed)
+		else if (Courage < 0.35f || GameState.NPCHealth < 30.0f)
 		{
-			// Coward / unarmed civilian panic reaction
+			// Branch A: Coward / low health reaction (SURRENDER_COWER -> STEP_BACK -> CALL_BACKUP -> FLEE)
 			Sequence[0] = ENPCActionType::SURRENDER_COWER;
 			Sequence[1] = ENPCActionType::STEP_BACK;
 			Sequence[2] = ENPCActionType::CALL_BACKUP;
 			Sequence[3] = ENPCActionType::FLEE;
 		}
+		else if (!bNPCArmed && Courage >= 0.70f)
+		{
+			// Branch C: Bold / fearless unarmed NPC (plan/generator-update.md)
+			Sequence[0] = ENPCActionType::LOOK_AT_PLAYER;
+			Sequence[1] = ENPCActionType::WARN_THREATEN;
+			if (Aggression >= 0.60f)
+			{
+				Sequence[2] = ENPCActionType::APPROACH;
+				Sequence[3] = (Aggression >= 0.75f && DistMeters <= 3.0f) ? ENPCActionType::ATTACK_PRIMARY : ENPCActionType::WARN_THREATEN;
+			}
+			else
+			{
+				Sequence[2] = ENPCActionType::CALL_BACKUP;
+				Sequence[3] = ENPCActionType::IDLE;
+			}
+		}
 		else
 		{
-			// Moderate courage unarmed: warn and take cover
-			Sequence[0] = ENPCActionType::WARN_THREATEN;
-			Sequence[1] = ENPCActionType::STEP_BACK;
-			Sequence[2] = ENPCActionType::TAKE_COVER;
-			Sequence[3] = ENPCActionType::CALL_BACKUP;
+			// Branch D: Moderate courage unarmed civilian (0.35 <= courage < 0.70)
+			Sequence[0] = ENPCActionType::STEP_BACK;
+			Sequence[1] = ENPCActionType::TAKE_COVER;
+			Sequence[2] = ENPCActionType::CALL_BACKUP;
+			Sequence[3] = ENPCActionType::TAKE_COVER;
 		}
 	}
 	else if (DetectedIntent == ENPCIntent::Trade || DetectedIntent == ENPCIntent::Quest)
@@ -170,6 +187,8 @@ FNPCPlan FNPCDiffusionWorker::ComputeTrajectoryInternal()
 		FNPCDecisionStep Step;
 		Step.Action = Sequence[i];
 		Step.Confidence = 0.95f;
+		Step.EstimatedDurationSec = UNPCTransitionValidator::GetActionDuration(Sequence[i]);
+		Step.bWasMasked = false;
 		Step.ActionProbabilities.Init(0.01f, 16);
 		Step.ActionProbabilities[static_cast<uint8>(Sequence[i])] = 0.85f;
 		Plan.Steps.Add(Step);

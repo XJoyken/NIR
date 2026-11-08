@@ -2,20 +2,51 @@
 
 #include "NPCTransitionValidator.h"
 
+float UNPCTransitionValidator::GetActionDuration(ENPCActionType Action)
+{
+	switch (Action)
+	{
+	case ENPCActionType::IDLE:             return 1.5f;
+	case ENPCActionType::LOOK_AT_PLAYER:    return 1.0f;
+	case ENPCActionType::TALK_GESTURE:      return 2.0f;
+	case ENPCActionType::AGREE_NOD:         return 1.2f;
+	case ENPCActionType::REFUSE_DISMISS:    return 1.5f;
+	case ENPCActionType::WALK_AWAY_IGNORE:  return 3.0f;
+	case ENPCActionType::SURRENDER_COWER:   return 2.5f;
+	case ENPCActionType::STEP_BACK:         return 1.5f;
+	case ENPCActionType::APPROACH:          return 2.0f;
+	case ENPCActionType::WARN_THREATEN:     return 2.0f;
+	case ENPCActionType::READY_WEAPON:      return 1.2f;
+	case ENPCActionType::SHEATHE_WEAPON:    return 1.2f;
+	case ENPCActionType::ATTACK_PRIMARY:    return 1.0f;
+	case ENPCActionType::TAKE_COVER:        return 2.5f;
+	case ENPCActionType::FLEE:              return 3.5f;
+	case ENPCActionType::CALL_BACKUP:       return 2.0f;
+	default:                                return 1.5f;
+	}
+}
+
 FNPCPlan UNPCTransitionValidator::ValidateAndMaskPlan(
 	const FNPCPlan& RawPlan,
 	const FNPCGameState& GameState,
 	float ConfidenceThreshold
 )
 {
+	// 0. If plan is already flagged as DROP, preserve drop state without forcing 4-step generation
+	if (RawPlan.bIsDrop)
+	{
+		return RawPlan;
+	}
+
 	// 1. Confidence Guard: fallback if NLU confidence is below safe threshold
 	if (RawPlan.NLUConfidence < ConfidenceThreshold)
 	{
-		return BuildSafeFallbackPlan(GameState);
+		return BuildSafeFallback(GameState);
 	}
 
 	FNPCPlan ValidatedPlan = RawPlan;
 	ValidatedPlan.bIsFallback = false;
+	ValidatedPlan.bIsDrop = false;
 
 	// Ensure exactly 4 steps exist
 	while (ValidatedPlan.Steps.Num() < 4)
@@ -23,7 +54,8 @@ FNPCPlan UNPCTransitionValidator::ValidateAndMaskPlan(
 		FNPCDecisionStep PadStep;
 		PadStep.Action = ENPCActionType::IDLE;
 		PadStep.Confidence = 1.0f;
-		PadStep.EstimatedDurationSec = 1.5f;
+		PadStep.EstimatedDurationSec = GetActionDuration(ENPCActionType::IDLE);
+		PadStep.bWasMasked = false;
 		ValidatedPlan.Steps.Add(PadStep);
 	}
 
@@ -32,145 +64,121 @@ FNPCPlan UNPCTransitionValidator::ValidateAndMaskPlan(
 		ValidatedPlan.Steps.SetNum(4);
 	}
 
+	// Threat context: player threat, aggressive sentiment, or armed confrontation
+	const bool bIsThreat = (RawPlan.DetectedIntent == ENPCIntent::Threat) ||
+		(RawPlan.DetectedSentiment == ENPCSentiment::Aggressive) ||
+		GameState.bIsPlayerArmed;
+
 	// 2. Action Masking and Validation for each step
 	for (int32 StepIdx = 0; StepIdx < 4; ++StepIdx)
 	{
 		FNPCDecisionStep& Step = ValidatedPlan.Steps[StepIdx];
-		ENPCActionType Action = Step.Action;
+		const ENPCActionType OrigAction = Step.Action;
+		ENPCActionType FinalAction = OrigAction;
 
 		// Mask 1: Unarmed NPC cannot perform weapon actions
 		if (!GameState.bIsNPCArmed)
 		{
-			if (Action == ENPCActionType::READY_WEAPON ||
-				Action == ENPCActionType::SHEATHE_WEAPON ||
-				Action == ENPCActionType::ATTACK_PRIMARY)
+			if (FinalAction == ENPCActionType::READY_WEAPON ||
+				FinalAction == ENPCActionType::SHEATHE_WEAPON ||
+				FinalAction == ENPCActionType::ATTACK_PRIMARY)
 			{
-				Action = RemapUnarmedAction(Action, GameState, StepIdx);
+				FinalAction = RemapUnarmedAction(FinalAction, GameState, StepIdx, bIsThreat);
 			}
 		}
 
 		// Mask 2: Safe Zone prohibits lethal attacks
-		if (GameState.bInSafeZone)
+		if (GameState.bInSafeZone && FinalAction == ENPCActionType::ATTACK_PRIMARY)
 		{
-			if (Action == ENPCActionType::ATTACK_PRIMARY)
-			{
-				Action = (GameState.NPCCourage >= 0.5f) ? ENPCActionType::WARN_THREATEN : ENPCActionType::CALL_BACKUP;
-			}
+			FinalAction = (GameState.NPCCourage >= 0.5f) ? ENPCActionType::WARN_THREATEN : ENPCActionType::CALL_BACKUP;
 		}
 
 		// Mask 3: Coward NPCs under direct threat should not attack head-on
-		if (GameState.NPCCourage < 0.3f && GameState.bIsPlayerArmed && Action == ENPCActionType::ATTACK_PRIMARY)
+		if (GameState.NPCCourage < 0.3f && GameState.bIsPlayerArmed && FinalAction == ENPCActionType::ATTACK_PRIMARY)
 		{
-			Action = ENPCActionType::FLEE;
+			FinalAction = ENPCActionType::FLEE;
 		}
 
-		Step.Action = Action;
-
-		// Assign realistic duration estimation per action type
-		switch (Step.Action)
-		{
-		case ENPCActionType::IDLE:             Step.EstimatedDurationSec = 1.5f; break;
-		case ENPCActionType::LOOK_AT_PLAYER:    Step.EstimatedDurationSec = 1.0f; break;
-		case ENPCActionType::TALK_GESTURE:      Step.EstimatedDurationSec = 2.0f; break;
-		case ENPCActionType::AGREE_NOD:         Step.EstimatedDurationSec = 1.2f; break;
-		case ENPCActionType::REFUSE_DISMISS:    Step.EstimatedDurationSec = 1.5f; break;
-		case ENPCActionType::WALK_AWAY_IGNORE:  Step.EstimatedDurationSec = 3.0f; break;
-		case ENPCActionType::SURRENDER_COWER:   Step.EstimatedDurationSec = 2.5f; break;
-		case ENPCActionType::STEP_BACK:         Step.EstimatedDurationSec = 1.5f; break;
-		case ENPCActionType::APPROACH:          Step.EstimatedDurationSec = 2.0f; break;
-		case ENPCActionType::WARN_THREATEN:     Step.EstimatedDurationSec = 2.0f; break;
-		case ENPCActionType::READY_WEAPON:      Step.EstimatedDurationSec = 1.2f; break;
-		case ENPCActionType::SHEATHE_WEAPON:    Step.EstimatedDurationSec = 1.2f; break;
-		case ENPCActionType::ATTACK_PRIMARY:    Step.EstimatedDurationSec = 1.0f; break;
-		case ENPCActionType::TAKE_COVER:        Step.EstimatedDurationSec = 2.5f; break;
-		case ENPCActionType::FLEE:              Step.EstimatedDurationSec = 3.5f; break;
-		case ENPCActionType::CALL_BACKUP:       Step.EstimatedDurationSec = 2.0f; break;
-		default:                                Step.EstimatedDurationSec = 1.5f; break;
-		}
+		Step.Action = FinalAction;
+		Step.bWasMasked = (FinalAction != OrigAction);
+		Step.EstimatedDurationSec = GetActionDuration(FinalAction);
 	}
 
 	return ValidatedPlan;
 }
 
-FNPCPlan UNPCTransitionValidator::BuildSafeFallbackPlan(const FNPCGameState& GameState)
+FNPCPlan UNPCTransitionValidator::BuildSafeFallback(const FNPCGameState& GameState)
 {
 	FNPCPlan FallbackPlan;
 	FallbackPlan.bIsFallback = true;
-	FallbackPlan.NLUConfidence = 0.0f;
+	FallbackPlan.bIsDrop = false;
+	FallbackPlan.NLUConfidence = 0.85f;
+	FallbackPlan.ConfidenceMargin = 0.0f;
 	FallbackPlan.DetectedIntent = ENPCIntent::Other;
 	FallbackPlan.DetectedSentiment = ENPCSentiment::Neutral;
 
-	// Case A: Armed threat condition
+	TArray<ENPCActionType> Sequence;
+	Sequence.SetNum(4);
+
+	// Case A: Armed threat condition or deep hostility
 	if (GameState.bIsPlayerArmed || GameState.ReputationWithPlayer < -0.3f)
 	{
 		if (GameState.bIsNPCArmed && GameState.NPCCourage >= 0.5f)
 		{
 			// Armed & brave -> Ready weapon, warn, step back, look
-			const ENPCActionType GuardSeq[4] = {
-				ENPCActionType::READY_WEAPON,
-				ENPCActionType::WARN_THREATEN,
-				ENPCActionType::STEP_BACK,
-				ENPCActionType::LOOK_AT_PLAYER
-			};
-			for (int32 i = 0; i < 4; ++i)
-			{
-				FNPCDecisionStep Step;
-				Step.Action = GuardSeq[i];
-				Step.Confidence = 0.85f;
-				Step.EstimatedDurationSec = 1.5f;
-				FallbackPlan.Steps.Add(Step);
-			}
+			Sequence[0] = ENPCActionType::READY_WEAPON;
+			Sequence[1] = ENPCActionType::WARN_THREATEN;
+			Sequence[2] = ENPCActionType::STEP_BACK;
+			Sequence[3] = ENPCActionType::LOOK_AT_PLAYER;
 		}
 		else
 		{
 			// Unarmed or coward -> Surrender, step back, call backup, flee
-			const ENPCActionType PanicSeq[4] = {
-				ENPCActionType::SURRENDER_COWER,
-				ENPCActionType::STEP_BACK,
-				ENPCActionType::CALL_BACKUP,
-				ENPCActionType::FLEE
-			};
-			for (int32 i = 0; i < 4; ++i)
-			{
-				FNPCDecisionStep Step;
-				Step.Action = PanicSeq[i];
-				Step.Confidence = 0.90f;
-				Step.EstimatedDurationSec = 2.0f;
-				FallbackPlan.Steps.Add(Step);
-			}
+			Sequence[0] = ENPCActionType::SURRENDER_COWER;
+			Sequence[1] = ENPCActionType::STEP_BACK;
+			Sequence[2] = ENPCActionType::CALL_BACKUP;
+			Sequence[3] = ENPCActionType::FLEE;
 		}
 	}
 	else
 	{
 		// Case B: Peaceful default fallback
-		const ENPCActionType PeacefulSeq[4] = {
-			ENPCActionType::LOOK_AT_PLAYER,
-			ENPCActionType::TALK_GESTURE,
-			ENPCActionType::AGREE_NOD,
-			ENPCActionType::IDLE
-		};
-		for (int32 i = 0; i < 4; ++i)
-		{
-			FNPCDecisionStep Step;
-			Step.Action = PeacefulSeq[i];
-			Step.Confidence = 0.80f;
-			Step.EstimatedDurationSec = 1.5f;
-			FallbackPlan.Steps.Add(Step);
-		}
+		Sequence[0] = ENPCActionType::LOOK_AT_PLAYER;
+		Sequence[1] = ENPCActionType::TALK_GESTURE;
+		Sequence[2] = ENPCActionType::AGREE_NOD;
+		Sequence[3] = ENPCActionType::IDLE;
+	}
+
+	for (int32 i = 0; i < 4; ++i)
+	{
+		FNPCDecisionStep Step;
+		Step.Action = Sequence[i];
+		Step.Confidence = 0.85f;
+		Step.EstimatedDurationSec = GetActionDuration(Sequence[i]);
+		Step.bWasMasked = false;
+		Step.ActionProbabilities.Init(0.01f, 16);
+		Step.ActionProbabilities[static_cast<uint8>(Sequence[i])] = 0.85f;
+		FallbackPlan.Steps.Add(Step);
 	}
 
 	return FallbackPlan;
 }
 
+FNPCPlan UNPCTransitionValidator::BuildSafeFallbackPlan(const FNPCGameState& GameState)
+{
+	return BuildSafeFallback(GameState);
+}
+
 ENPCActionType UNPCTransitionValidator::RemapUnarmedAction(
 	ENPCActionType ForbiddenAction,
 	const FNPCGameState& GameState,
-	int32 StepIndex
+	int32 StepIndex,
+	bool bIsThreat
 )
 {
+	// READY_WEAPON: strictly forbidden for unarmed NPCs on all steps
 	if (ForbiddenAction == ENPCActionType::READY_WEAPON)
 	{
-		// Cannot ready weapon -> raise hands/warn or take step back
 		if (GameState.bIsPlayerArmed || GameState.NPCCourage < 0.4f)
 		{
 			return ENPCActionType::STEP_BACK;
@@ -178,27 +186,43 @@ ENPCActionType UNPCTransitionValidator::RemapUnarmedAction(
 		return ENPCActionType::WARN_THREATEN;
 	}
 
+	// SHEATHE_WEAPON: strictly forbidden for unarmed NPCs on all steps
 	if (ForbiddenAction == ENPCActionType::SHEATHE_WEAPON)
 	{
 		return ENPCActionType::IDLE;
 	}
 
+	// ATTACK_PRIMARY: Bare-fist strike allowed strictly at Step 3 under specific conditions (plan/generator-update.md)
 	if (ForbiddenAction == ENPCActionType::ATTACK_PRIMARY)
 	{
-		// Cannot attack armed player with bare hands if coward
-		if (GameState.NPCCourage < 0.4f)
+		// Support both meters (0..20) and Unreal Engine centimeters (e.g. 50..2000 cm)
+		const float DistMeters = (GameState.DistanceToPlayer > 20.0f)
+			? (GameState.DistanceToPlayer / 100.0f)
+			: GameState.DistanceToPlayer;
+
+		const bool bCanMelee = bIsThreat
+			&& !GameState.bInSafeZone
+			&& (GameState.NPCCourage >= 0.70f)
+			&& (GameState.NPCAggression >= 0.75f)
+			&& (DistMeters <= 3.0f);
+
+		if (bCanMelee && StepIndex == 3)
+		{
+			return ENPCActionType::ATTACK_PRIMARY;
+		}
+		else if (GameState.NPCCourage < 0.4f)
 		{
 			return (StepIndex >= 2) ? ENPCActionType::FLEE : ENPCActionType::SURRENDER_COWER;
 		}
-		// In safe zone or lower aggression -> call backup
-		if (GameState.bInSafeZone || GameState.NPCAggression < 0.6f)
+		else if (GameState.bInSafeZone || GameState.NPCAggression < 0.6f)
 		{
 			return ENPCActionType::CALL_BACKUP;
 		}
-		// High courage unarmed -> tactical warning or take cover
-		return ENPCActionType::WARN_THREATEN;
+		else
+		{
+			return ENPCActionType::WARN_THREATEN;
+		}
 	}
 
 	return ENPCActionType::IDLE;
 }
-

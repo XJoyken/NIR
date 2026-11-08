@@ -29,6 +29,9 @@ enum class ENPCActionType : uint8
 	CALL_BACKUP = 15     UMETA(DisplayName = "Call Backup / Alarm")
 };
 
+/** Alias for ENPCActionType matching NIR documentation conventions */
+using ENPCDecisionAction = ENPCActionType;
+
 /**
  * 8 Canonical NLU Intents.
  */
@@ -74,6 +77,9 @@ struct FNPCDecisionStep
 	float EstimatedDurationSec = 1.5f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	bool bWasMasked = false;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
 	TArray<float> ActionProbabilities;
 };
 
@@ -98,11 +104,23 @@ struct FNPCPlan
 	float NLUConfidence = 0.0f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	float ConfidenceMargin = 1.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
 	bool bIsFallback = false;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	bool bIsDrop = false;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	FString DropReason;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	FString IncomprehensionReply;
 
 	bool IsValidPlan() const
 	{
-		return Steps.Num() == 4;
+		return !bIsDrop && Steps.Num() == 4;
 	}
 };
 
@@ -148,7 +166,9 @@ struct FNPCGameState
 	{
 		TArray<float> Vec;
 		Vec.SetNum(10);
-		Vec[0] = FMath::Clamp(DistanceToPlayer / 20.0f, 0.0f, 1.0f);
+		// Support both meters (0..20) and Unreal Engine centimeters (e.g. 50..2000 cm)
+		const float DistMeters = (DistanceToPlayer > 20.0f) ? (DistanceToPlayer / 100.0f) : DistanceToPlayer;
+		Vec[0] = FMath::Clamp(DistMeters / 20.0f, 0.0f, 1.0f);
 		Vec[1] = FMath::Clamp(NPCHealth / 100.0f, 0.0f, 1.0f);
 		Vec[2] = FMath::Clamp(PlayerHealth / 100.0f, 0.0f, 1.0f);
 		Vec[3] = bIsPlayerArmed ? 1.0f : 0.0f;

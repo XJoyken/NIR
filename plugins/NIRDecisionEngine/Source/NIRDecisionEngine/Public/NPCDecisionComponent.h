@@ -9,6 +9,7 @@
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnNPCPlanGenerated, const FNPCPlan&, GeneratedPlan);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnNPCActionExecuted, ENPCActionType, Action);
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(FOnNPCSpeechDropped, const FString&, Utterance, const FString&, Reason, const FString&, IncomprehensionReply);
 
 /**
  * Unreal Engine 5 Actor Component enabling autonomous NPC intent processing
@@ -32,6 +33,10 @@ public:
 	/** Fires when an action step starts executing */
 	UPROPERTY(BlueprintAssignable, Category = "NIR|Decision")
 	FOnNPCActionExecuted OnActionExecuted;
+
+	/** Fires when player speech is dropped due to pre-gate filtering or NLU confidence failure */
+	UPROPERTY(BlueprintAssignable, Category = "NIR|Decision")
+	FOnNPCSpeechDropped OnSpeechDropped;
 
 	/** Current live character and world state of this NPC */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
@@ -57,15 +62,30 @@ public:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Decision")
 	bool bIsThinking = false;
 
+	/** NPC name or archetype identifier for contextual in-character replies (e.g. "Стражник", "Бандит", "Торговец", "Горожанин") */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	FString NPCName = TEXT("Горожанин");
+
+	/** Default dialogue language for replies ("ru" or "en") */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	FString PreferredLanguage = TEXT("ru");
+
+	/** Action executed when speech is dropped (e.g. dismissive gesture, refusal) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	ENPCActionType IncomprehensionAction = ENPCActionType::REFUSE_DISMISS;
+
 	/**
 	 * Initiates asynchronous plan generation using pre-classified NLU intent & sentiment.
+	 * Evaluates Tier 1 Pre-Gate and Sentiment-Aware DROP logic before launching DDM.
 	 */
 	UFUNCTION(BlueprintCallable, Category = "NIR|Decision")
 	void RequestDecisionFromSpeech(
 		const FString& UtteranceText,
 		ENPCIntent Intent,
 		ENPCSentiment Sentiment,
-		float NLUConfidence
+		float NLUConfidence,
+		float ConfidenceMargin = 1.0f,
+		bool bIsNLUAlreadyDrop = false
 	);
 
 	/**
@@ -78,6 +98,25 @@ public:
 		ENPCSentiment Sentiment,
 		float NLUConfidence
 	);
+
+	/**
+	 * Tier 1 Pre-Gate: Fast character-level detection of noise, empty text, or keyboard mash (plan/spell-check.md).
+	 * Returns true if the speech should be DROPPED, and populates OutDropReason.
+	 */
+	UFUNCTION(BlueprintPure, Category = "NIR|Decision")
+	static bool ValidateSpeechPreGate(const FString& UtteranceText, FString& OutDropReason);
+
+	/**
+	 * Generates in-character spoken incomprehension reply according to NPC archetype.
+	 */
+	UFUNCTION(BlueprintPure, Category = "NIR|Decision")
+	static FString GetIncomprehensionReply(const FString& InNPCName, const FString& InLanguage = TEXT("ru"));
+
+	/**
+	 * Detects presence of direct physical violence keywords/phrases in Russian and English.
+	 */
+	UFUNCTION(BlueprintPure, Category = "NIR|Decision")
+	static bool HasDirectViolenceWords(const FString& UtteranceText);
 
 	/**
 	 * Retrieves the current action step to execute.
@@ -99,8 +138,13 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "NIR|Decision")
 	void AbortCurrentPlan();
 
+	/**
+	 * Handles a dropped speech event: cancels DDM, sets up DROP state, and fires delegates.
+	 */
+	UFUNCTION(BlueprintCallable, Category = "NIR|Decision")
+	void HandleSpeechDropped(const FString& UtteranceText, const FString& Reason);
+
 private:
 	/** Callback invoked on GameThread when FNPCDiffusionWorker finishes */
 	void HandleWorkerCompleted(const FNPCPlan& GeneratedPlan);
 };
-

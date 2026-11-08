@@ -32,12 +32,29 @@ public:
 	);
 
 	/**
-	 * Generates a safe fallback plan when dialogue confidence is low or corrupted.
+	 * Generates a safe fallback plan when dialogue confidence is low or corrupted (matches Python TransitionValidator.build_safe_fallback).
+	 */
+	UFUNCTION(BlueprintCallable, Category = "NIR|Validation")
+	static FNPCPlan BuildSafeFallback(const FNPCGameState& GameState);
+
+	/**
+	 * Generates a safe fallback plan when dialogue confidence is low or corrupted (alias for BuildSafeFallback).
 	 */
 	UFUNCTION(BlueprintCallable, Category = "NIR|Validation")
 	static FNPCPlan BuildSafeFallbackPlan(const FNPCGameState& GameState);
 
+	/**
+	 * Returns canonical estimated execution duration in seconds for an action type.
+	 */
+	UFUNCTION(BlueprintPure, Category = "NIR|Validation")
+	static float GetActionDuration(ENPCActionType Action);
+
 private:
-	static ENPCActionType RemapUnarmedAction(ENPCActionType ForbiddenAction, const FNPCGameState& GameState, int32 StepIndex);
+	static ENPCActionType RemapUnarmedAction(
+		ENPCActionType ForbiddenAction,
+		const FNPCGameState& GameState,
+		int32 StepIndex,
+		bool bIsThreat
+	);
 };
 

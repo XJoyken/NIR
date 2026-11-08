@@ -236,15 +236,18 @@ class UnrolledDDIMTrajectoryGenerator(nn.Module):
         allow_always[:, :, 12] = 0.0
         self.register_buffer("allow_always", allow_always)
 
-        weapon_actions = torch.zeros((1, 1, NUM_ACTIONS), dtype=torch.float32)
-        weapon_actions[:, :, 10] = 1.0
-        weapon_actions[:, :, 11] = 1.0
-        weapon_actions[:, :, 12] = 1.0
-        self.register_buffer("weapon_actions", weapon_actions)
+        weapon_draw_actions = torch.zeros((1, 1, NUM_ACTIONS), dtype=torch.float32)
+        weapon_draw_actions[:, :, 10] = 1.0
+        weapon_draw_actions[:, :, 11] = 1.0
+        self.register_buffer("weapon_draw_actions", weapon_draw_actions)
 
         attack_action = torch.zeros((1, 1, NUM_ACTIONS), dtype=torch.float32)
         attack_action[:, :, 12] = 1.0
         self.register_buffer("attack_action", attack_action)
+
+        step3_attack_action = torch.zeros((1, HORIZON, NUM_ACTIONS), dtype=torch.float32)
+        step3_attack_action[:, 3, 12] = 1.0
+        self.register_buffer("step3_attack_action", step3_attack_action)
 
     def forward(
         self,
@@ -295,14 +298,25 @@ class UnrolledDDIMTrajectoryGenerator(nn.Module):
         # Final step: Softmax over 16 actions to ensure valid probability simplex
         tau_out = F.softmax(tau / 0.2, dim=-1)
 
-        # Masking unarmed NPC: condition[:, 15:16] is is_npc_armed
+        # Masking unarmed NPC weapon drawing: condition[:, 15:16] is is_npc_armed
         is_armed = (condition[:, 15:16] > 0.5).float().unsqueeze(1)  # (B, 1, 1)
-        mask = self.allow_always + is_armed * self.weapon_actions      # (B, 1, 16)
+
+        # Unarmed melee punch is allowed ONLY at step 3 if threat, brave, aggressive, and close (<= 3.0m)
+        is_threat = torch.clamp((condition[:, 4:5] > 0.5).float() + (condition[:, 10:11] > 0.5).float() + (condition[:, 16:17] < -0.6).float(), 0.0, 1.0)
+        is_brave = (condition[:, 17:18] >= 0.70).float()
+        is_aggressive = (condition[:, 18:19] >= 0.75).float()
+        is_close = (condition[:, 11:12] <= (3.0 / 20.0 + 1e-5)).float()
+        can_melee = (is_threat * is_brave * is_aggressive * is_close).unsqueeze(1)  # (B, 1, 1)
+
+        allow_draw = is_armed * self.weapon_draw_actions  # (B, 1, 16)
+        # Armed NPCs can attack across steps; unarmed can ONLY melee punch at step 3:
+        allow_attack = is_armed * self.attack_action + (1.0 - is_armed) * can_melee * self.step3_attack_action  # (B, 4, 16)
 
         # Masking safe zone attacks: condition[:, 20:21] is in_safe_zone
         in_safe_zone = (condition[:, 20:21] > 0.5).float().unsqueeze(1)  # (B, 1, 1)
         safe_mask = 1.0 - in_safe_zone * self.attack_action             # (B, 1, 16)
-        mask = mask * safe_mask
+
+        mask = (self.allow_always + allow_draw + allow_attack) * safe_mask
 
         masked_tau = tau_out * mask
         norm_tau = masked_tau / masked_tau.sum(dim=-1, keepdim=True).clamp(min=1e-8)

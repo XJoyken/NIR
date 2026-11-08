@@ -7,8 +7,8 @@
   "n_blocks": 3,
   "total_timesteps": 100,
   "cond_dropout": 0.1,
-  "best_val_loss": 0.0447604401037097,
-  "loss_reduction": 25.25,
-  "total_time_sec": 49.7,
+  "best_val_loss": 0.04083281503990292,
+  "loss_reduction": 26.82,
+  "total_time_sec": 84.0,
   "checkpoint_file": "nir_diffuser_v1.pt"
 }

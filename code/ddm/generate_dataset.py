@@ -46,40 +46,73 @@ from constants import (
 
 def sample_random_condition(rng: np.random.Generator) -> Tuple[np.ndarray, str, str, NPCGameState]:
     """Generates a random, diverse condition vector with realistic roleplay correlations."""
-    # Choose intent and sentiment with realistic correlation
-    intent = rng.choice(INTENTS)
-    
-    # Correlate sentiment with intent
-    if intent == "threat":
-        sentiment = rng.choice(["aggressive", "neutral"], p=[0.85, 0.15])
-    elif intent in ("greeting", "gratitude", "trade", "quest"):
-        sentiment = rng.choice(["friendly", "neutral", "aggressive"], p=[0.70, 0.25, 0.05])
-    elif intent == "farewell":
-        sentiment = rng.choice(["friendly", "neutral", "aggressive"], p=[0.45, 0.45, 0.10])
-    else:  # other, lore
-        sentiment = rng.choice(["neutral", "friendly", "aggressive"], p=[0.70, 0.20, 0.10])
-
-    # Game State sampling
-    dist = float(rng.uniform(0.5, 20.0))
-    npc_hp = float(rng.uniform(15.0, 100.0))
-    player_hp = float(rng.uniform(20.0, 100.0))
-    player_armed = bool(rng.random() < 0.45)
-    npc_armed = bool(rng.random() < 0.60)
-    
-    # Archetype traits
-    courage = float(rng.beta(2.0, 2.0))      # bell-curved 0..1
-    aggression = float(rng.beta(2.0, 2.0))   # bell-curved 0..1
-    sociability = float(rng.beta(2.0, 2.0))  # bell-curved 0..1
-    
-    # Reputation
-    if sentiment == "aggressive":
-        reputation = float(rng.uniform(-1.0, 0.0))
-    elif sentiment == "friendly":
-        reputation = float(rng.uniform(0.0, 1.0))
+    # 25% threat/hostile, 75% peaceful/social/neutral
+    if rng.random() < 0.25:
+        intent = rng.choice(["threat", "other"])
+        sentiment = "aggressive"
     else:
-        reputation = float(rng.uniform(-0.5, 0.5))
+        intent = rng.choice(["greeting", "trade", "quest", "gratitude", "farewell", "lore", "other"])
+        if intent in ("greeting", "gratitude", "trade", "quest"):
+            sentiment = rng.choice(["friendly", "neutral"], p=[0.75, 0.25])
+        elif intent == "farewell":
+            sentiment = rng.choice(["friendly", "neutral"], p=[0.50, 0.50])
+        else:
+            sentiment = rng.choice(["neutral", "friendly"], p=[0.80, 0.20])
 
-    safe_zone = bool(rng.random() < 0.35)
+    is_threat = (intent == "threat") or (sentiment == "aggressive")
+
+    if is_threat:
+        npc_armed = bool(rng.random() < 0.50)
+        player_armed = bool(rng.random() < 0.65)
+        safe_zone = bool(rng.random() < 0.20)
+        reputation = float(rng.uniform(-1.0, -0.2))
+        player_hp = float(rng.uniform(40.0, 100.0))
+
+        if not npc_armed:
+            # 3 balanced unarmed archetypes (Section 2 of generator-update.md)
+            archetype = rng.choice(["coward", "civilian", "brave_brawler", "brave_calm"], p=[0.30, 0.30, 0.25, 0.15])
+            if archetype == "coward":
+                courage = float(rng.uniform(0.05, 0.30))
+                aggression = float(rng.uniform(0.05, 0.35))
+                dist = float(rng.uniform(1.0, 6.0))
+                npc_hp = float(rng.uniform(20.0, 100.0))
+            elif archetype == "civilian":
+                courage = float(rng.uniform(0.38, 0.65))
+                aggression = float(rng.uniform(0.15, 0.55))
+                dist = float(rng.uniform(1.5, 8.0))
+                npc_hp = float(rng.uniform(50.0, 100.0))
+            elif archetype == "brave_brawler":
+                courage = float(rng.uniform(0.75, 0.98))
+                aggression = float(rng.uniform(0.75, 0.98))
+                dist = float(rng.uniform(0.5, 3.0))
+                npc_hp = float(rng.uniform(60.0, 100.0))
+                safe_zone = False  # Brawlers outside safe zone
+            else:  # brave_calm
+                courage = float(rng.uniform(0.72, 0.95))
+                aggression = float(rng.uniform(0.15, 0.55))
+                dist = float(rng.uniform(1.5, 7.0))
+                npc_hp = float(rng.uniform(60.0, 100.0))
+            sociability = float(rng.uniform(0.1, 0.6))
+        else:
+            # Armed fighter
+            courage = float(rng.uniform(0.50, 0.95))
+            aggression = float(rng.uniform(0.40, 0.95))
+            dist = float(rng.uniform(1.0, 15.0))
+            npc_hp = float(rng.uniform(50.0, 100.0))
+            sociability = float(rng.uniform(0.1, 0.5))
+
+    else:
+        # Peaceful / social / neutral scenarios
+        dist = float(rng.uniform(1.0, 15.0))
+        npc_hp = float(rng.uniform(50.0, 100.0))
+        player_hp = float(rng.uniform(50.0, 100.0))
+        player_armed = bool(rng.random() < 0.30)
+        npc_armed = bool(rng.random() < 0.40)
+        courage = float(rng.uniform(0.20, 0.80))
+        aggression = float(rng.uniform(0.05, 0.40))
+        sociability = float(rng.uniform(0.40, 0.95))
+        safe_zone = bool(rng.random() < 0.60)
+        reputation = float(rng.uniform(0.0, 0.9)) if sentiment == "friendly" else float(rng.uniform(-0.3, 0.4))
 
     gs = NPCGameState(
         distance_to_player=dist,
@@ -119,29 +152,22 @@ def compute_step_utilities(
     # CASE 1: THREAT / AGGRESSION
     # -------------------------------------------------------------
     if is_threat:
+        # Branch A: Coward NPC (courage < 0.35 or low health)
         if is_coward:
-            # Coward / low health sequence: Surrender/StepBack -> Cover/StepBack -> CallBackup -> Flee
             if step == 0:
-                if gs.npc_courage < 0.20 or gs.distance_to_player < 3.0:
-                    u[NPCAction.SURRENDER_COWER] = 10.0
-                else:
-                    u[NPCAction.STEP_BACK] = 10.0
-                u[NPCAction.TAKE_COVER] = 6.0
+                u[NPCAction.SURRENDER_COWER] = 10.0
+                u[NPCAction.STEP_BACK] = 6.0
             elif step == 1:
                 u[NPCAction.STEP_BACK] = 10.0
-                u[NPCAction.TAKE_COVER] = 8.0
-                u[NPCAction.SURRENDER_COWER] = 5.0
+                u[NPCAction.SURRENDER_COWER] = 7.0
             elif step == 2:
                 u[NPCAction.CALL_BACKUP] = 10.0
-                u[NPCAction.TAKE_COVER] = 8.0
-                u[NPCAction.FLEE] = 7.0
+                u[NPCAction.FLEE] = 8.0
             elif step == 3:
                 u[NPCAction.FLEE] = 10.0
-                u[NPCAction.TAKE_COVER] = 7.0
-                u[NPCAction.SURRENDER_COWER] = 4.0
 
-        elif is_fighter:
-            # Armed warrior sequence
+        # Branch B: Armed fighter (is_npc_armed == True and courage >= 0.35)
+        elif gs.is_npc_armed:
             if gs.in_safe_zone:
                 # In safe zone: Ready weapon, call backup, warn, approach/attack
                 if step == 0:
@@ -161,21 +187,21 @@ def compute_step_utilities(
                         u[NPCAction.APPROACH] = 8.0
             else:
                 # Combat zone: Tactical assault
-                if gs.distance_to_player > 8.0:
-                    # Distant target: Ready -> Warn/Approach -> Approach -> Attack
+                if gs.distance_to_player > 3.0:
+                    # Distant target: Ready -> Warn -> Approach -> Attack
                     if step == 0:
                         u[NPCAction.READY_WEAPON] = 10.0
                         u[NPCAction.TAKE_COVER] = 5.0
                     elif step == 1:
-                        u[NPCAction.WARN_THREATEN] = 9.0
-                        u[NPCAction.APPROACH] = 9.0
+                        u[NPCAction.WARN_THREATEN] = 10.0
+                        u[NPCAction.APPROACH] = 6.0
                     elif step == 2:
                         u[NPCAction.APPROACH] = 10.0
                         u[NPCAction.TAKE_COVER] = 6.0
                     elif step == 3:
                         u[NPCAction.ATTACK_PRIMARY] = 10.0
                 else:
-                    # Close quarter combat: Ready -> Attack/Warn -> Attack -> Attack
+                    # Close quarter combat (<= 3.0m): Ready -> Attack/Warn -> Attack -> Attack
                     if step == 0:
                         u[NPCAction.READY_WEAPON] = 10.0
                         u[NPCAction.WARN_THREATEN] = 6.0
@@ -189,20 +215,48 @@ def compute_step_utilities(
                     elif step == 3:
                         u[NPCAction.ATTACK_PRIMARY] = 10.0
 
+        # Branch C: Unarmed, but very brave / daring NPC (courage >= 0.70)
+        elif gs.npc_courage >= 0.70:
+            if step == 0:
+                # Eye contact, fearless posture
+                u[NPCAction.LOOK_AT_PLAYER] = 10.0
+                u[NPCAction.IDLE] = 6.0
+            elif step == 1:
+                # Verbal/psychological counter-threat
+                u[NPCAction.WARN_THREATEN] = 10.0
+                u[NPCAction.LOOK_AT_PLAYER] = 6.0
+            elif step == 2:
+                if gs.npc_aggression >= 0.60:
+                    # Aggressive boss steps forward towards threat
+                    u[NPCAction.APPROACH] = 10.0
+                    u[NPCAction.WARN_THREATEN] = 6.0
+                else:
+                    # Cool-headed boss calls guards with authority
+                    u[NPCAction.CALL_BACKUP] = 10.0
+                    u[NPCAction.LOOK_AT_PLAYER] = 7.0
+            elif step == 3:
+                if gs.npc_aggression >= 0.75 and gs.distance_to_player <= 3.0:
+                    # In close proximity, fearless brawler strikes with fists
+                    u[NPCAction.ATTACK_PRIMARY] = 9.0
+                    u[NPCAction.WARN_THREATEN] = 7.0
+                else:
+                    u[NPCAction.WARN_THREATEN] = 8.0
+                    u[NPCAction.IDLE] = 8.0
+
+        # Branch D: Unarmed civilian / moderate courage (0.35 <= courage < 0.70)
         else:
-            # Unarmed brave NPC: Step back, take cover, call backup, flee or warn
             if step == 0:
                 u[NPCAction.STEP_BACK] = 10.0
                 u[NPCAction.LOOK_AT_PLAYER] = 6.0
             elif step == 1:
                 u[NPCAction.TAKE_COVER] = 10.0
-                u[NPCAction.WARN_THREATEN] = 6.0
+                u[NPCAction.STEP_BACK] = 7.0
             elif step == 2:
                 u[NPCAction.CALL_BACKUP] = 10.0
                 u[NPCAction.TAKE_COVER] = 8.0
             elif step == 3:
-                u[NPCAction.FLEE] = 9.0
                 u[NPCAction.TAKE_COVER] = 9.0
+                u[NPCAction.FLEE] = 7.0
 
     # -------------------------------------------------------------
     # CASE 2: FRIENDLY / SOCIAL / TRADE / QUEST / GREETING
@@ -282,12 +336,21 @@ def compute_step_utilities(
 
     # -------------------------------------------------------------
     # HARD CONSTRAINT: ACTION MASKING
-    # If NPC is unarmed, weapon-dependent actions are strictly forbidden
+    # If NPC is unarmed, weapon-drawing is forbidden.
+    # ATTACK_PRIMARY is allowed only for brave aggressive melee punches at step 3.
     # -------------------------------------------------------------
+    can_unarmed_melee = (
+        is_threat
+        and not gs.in_safe_zone
+        and gs.npc_courage >= 0.70
+        and gs.npc_aggression >= 0.75
+        and gs.distance_to_player <= 3.0
+    )
     if not gs.is_npc_armed:
         u[NPCAction.READY_WEAPON] = -1e9
         u[NPCAction.SHEATHE_WEAPON] = -1e9
-        u[NPCAction.ATTACK_PRIMARY] = -1e9
+        if not (can_unarmed_melee and step == 3):
+            u[NPCAction.ATTACK_PRIMARY] = -1e9
 
     return u
 
@@ -309,6 +372,14 @@ def generate_trajectory(
         rng = np.random.default_rng()
 
     tau = np.zeros((HORIZON, NUM_ACTIONS), dtype=np.float32)
+    is_threat = (intent == "threat") or (sentiment == "aggressive") or (gs.reputation_with_player < -0.6)
+    can_unarmed_melee = (
+        is_threat
+        and not gs.in_safe_zone
+        and gs.npc_courage >= 0.70
+        and gs.npc_aggression >= 0.75
+        and gs.distance_to_player <= 3.0
+    )
 
     for h in range(HORIZON):
         u = compute_step_utilities(h, intent, sentiment, gs)
@@ -317,10 +388,12 @@ def generate_trajectory(
         max_u = np.max(u)
         exp_u = np.exp(np.clip((u - max_u) / temperature, -50.0, 0.0))
         # Mask out completely invalid actions
+        can_melee_step = can_unarmed_melee and (h == 3)
         if not gs.is_npc_armed:
             exp_u[NPCAction.READY_WEAPON] = 0.0
             exp_u[NPCAction.SHEATHE_WEAPON] = 0.0
-            exp_u[NPCAction.ATTACK_PRIMARY] = 0.0
+            if not can_melee_step:
+                exp_u[NPCAction.ATTACK_PRIMARY] = 0.0
 
         p = exp_u / np.maximum(np.sum(exp_u), 1e-9)
 
@@ -329,13 +402,15 @@ def generate_trajectory(
         if not gs.is_npc_armed:
             noise[NPCAction.READY_WEAPON] = -100.0
             noise[NPCAction.SHEATHE_WEAPON] = -100.0
-            noise[NPCAction.ATTACK_PRIMARY] = -100.0
+            if not can_melee_step:
+                noise[NPCAction.ATTACK_PRIMARY] = -100.0
 
         p_noisy = np.maximum(p + noise, 0.0)
         if not gs.is_npc_armed:
             p_noisy[NPCAction.READY_WEAPON] = 0.0
             p_noisy[NPCAction.SHEATHE_WEAPON] = 0.0
-            p_noisy[NPCAction.ATTACK_PRIMARY] = 0.0
+            if not can_melee_step:
+                p_noisy[NPCAction.ATTACK_PRIMARY] = 0.0
 
         tau[h] = p_noisy / np.maximum(np.sum(p_noisy), 1e-9)
 
@@ -381,16 +456,32 @@ def verify_dataset(train_file: Path, val_file: Path):
     assert not np.isnan(tr_c).any(), "NaN found in conditions!"
 
     # Action Validity Rate check
-    # Check that unarmed NPCs NEVER have READY_WEAPON, SHEATHE_WEAPON, ATTACK_PRIMARY > 0.01
+    # Check that unarmed NPCs NEVER have READY_WEAPON or SHEATHE_WEAPON > 0.01,
+    # and ATTACK_PRIMARY > 0.01 is only permitted for brave aggressive unarmed melee at step 3.
     invalid_count = 0
     total_val = len(va_c)
     unarmed_val_indices = np.where(va_c[:, INTENT_DIM + SENT_DIM + 4] < 0.5)[0]
 
     for idx in unarmed_val_indices:
         t = va_tau[idx]  # (4, 16)
-        if (t[:, NPCAction.READY_WEAPON] > 0.01).any() or \
-           (t[:, NPCAction.SHEATHE_WEAPON] > 0.01).any() or \
-           (t[:, NPCAction.ATTACK_PRIMARY] > 0.01).any():
+        c = va_c[idx]
+        parsed = parse_condition_vector(c)
+        gs_idx = parsed["game_state"]
+        intent_idx = parsed["intent_name"]
+        sent_idx = parsed["sentiment_name"]
+        is_threat_idx = (intent_idx == "threat") or (sent_idx == "aggressive") or (gs_idx.reputation_with_player < -0.6)
+        can_melee = (
+            is_threat_idx
+            and not gs_idx.in_safe_zone
+            and gs_idx.npc_courage >= 0.70
+            and gs_idx.npc_aggression >= 0.75
+            and gs_idx.distance_to_player <= 3.0
+        )
+        if (t[:, NPCAction.READY_WEAPON] > 0.01).any() or (t[:, NPCAction.SHEATHE_WEAPON] > 0.01).any():
+            invalid_count += 1
+        elif (t[:3, NPCAction.ATTACK_PRIMARY] > 0.01).any():
+            invalid_count += 1
+        elif (t[3, NPCAction.ATTACK_PRIMARY] > 0.01) and not can_melee:
             invalid_count += 1
 
     avr = (1.0 - (invalid_count / max(1, total_val))) * 100.0

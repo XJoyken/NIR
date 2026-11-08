@@ -79,9 +79,21 @@ def test_unrolled_ddim_generator():
 
     B = 4
     c = torch.randn(B, COND_DIM)
-    # Set unarmed flag for sample 0 (index 15)
+    # Set unarmed coward flag for sample 0
     c[0, 15] = 0.0
+    c[0, 17] = 0.2
+    c[0, 18] = 0.1
+    c[0, 20] = 0.0
+
     c[1, 15] = 1.0
+
+    # Sample 2: unarmed brave aggressive close NPC facing threat
+    c[2, 4] = 1.0           # Threat intent
+    c[2, 11] = 2.0 / 20.0   # dist 2.0m <= 3.0m
+    c[2, 15] = 0.0          # unarmed
+    c[2, 17] = 0.90         # courage >= 0.70
+    c[2, 18] = 0.85         # aggression >= 0.75
+    c[2, 20] = 0.0          # outside safe zone
 
     init_noise = torch.randn(B, HORIZON, NUM_ACTIONS)
     with torch.no_grad():
@@ -93,10 +105,23 @@ def test_unrolled_ddim_generator():
     sums = trajectory.sum(dim=-1)
     assert torch.allclose(sums, torch.ones_like(sums), atol=1e-4)
 
-    # Check that sample 0 (unarmed) has exactly 0 for weapon actions (10, 11, 12)
+    # Check that sample 0 (unarmed coward) has exactly 0 for weapon actions (10, 11, 12) across all steps
     assert torch.all(trajectory[0, :, 10] == 0.0)
     assert torch.all(trajectory[0, :, 11] == 0.0)
     assert torch.all(trajectory[0, :, 12] == 0.0)
+
+    # Check that sample 2 (unarmed brave) has 0 for weapon draw (10, 11),
+    # strictly 0 for attack action at steps 0, 1, 2, while melee punch is permitted at step 3
+    assert torch.all(trajectory[2, :, 10] == 0.0)
+    assert torch.all(trajectory[2, :, 11] == 0.0)
+    assert torch.all(trajectory[2, :3, 12] == 0.0)
+
+    # In safe zone, unarmed brave cannot attack at step 3 either
+    c_sz = c.clone()
+    c_sz[2, 20] = 1.0
+    with torch.no_grad():
+        traj_sz = unrolled(c_sz, initial_noise=init_noise)
+    assert torch.all(traj_sz[2, :, 12] == 0.0)
 
     # Set safe zone flag for sample 1 (index 20) with armed NPC (index 15)
     c[1, 15] = 1.0

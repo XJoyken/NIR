@@ -151,7 +151,7 @@ def build_condition_vector(
         raise TypeError(f"Invalid sentiment type: {type(sentiment)}")
 
     # Game state vector
-    if isinstance(game_state, NPCGameState):
+    if isinstance(game_state, NPCGameState) or hasattr(game_state, "to_vector"):
         g_vec = game_state.to_vector()
     else:
         g_vec = np.asarray(game_state, dtype=np.float32).flatten()

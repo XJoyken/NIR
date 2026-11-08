@@ -271,9 +271,14 @@ def evaluate_drop_status(
     nlu_res: Dict[str, Any],
 ) -> Tuple[bool, float, str]:
     """
-    Tier 1 (Technical Pre-gate) & Tier 2 (Confidence & Margin Threshold)
-    as specified in plan/spell-check.md:
-      Decision = VALID if P(top1) >= 0.80 and (P(top1) - P(top2)) >= 0.55
+    Tier 1 (Technical Pre-gate) & Tier 2 (Confidence & Margin Threshold + Sentiment-Aware Override)
+    as specified in plan/spell-check.md and Point 2:
+      Tier 1: Pre-gate non-speech and keyboard noise filtering (< 0.05 ms).
+      Tier 2: Confidence (>= 0.80) & Margin (>= 0.55) threshold.
+      Sentiment-Aware Override: If sentiment is aggressive (prob >= 0.75),
+        narrow intent margin between 'other' and 'threat' does NOT drop to DROP;
+        resolves to 'threat' (with direct violence) or 'other' (verbal abuse).
+      Decision = VALID if speech is recognized and confident/sentiment-aware.
       Decision = DROP otherwise.
     """
     is_drop, reason, final_dict = pipeline.evaluate_drop(utterance, nlu_res)

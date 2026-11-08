@@ -569,7 +569,8 @@ def test_human_typos_pass_and_are_valid(client: TestClient):
     """
     valid_typos = [
         ("првет, как дела?", "greeting"),
-        ("здарова, покажи товары", "greeting"),
+        ("здарова", "greeting"),
+        ("здарова, покажи товары", "trade"),
         ("покажи тавары", None),
         ("здарова, друг!", "greeting"),
         ("щас убью", "threat"),

@@ -139,10 +139,22 @@ def evaluate_trajectories(
         is_invalid = False
         top_actions = np.argmax(tau, axis=1)  # (4,)
 
-        # Check 1: Unarmed NPC cannot perform weapon actions
+        # Check 1: Unarmed NPC cannot perform weapon actions (unless brave aggressive unarmed melee at step 3)
         if not gs.is_npc_armed:
-            for act in top_actions:
-                if act in (NPCAction.READY_WEAPON, NPCAction.SHEATHE_WEAPON, NPCAction.ATTACK_PRIMARY):
+            is_threat = (intent == "threat") or (sent == "aggressive") or (gs.reputation_with_player < -0.6)
+            can_melee = (
+                is_threat
+                and not gs.in_safe_zone
+                and gs.npc_courage >= 0.70
+                and gs.npc_aggression >= 0.75
+                and gs.distance_to_player <= 3.0
+            )
+            for step_idx, act in enumerate(top_actions):
+                if act in (NPCAction.READY_WEAPON, NPCAction.SHEATHE_WEAPON):
+                    violations_breakdown["unarmed_weapon_action"] += 1
+                    is_invalid = True
+                    break
+                if act == NPCAction.ATTACK_PRIMARY and not (can_melee and step_idx == 3):
                     violations_breakdown["unarmed_weapon_action"] += 1
                     is_invalid = True
                     break

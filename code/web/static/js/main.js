@@ -113,10 +113,45 @@
     }
   });
 
+  // Defensive global state initialization for voice recorder integration
+  window.NIRVoiceRecorder = window.NIRVoiceRecorder || {
+    isVoiceInput: false,
+    lastAsrLatencyMs: null,
+  };
+
+  // Utterance manual input handler: clears active preset and resets voice ASR timing
+  const utteranceInputEl = document.getElementById("utterance");
+  if (utteranceInputEl) {
+    const handleUtteranceChange = () => {
+      clearActivePresets();
+      if (!utteranceInputEl._fromVoiceRecorder) {
+        if (window.NIRVoiceRecorder) {
+          window.NIRVoiceRecorder.isVoiceInput = false;
+          window.NIRVoiceRecorder.lastAsrLatencyMs = null;
+        }
+        const asrContainer = document.getElementById("timing-asr-container");
+        if (asrContainer) {
+          asrContainer.style.display = "none";
+        }
+      }
+    };
+    utteranceInputEl.addEventListener("input", handleUtteranceChange);
+    utteranceInputEl.addEventListener("change", handleUtteranceChange);
+  }
+
   // Preset buttons handler
   function applyPreset(key) {
     const data = PRESET_DATA[key];
     if (!data) return;
+
+    if (window.NIRVoiceRecorder) {
+      window.NIRVoiceRecorder.isVoiceInput = false;
+      window.NIRVoiceRecorder.lastAsrLatencyMs = null;
+    }
+    const asrContainer = document.getElementById("timing-asr-container");
+    if (asrContainer) {
+      asrContainer.style.display = "none";
+    }
 
     document.querySelectorAll(".btn-preset").forEach(btn => {
       btn.classList.toggle("active", btn.dataset.preset === key);
@@ -246,10 +281,37 @@
 
   // Render response to DOM
   function renderResults(data) {
-    // 1. Timings
-    document.getElementById("timing-nlu").textContent = (data.timings_ms.nlu_latency || 0) + " мс";
-    document.getElementById("timing-ddm").textContent = (data.timings_ms.ddm_latency || 0) + " мс";
-    document.getElementById("timing-total").textContent = (data.timings_ms.total_latency || 0) + " мс";
+    // 1. Timings: Honest latency breakdown
+    const nluMs = Number(data.timings_ms && data.timings_ms.nlu_latency !== undefined ? data.timings_ms.nlu_latency : 0);
+    const ddmMs = Number(data.timings_ms && data.timings_ms.ddm_latency !== undefined ? data.timings_ms.ddm_latency : 0);
+
+    document.getElementById("timing-nlu").textContent = nluMs + " мс";
+    document.getElementById("timing-ddm").textContent = ddmMs + " мс";
+
+    const isVoice = Boolean(window.NIRVoiceRecorder && window.NIRVoiceRecorder.isVoiceInput && window.NIRVoiceRecorder.lastAsrLatencyMs != null);
+    let totalMs = 0;
+
+    const asrContainer = document.getElementById("timing-asr-container");
+    const asrSpan = document.getElementById("timing-asr");
+
+    if (isVoice) {
+      // Voice input: Всего = ASR_ms + NLU_ms + DDM_ms
+      const asrMs = Number(window.NIRVoiceRecorder.lastAsrLatencyMs) || 0;
+      totalMs = asrMs + nluMs + ddmMs;
+      if (asrContainer && asrSpan) {
+        asrSpan.textContent = asrMs + " мс";
+        asrContainer.style.display = "inline-flex";
+      }
+    } else {
+      // Text input: Всего = NLU_ms + DDM_ms
+      totalMs = nluMs + ddmMs;
+      if (asrContainer) {
+        asrContainer.style.display = "none";
+      }
+    }
+
+    const totalFormatted = Number.isInteger(totalMs) ? totalMs : parseFloat(totalMs.toFixed(2));
+    document.getElementById("timing-total").textContent = totalFormatted + " мс";
 
     // 2. NLU Block & DROP Status Card
     const nlu = data.nlu;

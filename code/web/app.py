@@ -32,6 +32,7 @@ if str(CODE_DIR / "ddm") not in sys.path:
 
 from demo_e2e_pipeline import NIRDecisionPipeline, TransitionValidator, validate_speech
 from ddm.constants import NPCGameState, NPCAction
+from asr.whisper_engine import get_whisper_engine
 
 
 # Action roleplay & animation explanations for engine designers
@@ -445,3 +446,77 @@ async def health_check():
         "pipeline_loaded": loaded,
         "backend": "ONNX Runtime INT8 (CPU)",
     }
+
+
+# ==============================================================================
+# ASR (Automatic Speech Recognition) Endpoints powered by whisper.cpp
+# ==============================================================================
+
+class ASRModelSelectRequest(BaseModel):
+    model: str = Field(..., description="Model alias to activate ('tiny', 'base', 'ggml-tiny', 'ggml-base')")
+
+
+@app.get("/api/asr/models")
+async def get_asr_models():
+    """Returns available Whisper GGML models and the active model in memory."""
+    engine = get_whisper_engine()
+    return engine.list_models()
+
+
+@app.post("/api/asr/model/select")
+async def select_asr_model(req: ASRModelSelectRequest):
+    """Dynamically activates or pre-loads specified Whisper model into RAM (0ms if cached)."""
+    engine = get_whisper_engine()
+    try:
+        res = engine.switch_model(req.model)
+        return res
+    except Exception as exc:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail=str(exc))
+
+
+@app.post("/api/asr/transcribe")
+async def transcribe_audio(
+    request: Request,
+    language: str = "ru",
+    auto_punctuate: bool = True
+):
+    """
+    Transcribes audio (16 kHz mono WAV or raw PCM) into text using resident whisper model.
+    Accepts multipart/form-data (audio_file) or raw application/octet-stream.
+    Defaults to 'ru' (Russian) to prevent phantom language hallucinations.
+    """
+    content_type = request.headers.get("content-type", "")
+    target_lang = language or "ru"
+    target_punct = auto_punctuate
+    audio_bytes: bytes = b""
+
+    if "multipart/form-data" in content_type:
+        form = await request.form()
+        file_obj = form.get("audio_file") or form.get("audio") or form.get("file")
+        if file_obj is not None and hasattr(file_obj, "read"):
+            audio_bytes = await file_obj.read()
+        elif isinstance(file_obj, (bytes, bytearray)):
+            audio_bytes = bytes(file_obj)
+
+        if "language" in form and str(form.get("language")).strip():
+            target_lang = str(form.get("language")).strip()
+        if "auto_punctuate" in form:
+            raw_punct = str(form.get("auto_punctuate")).lower()
+            target_punct = raw_punct in ("true", "1", "yes")
+    else:
+        audio_bytes = await request.body()
+
+    if not audio_bytes or len(audio_bytes) == 0:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Empty or missing audio file in request."
+        )
+
+    engine = get_whisper_engine()
+    result = engine.transcribe(
+        audio_data=audio_bytes,
+        language=target_lang,
+        auto_punctuate=target_punct
+    )
+    return result
+

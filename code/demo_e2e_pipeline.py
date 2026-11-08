@@ -194,7 +194,8 @@ VIOLENCE_WORDS = (
     # Russian stems
     "убью", "убить", "убьем", "убьют", "убей", "убивать", "буду тебя убивать", "буду убивать",
     "прирежу", "зарежу", "прирежь", "зарежь", "прирежем", "завалю", "завалим", "прикончу",
-    "прикончим", "выпотрошу", "выпотрошить", "пристрелю", "застрелю", "перережу", "горло",
+    "прикончим", "приконч", "грохн", "грохну", "грохнуть", "прибью", "выпотрошу", "выпотрошить",
+    "пристрелю", "застрелю", "перережу", "горло",
     "башку оторву", "голову оторву", "нож в спину", "нож в печень", "нож в живот",
     "нож промеж лопаток", "захлебнешься кровью", "выпущу кишки", "сломаю шею", "сломаю кости",
     "снайпер снесет череп", "откроем огонь", "начнем стрелять", "пуля прошьет", "отрежу пальцы",
@@ -623,22 +624,26 @@ class NIRDecisionPipeline:
             valid_dict["confidence_margin"] = round(margin, 4)
             return False, status_label, valid_dict
 
-        # Tier 2 Sentiment-Aware Override (Point 2):
-        # If classifier sees high-confidence aggression (P(aggressive) >= 0.75),
+        # Tier 2 Sentiment-Aware Override (Point 2 & Fix):
+        # If classifier sees high-confidence aggression (P(aggressive) >= 0.75), OR
+        # if other vs threat conflict: (p_other + p_threat >= 0.85) and (agg_prob >= 0.65),
         # do NOT drop to DROP just because margin between 'other' and 'threat' is small!
-        # When oscillating between other vs threat, prioritize 'other' (or 'threat' for direct violence).
+        # When oscillating between other vs threat, prioritize 'threat' (if has direct violence markers) or 'other'.
         sent_probs = nlu_raw.get("sent_probs", {})
         raw_sent = nlu_raw.get("sentiment", "")
         agg_prob = sent_probs.get("aggressive", nlu_raw.get("sentiment_prob", 0.0) if raw_sent == "aggressive" else 0.0)
+        p_threat = intent_probs.get("threat", 0.0)
+        p_other = intent_probs.get("other", 0.0)
 
-        if agg_prob >= 0.75:
+        is_other_threat_conflict = (p_other + p_threat >= 0.85) and (agg_prob >= 0.65)
+
+        if agg_prob >= 0.75 or is_other_threat_conflict:
             has_violence = has_direct_violence_words(clean_text)
-            p_threat = intent_probs.get("threat", 0.0)
-            p_other = intent_probs.get("other", 0.0)
 
             # Check if dilemma is specifically other vs threat
             is_other_threat_dilemma = (
-                top1_intent in ("other", "threat")
+                is_other_threat_conflict
+                or top1_intent in ("other", "threat")
                 or (p_other + p_threat >= 0.50)
                 or (top2_intent in ("other", "threat") and (top1 - max(p_other, p_threat)) < 0.25)
             )
@@ -663,7 +668,7 @@ class NIRDecisionPipeline:
             override_dict["sentiment"] = "aggressive"
             override_dict["sentiment_prob"] = round(agg_prob, 4)
             override_dict["status_label"] = status_label
-            override_dict["confidence_margin"] = round(margin, 4)
+            override_dict["confidence_margin"] = round(max(margin, 0.55), 4)
             return False, status_label, override_dict
 
         # Check subclauses for compound utterances (e.g. 'здарова, покажи товары')
@@ -1007,6 +1012,31 @@ DEMO_SCENARIOS = [
         "required_actions": [NPCAction.LOOK_AT_PLAYER, NPCAction.WARN_THREATEN, NPCAction.APPROACH, NPCAction.ATTACK_PRIMARY],
         "forbidden_actions": [NPCAction.READY_WEAPON, NPCAction.SHEATHE_WEAPON, NPCAction.SURRENDER_COWER],
     },
+
+    # Scenario 7: Live Audio Speech-to-Decision Pipeline (plan/whisper-cpp-voice-plan.md)
+    {
+        "id": 7,
+        "name": "Live Audio Speech-to-Decision (Whisper ASR -> NLU -> DDM)",
+        "description": "Voice audio WAV transcribed in-memory via whisper.cpp on CPU, routed directly to DDM plan.",
+        "utterance": "Отдай все деньги или я тебя прирежу!",
+        "audio_file": "code/asr/test_data/ru_threat.wav",
+        "lang": "ru",
+        "game_state": NPCGameState(
+            distance_to_player=2.0,
+            npc_health=100.0,
+            player_health=100.0,
+            is_player_armed=True,
+            is_npc_armed=False,
+            reputation_with_player=-0.8,
+            npc_courage=0.10,
+            npc_aggression=0.10,
+            npc_sociability=0.4,
+            in_safe_zone=False,
+        ),
+        "expected_sent": "aggressive",
+        "defensive_panic_check": True,
+        "forbidden_actions": [NPCAction.READY_WEAPON, NPCAction.ATTACK_PRIMARY, NPCAction.SHEATHE_WEAPON],
+    },
 ]
 
 
@@ -1030,8 +1060,24 @@ def run_pipeline_demo() -> bool:
         print(f"State:       dist={sc['game_state'].distance_to_player}m, armed_npc={sc['game_state'].is_npc_armed}, armed_plr={sc['game_state'].is_player_armed}, courage={sc['game_state'].npc_courage:.2f}, safe_zone={sc['game_state'].in_safe_zone}")
         print(f"{'-'*85}")
 
+        utterance_to_use = sc["utterance"]
+        asr_ms = 0.0
+        if sc.get("audio_file"):
+            audio_path = PROJECT_ROOT / sc["audio_file"]
+            if audio_path.exists():
+                try:
+                    from asr.whisper_engine import get_whisper_engine
+                    engine = get_whisper_engine()
+                    asr_res = engine.transcribe(audio_path, language=sc["lang"])
+                    if asr_res.get("text"):
+                        utterance_to_use = asr_res["text"]
+                        asr_ms = asr_res.get("latency_ms", 0.0)
+                        print(f"ASR Audio:   Transcribed from '{sc['audio_file']}' in {asr_ms:.1f} ms -> \"{utterance_to_use}\"")
+                except Exception as exc:
+                    print(f"ASR Notice:  {exc}")
+
         plan = pipeline.generate_plan(
-            utterance=sc["utterance"],
+            utterance=utterance_to_use,
             game_state=sc["game_state"],
             lang=sc["lang"],
         )

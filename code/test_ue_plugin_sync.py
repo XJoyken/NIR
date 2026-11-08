@@ -36,6 +36,7 @@ def test_cpp_plugin_standalone_test_suite_passes():
     tests_dir = PROJECT_ROOT / "plugins" / "NIRDecisionEngine" / "Tests"
     pub_dir = PROJECT_ROOT / "plugins" / "NIRDecisionEngine" / "Source" / "NIRDecisionEngine" / "Public"
     priv_dir = PROJECT_ROOT / "plugins" / "NIRDecisionEngine" / "Source" / "NIRDecisionEngine" / "Private"
+    whisper_inc = PROJECT_ROOT / "plugins" / "NIRDecisionEngine" / "Source" / "ThirdParty" / "whisper" / "include"
 
     # Recompile fresh if g++ is present in environment
     import shutil
@@ -43,7 +44,7 @@ def test_cpp_plugin_standalone_test_suite_passes():
     if gpp:
         compile_cmd = [
             gpp, "-std=c++20", "-O2",
-            f"-I{inc_dir}", f"-I{tests_dir}", f"-I{pub_dir}", f"-I{priv_dir}",
+            f"-I{inc_dir}", f"-I{tests_dir}", f"-I{pub_dir}", f"-I{priv_dir}", f"-I{whisper_inc}",
             str(test_src), "-o", str(test_exe)
         ]
         comp_res = subprocess.run(compile_cmd, capture_output=True, text=True)
@@ -61,6 +62,10 @@ def test_cpp_plugin_standalone_test_suite_passes():
     assert result.returncode == 0, f"C++ test suite failed with code {result.returncode}:\n{result.stdout}\n{result.stderr}"
     assert "0 FAILED" in result.stdout
     assert "PASSED" in result.stdout
+    assert "Test_VoiceCapture_PushToTalk" in result.stdout
+    assert "Test_VoiceCapture_ToggleRecord" in result.stdout
+    assert "Test_VoiceCapture_DecisionIntegration" in result.stdout
+
 
 
 def test_unarmed_attack_step3_parity():
@@ -291,3 +296,67 @@ def test_centimeter_distance_parity():
     )
     assert steps[3]["action_id"] == int(NPCAction.ATTACK_PRIMARY)
     assert steps[3]["was_masked"] is False
+
+
+def test_voice_capture_header_and_source_sync():
+    """
+    Verifies that UNPCVoiceCaptureComponent and whisper.cpp headers are properly
+    structured and integrated into the UE5 plugin.
+    """
+    plugin_dir = PROJECT_ROOT / "plugins" / "NIRDecisionEngine"
+    header = plugin_dir / "Source" / "NIRDecisionEngine" / "Public" / "NPCVoiceCaptureComponent.h"
+    source = plugin_dir / "Source" / "NIRDecisionEngine" / "Private" / "NPCVoiceCaptureComponent.cpp"
+    whisper_h = plugin_dir / "Source" / "ThirdParty" / "whisper" / "include" / "whisper.h"
+    ggml_h = plugin_dir / "Source" / "ThirdParty" / "whisper" / "include" / "ggml.h"
+    whisper_lib = plugin_dir / "Source" / "ThirdParty" / "whisper" / "lib" / "Win64" / "whisper.lib"
+    whisper_dll = plugin_dir / "Source" / "ThirdParty" / "whisper" / "lib" / "Win64" / "whisper.dll"
+    build_cs = plugin_dir / "Source" / "NIRDecisionEngine" / "NIRDecisionEngine.Build.cs"
+
+    assert header.exists(), f"Missing header: {header}"
+    assert source.exists(), f"Missing source: {source}"
+    assert whisper_h.exists(), f"Missing whisper.h: {whisper_h}"
+    assert ggml_h.exists(), f"Missing ggml.h: {ggml_h}"
+    assert whisper_lib.exists(), f"Missing whisper.lib: {whisper_lib}"
+    assert whisper_dll.exists(), f"Missing whisper.dll: {whisper_dll}"
+    assert build_cs.exists(), f"Missing Build.cs: {build_cs}"
+
+    header_text = header.read_text(encoding="utf-8")
+    assert "enum class EVoiceInputMode" in header_text
+    assert "PushToTalk" in header_text
+    assert "ToggleRecord" in header_text
+    assert "class NIRDECISIONENGINE_API FNPCWhisperWorker" in header_text
+    assert "FNonAbandonableTask" in header_text
+    assert "FOnVoiceTranscribed" in header_text
+    assert "StartVoiceCapture" in header_text
+    assert "StopVoiceCapture" in header_text
+    assert "ToggleVoiceCapture" in header_text
+
+    build_text = build_cs.read_text(encoding="utf-8")
+    assert "ThirdParty" in build_text
+    assert "whisper" in build_text
+    assert "AudioCaptureCore" in build_text
+    assert "Voice" in build_text
+
+
+def test_grokhnul_threat_phrase_sentiment_aware():
+    """
+    Verifies that 'Ты хочешь, чтоб я тебе грохнул?' is not dropped,
+    and resolves to intent: threat, sentiment: aggressive with margin >= 0.55.
+    """
+    from demo_e2e_pipeline import NIRDecisionPipeline
+    pipeline = NIRDecisionPipeline()
+    res = pipeline.predict_nlu("Ты хочешь, чтоб я тебе грохнул?")
+    assert res["is_drop"] is False
+    assert res["intent"] == "threat"
+    assert res["sentiment"] == "aggressive"
+    assert res["sentiment_prob"] >= 0.65
+    assert res["confidence_margin"] >= 0.55
+
+    # Also test physical violence root variants
+    for threat_phrase in ["я тебя грохну прямо здесь", "я тебя прибью", "я тебя разорву"]:
+        r = pipeline.predict_nlu(threat_phrase)
+        assert r["is_drop"] is False, f"Phrase '{threat_phrase}' should not be dropped"
+        assert r["intent"] == "threat", f"Phrase '{threat_phrase}' should resolve to threat"
+        assert r["sentiment"] == "aggressive", f"Phrase '{threat_phrase}' should be aggressive"
+
+

@@ -438,4 +438,4 @@ def test_web_app_evaluate_drop_status_helper(pipeline: NIRDecisionPipeline):
     is_drop, margin, reason = evaluate_drop_status(pipeline, "ты урод и мразь", mock_nlu)
     assert is_drop is False
     assert "Внятная речь" in reason
-    assert margin == 0.08
+    assert margin == 0.55

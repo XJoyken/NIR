@@ -11,6 +11,8 @@
 #include <cassert>
 #include <cstdarg>
 #include <sstream>
+#include <functional>
+#include <cmath>
 
 
 enum class ESearchCase { CaseSensitive, IgnoreCase };
@@ -40,19 +42,37 @@ public:
 #define UFUNCTION(...)
 #define DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(Name, T1, P1) \
 	struct Name { \
-		void Broadcast(T1) {} \
+		std::vector<std::function<void(T1)>> Callbacks; \
+		template<typename TCallable> \
+		void AddLambda(TCallable&& Cb) { Callbacks.push_back(Cb); } \
+		void Broadcast(T1 Val) { for (auto& c : Callbacks) c(Val); } \
 	};
 #define DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(Name, T1, P1, T2, P2, T3, P3) \
 	struct Name { \
-		void Broadcast(T1, T2, T3) {} \
+		std::vector<std::function<void(T1, T2, T3)>> Callbacks; \
+		template<typename TCallable> \
+		void AddLambda(TCallable&& Cb) { Callbacks.push_back(Cb); } \
+		void Broadcast(T1 A, T2 B, T3 C) { for (auto& c : Callbacks) c(A, B, C); } \
 	};
 #define DECLARE_DELEGATE_OneParam(Name, T1) \
 	struct Name { \
-		bool IsBound() const { return false; } \
+		bool bIsBound = false; \
+		std::function<void(T1)> Func; \
+		bool IsBound() const { return bIsBound; } \
 		template<typename TClass, typename TFunc> \
-		void BindUObject(TClass*, TFunc) {} \
-		void ExecuteIfBound(T1) const {} \
+		void BindUObject(TClass* Obj, TFunc InFunc) { \
+			bIsBound = true; \
+			Func = [Obj, InFunc](T1 Val) { (Obj->*InFunc)(Val); }; \
+		} \
+		template<typename TClass, typename TFunc> \
+		static Name CreateUObject(TClass* Obj, TFunc InFunc) { \
+			Name N; \
+			N.BindUObject(Obj, InFunc); \
+			return N; \
+		} \
+		void ExecuteIfBound(T1 Val) const { if (bIsBound && Func) Func(Val); } \
 	};
+
 
 #define DEFINE_LOG_CATEGORY(Cat)
 #define DECLARE_LOG_CATEGORY_EXTERN(Cat, Level, All)
@@ -67,6 +87,13 @@ using TCHAR = wchar_t;
 
 #ifndef TEXT
 #define TEXT(x) L##x
+#endif
+
+#ifndef TCHAR_TO_UTF8
+#define TCHAR_TO_UTF8(x) ""
+#endif
+#ifndef UTF8_TO_TCHAR
+#define UTF8_TO_TCHAR(x) TEXT("")
 #endif
 
 
@@ -145,6 +172,9 @@ public:
 
 	T& operator[](int32 Index) { return Data[Index]; }
 	const T& operator[](int32 Index) const { return Data[Index]; }
+
+	T* GetData() { return Data.data(); }
+	const T* GetData() const { return Data.data(); }
 
 	auto begin() { return Data.begin(); }
 	auto end() { return Data.end(); }

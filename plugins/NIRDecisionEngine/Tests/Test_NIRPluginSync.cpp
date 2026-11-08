@@ -6,11 +6,14 @@
 #include "../Source/NIRDecisionEngine/Public/NPCTransitionValidator.h"
 #include "../Source/NIRDecisionEngine/Public/NPCDecisionComponent.h"
 #include "../Source/NIRDecisionEngine/Public/NPCDiffusionWorker.h"
+#include "../Source/NIRDecisionEngine/Public/NPCVoiceCaptureComponent.h"
 
 // Include implementation files for monolithic test compilation
 #include "../Source/NIRDecisionEngine/Private/NPCTransitionValidator.cpp"
 #include "../Source/NIRDecisionEngine/Private/NPCDecisionComponent.cpp"
 #include "../Source/NIRDecisionEngine/Private/NPCDiffusionWorker.cpp"
+#include "../Source/NIRDecisionEngine/Private/NPCVoiceCaptureComponent.cpp"
+
 
 static int g_PassedTests = 0;
 static int g_FailedTests = 0;
@@ -240,6 +243,10 @@ void Test_ViolenceWordsAndSentimentAwareDrop()
 	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("я тебя убью")) == true, L"Violence detected: убью");
 	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("прирежу прямо здесь")) == true, L"Violence detected: прирежу");
 	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("нож промеж лопаток")) == true, L"Violence detected: нож промеж лопаток");
+	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("Ты хочешь, чтоб я тебе грохнул?")) == true, L"Violence detected: грохнул");
+	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("я тебя прикончу")) == true, L"Violence detected: прикончу");
+	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("я тебя прибью")) == true, L"Violence detected: прибью");
+	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("я тебя разорву")) == true, L"Violence detected: разорву");
 	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("i will kill you")) == true, L"Violence detected: kill you");
 	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("slit your throat")) == true, L"Violence detected: slit your throat");
 	TEST_ASSERT(UNPCDecisionComponent::HasDirectViolenceWords(TEXT("покажи товары пожалуйста")) == false, L"No violence in trade");
@@ -248,6 +255,17 @@ void Test_ViolenceWordsAndSentimentAwareDrop()
 	// Component sentiment-aware drop simulation
 	UNPCDecisionComponent Comp;
 	Comp.GameState.DistanceToPlayer = 2.0f;
+
+	// Aggressive physical threat: "Ты хочешь, чтоб я тебе грохнул?": sentiment=Aggressive, intent=Other, has violence -> resolves to Threat, MUST NOT DROP!
+	Comp.RequestDecisionFromSpeech(
+		TEXT("Ты хочешь, чтоб я тебе грохнул?"),
+		ENPCIntent::Other,
+		ENPCSentiment::Aggressive,
+		0.48f,
+		0.01f
+	);
+	TEST_ASSERT(Comp.CurrentPlan.bIsDrop == false, L"Phrase 'Ты хочешь, чтоб я тебе грохнул?' must NOT drop");
+	TEST_ASSERT(Comp.CurrentPlan.DetectedIntent == ENPCIntent::Threat, L"Phrase 'Ты хочешь, чтоб я тебе грохнул?' must resolve to Threat");
 
 	// Aggressive insult: sentiment=Aggressive, intent=Other -> MUST NOT DROP!
 	Comp.RequestDecisionFromSpeech(
@@ -340,6 +358,133 @@ void Test_IncomprehensionReplies()
 	TEST_ASSERT(GuardEn == TEXT("Speak clearly, citizen, do not waste my time."), L"Guard EN reply");
 }
 
+void Test_VoiceCapture_PushToTalk()
+{
+	std::wcout << L"Running Test_VoiceCapture_PushToTalk..." << std::endl;
+
+	UNPCVoiceCaptureComponent VoiceComp;
+	TEST_ASSERT(VoiceComp.GetInputMode() == EVoiceInputMode::PushToTalk, L"Default input mode is PTT");
+	TEST_ASSERT(!VoiceComp.IsCapturingVoice(), L"Not capturing initially");
+
+	bool bCaptureStateChanged = false;
+	bool bStateVal = false;
+	VoiceComp.OnCaptureStateChanged.AddLambda([&](bool bCapturing) {
+		bCaptureStateChanged = true;
+		bStateVal = bCapturing;
+	});
+
+	// Start PTT
+	VoiceComp.StartVoiceCapture();
+	TEST_ASSERT(VoiceComp.IsCapturingVoice(), L"PTT capturing started");
+	TEST_ASSERT(bCaptureStateChanged && bStateVal, L"OnCaptureStateChanged fired true");
+
+	// Ingest 16000 samples of mock speech (sine wave at 440 Hz)
+	TArray<float> SpeechSamples;
+	SpeechSamples.SetNum(16000);
+	for (int32 i = 0; i < 16000; ++i)
+	{
+		SpeechSamples[i] = 0.25f * std::sin(2.0f * 3.14159265f * 440.0f * i / 16000.0f);
+	}
+	VoiceComp.IngestAudioSamples(SpeechSamples);
+	TEST_ASSERT(VoiceComp.GetBufferedSampleCount() == 16000, L"16000 samples buffered");
+
+	bool bTranscribedFired = false;
+	FString TranscribedText;
+	VoiceComp.OnVoiceTranscribed.AddLambda([&](const FString& Text) {
+		bTranscribedFired = true;
+		TranscribedText = Text;
+	});
+
+	// Release PTT
+	VoiceComp.StopVoiceCapture();
+	TEST_ASSERT(!VoiceComp.IsCapturingVoice(), L"PTT capturing stopped");
+	TEST_ASSERT(bTranscribedFired, L"OnVoiceTranscribed delegate fired");
+	TEST_ASSERT(!TranscribedText.IsEmpty(), L"Transcribed text is not empty");
+	TEST_ASSERT(VoiceComp.LastRecognizedText == TranscribedText, L"LastRecognizedText updated");
+}
+
+void Test_VoiceCapture_ToggleRecord()
+{
+	std::wcout << L"Running Test_VoiceCapture_ToggleRecord..." << std::endl;
+
+	UNPCVoiceCaptureComponent VoiceComp;
+	VoiceComp.SetInputMode(EVoiceInputMode::ToggleRecord);
+	TEST_ASSERT(VoiceComp.GetInputMode() == EVoiceInputMode::ToggleRecord, L"Mode set to ToggleRecord");
+
+	// First toggle: start
+	VoiceComp.ToggleVoiceCapture();
+	TEST_ASSERT(VoiceComp.IsCapturingVoice(), L"Toggle click 1 starts capture");
+
+	// Ingest speech audio
+	TArray<float> SpeechSamples;
+	SpeechSamples.SetNum(16000);
+	for (int32 i = 0; i < 16000; ++i)
+	{
+		SpeechSamples[i] = 0.3f * std::sin(2.0f * 3.14159265f * 220.0f * i / 16000.0f);
+	}
+	VoiceComp.IngestAudioSamples(SpeechSamples);
+
+	bool bTranscribed = false;
+	FString Recognized;
+	VoiceComp.OnVoiceTranscribed.AddLambda([&](const FString& Text) {
+		bTranscribed = true;
+		Recognized = Text;
+	});
+
+	// Second toggle: stop and transcribe
+	VoiceComp.ToggleVoiceCapture();
+	TEST_ASSERT(!VoiceComp.IsCapturingVoice(), L"Toggle click 2 stops capture");
+	TEST_ASSERT(bTranscribed, L"OnVoiceTranscribed fired on toggle stop");
+	TEST_ASSERT(VoiceComp.GetBufferedSampleCount() == 0, L"Buffer emptied after transcription");
+}
+
+void Test_VoiceCapture_DecisionIntegration()
+{
+	std::wcout << L"Running Test_VoiceCapture_DecisionIntegration..." << std::endl;
+
+	UNPCDecisionComponent DecisionComp;
+	DecisionComp.NPCName = TEXT("Торговец");
+
+	UNPCVoiceCaptureComponent VoiceComp;
+	VoiceComp.TargetDecisionComponent = &DecisionComp;
+	VoiceComp.bAutoForwardToDecision = true;
+
+	// 1. Test near-silent audio (RMS < 0.001) -> yields empty string, not forwarded
+	VoiceComp.StartVoiceCapture();
+	TArray<float> SilentSamples;
+	SilentSamples.SetNum(16000);
+	for (int32 i = 0; i < 16000; ++i) SilentSamples[i] = 0.0f;
+	VoiceComp.IngestAudioSamples(SilentSamples);
+
+	VoiceComp.StopVoiceCapture();
+	TEST_ASSERT(VoiceComp.LastRecognizedText.IsEmpty(), L"Silent audio yields empty transcription");
+	TEST_ASSERT(!DecisionComp.bIsThinking, L"Silent audio does not trigger thinking");
+
+	// 2. Test valid speech audio -> auto-forwarded to UNPCDecisionComponent
+	VoiceComp.StartVoiceCapture();
+	TArray<float> ValidSamples;
+	ValidSamples.SetNum(16000);
+	for (int32 i = 0; i < 16000; ++i)
+	{
+		ValidSamples[i] = 0.2f * std::sin(2.0f * 3.14159265f * 350.0f * i / 16000.0f);
+	}
+	VoiceComp.IngestAudioSamples(ValidSamples);
+
+	VoiceComp.StopVoiceCapture();
+	TEST_ASSERT(!VoiceComp.LastRecognizedText.IsEmpty(), L"Valid speech transcribed");
+	TEST_ASSERT(DecisionComp.CurrentPlan.Steps.Num() == 4, L"Decision component generated 4-step trajectory from speech!");
+
+	// 3. Test Direct Threat Voice input routing (Violence words detection)
+	VoiceComp.OnTranscriptionCompleted(TEXT("Отдай все деньги или я тебя прирежу!"));
+	TEST_ASSERT(VoiceComp.LastRecognizedText.Contains(TEXT("прирежу")), L"Threat text saved");
+	TEST_ASSERT(DecisionComp.CurrentPlan.Steps.Num() == 4, L"Threat speech generated 4-step tactical plan");
+
+	// 4. Test Trade Voice input routing
+	VoiceComp.OnTranscriptionCompleted(TEXT("Здравствуйте! У вас есть интересные товары на продажу?"));
+	TEST_ASSERT(VoiceComp.LastRecognizedText.Contains(TEXT("товары")), L"Trade text saved");
+	TEST_ASSERT(DecisionComp.CurrentPlan.Steps.Num() == 4, L"Trade speech generated 4-step tactical plan");
+}
+
 int main()
 {
 	std::wcout << L"============================================================" << std::endl;
@@ -352,6 +497,9 @@ int main()
 	Test_Tier1PreGate();
 	Test_ViolenceWordsAndSentimentAwareDrop();
 	Test_IncomprehensionReplies();
+	Test_VoiceCapture_PushToTalk();
+	Test_VoiceCapture_ToggleRecord();
+	Test_VoiceCapture_DecisionIntegration();
 
 	std::wcout << L"============================================================" << std::endl;
 	std::wcout << L"TEST RESULTS: " << g_PassedTests << L" PASSED, " << g_FailedTests << L" FAILED" << std::endl;
@@ -359,3 +507,4 @@ int main()
 
 	return (g_FailedTests == 0) ? 0 : 1;
 }
+

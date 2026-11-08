@@ -71,7 +71,7 @@ def test_static_css_file_serving(client: TestClient):
 
 
 def test_static_js_file_serving(client: TestClient):
-    """Verifies GET /static/js/main.js returns 200 OK and valid JavaScript content."""
+    """Verifies GET /static/js/main.js and /static/js/voice_recorder.js return 200 OK and valid JavaScript content."""
     response = client.get("/static/js/main.js")
     assert response.status_code == 200
     content_type = response.headers.get("content-type", "")
@@ -81,6 +81,17 @@ def test_static_js_file_serving(client: TestClient):
     assert "applyPreset" in js_text
     assert "setupSlider" in js_text
     assert "PRESET_DATA" in js_text
+
+    # Voice recorder JS served from /static/js/ and legacy /static/
+    resp_vr = client.get("/static/js/voice_recorder.js")
+    assert resp_vr.status_code == 200
+    assert "javascript" in resp_vr.headers.get("content-type", "")
+    assert "NIRVoiceRecorder" in resp_vr.text
+    assert "sendAudioForTranscription" in resp_vr.text
+
+    resp_vr_root = client.get("/static/voice_recorder.js")
+    assert resp_vr_root.status_code == 200
+    assert "NIRVoiceRecorder" in resp_vr_root.text
 
 
 # ==============================================================================
@@ -645,4 +656,207 @@ def test_ambiguous_compound_intent_triggers_safe_drop(client: TestClient):
     assert data["is_fallback"] is True
     assert data["npc_reply"] is not None
     assert "низкая уверенность" in data["nlu"]["status_label"] or "малый отрыв" in data["nlu"]["status_label"]
+
+
+# ==============================================================================
+# 5. ASR ENDPOINTS (/api/asr/...)
+# ==============================================================================
+
+def test_get_asr_models(client: TestClient):
+    """Verifies GET /api/asr/models returns valid models and active status."""
+    resp = client.get("/api/asr/models")
+    assert resp.status_code == 200
+    data = resp.json()
+    assert "models" in data
+    assert "active_model" in data
+    assert "ggml-tiny" in data["models"]
+    assert "ggml-base" in data["models"]
+    assert data["status"] == "ready"
+
+
+def test_select_asr_model(client: TestClient):
+    """Verifies POST /api/asr/model/select switches between tiny and base."""
+    # Switch to base
+    resp_base = client.post("/api/asr/model/select", json={"model": "base"})
+    assert resp_base.status_code == 200
+    data_base = resp_base.json()
+    assert data_base["status"] == "success"
+    assert data_base["active_model"] == "ggml-base"
+
+    # Switch back to tiny
+    resp_tiny = client.post("/api/asr/model/select", json={"model": "tiny"})
+    assert resp_tiny.status_code == 200
+    data_tiny = resp_tiny.json()
+    assert data_tiny["status"] == "success"
+    assert data_tiny["active_model"] == "ggml-tiny"
+
+
+def test_select_invalid_asr_model_returns_400(client: TestClient):
+    """Verifies POST /api/asr/model/select with unknown model returns 400 Bad Request."""
+    resp = client.post("/api/asr/model/select", json={"model": "nonexistent_model_xyz"})
+    assert resp.status_code == 400
+
+
+def test_transcribe_empty_audio_returns_400(client: TestClient):
+    """Verifies POST /api/asr/transcribe with empty audio body returns 400 Bad Request."""
+    resp = client.post("/api/asr/transcribe", content=b"")
+    assert resp.status_code == 400
+
+
+def test_transcribe_multipart_wav(client: TestClient):
+    """Verifies POST /api/asr/transcribe with multipart/form-data WAV."""
+    from asr.test_whisper_engine import generate_sine_wav
+    wav_bytes = generate_sine_wav(freq=440.0, duration_sec=1.0, sample_rate=16000)
+    files = {"audio_file": ("test.wav", wav_bytes, "audio/wav")}
+    data = {"language": "ru", "auto_punctuate": "true"}
+
+    resp = client.post("/api/asr/transcribe", files=files, data=data)
+    assert resp.status_code == 200
+    res = resp.json()
+    assert "text" in res
+    assert "language" in res
+    assert "latency_ms" in res
+    assert "model" in res
+    assert res["sample_rate"] == 16000
+    assert 0.9 <= res["duration_sec"] <= 1.1
+
+
+def test_transcribe_octet_stream(client: TestClient):
+    """Verifies POST /api/asr/transcribe with raw octet-stream WAV."""
+    from asr.test_whisper_engine import generate_sine_wav
+    wav_bytes = generate_sine_wav(freq=440.0, duration_sec=0.5, sample_rate=16000)
+    headers = {"Content-Type": "application/octet-stream"}
+
+    resp = client.post("/api/asr/transcribe?language=en", content=wav_bytes, headers=headers)
+    assert resp.status_code == 200
+    res = resp.json()
+    assert "text" in res
+    assert "latency_ms" in res
+    assert res["sample_rate"] == 16000
+
+
+def test_transcribe_real_speech_and_predict_flow(client: TestClient):
+    """
+    Verifies complete end-to-end web flow:
+    Microphone WAV audio -> /api/asr/transcribe -> /api/predict -> 4-step NPC trajectory.
+    """
+    from pathlib import Path
+    wav_path = Path(__file__).resolve().parent.parent / "asr" / "test_data" / "ru_threat.wav"
+    assert wav_path.exists(), f"Benchmark wav missing: {wav_path}"
+
+    wav_bytes = wav_path.read_bytes()
+    files = {"audio_file": ("speech.wav", wav_bytes, "audio/wav")}
+    data = {"language": "ru", "auto_punctuate": "true"}
+
+    resp_asr = client.post("/api/asr/transcribe", files=files, data=data)
+    assert resp_asr.status_code == 200
+    asr_data = resp_asr.json()
+    assert len(asr_data["text"]) > 0
+    assert asr_data["language"] == "ru"
+
+    # Send transcribed speech to /api/predict
+    predict_payload = {
+        "utterance": asr_data["text"],
+        "npc_name": "Торговец редкостями / Вальтер",
+        "distance": 2.0,
+        "npc_health": 100.0,
+        "player_health": 100.0,
+        "is_player_armed": True,
+        "is_npc_armed": False,
+        "in_safe_zone": False,
+        "npc_courage": 0.1,
+        "npc_aggression": 0.1,
+        "npc_sociability": 0.5,
+        "reputation": -0.5,
+    }
+    resp_predict = client.post("/api/predict", json=predict_payload)
+    assert resp_predict.status_code == 200
+    pred_data = resp_predict.json()
+    assert pred_data["nlu"]["sentiment"] == "aggressive"
+    assert len(pred_data["trajectory"]) == 4
+    action_names = [s["action_name"] for s in pred_data["trajectory"]]
+    assert any(a in action_names for a in ["SURRENDER_COWER", "STEP_BACK", "FLEE", "CALL_BACKUP"])
+
+
+def test_transcribe_corrupted_wav_handled_gracefully(client: TestClient):
+    """Verifies that corrupted audio bytes are handled safely without 500 error."""
+    corrupt_bytes = b"RIFF\x20\x00\x00\x00WAVEfmt \x10\x00\x00\x00\x01\x00\x01\x00\x80>\x00\x00garbage_data_here"
+    headers = {"Content-Type": "application/octet-stream"}
+    resp = client.post("/api/asr/transcribe", content=corrupt_bytes, headers=headers)
+    assert resp.status_code == 200
+    data = resp.json()
+    assert "text" in data
+    assert data["sample_rate"] == 16000
+
+
+def test_transcribe_default_language_is_russian(client: TestClient):
+    """Verifies default transcription language is 'ru' (not 'auto') to prevent hallucinations."""
+    from asr.test_whisper_engine import generate_sine_wav
+    wav_bytes = generate_sine_wav(freq=440.0, duration_sec=0.5, sample_rate=16000)
+    files = {"audio_file": ("test.wav", wav_bytes, "audio/wav")}
+
+    resp = client.post("/api/asr/transcribe", files=files)
+    assert resp.status_code == 200
+    data = resp.json()
+    assert data["language"] == "ru"
+
+
+def test_transcribe_explicit_language_param(client: TestClient):
+    """Verifies explicit language parameter (e.g. 'en') is respected."""
+    from asr.test_whisper_engine import generate_sine_wav
+    wav_bytes = generate_sine_wav(freq=440.0, duration_sec=0.5, sample_rate=16000)
+    files = {"audio_file": ("test.wav", wav_bytes, "audio/wav")}
+    data = {"language": "en"}
+
+    resp = client.post("/api/asr/transcribe", files=files, data=data)
+    assert resp.status_code == 200
+    res = resp.json()
+    assert res["language"] == "en"
+
+
+def test_index_html_contains_language_switcher(client: TestClient):
+    """Verifies UI template index.html includes the RU/EN language switcher."""
+    resp = client.get("/")
+    assert resp.status_code == 200
+    html = resp.text
+    assert 'id="lang-ru"' in html
+    assert 'id="lang-en"' in html
+    assert "RU 🇷🇺" in html
+    assert "EN 🇬🇧" in html
+    assert '/static/js/voice_recorder.js' in html
+
+
+def test_predict_grokhnul_threat_phrase_sentiment_rescue(client: TestClient):
+    """
+    Verifies that 'Ты хочешь, чтоб я тебе грохнул?' is not dropped,
+    and resolves to intent: threat, sentiment: aggressive with margin >= 0.55.
+    """
+    payload = {
+        "npc_name": "Стражник",
+        "utterance": "Ты хочешь, чтоб я тебе грохнул?",
+        "distance": 2.5,
+        "npc_health": 100.0,
+        "player_health": 100.0,
+        "is_player_armed": True,
+        "is_npc_armed": True,
+        "in_safe_zone": False,
+        "npc_courage": 0.8,
+        "npc_aggression": 0.7,
+        "npc_sociability": 0.2,
+        "reputation": -0.5,
+    }
+    resp = client.post("/api/predict", json=payload)
+    assert resp.status_code == 200
+    data = resp.json()
+
+    nlu = data["nlu"]
+    assert nlu["is_drop"] is False
+    assert nlu["intent"] == "threat"
+    assert nlu["sentiment"] == "aggressive"
+    assert nlu["sentiment_confidence"] >= 0.65
+    assert nlu["margin"] >= 0.55
+    assert len(data["trajectory"]) == 4
+
+
+
 

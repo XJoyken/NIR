@@ -68,7 +68,7 @@ def train_diffuser(
     device: Optional[str] = None,
 ) -> Dict[str, Any]:
     if device is None:
-        device = "cuda" if torch.cuda.is_available() else "cpu"
+        device = "cuda" if torch.cuda.is_available() else "mps" if (hasattr(torch.backends, "mps") and torch.backends.mps.is_available()) else "cpu"
 
     MODEL_VERSIONS_DIR.mkdir(parents=True, exist_ok=True)
     checkpoint_path = MODEL_VERSIONS_DIR / "nir_diffuser_v1.pt"
@@ -234,7 +234,7 @@ def main():
     parser.add_argument("--epochs", type=int, default=20, help="Number of epochs (default: 20)")
     parser.add_argument("--batch-size", type=int, default=256, help="Batch size (default: 256)")
     parser.add_argument("--lr", type=float, default=1e-3, help="Learning rate (default: 1e-3)")
-    parser.add_argument("--device", default=None, help="Device ('cuda' or 'cpu')")
+    parser.add_argument("--device", default=None, help="Device ('cuda', 'mps' or 'cpu')")
     args = parser.parse_args()
 
     train_diffuser(

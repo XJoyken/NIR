@@ -57,7 +57,7 @@ def evaluate_trajectories(
     device: Optional[str] = None,
 ) -> Dict[str, Any]:
     if device is None:
-        device = "cuda" if torch.cuda.is_available() else "cpu"
+        device = "cuda" if torch.cuda.is_available() else "mps" if (hasattr(torch.backends, "mps") and torch.backends.mps.is_available()) else "cpu"
 
     if checkpoint_path is None:
         checkpoint_path = MODEL_VERSIONS_DIR / "nir_diffuser_v1.pt"
@@ -228,7 +228,7 @@ def evaluate_trajectories(
 def main():
     parser = argparse.ArgumentParser(description="Evaluate DDM trajectory quality")
     parser.add_argument("--cfg-scale", type=float, default=1.5, help="Classifier-Free Guidance scale (default: 1.5)")
-    parser.add_argument("--device", default=None, help="Device ('cuda' or 'cpu')")
+    parser.add_argument("--device", default=None, help="Device ('cuda', 'mps' or 'cpu')")
     args = parser.parse_args()
 
     evaluate_trajectories(cfg_scale=args.cfg_scale, device=args.device)

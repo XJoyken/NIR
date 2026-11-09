@@ -230,7 +230,7 @@ def train_single_language(
     and BPE-16k vs Word-vocab ablation, and saves nir_model_{lang}.pt and nir_meta_{lang}.pkl.
     """
     if device is None:
-        device = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
+        device = "cuda" if torch.cuda.is_available() else "mps" if (hasattr(torch.backends, "mps") and torch.backends.mps.is_available()) else "cpu"
 
     lang = normalize_lang(lang)
     text_col = "russian" if lang == "ru" else "english"
@@ -1191,7 +1191,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--device",
         default=None,
-        help="Torch device ('cpu', 'cuda', etc.). Defaults to cuda if available.",
+        help="Torch device ('cpu', 'cuda', 'mps', etc.). Defaults to cuda/mps if available.",
     )
 
     args = parser.parse_args()

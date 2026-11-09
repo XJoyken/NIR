@@ -144,7 +144,7 @@ def train_transformer_language(
 ) -> Dict[str, Any]:
     """Fine-tunes compact transformer for a single language (ru or en) and saves v4 artifacts."""
     if device is None:
-        device = "cuda" if torch.cuda.is_available() else "cpu"
+        device = "cuda" if torch.cuda.is_available() else "mps" if (hasattr(torch.backends, "mps") and torch.backends.mps.is_available()) else "cpu"
 
     lang = normalize_lang(lang)
     text_col = "russian" if lang == "ru" else "english"
@@ -581,7 +581,7 @@ if __name__ == "__main__":
     parser.add_argument("--batch-size", type=int, default=128, help="Batch size (default: 128).")
     parser.add_argument("--max-length", type=int, default=64, help="Max token sequence length (default: 64).")
     parser.add_argument("--subset", type=int, default=None, help="Optional subset size for quick testing.")
-    parser.add_argument("--device", default=None, help="Torch device ('cuda' or 'cpu').")
+    parser.add_argument("--device", default=None, help="Torch device ('cuda', 'mps' or 'cpu').")
     args = parser.parse_args()
 
     main(

@@ -47,7 +47,7 @@ def test_model(version: str = None, lang: str = "ru", device: str = None):
     lang = normalize_lang(lang)
     print(f"\n--- 2. Testing Model Loading (Version: {version or 'latest (default)'}, Language: {lang.upper()}) ---")
     if device is None:
-        device = "cuda" if torch.cuda.is_available() else "cpu"
+        device = "cuda" if torch.cuda.is_available() else "mps" if (hasattr(torch.backends, "mps") and torch.backends.mps.is_available()) else "cpu"
 
     model, meta, ver_name = load_model_and_meta(version, lang=lang, device=device)
     vocab = meta["vocab"]

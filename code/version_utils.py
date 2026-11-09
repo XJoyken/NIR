@@ -252,7 +252,7 @@ def load_model_and_meta(
         (model, meta_dict, version_name)
     """
     if device is None:
-        device = "cuda" if torch.cuda.is_available() else "cpu"
+        device = "cuda" if torch.cuda.is_available() else "mps" if (hasattr(torch.backends, "mps") and torch.backends.mps.is_available()) else "cpu"
 
     lang = normalize_lang(lang)
     model_path, meta_path, ver = resolve_model_paths(version, lang=lang)

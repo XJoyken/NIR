@@ -8,6 +8,7 @@
  * 4. Silence detection auto-cutoff (3.5s silence).
  * 5. Auto-submit pipeline trigger into NIR + DDM.
  * 6. Dynamic GGML model switching (tiny <-> base) and localStorage persistence.
+ * 7. Graceful silence and detailed error reporting on status badge.
  */
 
 (function () {
@@ -15,7 +16,7 @@
 
   // Config and state
   const TARGET_SAMPLE_RATE = 16000;
-  const SILENCE_THRESHOLD = 0.015;
+  const SILENCE_THRESHOLD = 0.005;
   const SILENCE_TIMEOUT_MS = 3500;
   const MAX_RECORDING_MS = 20000;
 
@@ -38,7 +39,7 @@
   let speechDetected = false;
   let animationFrameId = null;
 
-  // DOM Elements
+  // DOM Elements (supports both standard and alias IDs)
   let btnRecord = null;
   let btnLabel = null;
   let canvas = null;
@@ -55,13 +56,13 @@
   let timingAsrSpan = null;
 
   function initElements() {
-    btnRecord = document.getElementById('btn-voice-record');
+    btnRecord = document.getElementById('voice-record-btn') || document.getElementById('btn-voice-record');
     btnLabel = document.getElementById('voice-btn-label');
-    canvas = document.getElementById('voice-canvas');
+    canvas = document.getElementById('voice-visualizer') || document.getElementById('voice-canvas');
     if (canvas) {
       canvasCtx = canvas.getContext('2d');
     }
-    statusPill = document.getElementById('voice-status');
+    statusPill = document.getElementById('voice-status-badge') || document.getElementById('voice-status');
     modeTogglePtt = document.getElementById('mode-ptt');
     modeToggleToggle = document.getElementById('mode-toggle');
     langToggleRu = document.getElementById('lang-ru');
@@ -88,6 +89,25 @@
         await switchModel(chosen);
       });
     }
+
+    // Query backend models and sync resident model
+    fetch('/api/asr/models')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && data.active_model) {
+          if (activeModel && activeModel !== data.active_model) {
+            // User had a saved preference (e.g. ggml-base) that isn't resident yet
+            switchModel(activeModel);
+          } else {
+            activeModel = data.active_model;
+            localStorage.setItem('nir_asr_model', activeModel);
+            if (modelSelect) modelSelect.value = activeModel;
+          }
+        }
+      })
+      .catch((err) => {
+        console.warn('[ASR] Failed to query /api/asr/models on startup:', err);
+      });
 
     updateModeUI();
     updateLangUI();
@@ -148,29 +168,89 @@
     }
   }
 
+  function formatStatusError(errorOrMessage) {
+    let msg = (typeof errorOrMessage === 'string' ? errorOrMessage : (errorOrMessage?.message || '')).trim();
+    if (!msg) return 'Ошибка распознавания';
+    // Remove technical prefix like "Error:"
+    msg = msg.replace(/^Error:\s*/i, '').trim();
+    // Friendly rewrite for fallback notices
+    if (msg.includes('Откат на ggml-tiny') || msg.includes('откат на ggml-tiny')) {
+      return 'Откат на tiny (base недоступна)';
+    }
+    // Avoid double prefix "Ошибка: Ошибка..."
+    if (!msg.toLowerCase().startsWith('ошибка')) {
+      msg = `Ошибка: ${msg}`;
+    }
+    return msg;
+  }
+
   async function switchModel(modelName) {
     setStatus('Загрузка модели...', 'loading');
+    if (modelSelect) modelSelect.disabled = true;
     try {
       const resp = await fetch('/api/asr/model/select', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ model: modelName }),
       });
-      if (!resp.ok) throw new Error('Ошибка переключения модели');
+      if (!resp.ok) {
+        let errDetail = `HTTP ${resp.status}`;
+        try {
+          const errJson = await resp.json();
+          if (errJson && errJson.detail) {
+            errDetail = typeof errJson.detail === 'string' ? errJson.detail : JSON.stringify(errJson.detail);
+          }
+        } catch (_) {}
+        throw new Error(errDetail);
+      }
       const data = await resp.json();
       activeModel = data.active_model;
       localStorage.setItem('nir_asr_model', activeModel);
+      if (modelSelect) modelSelect.value = activeModel;
       setStatus(`Модель: ${activeModel}`, 'ready');
+      setTimeout(() => {
+        if (statusPill && statusPill.textContent === `Модель: ${activeModel}`) {
+          setStatus('Готов', 'idle');
+        }
+      }, 2500);
     } catch (err) {
-      console.error(err);
-      setStatus('Ошибка модели', 'error');
+      console.error('[ASR Model Switch Error]', err);
+      // Synchronize with backend resident model so UI does not stay in a broken state
+      try {
+        const checkResp = await fetch('/api/asr/models');
+        if (checkResp.ok) {
+          const checkData = await checkResp.json();
+          if (checkData && checkData.active_model) {
+            activeModel = checkData.active_model;
+          }
+        }
+      } catch (_) {
+        activeModel = 'ggml-tiny';
+      }
+      localStorage.setItem('nir_asr_model', activeModel);
+      if (modelSelect) modelSelect.value = activeModel;
+
+      let msg = formatStatusError(err.message || 'Ошибка модели');
+      let displayMsg = (msg.length > 48) ? msg.substring(0, 45) + '...' : msg;
+      setStatus(displayMsg, 'error');
+      if (statusPill) statusPill.title = msg;
+
+      // Reset back to idle after 4 seconds
+      setTimeout(() => {
+        if (statusPill && statusPill.classList.contains('error')) {
+          setStatus('Готов', 'idle');
+        }
+      }, 4000);
+    } finally {
+      if (modelSelect) modelSelect.disabled = false;
     }
   }
 
   function setStatus(text, stateClass) {
     if (!statusPill) return;
     statusPill.textContent = text;
-    statusPill.className = 'voice-status-pill ' + (stateClass || '');
+    statusPill.title = text;
+    statusPill.className = 'voice-status-pill voice-status-badge ' + (stateClass || '');
   }
 
   function setupButtonHandlers() {
@@ -334,8 +414,10 @@
       isRecording = true;
       if (btnRecord) {
         btnRecord.classList.add('recording');
-        if (recordingMode === 'toggle' && btnLabel) {
-          btnLabel.textContent = 'Остановить запись...';
+        if (btnLabel) {
+          btnLabel.textContent = (recordingMode === 'toggle') 
+            ? 'Остановить запись...' 
+            : 'Говорите... (отпустите)';
         }
       }
       setStatus('Идет запись...', 'recording');
@@ -348,7 +430,10 @@
       startVisualizer();
     } catch (err) {
       console.error('[ASR] Microphone access error:', err);
-      setStatus('Ошибка микрофона', 'error');
+      let msg = formatStatusError(err.message || 'Ошибка микрофона');
+      let displayMsg = (msg.length > 48) ? msg.substring(0, 45) + '...' : msg;
+      setStatus(displayMsg, 'error');
+      if (statusPill) statusPill.title = msg;
       cleanupAudioNodes();
     }
   }
@@ -389,8 +474,24 @@
     cleanupAudioNodes();
     drawVisualizerIdle();
 
+    // Check for short tap / silence
     if (totalLength < TARGET_SAMPLE_RATE * 0.1) {
       setStatus('Слишком короткая запись', 'idle');
+      setTimeout(() => {
+        if (statusPill && statusPill.textContent === 'Слишком короткая запись') {
+          setStatus('Готов', 'idle');
+        }
+      }, 2500);
+      return;
+    }
+
+    if (!speechDetected && totalLength < TARGET_SAMPLE_RATE * 0.3) {
+      setStatus('Речь не обнаружена (тишина)', 'idle');
+      setTimeout(() => {
+        if (statusPill && statusPill.textContent === 'Речь не обнаружена (тишина)') {
+          setStatus('Готов', 'idle');
+        }
+      }, 3500);
       return;
     }
 
@@ -499,7 +600,20 @@
       });
 
       if (!response.ok) {
-        throw new Error(`HTTP Error ${response.status}`);
+        let errDetail = `HTTP ${response.status}`;
+        try {
+          const errJson = await response.json();
+          if (errJson && errJson.detail) {
+            errDetail = typeof errJson.detail === 'string' ? errJson.detail : JSON.stringify(errJson.detail);
+          }
+        } catch (_) {}
+
+        // Friendly handling for empty/silent audio from server
+        if (response.status === 400 && errDetail.toLowerCase().includes('empty')) {
+          setStatus('Речь не обнаружена (тишина)', 'idle');
+          return;
+        }
+        throw new Error(errDetail);
       }
 
       const data = await response.json();
@@ -542,7 +656,12 @@
         if (timingAsrContainer) {
           timingAsrContainer.style.display = 'none';
         }
-        setStatus('Речь не обнаружена', 'idle');
+        setStatus('Речь не обнаружена (тишина)', 'idle');
+        setTimeout(() => {
+          if (statusPill && statusPill.textContent === 'Речь не обнаружена (тишина)') {
+            setStatus('Готов', 'idle');
+          }
+        }, 3500);
       }
     } catch (err) {
       console.error('[ASR Error]', err);
@@ -553,7 +672,16 @@
       if (timingAsrContainer) {
         timingAsrContainer.style.display = 'none';
       }
-      setStatus('Ошибка распознавания', 'error');
+      let msg = formatStatusError(err.message || 'Ошибка распознавания');
+      let displayMsg = (msg.length > 48) ? msg.substring(0, 45) + '...' : msg;
+      setStatus(displayMsg, 'error');
+      if (statusPill) statusPill.title = msg;
+
+      setTimeout(() => {
+        if (statusPill && statusPill.classList.contains('error')) {
+          setStatus('Готов', 'idle');
+        }
+      }, 4000);
     }
   }
 
@@ -567,6 +695,13 @@
     function draw() {
       if (!isRecording) return;
       animationFrameId = requestAnimationFrame(draw);
+
+      if (canvas.clientWidth > 0 && canvas.width !== canvas.clientWidth) {
+        canvas.width = canvas.clientWidth;
+      }
+      if (canvas.clientHeight > 0 && canvas.height !== canvas.clientHeight) {
+        canvas.height = canvas.clientHeight;
+      }
 
       analyserNode.getByteTimeDomainData(dataArray);
 
@@ -601,11 +736,19 @@
 
   function drawVisualizerIdle() {
     if (!canvas || !canvasCtx) return;
+
+    if (canvas.clientWidth > 0 && canvas.width !== canvas.clientWidth) {
+      canvas.width = canvas.clientWidth;
+    }
+    if (canvas.clientHeight > 0 && canvas.height !== canvas.clientHeight) {
+      canvas.height = canvas.clientHeight;
+    }
+
     canvasCtx.fillStyle = 'rgba(17, 24, 39, 0.5)';
     canvasCtx.fillRect(0, 0, canvas.width, canvas.height);
 
     canvasCtx.lineWidth = 1.5;
-    canvasCtx.strokeStyle = 'rgba(255, 255, 255, 0.2)';
+    canvasCtx.strokeStyle = 'rgba(0, 229, 255, 0.3)';
     canvasCtx.beginPath();
     canvasCtx.moveTo(0, canvas.height / 2);
     canvasCtx.lineTo(canvas.width, canvas.height / 2);

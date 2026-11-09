@@ -278,3 +278,12 @@ def test_default_transcribe_language_is_ru(engine: WhisperEngine):
     assert res["language"] == "ru"
 
 
+def test_fallback_on_unresolvable_model(engine: WhisperEngine):
+    """Verifies that attempting to load a non-existent model raises an error and keeps engine active."""
+    import pytest
+    with pytest.raises(Exception):
+        engine.switch_model("non_existent_whisper_xyz")
+    assert engine.active_model in ("ggml-tiny", "ggml-base")
+
+
+

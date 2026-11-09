@@ -34,40 +34,44 @@
 
         <!-- Voice Input Controls Bar (whisper.cpp) -->
         <div class="voice-recorder-bar">
-          <div class="voice-main-controls">
+          <!-- Top Row: Voice Capture & Visualizer -->
+          <div class="voice-top-row voice-main-controls">
             <!-- Voice Record Button -->
-            <button type="button" class="btn-voice" id="btn-voice-record" title="Нажмите или зажмите для голосового ввода">
+            <button type="button" class="btn-voice voice-record-btn" id="voice-record-btn" title="Нажмите или зажмите для голосового ввода">
               <span class="voice-mic-icon">🎙️</span>
               <span id="voice-btn-label">Удерживайте для записи (V / Space)</span>
             </button>
 
             <!-- Audio Canvas Visualizer -->
-            <canvas id="voice-canvas" width="130" height="34" class="voice-visualizer"></canvas>
+            <canvas id="voice-visualizer" width="200" height="34" class="voice-visualizer"></canvas>
 
-            <!-- Status Indicator Pill -->
-            <span id="voice-status" class="voice-status-pill idle">Готов</span>
+            <!-- Status Indicator Badge -->
+            <span id="voice-status-badge" class="voice-status-pill voice-status-badge idle">Готов</span>
           </div>
 
-          <div class="voice-extra-settings">
-            <!-- Mode Switcher (PTT vs Toggle) -->
-            <div class="voice-mode-segmented">
-              <button type="button" id="mode-ptt" class="btn-mode-seg active" title="Push-to-Talk: говорите пока держите кнопку или клавишу V/Space">PTT</button>
-              <button type="button" id="mode-toggle" class="btn-mode-seg" title="Toggle: клик для старта, клик для завершения записи">Toggle</button>
-            </div>
+          <!-- Bottom Row: Settings & Configuration Controls -->
+          <div class="voice-bottom-row voice-extra-settings">
+            <div class="voice-settings-left">
+              <!-- Mode Switcher (PTT vs Toggle) -->
+              <div class="voice-mode-segmented">
+                <button type="button" id="mode-ptt" class="btn-mode-seg active" title="Push-to-Talk: говорите пока держите кнопку или клавишу V/Space">PTT</button>
+                <button type="button" id="mode-toggle" class="btn-mode-seg" title="Toggle: клик для старта, клик для завершения записи">Toggle</button>
+              </div>
 
-            <!-- Language Switcher [ RU 🇷🇺 | EN 🇬🇧 ] -->
-            <div class="voice-lang-segmented" title="Целевой язык распознавания речи">
-              <button type="button" id="lang-ru" class="btn-lang-seg active" title="Русский язык">RU 🇷🇺</button>
-              <button type="button" id="lang-en" class="btn-lang-seg" title="English language">EN 🇬🇧</button>
-            </div>
+              <!-- Language Switcher [ RU 🇷🇺 | EN 🇬🇧 ] -->
+              <div class="voice-lang-segmented" title="Целевой язык распознавания речи">
+                <button type="button" id="lang-ru" class="btn-lang-seg active" title="Русский язык">RU 🇷🇺</button>
+                <button type="button" id="lang-en" class="btn-lang-seg" title="English language">EN 🇬🇧</button>
+              </div>
 
-            <!-- Model Switcher -->
-            <div class="voice-model-picker">
-              <label for="asr-model-select">Модель:</label>
-              <select id="asr-model-select" class="asr-select">
-                <option value="ggml-tiny" selected>tiny (~75 MB)</option>
-                <option value="ggml-base">base (~140 MB)</option>
-              </select>
+              <!-- Model Switcher -->
+              <div class="voice-model-picker">
+                <label for="asr-model-select">Модель:</label>
+                <select id="asr-model-select" class="asr-select">
+                  <option value="ggml-tiny" selected>tiny (~75 MB)</option>
+                  <option value="ggml-base">base (~140 MB)</option>
+                </select>
+              </div>
             </div>
 
             <!-- Auto-submit checkbox -->

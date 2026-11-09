@@ -513,10 +513,16 @@ async def transcribe_audio(
         )
 
     engine = get_whisper_engine()
-    result = engine.transcribe(
-        audio_data=audio_bytes,
-        language=target_lang,
-        auto_punctuate=target_punct
-    )
-    return result
+    try:
+        result = engine.transcribe(
+            audio_data=audio_bytes,
+            language=target_lang,
+            auto_punctuate=target_punct
+        )
+        return result
+    except Exception as exc:
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail=f"Ошибка транскрибации речи: {exc}"
+        )
 

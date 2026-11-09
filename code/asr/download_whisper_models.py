@@ -75,7 +75,11 @@ def download_model(
 
     if target_file.exists() and not force:
         file_size = target_file.stat().st_size
-        if file_size > 0:
+        expected = meta.get("expected_size", 0)
+        if expected > 0 and file_size < expected * 0.8:
+            print(f"[ASR Downloader] Warning: Model file {target_file} is truncated ({file_size} < {expected} bytes). Re-downloading...")
+            target_file.unlink()
+        elif file_size > 0:
             print(f"[ASR Downloader] Model already exists: {target_file} ({file_size / 1024 / 1024:.1f} MB). Skipping download.")
             return target_file
 

@@ -746,48 +746,54 @@
       padding: 16px 0;
     }
 
-    /* Voice Recorder & Whisper ASR Controls */
+    /* Voice Recorder & Whisper ASR Controls (Structured Two-Row UI) */
     .voice-recorder-bar {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      flex-direction: column;
+      gap: 10px;
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border-color);
       border-radius: var(--radius-sm);
-      padding: 10px 14px;
-      margin-top: 6px;
+      padding: 12px 14px;
+      margin-top: 8px;
     }
 
+    /* Row 1: Voice Recording, Interactive Audio Visualizer, Recognition Status Badge */
+    .voice-top-row,
     .voice-main-controls {
       display: flex;
       align-items: center;
-      gap: 10px;
+      flex-wrap: wrap;
+      gap: 12px;
+      width: 100%;
     }
 
-    .btn-voice {
+    .btn-voice,
+    .voice-record-btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       background: rgba(0, 229, 255, 0.1);
       border: 1px solid var(--accent-cyan);
       color: var(--accent-cyan);
-      padding: 8px 14px;
+      padding: 8px 16px;
       border-radius: var(--radius-sm);
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
       transition: var(--transition);
       user-select: none;
+      flex-shrink: 0;
     }
 
-    .btn-voice:hover {
+    .btn-voice:hover,
+    .voice-record-btn:hover {
       background: rgba(0, 229, 255, 0.2);
       transform: translateY(-1px);
     }
 
-    .btn-voice.recording {
+    .btn-voice.recording,
+    .voice-record-btn.recording {
       background: rgba(255, 51, 102, 0.2);
       border-color: var(--accent-red);
       color: #ff85a1;
@@ -804,47 +810,86 @@
       font-size: 16px;
     }
 
-    .voice-visualizer {
-      background: rgba(0, 0, 0, 0.4);
+    .voice-visualizer,
+    #voice-visualizer,
+    #voice-canvas {
+      background: rgba(0, 0, 0, 0.45);
       border: 1px solid var(--border-color);
       border-radius: 4px;
       display: block;
+      flex: 1 1 auto;
+      min-width: 120px;
+      max-width: 280px;
+      height: 34px;
     }
 
-    .voice-status-pill {
+    .voice-status-pill,
+    .voice-status-badge {
       font-size: 11px;
       font-weight: 600;
-      padding: 4px 8px;
+      padding: 5px 12px;
       border-radius: 12px;
       background: rgba(255, 255, 255, 0.08);
       color: var(--text-muted);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-left: auto;
+      flex-shrink: 0;
+      white-space: nowrap;
+      max-width: 320px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: var(--transition);
     }
 
-    .voice-status-pill.recording {
+    .voice-status-pill.recording,
+    .voice-status-badge.recording {
       background: rgba(255, 51, 102, 0.2);
       color: #ff85a1;
       border: 1px solid var(--accent-red);
     }
 
     .voice-status-pill.processing,
-    .voice-status-pill.loading {
+    .voice-status-pill.loading,
+    .voice-status-badge.processing,
+    .voice-status-badge.loading {
       background: rgba(255, 179, 0, 0.2);
       color: var(--accent-amber);
+      border: 1px solid rgba(255, 179, 0, 0.4);
     }
 
-    .voice-status-pill.success {
-      background: rgba(0, 255, 136, 0.2);
+    .voice-status-pill.success,
+    .voice-status-pill.ready,
+    .voice-status-badge.success,
+    .voice-status-badge.ready {
+      background: rgba(0, 255, 136, 0.15);
       color: var(--accent-green);
+      border: 1px solid rgba(0, 255, 136, 0.4);
     }
 
-    .voice-status-pill.error {
+    .voice-status-pill.error,
+    .voice-status-badge.error {
       background: rgba(255, 51, 102, 0.2);
-      color: var(--accent-red);
+      color: #ff85a1;
+      border: 1px solid var(--accent-red);
     }
 
+    /* Row 2: Settings, switches, model selection, auto-submit */
+    .voice-bottom-row,
     .voice-extra-settings {
       display: flex;
       align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      width: 100%;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .voice-settings-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
       gap: 12px;
     }
 
@@ -854,6 +899,7 @@
       border: 1px solid var(--border-color);
       border-radius: var(--radius-sm);
       overflow: hidden;
+      background: rgba(0, 0, 0, 0.2);
     }
 
     .btn-mode-seg,
@@ -861,11 +907,16 @@
       background: transparent;
       border: none;
       color: var(--text-muted);
-      padding: 5px 10px;
+      padding: 5px 12px;
       font-size: 12px;
       font-weight: 600;
       cursor: pointer;
       transition: var(--transition);
+    }
+
+    .btn-mode-seg:hover,
+    .btn-lang-seg:hover {
+      color: #fff;
     }
 
     .btn-mode-seg.active,
@@ -889,6 +940,13 @@
       color: #fff;
       padding: 4px 8px;
       font-size: 12px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .asr-select:focus {
+      outline: none;
+      border-color: var(--accent-cyan);
     }
 
     .asr-checkbox-label {
@@ -898,6 +956,33 @@
       font-size: 12px;
       color: var(--text-muted);
       cursor: pointer;
+      user-select: none;
+      transition: var(--transition);
+    }
+
+    .asr-checkbox-label:hover {
+      color: var(--text-light);
+    }
+
+    @media (max-width: 768px) {
+      .voice-top-row {
+        flex-wrap: wrap;
+      }
+      .voice-visualizer,
+      #voice-visualizer,
+      #voice-canvas {
+        order: 3;
+        width: 100%;
+        max-width: 100%;
+      }
+      .voice-status-pill,
+      .voice-status-badge {
+        margin-left: auto;
+      }
+      .voice-bottom-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
     }
 
     .timing-pill.asr {

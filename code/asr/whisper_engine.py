@@ -94,13 +94,20 @@ class WhisperEngine:
 
         filename = WHISPER_MODELS[norm]["filename"]
         model_path = self.models_dir / filename
+        expected = WHISPER_MODELS[norm].get("expected_size", 0)
 
-        if not model_path.exists() or model_path.stat().st_size == 0:
+        is_corrupt = (
+            not model_path.exists()
+            or model_path.stat().st_size == 0
+            or (expected > 0 and model_path.stat().st_size < expected * 0.8)
+        )
+
+        if is_corrupt:
             if self.auto_download:
-                print(f"[ASR Engine] Model {filename} not found locally. Auto-downloading...")
-                download_model(norm, dest_dir=self.models_dir)
+                print(f"[ASR Engine] Model {filename} not found or incomplete locally. Auto-downloading...")
+                download_model(norm, dest_dir=self.models_dir, force=True)
             else:
-                raise FileNotFoundError(f"Whisper model not found at {model_path}")
+                raise FileNotFoundError(f"Whisper model not found or incomplete at {model_path}")
 
         return model_path
 
@@ -115,20 +122,38 @@ class WhisperEngine:
             self._active_model_name = alias
             return
 
-        model_path = self._resolve_model_path(norm)
+        try:
+            model_path = self._resolve_model_path(norm)
+        except Exception as exc:
+            # If loading a non-default model (like base) fails, fallback to tiny if available
+            if alias != "ggml-tiny" and ("ggml-tiny" in self._models_cache or (self.models_dir / "ggml-tiny.bin").exists()):
+                print(f"[ASR Engine Warning] Failed to resolve {alias}: {exc}. Falling back to ggml-tiny.")
+                if "ggml-tiny" not in self._models_cache:
+                    self.load_model("tiny")
+                else:
+                    self._active_model_name = "ggml-tiny"
+                raise RuntimeError(f"Модель {alias} недоступна ({exc}). Выполнен откат на ggml-tiny.") from exc
+            raise
 
         if HAS_PYWHISPERCPP:
             t0 = time.perf_counter()
-            # redirect_whispercpp_logs_to=False to avoid polluting stdout
-            model_instance = PyWhisperModel(
-                model=str(model_path),
-                redirect_whispercpp_logs_to=False,
-                n_threads=max(1, os.cpu_count() or 4)
-            )
-            load_ms = (time.perf_counter() - t0) * 1000.0
-            print(f"[ASR Engine] Model '{alias}' loaded into RAM in {load_ms:.1f} ms.")
-            self._models_cache[alias] = model_instance
-            self._active_model_name = alias
+            try:
+                # redirect_whispercpp_logs_to=False to avoid polluting stdout
+                model_instance = PyWhisperModel(
+                    model=str(model_path),
+                    redirect_whispercpp_logs_to=False,
+                    n_threads=max(1, os.cpu_count() or 4)
+                )
+                load_ms = (time.perf_counter() - t0) * 1000.0
+                print(f"[ASR Engine] Model '{alias}' loaded into RAM in {load_ms:.1f} ms.")
+                self._models_cache[alias] = model_instance
+                self._active_model_name = alias
+            except Exception as load_err:
+                if alias != "ggml-tiny" and ("ggml-tiny" in self._models_cache or (self.models_dir / "ggml-tiny.bin").exists()):
+                    print(f"[ASR Engine Warning] Failed to initialize {alias}: {load_err}. Falling back to ggml-tiny.")
+                    self.load_model("tiny")
+                    raise RuntimeError(f"Ошибка загрузки модели {alias} ({load_err}). Выполнен откат на ggml-tiny.") from load_err
+                raise
         else:
             native_lib = find_native_whisper_library()
             if native_lib is not None:
@@ -218,6 +243,7 @@ class WhisperEngine:
         # Handle numpy arrays directly
         if isinstance(audio_data, np.ndarray):
             arr = audio_data.astype(np.float32)
+            arr = np.nan_to_num(arr, nan=0.0, posinf=1.0, neginf=-1.0)
             # Flatten to 1D mono if multidimensional
             if arr.ndim > 1:
                 arr = arr.mean(axis=1) if arr.shape[1] < arr.shape[0] else arr.mean(axis=0)
@@ -353,8 +379,16 @@ class WhisperEngine:
         alias = self._active_model_name
         model_instance = self._models_cache.get(alias)
         if model_instance is None:
-            self.load_model(alias or "tiny")
-            model_instance = self._models_cache[self._active_model_name]
+            try:
+                self.load_model(alias or "tiny")
+                model_instance = self._models_cache[self._active_model_name]
+            except Exception as load_err:
+                if alias != "ggml-tiny":
+                    print(f"[ASR Engine Warning] Failed to load {alias}, falling back to ggml-tiny: {load_err}")
+                    self.load_model("tiny")
+                    model_instance = self._models_cache[self._active_model_name]
+                else:
+                    raise
 
         # Prepare whisper params
         whisper_params: Dict[str, Any] = {

@@ -826,6 +826,60 @@ def test_index_html_contains_language_switcher(client: TestClient):
     assert '/static/js/voice_recorder.js' in html
 
 
+def test_voice_recorder_two_row_ui_structure(client: TestClient):
+    """Verifies that index.html contains the separated two-row layout and all voice UI elements."""
+    resp = client.get("/")
+    assert resp.status_code == 200
+    html = resp.text
+
+    # Top row (recording & visualization)
+    assert "voice-top-row" in html
+    assert 'id="voice-record-btn"' in html
+    assert 'id="voice-visualizer"' in html
+    assert 'id="voice-status-badge"' in html
+
+    # Bottom row (settings & switches)
+    assert "voice-bottom-row" in html
+    assert 'id="mode-ptt"' in html
+    assert 'id="mode-toggle"' in html
+    assert 'id="lang-ru"' in html
+    assert 'id="lang-en"' in html
+    assert 'id="asr-model-select"' in html
+    assert 'id="asr-auto-submit"' in html
+
+    # Verify CSS contains two-row column rules
+    css_resp = client.get("/static/css/style.css")
+    assert css_resp.status_code == 200
+    css = css_resp.text
+    assert "flex-direction: column;" in css
+    assert ".voice-top-row" in css
+    assert ".voice-bottom-row" in css
+    assert "flex-wrap: wrap;" in css
+    assert "text-overflow: ellipsis;" in css
+
+
+def test_voice_recorder_js_files_synchronized():
+    """Verifies that both copies of voice_recorder.js stay perfectly synchronized."""
+    from pathlib import Path
+    f1 = (Path(__file__).parent / "static" / "js" / "voice_recorder.js").read_text(encoding="utf-8")
+    f2 = (Path(__file__).parent / "static" / "voice_recorder.js").read_text(encoding="utf-8")
+    assert f1 == f2, "voice_recorder.js files in static/ and static/js/ are not identical!"
+
+
+def test_transcribe_silence_returns_empty_text_friendly(client: TestClient):
+    """Verifies that submitting near-silent audio returns empty transcript without throwing errors."""
+    from asr.test_whisper_engine import generate_sine_wav
+    # Extremely low amplitude (silence, amplitude 0.00001)
+    wav_bytes = generate_sine_wav(freq=440.0, duration_sec=0.5, sample_rate=16000, amplitude=0.00001)
+    files = {"audio_file": ("silence.wav", wav_bytes, "audio/wav")}
+
+    resp = client.post("/api/asr/transcribe", files=files)
+    assert resp.status_code == 200
+    data = resp.json()
+    assert data["text"] == ""
+    assert "latency_ms" in data
+
+
 def test_predict_grokhnul_threat_phrase_sentiment_rescue(client: TestClient):
     """
     Verifies that 'Ты хочешь, чтоб я тебе грохнул?' is not dropped,

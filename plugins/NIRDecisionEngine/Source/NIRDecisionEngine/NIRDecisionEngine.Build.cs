@@ -45,32 +45,31 @@ public class NIRDecisionEngine : ModuleRules
 			}
 		);
 
-		// ThirdParty whisper library linking for Win64, Mac, Linux
-		if (Target.Platform == UnrealTargetPlatform.Win64)
-		{
-			string LibPath = Path.Combine(WhisperThirdPartyPath, "lib", "Win64");
-			if (Directory.Exists(LibPath))
-			{
-				PublicAdditionalLibraries.Add(Path.Combine(LibPath, "whisper.lib"));
-			}
-		}
-		else if (Target.Platform == UnrealTargetPlatform.Mac)
-		{
-			string LibPath = Path.Combine(WhisperThirdPartyPath, "lib", "Mac");
-			if (Directory.Exists(LibPath))
-			{
-				PublicAdditionalLibraries.Add(Path.Combine(LibPath, "libwhisper.dylib"));
-			}
-		}
-		else if (Target.Platform == UnrealTargetPlatform.Linux)
-		{
-			string LibPath = Path.Combine(WhisperThirdPartyPath, "lib", "Linux");
-			if (Directory.Exists(LibPath))
-			{
-				PublicAdditionalLibraries.Add(Path.Combine(LibPath, "libwhisper.so"));
-			}
-		}
+		// whisper.cpp is NOT linked statically: the shared library is loaded at runtime
+		// (FPlatformProcess::GetDllHandle) from ThirdParty/whisper/lib/<Platform>.
+		// Here we only (a) enable the code path and (b) stage the binaries for packaged builds.
+		string PlatformDir = null;
+		string LibPattern = null;
+		if (Target.Platform == UnrealTargetPlatform.Win64) { PlatformDir = "Win64"; LibPattern = "*.dll"; }
+		else if (Target.Platform == UnrealTargetPlatform.Mac) { PlatformDir = "Mac"; LibPattern = "*.dylib"; }
+		else if (Target.Platform == UnrealTargetPlatform.Linux) { PlatformDir = "Linux"; LibPattern = "*.so*"; }
 
+		if (PlatformDir != null)
+		{
+			string LibPath = Path.Combine(WhisperThirdPartyPath, "lib", PlatformDir);
+			if (Directory.Exists(LibPath) && Directory.GetFiles(LibPath, LibPattern).Length > 0)
+			{
+				PublicDefinitions.Add("WITH_WHISPER_LIB=1");
+				foreach (string File in Directory.GetFiles(LibPath, LibPattern))
+				{
+					RuntimeDependencies.Add(File);
+				}
+			}
+			else
+			{
+				System.Console.WriteLine("NIRDecisionEngine: whisper binaries not found in " + LibPath + " - speech recognition disabled.");
+			}
+		}
 
 		DynamicallyLoadedModuleNames.AddRange(
 			new string[]

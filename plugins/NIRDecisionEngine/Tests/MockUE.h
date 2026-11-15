@@ -3,6 +3,8 @@
 
 #pragma once
 
+#define NIR_IS_MOCK_TEST 1
+
 #include <iostream>
 #include <string>
 #include <vector>
@@ -21,6 +23,8 @@ enum ELevelTick { LEVELTICK_All };
 class UObject {};
 struct FActorComponentTickFunction {};
 
+class AActor;
+
 class UActorComponent : public UObject
 {
 public:
@@ -31,6 +35,14 @@ public:
 
 	virtual void BeginPlay() {}
 	virtual void TickComponent(float, ELevelTick, FActorComponentTickFunction*) {}
+	AActor* GetOwner() const { return nullptr; }
+};
+
+class AActor : public UObject
+{
+public:
+	template<typename T>
+	T* FindComponentByClass() const { return nullptr; }
 };
 
 #define UENUM(...)

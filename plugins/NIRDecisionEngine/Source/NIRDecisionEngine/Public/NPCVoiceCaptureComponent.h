@@ -6,6 +6,15 @@
 #include "Components/ActorComponent.h"
 #include "Async/AsyncWork.h"
 #include "NPCDecisionTypes.h"
+
+#if __has_include("Voice.h")
+#include "Voice.h"
+#include "VoiceModule.h"
+#define NIR_HAS_VOICE_CAPTURE 1
+#else
+#define NIR_HAS_VOICE_CAPTURE 0
+#endif
+
 #include "NPCVoiceCaptureComponent.generated.h"
 
 // Forward declarations
@@ -141,7 +150,14 @@ public:
 	FString LastRecognizedText;
 
 private:
+	bool EnsureVoiceDevice();
+	void PumpVoiceData();
+
 	bool bIsCapturing = false;
 	TArray<float> PCMBuffer;
 	static const int32 MaxBufferCapacity = 16000 * 30; // 30 seconds max ring buffer
+
+#if NIR_HAS_VOICE_CAPTURE
+	TSharedPtr<IVoiceCapture> VoiceCaptureDevice;
+#endif
 };

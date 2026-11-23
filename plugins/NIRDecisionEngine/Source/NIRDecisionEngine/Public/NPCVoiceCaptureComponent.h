@@ -28,12 +28,40 @@ enum class EVoiceInputMode : uint8
 	ToggleRecord UMETA(DisplayName = "Toggle (Click-to-Record)")
 };
 
+/** Snapshot of anti-hallucination settings passed safely into the background Whisper worker */
+struct FNIRWhisperFilterSettings
+{
+	bool bEnableAntiHallucination = true;
+	float MinSpeechRMS = 0.015f;
+	float MinActiveSpeechSeconds = 0.16f;
+	float EdgeKeyClickTrimSeconds = 0.035f;
+	float MinVoiceZCR = 0.01f;
+	float MaxVoiceZCR = 0.42f;
+	bool bEnableSileroVAD = true;
+	FString VadModelPath = TEXT("code/model-versions/whisper/ggml-silero-v5.1.2.bin");
+	float SileroVadThreshold = 0.55f;
+	float MaxNoSpeechProb = 0.50f;
+	float MinAvgTokenProb = 0.45f;
+};
+
+/** Full diagnostic result returned from FNPCWhisperWorker */
+struct FNIRWhisperResult
+{
+	FString RecognizedText;
+	float SpeechRMS = 0.0f;
+	float NoSpeechProb = 0.0f;
+	float AvgTokenProb = 1.0f;
+	bool bRejected = false;
+	FString RejectReason;
+};
+
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnVoiceTranscribed, const FString&, RecognizedText);
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnVoiceRejected, const FString&, RejectReason);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnVoiceCaptureStateChanged, bool, bIsCapturing);
-DECLARE_DELEGATE_OneParam(FOnWhisperWorkerCompleted, const FString&);
+DECLARE_DELEGATE_OneParam(FOnWhisperWorkerCompleted, const FNIRWhisperResult&);
 
 /**
- * Asynchronous background worker executing whisper.cpp ASR on CPU thread pool.
+ * Asynchronous background worker executing whisper.cpp ASR + 5-layer anti-hallucination filter on CPU thread pool.
  * Guaranteed zero FPS drops and zero hitching on the Unreal Engine GameThread.
  */
 class NIRDECISIONENGINE_API FNPCWhisperWorker : public FNonAbandonableTask
@@ -43,6 +71,7 @@ public:
 		const TArray<float>& InPCMBuffer,
 		const FString& InModelPath,
 		const FString& InLanguage,
+		const FNIRWhisperFilterSettings& InFilterSettings,
 		FOnWhisperWorkerCompleted InCallback
 	);
 
@@ -57,15 +86,16 @@ private:
 	TArray<float> AudioBuffer;
 	FString ModelPath;
 	FString Language;
+	FNIRWhisperFilterSettings FilterSettings;
 	FOnWhisperWorkerCompleted Callback;
 
-	/** Internal in-memory fallback transcriber / validator */
-	FString TranscribeAudioInternal();
+	/** Internal in-memory transcriber with 5-layer anti-hallucination validation */
+	FNIRWhisperResult TranscribeAudioInternal();
 };
 
 /**
  * Component providing low-latency player microphone capture, ring buffering,
- * whisper.cpp transcription, and automatic routing to NPCDecisionComponent.
+ * whisper.cpp transcription with anti-hallucination filtering, and automatic routing to NPCDecisionComponent.
  */
 UCLASS(ClassGroup = (AI), meta = (BlueprintSpawnableComponent))
 class NIRDECISIONENGINE_API UNPCVoiceCaptureComponent : public UActorComponent
@@ -82,13 +112,13 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice")
 	EVoiceInputMode VoiceInputMode = EVoiceInputMode::PushToTalk;
 
-	/** Path to GGML model file */
+	/** Path to GGML model file (default: ggml-base.bin for clean Russian recognition) */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice")
-	FString ModelPath = TEXT("code/model-versions/whisper/ggml-tiny.bin");
+	FString ModelPath = TEXT("code/model-versions/whisper/ggml-base.bin");
 
-	/** Desired speech language code ("auto", "ru", "en") */
+	/** Desired speech language code ("ru", "en", or "auto") */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice")
-	FString Language = TEXT("auto");
+	FString Language = TEXT("ru");
 
 	/** Automatically forward recognized speech to target NPCDecisionComponent */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice")
@@ -98,13 +128,67 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice")
 	UNPCDecisionComponent* TargetDecisionComponent = nullptr;
 
-	/** Fires when whisper.cpp transcription successfully finishes */
+	// ---- Anti-Hallucination & VAD Settings (Phase 1) ----
+
+	/** Master toggle for the 5-layer anti-hallucination pipeline */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination")
+	bool bEnableAntiHallucination = true;
+
+	/** Minimum RMS energy per 20ms frame to count as speech (filters ambient noise & breathing) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.001", ClampMax = "0.2"))
+	float MinSpeechRMS = 0.015f;
+
+	/** Minimum cumulative active speech duration in seconds (rejects brief clicks/taps) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.05", ClampMax = "2.0"))
+	float MinActiveSpeechSeconds = 0.16f;
+
+	/** Trim edge duration (sec) from start & end to remove mechanical PTT key click */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.0", ClampMax = "0.15"))
+	float EdgeKeyClickTrimSeconds = 0.035f;
+
+	/** Valid zero-crossing rate lower bound for human voice frames */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.0", ClampMax = "0.2"))
+	float MinVoiceZCR = 0.01f;
+
+	/** Valid zero-crossing rate upper bound for human voice frames (rejects pure hiss/static) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.1", ClampMax = "0.9"))
+	float MaxVoiceZCR = 0.42f;
+
+	/** Enable built-in whisper.cpp Silero VAD when ggml-silero model is available */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination")
+	bool bEnableSileroVAD = true;
+
+	/** Path to GGML Silero VAD model file */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination")
+	FString VadModelPath = TEXT("code/model-versions/whisper/ggml-silero-v5.1.2.bin");
+
+	/** Silero VAD probability threshold (0.0..1.0; higher = stricter speech detection) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.1", ClampMax = "0.95"))
+	float SileroVadThreshold = 0.55f;
+
+	/** Reject Whisper segments whose no_speech_prob exceeds this threshold */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.1", ClampMax = "0.95"))
+	float MaxNoSpeechProb = 0.50f;
+
+	/** Reject Whisper segments whose average non-special token probability is below this threshold */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Voice|AntiHallucination", meta = (ClampMin = "0.05", ClampMax = "0.95"))
+	float MinAvgTokenProb = 0.45f;
+
+	// ---- Delegates ----
+
+	/** Fires when whisper.cpp produces clean, validated recognized text */
 	UPROPERTY(BlueprintAssignable, Category = "NIR|Voice")
 	FOnVoiceTranscribed OnVoiceTranscribed;
+
+	/** Fires when audio or Whisper output is silently rejected (silence, noise, or hallucination) */
+	UPROPERTY(BlueprintAssignable, Category = "NIR|Voice")
+	FOnVoiceRejected OnVoiceRejected;
 
 	/** Fires when microphone recording starts or stops */
 	UPROPERTY(BlueprintAssignable, Category = "NIR|Voice")
 	FOnVoiceCaptureStateChanged OnCaptureStateChanged;
+
+	// ---- Control API ----
 
 	/** Starts capturing microphone audio into the PCM buffer */
 	UFUNCTION(BlueprintCallable, Category = "NIR|Voice")
@@ -142,16 +226,69 @@ public:
 	UFUNCTION(BlueprintPure, Category = "NIR|Voice")
 	int32 GetBufferedSampleCount() const;
 
-	/** Called on the GameThread when background transcription finishes */
+	// ---- Anti-Hallucination Static Helpers (BlueprintPure & Unit-Testable) ----
+
+	/**
+	 * Layer 1: Energy + ZCR frame VAD, PTT edge-click trim, DC offset removal, and silence trimming.
+	 * @return True if valid speech activity was found and OutTrimmedPCM is ready for ASR; false if noise/silence.
+	 */
+	UFUNCTION(BlueprintPure, Category = "NIR|Voice|AntiHallucination")
+	static bool AnalyzeAndTrimSpeechAudio(
+		const TArray<float>& InPCM,
+		TArray<float>& OutTrimmedPCM,
+		float& OutActiveRMS,
+		FString& OutRejectReason,
+		float InMinSpeechRMS = 0.015f,
+		float InMinActiveSeconds = 0.16f,
+		float InEdgeTrimSeconds = 0.035f,
+		float InMinZCR = 0.01f,
+		float InMaxZCR = 0.42f
+	);
+
+	/**
+	 * Layer 5: Text-level Whisper hallucination filter (brackets, subtitle stamps, repetitions, wrong script).
+	 * @return True if the text was REJECTED as a hallucination/empty; false if clean (OutCleanedText populated).
+	 */
+	UFUNCTION(BlueprintPure, Category = "NIR|Voice|AntiHallucination")
+	static bool FilterWhisperHallucination(
+		const FString& InRawText,
+		const FString& InLanguage,
+		FString& OutCleanedText,
+		FString& OutRejectReason
+	);
+
+	/** Called on the GameThread when background transcription finishes with full diagnostics */
+	void OnTranscriptionResult(const FNIRWhisperResult& Result);
+
+	/** Called on the GameThread with recognized text (kept for direct invocation & compatibility) */
 	void OnTranscriptionCompleted(const FString& RecognizedText);
+
+	// ---- Diagnostics (ReadOnly in Blueprint & Debug HUD) ----
 
 	/** Diagnostic last recognized text */
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Voice")
 	FString LastRecognizedText;
 
+	/** Active speech RMS energy of the last utterance (used for volume HUD & dynamic hearing radius) */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Voice")
+	float LastSpeechRMS = 0.0f;
+
+	/** Whisper no_speech_prob of the last transcription */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Voice")
+	float LastNoSpeechProb = 0.0f;
+
+	/** Whisper average token probability of the last transcription */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Voice")
+	float LastAvgTokenProb = 1.0f;
+
+	/** Reason why the last utterance was rejected (empty if accepted) */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Voice")
+	FString LastRejectReason;
+
 private:
 	bool EnsureVoiceDevice();
 	void PumpVoiceData();
+	FNIRWhisperFilterSettings BuildFilterSettings() const;
 
 	bool bIsCapturing = false;
 	TArray<float> PCMBuffer;

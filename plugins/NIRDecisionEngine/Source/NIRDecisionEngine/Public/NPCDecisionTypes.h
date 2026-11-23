@@ -60,6 +60,45 @@ enum class ENPCSentiment : uint8
 };
 
 /**
+ * Explicit NPC Character Class / Archetype (Phase 3.0).
+ * Directly binds each NPC class to its own dialogue catalog, stats, weapon availability, and behavior.
+ */
+UENUM(BlueprintType)
+enum class ENPCCharacterClass : uint8
+{
+	Civilian = 0 UMETA(DisplayName = "Горожанин (Civilian)"),
+	Merchant = 1 UMETA(DisplayName = "Торговец (Merchant)"),
+	Guard = 2    UMETA(DisplayName = "Стражник (Guard)"),
+	Bandit = 3   UMETA(DisplayName = "Бандит (Bandit)"),
+	Boss = 4     UMETA(DisplayName = "Главарь / Барон (Boss)"),
+	Custom = 5   UMETA(DisplayName = "Особый (Custom)")
+};
+
+/**
+ * Emotional inertia & state machine for NPCs (Phase 7).
+ * Prevents instant reset from panic/fleeing back to calm when the player says "Stop".
+ */
+UENUM(BlueprintType)
+enum class ENPCEmotionalState : uint8
+{
+	Calm = 0        UMETA(DisplayName = "Спокоен (Calm)"),
+	Alert = 1       UMETA(DisplayName = "Насторожен (Alert)"),
+	Hostile = 2     UMETA(DisplayName = "Враждебен (Hostile)"),
+	Panicked = 3    UMETA(DisplayName = "Паника / Бегство (Panicked)"),
+	Surrendered = 4 UMETA(DisplayName = "Сдался (Surrendered)")
+};
+
+/**
+ * Inference backend for NLU v5 + DDM (100% in-engine, zero HTTP).
+ */
+UENUM(BlueprintType)
+enum class ENIRInferenceBackend : uint8
+{
+	NativeONNX = 0     UMETA(DisplayName = "Нативный ONNX Runtime в игре (NLU v5 + DDM)"),
+	LocalHeuristic = 1 UMETA(DisplayName = "Запасная эвристика без моделей (Fallback)")
+};
+
+/**
  * Single tactical step in the 4-step trajectory plan.
  */
 USTRUCT(BlueprintType)
@@ -104,7 +143,13 @@ struct FNPCPlan
 	float NLUConfidence = 0.0f;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	float SentimentConfidence = 0.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
 	float ConfidenceMargin = 1.0f;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
+	FString SourceUtterance;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
 	bool bIsFallback = false;
@@ -162,12 +207,18 @@ struct FNPCGameState
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|GameState")
 	bool bInSafeZone = false;
 
+	float GetDistanceMeters() const
+	{
+		// Support both meters (0..60 m) and Unreal Engine centimeters (e.g. 100..5000 cm)
+		return (DistanceToPlayer > 60.0f) ? (DistanceToPlayer / 100.0f) : DistanceToPlayer;
+	}
+
 	TArray<float> ToFloatArray() const
 	{
 		TArray<float> Vec;
 		Vec.SetNum(10);
 		// Support both meters (0..20) and Unreal Engine centimeters (e.g. 50..2000 cm)
-		const float DistMeters = (DistanceToPlayer > 20.0f) ? (DistanceToPlayer / 100.0f) : DistanceToPlayer;
+		const float DistMeters = GetDistanceMeters();
 		Vec[0] = FMath::Clamp(DistMeters / 20.0f, 0.0f, 1.0f);
 		Vec[1] = FMath::Clamp(NPCHealth / 100.0f, 0.0f, 1.0f);
 		Vec[2] = FMath::Clamp(PlayerHealth / 100.0f, 0.0f, 1.0f);
@@ -229,3 +280,151 @@ struct FNPCConditionVector
 	}
 };
 
+/** Lightweight string conversion utilities shared between Native ONNX, Dialogue, Router, and Debug HUD */
+namespace NIRTypeHelpers
+{
+	/**
+	 * Locale-independent Unicode lowercase for ASCII (A-Z) and Cyrillic (А-Я, Ё).
+	 * Fixes macOS/Linux UE5 FString::ToLower() leaving uppercase Cyrillic unchanged under C locale.
+	 */
+	inline FString ToLowerUnicode(const FString& Str)
+	{
+		FString Out = Str;
+		for (int32 i = 0; i < Out.Len(); ++i)
+		{
+			const uint32 Ch = static_cast<uint32>(Out[i]);
+			if (Ch >= 0x0041 && Ch <= 0x005A)
+			{
+				Out[i] = static_cast<TCHAR>(Ch + 0x0020);
+			}
+			else if (Ch >= 0x0410 && Ch <= 0x042F)
+			{
+				Out[i] = static_cast<TCHAR>(Ch + 0x0020);
+			}
+			else if (Ch == 0x0401) // 'Ё' -> 'ё'
+			{
+				Out[i] = static_cast<TCHAR>(0x0451);
+			}
+		}
+		return Out;
+	}
+
+	/**
+	 * Detects aggressive pursuit/chase commands shouted at a fleeing NPC ("Куда побежал?", "Иди сюда!", "Стой!").
+	 */
+	inline bool IsPursuitOrChaseUtterance(const FString& UtteranceText)
+	{
+		const FString Lower = ToLowerUnicode(UtteranceText);
+		static const TCHAR* ChaseKeywords[] = {
+			TEXT("куда побежал"), TEXT("куда бежишь"), TEXT("куда пошел"), TEXT("куда пошёл"),
+			TEXT("куда собрался"), TEXT("куда рванул"), TEXT("иди сюда"), TEXT("вернись"),
+			TEXT("не убегай"), TEXT("не смей убегать"), TEXT("а ну стой"), TEXT("стоять"),
+			TEXT("стой на месте"), TEXT("догоню"), TEXT("не уйдешь"), TEXT("не уйдёшь"),
+			TEXT("where are you running"), TEXT("get back here"), TEXT("come back here"),
+			TEXT("don't run"), TEXT("stop running"), TEXT("freeze right there")
+		};
+		for (const TCHAR* Kw : ChaseKeywords)
+		{
+			if (Lower.Contains(Kw))
+			{
+				return true;
+			}
+		}
+		return false;
+	}
+
+	inline ENPCIntent ParseIntent(const FString& Str)
+	{
+		const FString L = Str.ToLower().TrimStartAndEnd();
+		if (L == TEXT("farewell"))  return ENPCIntent::Farewell;
+		if (L == TEXT("gratitude")) return ENPCIntent::Gratitude;
+		if (L == TEXT("greeting"))  return ENPCIntent::Greeting;
+		if (L == TEXT("lore"))      return ENPCIntent::Lore;
+		if (L == TEXT("quest"))     return ENPCIntent::Quest;
+		if (L == TEXT("threat"))    return ENPCIntent::Threat;
+		if (L == TEXT("trade"))     return ENPCIntent::Trade;
+		return ENPCIntent::Other;
+	}
+
+	inline ENPCSentiment ParseSentiment(const FString& Str)
+	{
+		const FString L = Str.ToLower().TrimStartAndEnd();
+		if (L == TEXT("aggressive")) return ENPCSentiment::Aggressive;
+		if (L == TEXT("friendly"))   return ENPCSentiment::Friendly;
+		return ENPCSentiment::Neutral;
+	}
+
+	inline ENPCActionType ParseAction(const FString& Str)
+	{
+		const FString L = Str.ToLower().TrimStartAndEnd();
+		if (L == TEXT("idle"))             return ENPCActionType::IDLE;
+		if (L == TEXT("look_at_player"))   return ENPCActionType::LOOK_AT_PLAYER;
+		if (L == TEXT("talk_gesture"))     return ENPCActionType::TALK_GESTURE;
+		if (L == TEXT("agree_nod"))        return ENPCActionType::AGREE_NOD;
+		if (L == TEXT("refuse_dismiss"))   return ENPCActionType::REFUSE_DISMISS;
+		if (L == TEXT("walk_away_ignore")) return ENPCActionType::WALK_AWAY_IGNORE;
+		if (L == TEXT("surrender_cower"))  return ENPCActionType::SURRENDER_COWER;
+		if (L == TEXT("step_back"))        return ENPCActionType::STEP_BACK;
+		if (L == TEXT("approach"))         return ENPCActionType::APPROACH;
+		if (L == TEXT("warn_threaten"))    return ENPCActionType::WARN_THREATEN;
+		if (L == TEXT("ready_weapon"))     return ENPCActionType::READY_WEAPON;
+		if (L == TEXT("sheathe_weapon"))   return ENPCActionType::SHEATHE_WEAPON;
+		if (L == TEXT("attack_primary"))   return ENPCActionType::ATTACK_PRIMARY;
+		if (L == TEXT("take_cover"))       return ENPCActionType::TAKE_COVER;
+		if (L == TEXT("flee"))             return ENPCActionType::FLEE;
+		if (L == TEXT("call_backup"))      return ENPCActionType::CALL_BACKUP;
+		return ENPCActionType::IDLE;
+	}
+
+	inline FString ActionToString(ENPCActionType Action)
+	{
+		switch (Action)
+		{
+		case ENPCActionType::IDLE:             return TEXT("IDLE");
+		case ENPCActionType::LOOK_AT_PLAYER:   return TEXT("LOOK_AT_PLAYER");
+		case ENPCActionType::TALK_GESTURE:     return TEXT("TALK_GESTURE");
+		case ENPCActionType::AGREE_NOD:        return TEXT("AGREE_NOD");
+		case ENPCActionType::REFUSE_DISMISS:   return TEXT("REFUSE_DISMISS");
+		case ENPCActionType::WALK_AWAY_IGNORE: return TEXT("WALK_AWAY_IGNORE");
+		case ENPCActionType::SURRENDER_COWER:  return TEXT("SURRENDER_COWER");
+		case ENPCActionType::STEP_BACK:        return TEXT("STEP_BACK");
+		case ENPCActionType::APPROACH:         return TEXT("APPROACH");
+		case ENPCActionType::WARN_THREATEN:    return TEXT("WARN_THREATEN");
+		case ENPCActionType::READY_WEAPON:     return TEXT("READY_WEAPON");
+		case ENPCActionType::SHEATHE_WEAPON:   return TEXT("SHEATHE_WEAPON");
+		case ENPCActionType::ATTACK_PRIMARY:   return TEXT("ATTACK_PRIMARY");
+		case ENPCActionType::TAKE_COVER:       return TEXT("TAKE_COVER");
+		case ENPCActionType::FLEE:             return TEXT("FLEE");
+		case ENPCActionType::CALL_BACKUP:      return TEXT("CALL_BACKUP");
+		default:                               return TEXT("IDLE");
+		}
+	}
+
+	inline FString CharacterClassToDisplayName(ENPCCharacterClass CharClass, const FString& Language = TEXT("ru"))
+	{
+		const bool bIsEn = Language.Equals(TEXT("en"), ESearchCase::IgnoreCase);
+		switch (CharClass)
+		{
+		case ENPCCharacterClass::Civilian: return bIsEn ? TEXT("Civilian") : TEXT("Горожанин");
+		case ENPCCharacterClass::Merchant: return bIsEn ? TEXT("Merchant") : TEXT("Торговец");
+		case ENPCCharacterClass::Guard:    return bIsEn ? TEXT("Guard") : TEXT("Стражник");
+		case ENPCCharacterClass::Bandit:   return bIsEn ? TEXT("Bandit") : TEXT("Бандит");
+		case ENPCCharacterClass::Boss:     return bIsEn ? TEXT("Boss") : TEXT("Главарь");
+		default:                           return bIsEn ? TEXT("Traveler") : TEXT("Путник");
+		}
+	}
+
+	inline ENPCCharacterClass InferCharacterClassFromName(const FString& InNPCName)
+	{
+		const FString Lower = ToLowerUnicode(InNPCName);
+		if (Lower.Contains(TEXT("страж")) || Lower.Contains(TEXT("guard")) || Lower.Contains(TEXT("лидия")))
+			return ENPCCharacterClass::Guard;
+		if (Lower.Contains(TEXT("бандит")) || Lower.Contains(TEXT("bandit")) || Lower.Contains(TEXT("шрам")))
+			return ENPCCharacterClass::Bandit;
+		if (Lower.Contains(TEXT("торгов")) || Lower.Contains(TEXT("merchant")) || Lower.Contains(TEXT("вальтер")) || Lower.Contains(TEXT("купец")))
+			return ENPCCharacterClass::Merchant;
+		if (Lower.Contains(TEXT("босс")) || Lower.Contains(TEXT("boss")) || Lower.Contains(TEXT("барон")) || Lower.Contains(TEXT("главарь")))
+			return ENPCCharacterClass::Boss;
+		return ENPCCharacterClass::Civilian;
+	}
+}

@@ -21,7 +21,49 @@ enum class ESearchCase { CaseSensitive, IgnoreCase };
 enum ELevelTick { LEVELTICK_All };
 
 class UObject {};
+class UPrimaryDataAsset : public UObject {};
+class UGameInstanceSubsystem : public UObject
+{
+public:
+	virtual void Initialize(void*) {}
+	virtual void Deinitialize() {}
+};
+struct FSubsystemCollectionBase {};
 struct FActorComponentTickFunction {};
+
+struct FVector
+{
+	float X = 0.0f;
+	float Y = 0.0f;
+	float Z = 0.0f;
+	FVector() = default;
+	FVector(float InX, float InY, float InZ) : X(InX), Y(InY), Z(InZ) {}
+	FVector operator-(const FVector& O) const { return FVector(X - O.X, Y - O.Y, Z - O.Z); }
+	FVector operator+(const FVector& O) const { return FVector(X + O.X, Y + O.Y, Z + O.Z); }
+	FVector operator*(float S) const { return FVector(X * S, Y * S, Z * S); }
+	float Size() const { return std::sqrt(X * X + Y * Y + Z * Z); }
+	float Size2D() const { return std::sqrt(X * X + Y * Y); }
+	FVector GetSafeNormal() const
+	{
+		float Len = Size();
+		return (Len > 1e-6f) ? FVector(X / Len, Y / Len, Z / Len) : FVector(0, 0, 0);
+	}
+	FVector GetSafeNormal2D() const
+	{
+		float Len = Size2D();
+		return (Len > 1e-6f) ? FVector(X / Len, Y / Len, 0.0f) : FVector(0, 0, 0);
+	}
+	static float DotProduct(const FVector& A, const FVector& B) { return A.X * B.X + A.Y * B.Y + A.Z * B.Z; }
+	static float Dist(const FVector& A, const FVector& B) { return (A - B).Size(); }
+	static float Dist2D(const FVector& A, const FVector& B) { return (A - B).Size2D(); }
+};
+
+struct FLinearColor
+{
+	float R = 1.0f, G = 1.0f, B = 1.0f, A = 1.0f;
+	FLinearColor() = default;
+	FLinearColor(float InR, float InG, float InB, float InA = 1.0f) : R(InR), G(InG), B(InB), A(InA) {}
+};
 
 class AActor;
 
@@ -52,6 +94,13 @@ public:
 #define UPROPERTY(...)
 #define UCLASS(...)
 #define UFUNCTION(...)
+#define DECLARE_DYNAMIC_MULTICAST_DELEGATE(Name) \
+	struct Name { \
+		std::vector<std::function<void()>> Callbacks; \
+		template<typename TCallable> \
+		void AddLambda(TCallable&& Cb) { Callbacks.push_back(Cb); } \
+		void Broadcast() { for (auto& c : Callbacks) c(); } \
+	};
 #define DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(Name, T1, P1) \
 	struct Name { \
 		std::vector<std::function<void(T1)>> Callbacks; \
@@ -59,12 +108,28 @@ public:
 		void AddLambda(TCallable&& Cb) { Callbacks.push_back(Cb); } \
 		void Broadcast(T1 Val) { for (auto& c : Callbacks) c(Val); } \
 	};
+#define DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(Name, T1, P1, T2, P2) \
+	struct Name { \
+		std::vector<std::function<void(T1, T2)>> Callbacks; \
+		template<typename TCallable> \
+		void AddLambda(TCallable&& Cb) { Callbacks.push_back(Cb); } \
+		void Broadcast(T1 A, T2 B) { for (auto& c : Callbacks) c(A, B); } \
+	};
 #define DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(Name, T1, P1, T2, P2, T3, P3) \
 	struct Name { \
 		std::vector<std::function<void(T1, T2, T3)>> Callbacks; \
 		template<typename TCallable> \
 		void AddLambda(TCallable&& Cb) { Callbacks.push_back(Cb); } \
 		void Broadcast(T1 A, T2 B, T3 C) { for (auto& c : Callbacks) c(A, B, C); } \
+	};
+#define DECLARE_DELEGATE_TwoParams(Name, T1, T2) \
+	struct Name { \
+		bool bIsBound = false; \
+		std::function<void(T1, T2)> Func; \
+		bool IsBound() const { return bIsBound; } \
+		template<typename TCallable> \
+		void BindLambda(TCallable&& Cb) { bIsBound = true; Func = Cb; } \
+		void ExecuteIfBound(T1 A, T2 B) const { if (bIsBound && Func) Func(A, B); } \
 	};
 #define DECLARE_DELEGATE_OneParam(Name, T1) \
 	struct Name { \
@@ -95,6 +160,7 @@ public:
 
 using uint8 = unsigned char;
 using int32 = int;
+using uint32 = unsigned int;
 using TCHAR = wchar_t;
 
 #ifndef TEXT
@@ -158,6 +224,33 @@ public:
 	static inline T Min(T A, T B)
 	{
 		return (A < B) ? A : B;
+	}
+	template<typename T>
+	static inline T Abs(T Val)
+	{
+		return (Val < static_cast<T>(0)) ? -Val : Val;
+	}
+	static inline int32 RoundToInt(float Val)
+	{
+		return static_cast<int32>(std::lround(Val));
+	}
+	static inline float DegreesToRadians(float Deg)
+	{
+		return Deg * (3.14159265358979323846f / 180.0f);
+	}
+	static inline float Cos(float Rad)
+	{
+		return std::cos(Rad);
+	}
+	static inline float Sin(float Rad)
+	{
+		return std::sin(Rad);
+	}
+	static inline float FRand()
+	{
+		static unsigned int Seed = 42;
+		Seed = Seed * 1103515245u + 12345u;
+		return static_cast<float>((Seed >> 16) & 0x7FFF) / 32768.0f;
 	}
 };
 
@@ -337,6 +430,38 @@ public:
 	bool operator==(const FString& Other) const { return Str == Other.Str; }
 	bool operator!=(const FString& Other) const { return Str != Other.Str; }
 	FString operator+(const FString& Other) const { return FString(Str + Other.Str); }
+	FString& operator+=(const FString& Other) { Str += Other.Str; return *this; }
+	FString& operator+=(const TCHAR* Other) { if (Other) Str += Other; return *this; }
+	FString& operator+=(TCHAR Ch) { Str.push_back(Ch); return *this; }
+	void AppendChar(TCHAR Ch) { Str.push_back(Ch); }
+};
+
+class FName
+{
+private:
+	FString Str;
+public:
+	FName() = default;
+	FName(const TCHAR* InStr) : Str(InStr) {}
+	FName(const FString& InStr) : Str(InStr) {}
+	FString ToString() const { return Str; }
+	bool IsNone() const { return Str.IsEmpty() || Str == TEXT("None"); }
+	bool operator==(const FName& O) const { return Str.Equals(O.Str, ESearchCase::IgnoreCase); }
+	bool operator!=(const FName& O) const { return !(*this == O); }
+};
+
+class FText
+{
+private:
+	FString Str;
+public:
+	FText() = default;
+	explicit FText(const FString& InStr) : Str(InStr) {}
+	static FText FromString(const FString& InStr) { return FText(InStr); }
+	static FText GetEmpty() { return FText(); }
+	FString ToString() const { return Str; }
+	bool IsEmpty() const { return Str.IsEmpty(); }
+	bool operator==(const FText& O) const { return Str == O.Str; }
 };
 
 class FPlatformTime

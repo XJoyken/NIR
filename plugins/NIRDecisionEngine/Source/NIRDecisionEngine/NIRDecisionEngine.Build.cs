@@ -10,11 +10,13 @@ public class NIRDecisionEngine : ModuleRules
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
 
 		string WhisperThirdPartyPath = Path.GetFullPath(Path.Combine(ModuleDirectory, "..", "ThirdParty", "whisper"));
+		string OrtThirdPartyPath = Path.GetFullPath(Path.Combine(ModuleDirectory, "..", "ThirdParty", "onnxruntime"));
 
 		PublicIncludePaths.AddRange(
 			new string[] {
 				Path.Combine(ModuleDirectory, "Public"),
-				Path.Combine(WhisperThirdPartyPath, "include")
+				Path.Combine(WhisperThirdPartyPath, "include"),
+				Path.Combine(OrtThirdPartyPath, "include")
 			}
 		);
 
@@ -32,6 +34,7 @@ public class NIRDecisionEngine : ModuleRules
 				"Engine",
 				"InputCore",
 				"AIModule",
+				"NavigationSystem",
 				"Voice",
 				"AudioCaptureCore"
 			}
@@ -45,9 +48,8 @@ public class NIRDecisionEngine : ModuleRules
 			}
 		);
 
-		// whisper.cpp is NOT linked statically: the shared library is loaded at runtime
-		// (FPlatformProcess::GetDllHandle) from ThirdParty/whisper/lib/<Platform>.
-		// Here we only (a) enable the code path and (b) stage the binaries for packaged builds.
+		// Dynamic runtime loading (FPlatformProcess::GetDllHandle) for whisper.cpp and ONNX Runtime.
+		// No static linking, no HTTP server, 100% in-process native inference.
 		string PlatformDir = null;
 		string LibPattern = null;
 		if (Target.Platform == UnrealTargetPlatform.Win64) { PlatformDir = "Win64"; LibPattern = "*.dll"; }
@@ -56,18 +58,32 @@ public class NIRDecisionEngine : ModuleRules
 
 		if (PlatformDir != null)
 		{
-			string LibPath = Path.Combine(WhisperThirdPartyPath, "lib", PlatformDir);
-			if (Directory.Exists(LibPath) && Directory.GetFiles(LibPath, LibPattern).Length > 0)
+			string WhisperLibPath = Path.Combine(WhisperThirdPartyPath, "lib", PlatformDir);
+			if (Directory.Exists(WhisperLibPath) && Directory.GetFiles(WhisperLibPath, LibPattern).Length > 0)
 			{
 				PublicDefinitions.Add("WITH_WHISPER_LIB=1");
-				foreach (string File in Directory.GetFiles(LibPath, LibPattern))
+				foreach (string File in Directory.GetFiles(WhisperLibPath, LibPattern))
 				{
 					RuntimeDependencies.Add(File);
 				}
 			}
 			else
 			{
-				System.Console.WriteLine("NIRDecisionEngine: whisper binaries not found in " + LibPath + " - speech recognition disabled.");
+				System.Console.WriteLine("NIRDecisionEngine: whisper binaries not found in " + WhisperLibPath + " - speech recognition disabled.");
+			}
+
+			string OrtLibPath = Path.Combine(OrtThirdPartyPath, "lib", PlatformDir);
+			if (Directory.Exists(OrtLibPath) && Directory.GetFiles(OrtLibPath, LibPattern).Length > 0)
+			{
+				PublicDefinitions.Add("WITH_ONNXRUNTIME_LIB=1");
+				foreach (string File in Directory.GetFiles(OrtLibPath, LibPattern))
+				{
+					RuntimeDependencies.Add(File);
+				}
+			}
+			else
+			{
+				System.Console.WriteLine("NIRDecisionEngine: ONNX Runtime binaries not found in " + OrtLibPath + " - falling back to offline heuristic.");
 			}
 		}
 
@@ -78,4 +94,3 @@ public class NIRDecisionEngine : ModuleRules
 		);
 	}
 }
-

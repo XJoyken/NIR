@@ -1,0 +1,601 @@
+sub_id|english|russian|sentiment_pred|intent_pred|p_intent|p_sent|needs_review|rule_reason
+9200000000000000000|Bye|Пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000001|Bye.|Пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000002|Bye!|Пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000003|Well bye|Ну пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000004|Well bye.|Ну пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000005|Well bye!|Ну пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000006|Alright bye|Давай пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000007|Alright bye.|Давай пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000008|Alright bye!|Давай пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000009|Alright then bye|Ну давай пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000010|Alright then bye.|Ну давай пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000011|Alright then bye!|Ну давай пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000012|Well, alright, bye|Ну, давай, пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000013|Well, alright, bye.|Ну, давай, пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000014|Well, alright, bye!|Ну, давай, пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000015|Okay bye|Ладно пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000016|Okay bye.|Ладно пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000017|Okay bye!|Ладно пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000018|Okay, bye|Ладно, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000019|Okay, bye.|Ладно, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000020|Okay, bye!|Ладно, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000021|Okay, alright bye|Ладно, давай пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000022|Okay, alright bye.|Ладно, давай пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000023|Okay, alright bye!|Ладно, давай пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000024|Well okay, bye|Ну ладно, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000025|Well okay, bye.|Ну ладно, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000026|Well okay, bye!|Ну ладно, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000027|Alright that's all, bye|Ну всё, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000028|Alright that's all, bye.|Ну всё, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000029|Alright that's all, bye!|Ну всё, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000030|That's all, bye|Всё, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000031|That's all, bye.|Всё, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000032|That's all, bye!|Всё, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000033|That is all, bye|Все, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000034|That is all, bye.|Все, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000035|That is all, bye!|Все, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000036|Good, bye|Хорошо, пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000037|Good, bye.|Хорошо, пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000038|Good, bye!|Хорошо, пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000039|Okay, bye|Окей, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000040|Okay, bye.|Окей, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000041|Okay, bye!|Окей, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000042|See ya, bye|Давай, пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000043|See ya, bye.|Давай, пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000044|See ya, bye!|Давай, пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000045|Alright, see you later|Давай, до встречи|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000046|Alright, see you later.|Давай, до встречи.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000047|Alright, see you later!|Давай, до встречи!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000048|Well alright, see you|Ну давай, до встречи|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000049|Well alright, see you.|Ну давай, до встречи.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000050|Well alright, see you!|Ну давай, до встречи!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000051|Alright, see you around|Давай, увидимся|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000052|Alright, see you around.|Давай, увидимся.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000053|Alright, see you around!|Давай, увидимся!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000054|Alright then, see you|Ну давай, увидимся|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000055|Alright then, see you.|Ну давай, увидимся.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000056|Alright then, see you!|Ну давай, увидимся!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000057|Alright, take care|Давай, счастливо|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000058|Alright, take care.|Давай, счастливо.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000059|Alright, take care!|Давай, счастливо!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000060|Alright then, take care|Ну давай, счастливо|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000061|Alright then, take care.|Ну давай, счастливо.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000062|Alright then, take care!|Ну давай, счастливо!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000063|Alright then, farewell|Ну давай, бывай|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000064|Alright then, farewell.|Ну давай, бывай.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000065|Alright then, farewell!|Ну давай, бывай!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000066|Take care, bye|Давай, бывай|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000067|Take care, bye.|Давай, бывай.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000068|Take care, bye!|Давай, бывай!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000069|Farewell|Бывай|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000070|Farewell.|Бывай.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000071|Farewell!|Бывай!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000072|Take care|Счастливо|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000073|Take care.|Счастливо.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000074|Take care!|Счастливо!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000075|Farewell and take care|Счастливо оставаться|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000076|Farewell and take care.|Счастливо оставаться.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000077|Farewell and take care!|Счастливо оставаться!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000078|Goodbye|До свидания|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000079|Goodbye.|До свидания.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000080|Goodbye!|До свидания!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000081|See you soon|До скорого|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000082|See you soon.|До скорого.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000083|See you soon!|До скорого!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000084|See you later|До встречи|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000085|See you later.|До встречи.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000086|See you later!|До встречи!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000087|See you tomorrow|До завтра|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000088|See you tomorrow.|До завтра.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000089|See you tomorrow!|До завтра!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000090|See you|Увидимся|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000091|See you.|Увидимся.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000092|See you!|Увидимся!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000093|See you later|Увидимся позже|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000094|See you later.|Увидимся позже.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000095|See you later!|Увидимся позже!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000096|We will see each other again|Ещё увидимся|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000097|We will see each other again.|Ещё увидимся.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000098|We will see each other again!|Ещё увидимся!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000099|See you again|Еще увидимся|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000100|See you again.|Еще увидимся.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000101|See you again!|Еще увидимся!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000102|Farewell|Прощай|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000103|Farewell.|Прощай.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000104|Farewell!|Прощай!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000105|Farewell to you|Прощайте|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000106|Farewell to you.|Прощайте.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000107|Farewell to you!|Прощайте!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000108|All the best|Всего доброго|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000109|All the best.|Всего доброго.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000110|All the best!|Всего доброго!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000111|All the best to you|Всего хорошего|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000112|All the best to you.|Всего хорошего.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000113|All the best to you!|Всего хорошего!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000114|Wishing you all the best|Всего наилучшего|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000115|Wishing you all the best.|Всего наилучшего.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000116|Wishing you all the best!|Всего наилучшего!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000117|Take care of yourself|Береги себя|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000118|Take care of yourself.|Береги себя.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000119|Take care of yourself!|Береги себя!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000120|Good luck|Удачи|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000121|Good luck.|Удачи.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000122|Good luck!|Удачи!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000123|Good luck to you|Удачи тебе|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000124|Good luck to you.|Удачи тебе.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000125|Good luck to you!|Удачи тебе!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000126|Stay well, bye|Будь здоров, пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000127|Stay well, bye.|Будь здоров, пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000128|Stay well, bye!|Будь здоров, пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000129|Catch ya later|Покеда|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000130|Catch ya later.|Покеда.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000131|Catch ya later!|Покеда!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000132|Ciao|Чао|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000133|Ciao.|Чао.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000134|Ciao!|Чао!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000135|Keep in touch|До связи|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000136|Keep in touch.|До связи.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000137|Keep in touch!|До связи!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000138|Good night|Спокойной ночи|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000139|Good night.|Спокойной ночи.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000140|Good night!|Спокойной ночи!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000141|Have a good night|Доброй ночи|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000142|Have a good night.|Доброй ночи.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000143|Have a good night!|Доброй ночи!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000144|I am off, bye|Я пошёл, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000145|I am off, bye.|Я пошёл, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000146|I am off, bye!|Я пошёл, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000147|I am going, bye|Я пошел, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000148|I am going, bye.|Я пошел, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000149|I am going, bye!|Я пошел, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000150|Okay, I am off|Ладно, я пошёл|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000151|Okay, I am off.|Ладно, я пошёл.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000152|Okay, I am off!|Ладно, я пошёл!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000153|Okay, I have to go|Ладно, я пошел|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000154|Okay, I have to go.|Ладно, я пошел.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000155|Okay, I have to go!|Ладно, я пошел!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000156|Well I am heading out, bye|Ну я пошёл, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000157|Well I am heading out, bye.|Ну я пошёл, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000158|Well I am heading out, bye!|Ну я пошёл, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000159|Well I gotta run, bye|Ну я побежал, пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000160|Well I gotta run, bye.|Ну я побежал, пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000161|Well I gotta run, bye!|Ну я побежал, пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000162|I will get going, bye|Пойду я, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000163|I will get going, bye.|Пойду я, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000164|I will get going, bye!|Пойду я, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000165|I have to go now, bye|Мне пора идти, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000166|I have to go now, bye.|Мне пора идти, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000167|I have to go now, bye!|Мне пора идти, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000168|I must go, see you|Мне пора, до встречи|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000169|I must go, see you.|Мне пора, до встречи.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000170|I must go, see you!|Мне пора, до встречи!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000171|Time to say goodbye|Пора прощаться|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000172|Time to say goodbye.|Пора прощаться.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000173|Time to say goodbye!|Пора прощаться!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000174|Got to run, bye|Надо бежать, пока|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000175|Got to run, bye.|Надо бежать, пока.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000176|Got to run, bye!|Надо бежать, пока!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000177|I will move on, farewell|Пойду дальше, бывай|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000178|I will move on, farewell.|Пойду дальше, бывай.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000179|I will move on, farewell!|Пойду дальше, бывай!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000180|Thanks, bye|Спасибо, пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000181|Thanks, bye.|Спасибо, пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000182|Thanks, bye!|Спасибо, пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000183|Okay, good luck, bye|Ладно, удачи, пока|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000184|Okay, good luck, bye.|Ладно, удачи, пока.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000185|Okay, good luck, bye!|Ладно, удачи, пока!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000186|Alright then, farewell|Ну всё, бывай|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000187|Alright then, farewell.|Ну всё, бывай.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000188|Alright then, farewell!|Ну всё, бывай!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000189|Okay, take care|Ладно, счастливо|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000190|Okay, take care.|Ладно, счастливо.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000191|Okay, take care!|Ладно, счастливо!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell
+9200000000000000192|Bye, friend!|Пока, друг!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000193|Bye, friend.|Пока, друг.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000194|Bye, pal!|Пока, приятель!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000195|Bye, pal.|Пока, приятель.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000196|Bye, old man!|Пока, старик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000197|Bye, old man.|Пока, старик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000198|Bye, man!|Пока, мужик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000199|Bye, man.|Пока, мужик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000200|Bye, brother!|Пока, брат!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000201|Bye, brother.|Пока, брат.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000202|Bye, merchant!|Пока, торговец!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000203|Bye, merchant.|Пока, торговец.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000204|Bye, guard!|Пока, стражник!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000205|Bye, guard.|Пока, стражник.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000206|Bye, good man!|Пока, добрый человек!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000207|Bye, good man.|Пока, добрый человек.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000208|Alright then bye, friend!|Ну давай пока, друг!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000209|Alright then bye, friend.|Ну давай пока, друг.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000210|Alright then bye, pal!|Ну давай пока, приятель!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000211|Alright then bye, pal.|Ну давай пока, приятель.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000212|Alright then bye, old man!|Ну давай пока, старик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000213|Alright then bye, old man.|Ну давай пока, старик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000214|Alright then bye, man!|Ну давай пока, мужик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000215|Alright then bye, man.|Ну давай пока, мужик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000216|Alright then bye, brother!|Ну давай пока, брат!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000217|Alright then bye, brother.|Ну давай пока, брат.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000218|Alright then bye, merchant!|Ну давай пока, торговец!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000219|Alright then bye, merchant.|Ну давай пока, торговец.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000220|Alright then bye, guard!|Ну давай пока, стражник!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000221|Alright then bye, guard.|Ну давай пока, стражник.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000222|Alright then bye, good man!|Ну давай пока, добрый человек!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000223|Alright then bye, good man.|Ну давай пока, добрый человек.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000224|See ya, friend!|Давай пока, друг!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000225|See ya, friend.|Давай пока, друг.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000226|See ya, pal!|Давай пока, приятель!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000227|See ya, pal.|Давай пока, приятель.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000228|See ya, old man!|Давай пока, старик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000229|See ya, old man.|Давай пока, старик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000230|See ya, man!|Давай пока, мужик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000231|See ya, man.|Давай пока, мужик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000232|See ya, brother!|Давай пока, брат!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000233|See ya, brother.|Давай пока, брат.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000234|See ya, merchant!|Давай пока, торговец!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000235|See ya, merchant.|Давай пока, торговец.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000236|See ya, guard!|Давай пока, стражник!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000237|See ya, guard.|Давай пока, стражник.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000238|See ya, good man!|Давай пока, добрый человек!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000239|See ya, good man.|Давай пока, добрый человек.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000240|Okay, bye, friend!|Ладно, пока, друг!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000241|Okay, bye, friend.|Ладно, пока, друг.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000242|Okay, bye, pal!|Ладно, пока, приятель!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000243|Okay, bye, pal.|Ладно, пока, приятель.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000244|Okay, bye, old man!|Ладно, пока, старик!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000245|Okay, bye, old man.|Ладно, пока, старик.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000246|Okay, bye, man!|Ладно, пока, мужик!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000247|Okay, bye, man.|Ладно, пока, мужик.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000248|Okay, bye, brother!|Ладно, пока, брат!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000249|Okay, bye, brother.|Ладно, пока, брат.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000250|Okay, bye, merchant!|Ладно, пока, торговец!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000251|Okay, bye, merchant.|Ладно, пока, торговец.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000252|Okay, bye, guard!|Ладно, пока, стражник!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000253|Okay, bye, guard.|Ладно, пока, стражник.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000254|Okay, bye, good man!|Ладно, пока, добрый человек!|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000255|Okay, bye, good man.|Ладно, пока, добрый человек.|neutral|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000256|Farewell, friend!|Бывай, друг!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000257|Farewell, friend.|Бывай, друг.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000258|Farewell, pal!|Бывай, приятель!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000259|Farewell, pal.|Бывай, приятель.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000260|Farewell, old man!|Бывай, старик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000261|Farewell, old man.|Бывай, старик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000262|Farewell, man!|Бывай, мужик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000263|Farewell, man.|Бывай, мужик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000264|Farewell, brother!|Бывай, брат!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000265|Farewell, brother.|Бывай, брат.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000266|Farewell, merchant!|Бывай, торговец!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000267|Farewell, merchant.|Бывай, торговец.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000268|Farewell, guard!|Бывай, стражник!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000269|Farewell, guard.|Бывай, стражник.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000270|Farewell, good man!|Бывай, добрый человек!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000271|Farewell, good man.|Бывай, добрый человек.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000272|Take care, friend!|Счастливо, друг!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000273|Take care, friend.|Счастливо, друг.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000274|Take care, pal!|Счастливо, приятель!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000275|Take care, pal.|Счастливо, приятель.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000276|Take care, old man!|Счастливо, старик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000277|Take care, old man.|Счастливо, старик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000278|Take care, man!|Счастливо, мужик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000279|Take care, man.|Счастливо, мужик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000280|Take care, brother!|Счастливо, брат!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000281|Take care, brother.|Счастливо, брат.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000282|Take care, merchant!|Счастливо, торговец!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000283|Take care, merchant.|Счастливо, торговец.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000284|Take care, guard!|Счастливо, стражник!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000285|Take care, guard.|Счастливо, стражник.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000286|Take care, good man!|Счастливо, добрый человек!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000287|Take care, good man.|Счастливо, добрый человек.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000288|Goodbye, friend!|До свидания, друг!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000289|Goodbye, friend.|До свидания, друг.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000290|Goodbye, pal!|До свидания, приятель!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000291|Goodbye, pal.|До свидания, приятель.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000292|Goodbye, old man!|До свидания, старик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000293|Goodbye, old man.|До свидания, старик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000294|Goodbye, man!|До свидания, мужик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000295|Goodbye, man.|До свидания, мужик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000296|Goodbye, brother!|До свидания, брат!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000297|Goodbye, brother.|До свидания, брат.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000298|Goodbye, merchant!|До свидания, торговец!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000299|Goodbye, merchant.|До свидания, торговец.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000300|Goodbye, guard!|До свидания, стражник!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000301|Goodbye, guard.|До свидания, стражник.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000302|Goodbye, good man!|До свидания, добрый человек!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000303|Goodbye, good man.|До свидания, добрый человек.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000304|See you, friend!|Увидимся, друг!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000305|See you, friend.|Увидимся, друг.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000306|See you, pal!|Увидимся, приятель!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000307|See you, pal.|Увидимся, приятель.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000308|See you, old man!|Увидимся, старик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000309|See you, old man.|Увидимся, старик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000310|See you, man!|Увидимся, мужик!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000311|See you, man.|Увидимся, мужик.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000312|See you, brother!|Увидимся, брат!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000313|See you, brother.|Увидимся, брат.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000314|See you, merchant!|Увидимся, торговец!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000315|See you, merchant.|Увидимся, торговец.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000316|See you, guard!|Увидимся, стражник!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000317|See you, guard.|Увидимся, стражник.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000318|See you, good man!|Увидимся, добрый человек!|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000319|See you, good man.|Увидимся, добрый человек.|friendly|farewell|1.0|1.0|False|voice_colloquial_farewell_addressed
+9200000000000000320|I don't know yet.|Пока не знаю.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000321|Not yet.|Пока нет.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000322|Nothing yet.|Пока ничего.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000323|Too early for now.|Пока рано.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000324|Too early to talk about it for now.|Пока рано об этом говорить.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000325|Wait for now.|Подожди пока.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000326|Wait here for now.|Подожди пока здесь.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000327|Stand here for now.|Постой пока тут.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000328|Let's wait for now.|Давай пока подождём.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000329|Let's not rush for now.|Давай пока не будем торопиться.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000330|I will think about it for now.|Я пока подумаю.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000331|I am not ready yet.|Я пока не готов.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000332|I haven't decided yet.|Я пока не решил.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000333|Leave it as is for now.|Оставь пока как есть.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000334|Everything is quiet for now.|Пока всё спокойно.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000335|Quiet for now.|Пока тихо.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000336|No news so far.|Пока без новостей.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000337|Everything is fine so far.|Пока всё нормально.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000338|Wait until I come back.|Подожди, пока я вернусь.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000339|Stay here until I call.|Стой здесь, пока не позову.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000340|I will look around for now.|Я пока осмотрюсь вокруг.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000341|Haven't seen him yet.|Пока не видел его.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000342|Haven't found anything yet.|Пока ничего не нашёл.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000343|Managing so far.|Пока справляемся.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000344|Meanwhile tell me what happened.|А пока расскажи, что случилось.|neutral|other|1.0|1.0|False|voice_poka_conjunction_contrast
+9200000000000000345|Where are you running?|Куда побежал?|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000346|Where the hell are you running?!|Куда побежал?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000347|Where are you running? Come here to me.|Куда побежал? Иди сюда ко мне.|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000348|Where are you running? Come back here!|Куда побежал? Иди сюда!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000349|Where did you run off to? Get back here!|Куда ты побежал? Вернись сюда!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000350|Where do you think you are going?!|Куда пошёл?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000351|Where are you going?! Get back here right now!|Куда пошел?! А ну вернись!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000352|Where do you think you are headed?!|Куда собрался?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000353|Where did you bolt to?!|Ты куда рванул?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000354|Where are you running, coward?!|Куда бежишь, трус?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000355|Hey, where are you running?!|Эй, куда побежал?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000356|Hey, stop, where are you running?!|Эй, стой, куда побежал?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000357|Hey, freeze!|А ну стой!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000358|Stop right there!|А ну стоять!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000359|Halt, I said!|Стоять, кому сказал!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000360|Stay right where you are!|Стой на месте!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000361|Don't you dare run away!|Не смей убегать!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000362|Don't run away from me!|Не убегай от меня!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000363|Get back here right now!|А ну вернись сюда!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000364|Come back here, I am not done with you!|Вернись сюда, я не закончил!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000365|Come here when I tell you!|Иди сюда, кому говорю!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000366|Get over here right now!|А ну иди сюда!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000367|Get over here to me, fast!|Иди сюда ко мне, быстро!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000368|Over here, move it!|Ко мне, живо!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000369|Hold it, where are you running?!|Тормози, куда бежишь?!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000370|Stop, I said!|Стой, я сказал!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000371|Hey you, freeze right there!|Эй ты, стоять на месте!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000372|Turn around and face me, coward!|Повернись ко мне, трус!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000373|Don't run, you won't get away!|Не беги, всё равно не уйдёшь!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000374|Get right back here!|А ну иди обратно!|aggressive|other|1.0|1.0|False|voice_chase_aggressive_other
+9200000000000000375|Where are you running? I will catch you anyway!|Куда побежал? Я тебя всё равно достану!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000376|Stop or it will be worse for you!|Стой, а то хуже будет!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000377|Don't run, I will finish you anyway!|Не убегай, я тебя всё равно прикончу!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000378|Get back here scum, you are dead!|Вернись сюда, мразь, тебе конец!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000379|Freeze right there or I will stab you!|Стой на месте, иначе прирежу!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000380|Run all you want, I will catch and kill you!|Беги-беги, я тебя догоню и убью!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000381|Where are you running bastard? I'll catch up and beat you!|Куда побежал, ублюдок? Щас догоню и врежу!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000382|You won't escape me, I will beat you to death!|Не уйдёшь от меня, я тебя прибью!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000383|Stop right there or you will regret it!|А ну стой, сука, иначе пожалеешь!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000384|When I catch you, I will break every bone!|Догоню — костей не соберёшь!|aggressive|threat|1.0|1.0|False|voice_chase_aggressive_threat
+9200000000000000385|Hand over your purse|Отдавай кошелёк|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000386|Hand over your purse.|Отдавай кошелёк.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000387|Hand over your purse!|Отдавай кошелёк!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000388|Give me your wallet|Отдавай кошелек|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000389|Give me your wallet.|Отдавай кошелек.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000390|Give me your wallet!|Отдавай кошелек!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000391|Hand over the money|Гони деньги|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000392|Hand over the money.|Гони деньги.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000393|Hand over the money!|Гони деньги!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000394|Hand over the gold|Гони золото|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000395|Hand over the gold.|Гони золото.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000396|Hand over the gold!|Гони золото!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000397|Your money or your life|Кошелёк или жизнь|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000398|Your money or your life.|Кошелёк или жизнь.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000399|Your money or your life!|Кошелёк или жизнь!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000400|Your purse or your life|Кошелек или жизнь|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000401|Your purse or your life.|Кошелек или жизнь.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000402|Your purse or your life!|Кошелек или жизнь!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000403|Empty your pockets|Выворачивай карманы|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000404|Empty your pockets.|Выворачивай карманы.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000405|Empty your pockets!|Выворачивай карманы!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000406|Give me everything you have|Отдавай всё, что есть|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000407|Give me everything you have.|Отдавай всё, что есть.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000408|Give me everything you have!|Отдавай всё, что есть!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000409|Hand over all your coins, now|Отдавай все монеты, живо|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000410|Hand over all your coins, now.|Отдавай все монеты, живо.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000411|Hand over all your coins, now!|Отдавай все монеты, живо!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000412|Drop your weapon, now|Бросай оружие, живо|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000413|Drop your weapon, now.|Бросай оружие, живо.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000414|Drop your weapon, now!|Бросай оружие, живо!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000415|Take it all off, this is a robbery|Снимай всё, это ограбление|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000416|Take it all off, this is a robbery.|Снимай всё, это ограбление.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000417|Take it all off, this is a robbery!|Снимай всё, это ограбление!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000418|You are about to get beaten|Сейчас получишь|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000419|You are about to get beaten.|Сейчас получишь.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000420|You are about to get beaten!|Сейчас получишь!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000421|I am about to hit you|Сейчас я тебе врежу|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000422|I am about to hit you.|Сейчас я тебе врежу.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000423|I am about to hit you!|Сейчас я тебе врежу!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000424|I'll punch you right now|Щас врежу тебе|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000425|I'll punch you right now.|Щас врежу тебе.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000426|I'll punch you right now!|Щас врежу тебе!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000427|I will bash your face in|Я тебе морду набью|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000428|I will bash your face in.|Я тебе морду набью.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000429|I will bash your face in!|Я тебе морду набью!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000430|I will smack you right now|Я тебе сейчас по шее дам|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000431|I will smack you right now.|Я тебе сейчас по шее дам.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000432|I will smack you right now!|Я тебе сейчас по шее дам!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000433|You are finished|Тебе конец|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000434|You are finished.|Тебе конец.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000435|You are finished!|Тебе конец!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000436|You won't survive this|Тебе не жить|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000437|You won't survive this.|Тебе не жить.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000438|You won't survive this!|Тебе не жить!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000439|Prepare to die|Готовься к смерти|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000440|Prepare to die.|Готовься к смерти.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000441|Prepare to die!|Готовься к смерти!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000442|Pray, you are done for|Молись, тебе хана|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000443|Pray, you are done for.|Молись, тебе хана.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000444|Pray, you are done for!|Молись, тебе хана!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000445|Expect no mercy|Пощады не жди|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000446|Expect no mercy.|Пощады не жди.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000447|Expect no mercy!|Пощады не жди!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000448|I will kill you|Я тебя убью|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000449|I will kill you.|Я тебя убью.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000450|I will kill you!|Я тебя убью!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000451|I am going to kill you|Убью тебя|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000452|I am going to kill you.|Убью тебя.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000453|I am going to kill you!|Убью тебя!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000454|I will knife you|Я тебя прирежу|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000455|I will knife you.|Я тебя прирежу.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000456|I will knife you!|Я тебя прирежу!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000457|I will cut you down right here|Прирежу тебя на месте|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000458|I will cut you down right here.|Прирежу тебя на месте.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000459|I will cut you down right here!|Прирежу тебя на месте!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000460|I am going to slash you right now|Сейчас я тебя порежу|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000461|I am going to slash you right now.|Сейчас я тебя порежу.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000462|I am going to slash you right now!|Сейчас я тебя порежу!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000463|Draw your sword, let's fight|Доставай меч, драться будем|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000464|Draw your sword, let's fight.|Доставай меч, драться будем.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000465|Draw your sword, let's fight!|Доставай меч, драться будем!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000466|Step up and fight, coward|Выходи на бой, трус|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000467|Step up and fight, coward.|Выходи на бой, трус.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000468|Step up and fight, coward!|Выходи на бой, трус!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000469|You will die right here|Сдохнешь здесь|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000470|You will die right here.|Сдохнешь здесь.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000471|You will die right here!|Сдохнешь здесь!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000472|I'll crack your skull open right now|Щас башку проломлю|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000473|I'll crack your skull open right now.|Щас башку проломлю.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000474|I'll crack your skull open right now!|Щас башку проломлю!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000475|One more word and I will kill you|Еще слово — и я тебя убью|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000476|One more word and I will kill you.|Еще слово — и я тебя убью.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000477|One more word and I will kill you!|Еще слово — и я тебя убью!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000478|One more step and you are a corpse|Ещё шаг — и ты труп|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000479|One more step and you are a corpse.|Ещё шаг — и ты труп.|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000480|One more step and you are a corpse!|Ещё шаг — и ты труп!|aggressive|threat|1.0|1.0|False|voice_colloquial_threat
+9200000000000000481|Hello|Привет|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000482|Hello.|Привет.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000483|Hello!|Привет!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000484|Hello, friend|Привет, друг|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000485|Hello, friend.|Привет, друг.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000486|Hello, friend!|Привет, друг!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000487|Hey there|Здорово|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000488|Hey there.|Здорово.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000489|Hey there!|Здорово!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000490|Yo hello|Здарова|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000491|Yo hello.|Здарова.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000492|Yo hello!|Здарова!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000493|Greetings|Здравствуй|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000494|Greetings.|Здравствуй.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000495|Greetings!|Здравствуй!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000496|Hello there|Здравствуйте|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000497|Hello there.|Здравствуйте.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000498|Hello there!|Здравствуйте!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000499|Good afternoon|Добрый день|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000500|Good afternoon.|Добрый день.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000501|Good afternoon!|Добрый день!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000502|Good day|Доброго дня|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000503|Good day.|Доброго дня.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000504|Good day!|Доброго дня!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000505|Good morning|Доброе утро|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000506|Good morning.|Доброе утро.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000507|Good morning!|Доброе утро!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000508|Good evening|Добрый вечер|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000509|Good evening.|Добрый вечер.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000510|Good evening!|Добрый вечер!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000511|Hey, hi|Эй, привет|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000512|Hey, hi.|Эй, привет.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000513|Hey, hi!|Эй, привет!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000514|Hey you|Эй ты|neutral|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000515|Hey you.|Эй ты.|neutral|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000516|Hey you!|Эй ты!|neutral|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000517|Hey, listen|Эй, послушай|neutral|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000518|Hey, listen.|Эй, послушай.|neutral|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000519|Hey, listen!|Эй, послушай!|neutral|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000520|Salutations|Салют|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000521|Salutations.|Салют.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000522|Salutations!|Салют!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000523|Glad to see you|Рад тебя видеть|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000524|Glad to see you.|Рад тебя видеть.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000525|Glad to see you!|Рад тебя видеть!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000526|Hello, merchant|Привет, торговец|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000527|Hello, merchant.|Привет, торговец.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000528|Hello, merchant!|Привет, торговец!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000529|Greetings, guard|Здравствуй, стражник|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000530|Greetings, guard.|Здравствуй, стражник.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000531|Greetings, guard!|Здравствуй, стражник!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000532|Hello, citizen|Привет, горожанин|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000533|Hello, citizen.|Привет, горожанин.|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000534|Hello, citizen!|Привет, горожанин!|friendly|greeting|1.0|1.0|False|voice_colloquial_greeting
+9200000000000000535|Come over here|Подойди сюда|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000536|Come over here.|Подойди сюда.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000537|Come over here!|Подойди сюда!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000538|Come closer to me|Подойди ко мне|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000539|Come closer to me.|Подойди ко мне.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000540|Come closer to me!|Подойди ко мне!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000541|Step a bit closer|Подойди поближе|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000542|Step a bit closer.|Подойди поближе.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000543|Step a bit closer!|Подойди поближе!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000544|Come here|Иди сюда|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000545|Come here.|Иди сюда.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000546|Come here!|Иди сюда!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000547|Come here, let's talk|Иди сюда, поговорим|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000548|Come here, let's talk.|Иди сюда, поговорим.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000549|Come here, let's talk!|Иди сюда, поговорим!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000550|Come to me|Иди ко мне|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000551|Come to me.|Иди ко мне.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000552|Come to me!|Иди ко мне!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000553|Let's talk|Давай поговорим|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000554|Let's talk.|Давай поговорим.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000555|Let's talk!|Давай поговорим!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000556|Can I have a second with you|Можно тебя на секунду|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000557|Can I have a second with you.|Можно тебя на секунду.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000558|Can I have a second with you!|Можно тебя на секунду!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000559|Listen to me|Послушай меня|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000560|Listen to me.|Послушай меня.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000561|Listen to me!|Послушай меня!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000562|Got a minute to talk|Есть минутка поговорить|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000563|Got a minute to talk.|Есть минутка поговорить.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000564|Got a minute to talk!|Есть минутка поговорить!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000565|Hold on a second|Погоди секунду|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000566|Hold on a second.|Погоди секунду.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000567|Hold on a second!|Погоди секунду!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000568|Wait, let's talk|Постой, поговорим|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000569|Wait, let's talk.|Постой, поговорим.|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000570|Wait, let's talk!|Постой, поговорим!|neutral|other|1.0|1.0|False|voice_neutral_beckon
+9200000000000000571|What are you selling?|Что продаёшь?|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000572|What do you sell?|Что продаешь?|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000573|Show me your goods|Покажи товары|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000574|Show me your wares|Покажи свой товар|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000575|I want to buy a sword|Хочу купить меч|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000576|Want to trade?|Поторгуем?|friendly|trade|1.0|1.0|False|voice_short_trade
+9200000000000000577|Let's trade|Давай поторгуемся|friendly|trade|1.0|1.0|False|voice_short_trade
+9200000000000000578|How much does it cost?|Сколько стоит?|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000579|Got any potions for sale?|Есть зелья на продажу?|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000580|Buy my goods|Купи у меня товар|neutral|trade|1.0|1.0|False|voice_short_trade
+9200000000000000581|Thanks|Спасибо|friendly|gratitude|1.0|1.0|False|voice_short_gratitude
+9200000000000000582|Thank you very much|Спасибо большое|friendly|gratitude|1.0|1.0|False|voice_short_gratitude
+9200000000000000583|Huge thanks|Огромное спасибо|friendly|gratitude|1.0|1.0|False|voice_short_gratitude
+9200000000000000584|Thank you|Благодарю|friendly|gratitude|1.0|1.0|False|voice_short_gratitude
+9200000000000000585|I thank you|Благодарю тебя|friendly|gratitude|1.0|1.0|False|voice_short_gratitude
+9200000000000000586|Heartfelt thanks|От души спасибо|friendly|gratitude|1.0|1.0|False|voice_short_gratitude
+9200000000000000587|You helped me out, thanks|Выручил, спасибо|friendly|gratitude|1.0|1.0|False|voice_short_gratitude
+9200000000000000588|Got any work?|Есть работа?|neutral|quest|1.0|1.0|False|voice_short_quest
+9200000000000000589|Do you have any job?|Есть какая-нибудь работа?|neutral|quest|1.0|1.0|False|voice_short_quest
+9200000000000000590|Got a quest?|Есть задание?|neutral|quest|1.0|1.0|False|voice_short_quest
+9200000000000000591|Need any help?|Нужна помощь?|friendly|quest|1.0|1.0|False|voice_short_quest
+9200000000000000592|How can I help?|Чем могу помочь?|friendly|quest|1.0|1.0|False|voice_short_quest
+9200000000000000593|What task do you have?|Какое дело есть?|neutral|quest|1.0|1.0|False|voice_short_quest
+9200000000000000594|What is new in town?|Что нового в городе?|neutral|lore|1.0|1.0|False|voice_short_lore
+9200000000000000595|What is the news?|Какие новости?|neutral|lore|1.0|1.0|False|voice_short_lore
+9200000000000000596|Tell me about the village|Расскажи о деревне|neutral|lore|1.0|1.0|False|voice_short_lore
+9200000000000000597|What is going on here?|Что тут происходит?|neutral|lore|1.0|1.0|False|voice_short_lore
+9200000000000000598|Who is in charge here?|Кто здесь главный?|neutral|lore|1.0|1.0|False|voice_short_lore
+9200000000000000599|Tell me about this place|Расскажи про это место|neutral|lore|1.0|1.0|False|voice_short_lore

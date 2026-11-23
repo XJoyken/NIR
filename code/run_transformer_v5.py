@@ -468,13 +468,21 @@ def main(
     versions_dir.mkdir(parents=True, exist_ok=True)
     out_json = versions_dir / f"results_{version}.json"
 
+    existing_results: Dict[str, Any] = {}
+    if out_json.exists():
+        try:
+            with open(out_json, "r", encoding="utf-8") as f:
+                existing_results = json.load(f)
+        except Exception:
+            existing_results = {}
+
     results: Dict[str, Any] = {
         "version": version,
         "arch": "transformer_focal_v5",
         "dataset_path": csv_path.name,
         "total_rows": len(df),
-        "ru": {},
-        "en": {},
+        "ru": existing_results.get("ru", {}),
+        "en": existing_results.get("en", {}),
     }
 
     for l in target_langs:

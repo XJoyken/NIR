@@ -195,10 +195,8 @@ ENPCActionType UNPCTransitionValidator::RemapUnarmedAction(
 	// ATTACK_PRIMARY: Bare-fist strike allowed strictly at Step 3 under specific conditions (plan/generator-update.md)
 	if (ForbiddenAction == ENPCActionType::ATTACK_PRIMARY)
 	{
-		// Support both meters (0..20) and Unreal Engine centimeters (e.g. 50..2000 cm)
-		const float DistMeters = (GameState.DistanceToPlayer > 20.0f)
-			? (GameState.DistanceToPlayer / 100.0f)
-			: GameState.DistanceToPlayer;
+		// Use unified meter/cm distance conversion (threshold > 60m)
+		const float DistMeters = GameState.GetDistanceMeters();
 
 		const bool bCanMelee = bIsThreat
 			&& !GameState.bInSafeZone

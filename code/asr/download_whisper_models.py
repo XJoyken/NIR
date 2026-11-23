@@ -32,6 +32,13 @@ WHISPER_MODELS: Dict[str, Dict[str, Any]] = {
         "expected_size": 147964211,
         "description": "Whisper Base Multilingual (~140 MB, high accuracy on conversational speech)",
     },
+    "silero-vad": {
+        "alias": "ggml-silero-v5.1.2",
+        "filename": "ggml-silero-v5.1.2.bin",
+        "url": "https://huggingface.co/ggml-org/whisper-vad/resolve/main/ggml-silero-v5.1.2.bin",
+        "expected_size": 885000,
+        "description": "Silero VAD v5.1.2 GGML (~860 KB, neural Voice Activity Detection for whisper.cpp 1.8+)",
+    },
 }
 
 
@@ -42,6 +49,8 @@ def normalize_model_name(name: str) -> str:
         cleaned = cleaned[5:]
     if cleaned.endswith(".bin"):
         cleaned = cleaned[:-4]
+    if cleaned in ("silero-v5.1.2", "silero_v5.1.2", "silero", "vad"):
+        return "silero-vad"
     return cleaned
 
 
@@ -147,7 +156,7 @@ def main():
         "--model",
         type=str,
         default="tiny",
-        choices=["tiny", "base", "all", "ggml-tiny", "ggml-base"],
+        choices=["tiny", "base", "silero-vad", "all", "ggml-tiny", "ggml-base", "ggml-silero-v5.1.2"],
         help="Model to download (default: tiny)"
     )
     parser.add_argument(

@@ -13,6 +13,7 @@ CLI Usage:
 """
 
 import sys
+import re
 import argparse
 from pathlib import Path
 import pandas as pd
@@ -25,22 +26,69 @@ DATA_DIR = PROJECT_ROOT / "data"
 
 INPUT_GOLD_DS = CODE_DIR / "gold-ds.csv"
 INPUT_ADVERSARIAL = DATA_DIR / "adversarial_hard_cases.csv"
+INPUT_VOICE_COLLOQUIAL = DATA_DIR / "voice_colloquial_cases.csv"
 OUTPUT_GOLD_DS_V5 = CODE_DIR / "gold-ds-v5.csv"
+
+
+def clean_noisy_farewell_labels(df: pd.DataFrame) -> pd.DataFrame:
+    """Fixes known auto-labeling noise in 'farewell' where Russian 'пока' is a temporal conjunction or threat."""
+    df = df.copy()
+    if "rule_reason" in df.columns:
+        df["rule_reason"] = df["rule_reason"].fillna("").astype(str)
+    ru = df["russian"].fillna("").astype(str)
+    is_farewell = df["intent_pred"] == "farewell"
+
+    # Real explicit farewell markers that should remain farewell even if 'пока' also appears
+    real_farewell_cue = re.compile(
+        r"(?:увидимся|до\s+свидания|до\s+встречи|до\s+завтра|до\s+скорого|прощай|бывай|счастливо|удачи|береги\s+себя)",
+        re.IGNORECASE,
+    )
+
+    # Pattern 1: aggressive expulsion/threat with 'пока' ("Вали отсюда, пока я тебя не убила")
+    agg_expulsion = re.compile(
+        r"(?:вали|убирайся|проваливай|сгинь|пош[её]л\s+вон|уходи|иди\s+отсюда|беги\s+давай).{0,40}\bпока\b",
+        re.IGNORECASE,
+    )
+    mask_agg = is_farewell & ru.str.contains(agg_expulsion, regex=True) & ~ru.str.contains(real_farewell_cue, regex=True)
+    n_agg = int(mask_agg.sum())
+    if n_agg > 0:
+        df.loc[mask_agg, "intent_pred"] = "other"
+        df.loc[mask_agg, "sentiment_pred"] = "aggressive"
+        df.loc[mask_agg, "rule_reason"] = "clean_noisy_farewell_agg"
+
+    # Pattern 2: temporal conjunction 'пока' ("А пока помогаю...", "Пока не знаю...", "Пока ничего...")
+    is_farewell = df["intent_pred"] == "farewell"
+    conj_pat = re.compile(
+        r"\b(?:а\s+пока|пока\s+(?:не|что|я|ты|он|она|мы|вы|они|тут|здесь|там|нет|ничего|можно|есть|ещ[её]|жив|жива|могу|можем|ид[её]т|работа|прогрев|отдыха|помога))\b",
+        re.IGNORECASE,
+    )
+    mask_conj = is_farewell & ru.str.contains(conj_pat, regex=True) & ~ru.str.contains(real_farewell_cue, regex=True)
+    n_conj = int(mask_conj.sum())
+    if n_conj > 0:
+        df.loc[mask_conj, "intent_pred"] = "other"
+        df.loc[mask_conj, "rule_reason"] = "clean_noisy_farewell_conj"
+
+    print(f"Cleaned noisy farewell labels -> aggressive relabeled: {n_agg}, 'пока'-conjunction relabeled: {n_conj}")
+    return df
 
 
 def rebalance_dataset(
     gold_path: Path = INPUT_GOLD_DS,
     adversarial_path: Path = INPUT_ADVERSARIAL,
+    voice_colloquial_path: Path = INPUT_VOICE_COLLOQUIAL,
     output_path: Path = OUTPUT_GOLD_DS_V5,
     downsample_rate: float = 0.28,
     random_seed: int = 42,
 ) -> pd.DataFrame:
-    """Downsamples 'other' intent, merges adversarial samples, and saves gold-ds-v5."""
+    """Cleans noisy labels, downsamples 'other', merges adversarial + colloquial voice samples, and saves gold-ds-v5."""
     print(f"Loading original dataset from: {gold_path}")
     df_orig = pd.read_csv(gold_path, sep="|", low_memory=False)
     print(f"Original dataset rows: {len(df_orig):,}")
 
-    # Separate 'other' and minority classes
+    # 1. Fix noisy auto-labels in source dataset before splitting/downsampling
+    df_orig = clean_noisy_farewell_labels(df_orig)
+
+    # 2. Separate 'other' and minority classes
     is_other = df_orig["intent_pred"] == "other"
     df_other = df_orig[is_other].copy()
     df_minority = df_orig[~is_other].copy()
@@ -53,15 +101,25 @@ def rebalance_dataset(
     df_rebalanced = pd.concat([df_other_downsampled, df_minority], ignore_index=True)
     print(f"Rebalanced base size: {len(df_rebalanced):,}")
 
-    # Load adversarial hard cases
+    parts = [df_rebalanced]
+
+    # 3. Merge adversarial hard cases (boosted 3x)
     if adversarial_path.exists():
         df_adv = pd.read_csv(adversarial_path, sep="|", low_memory=False)
         print(f"Merging {len(df_adv):,} adversarial hard cases (boosted 3x) from: {adversarial_path}")
-        df_adv_boosted = pd.concat([df_adv] * 3, ignore_index=True)
-        df_v5 = pd.concat([df_rebalanced, df_adv_boosted], ignore_index=True)
+        parts.append(pd.concat([df_adv] * 3, ignore_index=True))
     else:
         print(f"Warning: adversarial file not found at {adversarial_path}, skipping merge.")
-        df_v5 = df_rebalanced
+
+    # 4. Merge colloquial live-voice cases (boosted 4x so short spoken phrases dominate noise)
+    if voice_colloquial_path.exists():
+        df_voice = pd.read_csv(voice_colloquial_path, sep="|", low_memory=False)
+        print(f"Merging {len(df_voice):,} colloquial voice cases (boosted 4x) from: {voice_colloquial_path}")
+        parts.append(pd.concat([df_voice] * 4, ignore_index=True))
+    else:
+        print(f"Warning: voice colloquial file not found at {voice_colloquial_path}, skipping merge.")
+
+    df_v5 = pd.concat(parts, ignore_index=True)
 
     # Drop any nulls in essential text and label columns
     df_v5 = df_v5.dropna(subset=["russian", "english", "intent_pred", "sentiment_pred"]).copy()
@@ -96,12 +154,15 @@ def verify_dataset(v5_path: Path = OUTPUT_GOLD_DS_V5):
     tr, va = train_test_split(df, test_size=0.2, random_state=42, stratify=strat)
     print(f"\nStratified 80/20 Split -> Train: {len(tr):,} | Val: {len(va):,}")
 
-    # Check that critical adversarial phrases are present
+    # Check that critical adversarial + colloquial voice phrases are present
     key_phrases = [
         "скажи маме своей спасибо, что такого дибила родила",
         "привет, скоро буду тебя убивать",
         "hello, i'm going to kill you soon",
-        "say thanks to your mom for giving birth to such an idiot"
+        "say thanks to your mom for giving birth to such an idiot",
+        "Ну давай пока!",
+        "Куда побежал? Иди сюда ко мне.",
+        "Отдавай кошелёк!",
     ]
     print("\nChecking Presence of Critical Stress Trap Phrases:")
     for phrase in key_phrases:

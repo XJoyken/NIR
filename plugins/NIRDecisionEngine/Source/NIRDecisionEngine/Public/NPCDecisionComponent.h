@@ -122,6 +122,14 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision", meta = (ClampMin = "0.0", ClampMax = "1.0"))
 	float ConfidenceThreshold = 0.45f;
 
+	/** Tier 2 DROP minimum Top-1 NLU intent probability (0.75 = 75% balanced for live voice) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision|DROP", meta = (ClampMin = "0.5", ClampMax = "0.95"))
+	float DropConfidenceThreshold = 0.75f;
+
+	/** Tier 2 DROP minimum Top1 - Top2 probability margin (0.45 = 45% balanced for live voice) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision|DROP", meta = (ClampMin = "0.1", ClampMax = "0.9"))
+	float DropMarginThreshold = 0.45f;
+
 	/** Relative or absolute path to the INT8 ONNX unrolled DDM model */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Decision")
 	FString DDMModelPath = TEXT("code/model-versions/ddm/nir_diffuser_unrolled_int8.onnx");

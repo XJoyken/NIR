@@ -77,7 +77,7 @@ def main() -> int:
     failed = 0
 
     print("=" * 105)
-    print(f"VERIFYING {ONNX_PATH.name} (Tier 2 gate: conf >= 80%, margin >= 55%, or Aggressive >= 75%)")
+    print(f"VERIFYING {ONNX_PATH.name} (Tier 2 gate: conf >= 75%, margin >= 45%, or Aggressive >= 75%)")
     print("=" * 105)
 
     for text, exp_intents, exp_sent, expect_valid in cases:
@@ -100,7 +100,7 @@ def main() -> int:
 
         # Exact Tier 2 Sentiment-Aware check (matching NIRBrainSubsystem.cpp & demo_e2e_pipeline.py)
         sent_override = (sent == "aggressive" and sent_p >= 0.75 and (top1_i in ("other", "threat") or conf >= 0.40))
-        is_drop = (not sent_override) and (conf < 0.80 or margin < 0.55)
+        is_drop = (not sent_override) and (conf < 0.75 or margin < 0.45)
 
         ok_intent = top1_i in exp_intents
         ok_sent = (exp_sent is None) or (sent == exp_sent)

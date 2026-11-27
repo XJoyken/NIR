@@ -180,8 +180,8 @@ class TransitionValidator:
         return steps
 
 
-THETA_CONF = 0.80
-THETA_MARGIN = 0.55
+THETA_CONF = 0.75
+THETA_MARGIN = 0.45
 
 VOWELS = frozenset("aeiouyаеёиоуыэюя")
 
@@ -706,11 +706,11 @@ class NIRDecisionPipeline:
 
         # DROP triggered
         if top1 < THETA_CONF and margin < THETA_MARGIN:
-            reason = f"DROP: Непонятная речь (низкая уверенность {top1 * 100:.1f}% < 80% и малый отрыв {margin * 100:.1f}% < 55%)"
+            reason = f"DROP: Непонятная речь (низкая уверенность {top1 * 100:.1f}% < {THETA_CONF * 100:.0f}% и малый отрыв {margin * 100:.1f}% < {THETA_MARGIN * 100:.0f}%)"
         elif top1 < THETA_CONF:
-            reason = f"DROP: Непонятная речь (низкая уверенность NLU: {top1 * 100:.1f}% < 80.0%)"
+            reason = f"DROP: Непонятная речь (низкая уверенность NLU: {top1 * 100:.1f}% < {THETA_CONF * 100:.1f}%)"
         else:
-            reason = f"DROP: Непонятная речь (недостаточный отрыв от второго класса: {margin * 100:.1f}% < 55.0%)"
+            reason = f"DROP: Непонятная речь (недостаточный отрыв от второго класса: {margin * 100:.1f}% < {THETA_MARGIN * 100:.1f}%)"
 
         dropped = dict(nlu_raw)
         dropped["raw_intent"] = dropped.get("intent", "none")

@@ -333,7 +333,7 @@ void Test_ViolenceWordsAndSentimentAwareDrop()
 	);
 	TEST_ASSERT(CompHighConfLowMargin.CurrentPlan.bIsDrop == true, L"Neutral speech with low margin (0.10) must drop");
 
-	// De Morgan's Law Case B: Low confidence (0.52 < 0.80) EVEN WITH high margin (0.60 >= 0.55) -> MUST DROP!
+	// De Morgan's Law Case B: Low confidence (0.52 < 0.75) EVEN WITH high margin (0.60 >= 0.45) -> MUST DROP!
 	UNPCDecisionComponent CompLowConfHighMargin;
 	CompLowConfHighMargin.RequestDecisionFromSpeech(
 		TEXT("неуверенная речь но без конкурентов"),
@@ -343,6 +343,27 @@ void Test_ViolenceWordsAndSentimentAwareDrop()
 		0.60f
 	);
 	TEST_ASSERT(CompLowConfHighMargin.CurrentPlan.bIsDrop == true, L"Neutral speech with low confidence (0.52) must drop");
+
+	// Calibrated 75% / 45% Voice Threshold Check: 79.1% conf & 58.6% margin MUST PASS, 70% conf & 40% margin MUST DROP!
+	UNPCDecisionComponent CompVoicePass;
+	CompVoicePass.RequestDecisionFromSpeech(
+		TEXT("Ну давай пока!"),
+		ENPCIntent::Farewell,
+		ENPCSentiment::Friendly,
+		0.791f,
+		0.586f
+	);
+	TEST_ASSERT(CompVoicePass.CurrentPlan.bIsDrop == false, L"Colloquial voice farewell (79.1% / 58.6%) passes 75% / 45% gate");
+
+	UNPCDecisionComponent CompVoiceOODDrop;
+	CompVoiceOODDrop.RequestDecisionFromSpeech(
+		TEXT("погода сегодня облачная"),
+		ENPCIntent::Other,
+		ENPCSentiment::Neutral,
+		0.69f,
+		0.43f
+	);
+	TEST_ASSERT(CompVoiceOODDrop.CurrentPlan.bIsDrop == true, L"OOD phrase (69% / 43%) still drops at 75% / 45% gate");
 }
 
 void Test_IncomprehensionReplies()
@@ -805,6 +826,48 @@ void Test_VoiceRouter_DistanceAndCone_Phase4()
 		BodyLoc, BodyLoc, CamFwd, FVector(1000.0f, 0.0f, 160.0f), FVector(1.0f, 0.0f, 0.0f),
 		15.0f, true, 30.0f, 8.0f, false, false, Score, DistM) == true,
 		L"Back-facing NPC at 10m hears shout (hybrid rule)");
+
+	// 2b. 3rd-person screenshot scenario: camera pitched down -35 deg and offset +25 deg right,
+	// while player body faces NPC 3m away -> MUST PASS!
+	{
+		const FVector PBodyLoc(0.0f, 0.0f, 160.0f);
+		const FVector PBodyFwd(1.0f, 0.0f, 0.0f); // player faces NPC along +X
+		const FVector PCamLoc(-250.0f, -80.0f, 340.0f); // elevated behind-right 3rd-person camera
+		// Camera looks ~25 deg right (+Y) and pitched ~35 deg down (-Z)
+		const FVector PCamFwd = FVector(0.74f, 0.35f, -0.57f).GetSafeNormal();
+		const FVector NpcLoc(300.0f, 0.0f, 160.0f); // 3.0m directly in front of player
+		float Sc = 0.0f, Dm = 0.0f;
+		TEST_ASSERT(UNPCVoiceRouterComponent::EvaluateAddressingCandidateWithBodyFacing(
+			PBodyLoc, PBodyFwd, PCamLoc, PCamFwd, NpcLoc, FVector(-1.0f, 0.0f, 0.0f),
+			8.0f, false, 30.0f, 3.5f, 75.0f, 4.0f, 8.0f, false, false, Sc, Dm) == true,
+			L"3rd-person downward-pitched camera + character facing NPC at 3m MUST PASS");
+
+		// Two NPCs within 3m: straight-ahead NPC MUST outscore 60-deg side NPC
+		float ScFront = 0.0f, ScSide = 0.0f;
+		TEST_ASSERT(UNPCVoiceRouterComponent::EvaluateAddressingCandidateWithBodyFacing(
+			PBodyLoc, PBodyFwd, PCamLoc, PBodyFwd, FVector(280.0f, 0.0f, 160.0f), FVector(-1.0f, 0.0f, 0.0f),
+			8.0f, false, 30.0f, 3.5f, 75.0f, 4.0f, 8.0f, false, false, ScFront, Dm) == true,
+			L"Close front NPC accepted");
+		TEST_ASSERT(UNPCVoiceRouterComponent::EvaluateAddressingCandidateWithBodyFacing(
+			PBodyLoc, PBodyFwd, PCamLoc, PBodyFwd, FVector(140.0f, 242.0f, 160.0f), FVector(-1.0f, 0.0f, 0.0f),
+			8.0f, false, 30.0f, 3.5f, 75.0f, 4.0f, 8.0f, false, false, ScSide, Dm) == true,
+			L"Close 60-deg side NPC accepted inside 3.5m comfort arc");
+		TEST_ASSERT(ScFront > ScSide, L"Front-facing NPC outscores side NPC in close proximity");
+
+		// Farther NPC at 8m outside 60-deg cone (50 deg off both camera & body) -> MUST REJECT
+		const FVector FarOffNpc(514.0f, 613.0f, 160.0f); // ~8m at 50 deg
+		TEST_ASSERT(UNPCVoiceRouterComponent::EvaluateAddressingCandidateWithBodyFacing(
+			PBodyLoc, PBodyFwd, PCamLoc, PBodyFwd, FarOffNpc, FVector(-1.0f, 0.0f, 0.0f),
+			8.5f, false, 30.0f, 3.5f, 75.0f, 4.0f, 8.0f, false, false, Sc, Dm) == false,
+			L"NPC at 8m and 50 deg off-axis MUST still be rejected outside 60-deg cone");
+
+		// Different floor (> 4m vertical delta) -> MUST REJECT
+		const FVector UpstairsNpc(200.0f, 0.0f, 700.0f); // +5.4m above
+		TEST_ASSERT(UNPCVoiceRouterComponent::EvaluateAddressingCandidateWithBodyFacing(
+			PBodyLoc, PBodyFwd, PCamLoc, PBodyFwd, UpstairsNpc, FVector(-1.0f, 0.0f, 0.0f),
+			8.0f, false, 30.0f, 3.5f, 75.0f, 4.0f, 8.0f, false, false, Sc, Dm) == false,
+			L"NPC 5.4m above on another floor rejected by MaxVerticalDeltaM");
+	}
 
 	// Class keyword detection
 	TEST_ASSERT(UNPCVoiceRouterComponent::UtteranceMentionsCharacterClass(TEXT("Эй, торговец, покажи товар!"), ENPCCharacterClass::Merchant),

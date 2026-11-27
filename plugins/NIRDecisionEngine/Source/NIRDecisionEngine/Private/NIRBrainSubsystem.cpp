@@ -328,6 +328,8 @@ namespace NIRNativeONNX
 		const FString& UtteranceText,
 		const FString& NPCName,
 		const FNPCGameState& GameState,
+		float DropConfThreshold,
+		float DropMarginThreshold,
 		FNPCPlan& OutPlan,
 		float& OutLatencyMs
 	)
@@ -471,7 +473,7 @@ namespace NIRNativeONNX
 			}
 		}
 
-		if (!bSentimentOverridden && (IntentProb < 0.80f || Margin < 0.55f))
+		if (!bSentimentOverridden && (IntentProb < DropConfThreshold || Margin < DropMarginThreshold))
 		{
 			OutPlan.bIsDrop = true;
 			OutPlan.bIsFallback = true;
@@ -480,10 +482,10 @@ namespace NIRNativeONNX
 			OutPlan.NLUConfidence = IntentProb;
 			OutPlan.SentimentConfidence = SentProb;
 			OutPlan.ConfidenceMargin = Margin;
-			OutPlan.DropReason = FString::Printf(TEXT("DROP: Непонятная речь (уверенность %.1f%% < 80%% или отрыв %.1f%% < 55%%)"),
-				IntentProb * 100.0f, Margin * 100.0f);
+			OutPlan.DropReason = FString::Printf(TEXT("DROP: Непонятная речь (уверенность %.1f%% < %.0f%% или отрыв %.1f%% < %.0f%%)"),
+				IntentProb * 100.0f, DropConfThreshold * 100.0f, Margin * 100.0f, DropMarginThreshold * 100.0f);
 			OutPlan.IncomprehensionReply = UNPCDecisionComponent::GetIncomprehensionReply(NPCName, bUseEN ? TEXT("en") : TEXT("ru"));
-			OutLatencyMs = static_cast<float>((FPlatformTime::Seconds() - T0) * 1000.0);
+			OutLatencyMs = static_cast<float>((FPlatformTime::Seconds() - T0) * 1000.0f);
 			return true;
 		}
 
@@ -883,10 +885,12 @@ void UNIRBrainSubsystem::RequestPrediction(
 	const FString VocabEn = NLUVocabPathEN;
 	const FString Ddm = DDMModelPath;
 	const bool bAllowFallback = bFallbackToHeuristicOnMissingModels;
+	const float DropConfThresh = DropConfidenceThreshold;
+	const float DropMarginThresh = DropMarginThreshold;
 	TWeakObjectPtr<UNIRBrainSubsystem> WeakThis(this);
 
 	AsyncTask(ENamedThreads::AnyBackgroundThreadNormalTask,
-		[WeakThis, UtteranceText, NPCName, GameState, OnCompleted, NluRu, VocabRu, NluEn, VocabEn, Ddm, bAllowFallback]()
+		[WeakThis, UtteranceText, NPCName, GameState, OnCompleted, NluRu, VocabRu, NluEn, VocabEn, Ddm, bAllowFallback, DropConfThresh, DropMarginThresh]()
 		{
 			FNPCPlan NativePlan;
 			float LatencyMs = 0.0f;
@@ -894,7 +898,7 @@ void UNIRBrainSubsystem::RequestPrediction(
 
 			if (NIRNativeONNX::EnsureInitialized(NluRu, VocabRu, NluEn, VocabEn, Ddm))
 			{
-				bNativeOk = NIRNativeONNX::RunNativePipeline(UtteranceText, NPCName, GameState, NativePlan, LatencyMs);
+				bNativeOk = NIRNativeONNX::RunNativePipeline(UtteranceText, NPCName, GameState, DropConfThresh, DropMarginThresh, NativePlan, LatencyMs);
 			}
 
 			AsyncTask(ENamedThreads::GameThread,

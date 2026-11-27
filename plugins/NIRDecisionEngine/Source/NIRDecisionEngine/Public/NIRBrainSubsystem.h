@@ -53,6 +53,14 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Brain")
 	bool bFallbackToHeuristicOnMissingModels = true;
 
+	/** Tier 2 DROP minimum Top-1 NLU intent probability (75% balanced for live voice) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Brain|DROP", meta = (ClampMin = "0.5", ClampMax = "0.95"))
+	float DropConfidenceThreshold = 0.75f;
+
+	/** Tier 2 DROP minimum probability margin (Top1 - Top2) (45% balanced for live voice) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Brain|DROP", meta = (ClampMin = "0.1", ClampMax = "0.9"))
+	float DropMarginThreshold = 0.45f;
+
 	/** True once native ONNX NLU v5 + DDM sessions are loaded in RAM */
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Brain")
 	bool bNativeModelsReady = false;

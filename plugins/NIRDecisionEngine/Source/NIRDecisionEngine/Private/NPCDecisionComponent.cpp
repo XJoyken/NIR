@@ -92,6 +92,8 @@ UNPCDecisionComponent::UNPCDecisionComponent()
 	CurrentStepIndex = 0;
 	bIsThinking = false;
 	ConfidenceThreshold = 0.45f;
+	DropConfidenceThreshold = 0.75f;
+	DropMarginThreshold = 0.45f;
 	NPCName = TEXT("Горожанин");
 	PreferredLanguage = TEXT("ru");
 	IncomprehensionAction = ENPCActionType::REFUSE_DISMISS;
@@ -1090,10 +1092,10 @@ void UNPCDecisionComponent::RequestDecisionFromSpeech(
 			return;
 		}
 
-		if (NLUConfidence < 0.80f || ConfidenceMargin < 0.55f)
+		if (NLUConfidence < DropConfidenceThreshold || ConfidenceMargin < DropMarginThreshold)
 		{
-			HandleSpeechDropped(UtteranceText, FString::Printf(TEXT("DROP: Непонятная речь (уверенность %.1f%% < 80%% или отрыв %.1f%% < 55%%)"),
-				NLUConfidence * 100.0f, ConfidenceMargin * 100.0f));
+			HandleSpeechDropped(UtteranceText, FString::Printf(TEXT("DROP: Непонятная речь (уверенность %.1f%% < %.0f%% или отрыв %.1f%% < %.0f%%)"),
+				NLUConfidence * 100.0f, DropConfidenceThreshold * 100.0f, ConfidenceMargin * 100.0f, DropMarginThreshold * 100.0f));
 			return;
 		}
 	}

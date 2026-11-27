@@ -64,6 +64,18 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|VoiceRouter|Cone", meta = (ClampMin = "10.0", ClampMax = "90.0"))
 	float AddressingConeHalfAngleDeg = 30.0f;
 
+	/** Close-range comfort radius (meters) where 3rd-person camera framing widens the horizontal cone to CloseProximityHalfAngleDeg */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|VoiceRouter|Cone", meta = (ClampMin = "0.0", ClampMax = "8.0"))
+	float CloseProximityRadiusMeters = 3.5f;
+
+	/** Horizontal half-angle (degrees) allowed within CloseProximityRadiusMeters (75° = wide front arc for close 3rd-person dialogue) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|VoiceRouter|Cone", meta = (ClampMin = "30.0", ClampMax = "120.0"))
+	float CloseProximityHalfAngleDeg = 75.0f;
+
+	/** Maximum vertical height difference (meters) allowed so players don't address NPCs on another floor */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|VoiceRouter|Cone", meta = (ClampMin = "1.0", ClampMax = "20.0"))
+	float MaxVerticalDeltaMeters = 4.0f;
+
 	/** Hybrid rule: if NPC faces away from player, they hear within this distance (meters) on normal speech, or anywhere in ShoutRadius on shout */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|VoiceRouter|Cone", meta = (ClampMin = "1.0", ClampMax = "20.0"))
 	float BackFacingMaxDistanceMeters = 8.0f;
@@ -121,9 +133,7 @@ public:
 	);
 
 	/**
-	 * Pure hybrid 60° addressing evaluator (unit-testable & BlueprintPure).
-	 * Uses PlayerBodyLoc for real character-to-NPC hearing distance & facing,
-	 * and PlayerCamLoc/PlayerCamFwd for the 60° visual addressing cone.
+	 * Pure hybrid 2D-horizontal addressing evaluator (backward-compatible wrapper).
 	 */
 	UFUNCTION(BlueprintPure, Category = "NIR|VoiceRouter")
 	static bool EvaluateAddressingCandidate(
@@ -135,6 +145,31 @@ public:
 		float EffectiveHearingRadiusMeters,
 		bool bIsShout,
 		float ConeHalfAngleDeg,
+		float BackFacingMaxMeters,
+		bool bIsRecentPartner,
+		bool bMatchesClassKeyword,
+		float& OutScore,
+		float& OutDistanceMeters
+	);
+
+	/**
+	 * Full 3rd-person horizontal (2D XY) addressing evaluator considering BOTH camera yaw AND player character facing,
+	 * plus close-range comfort arc (CloseProximityRadiusMeters / CloseProximityHalfAngleDeg) and vertical floor gate.
+	 */
+	UFUNCTION(BlueprintPure, Category = "NIR|VoiceRouter")
+	static bool EvaluateAddressingCandidateWithBodyFacing(
+		FVector PlayerBodyLoc,
+		FVector PlayerBodyFwd,
+		FVector PlayerCamLoc,
+		FVector PlayerCamFwd,
+		FVector NPCLoc,
+		FVector NPCFwd,
+		float EffectiveHearingRadiusMeters,
+		bool bIsShout,
+		float ConeHalfAngleDeg,
+		float CloseProximityRadiusM,
+		float CloseProximityHalfAngle,
+		float MaxVerticalDeltaM,
 		float BackFacingMaxMeters,
 		bool bIsRecentPartner,
 		bool bMatchesClassKeyword,

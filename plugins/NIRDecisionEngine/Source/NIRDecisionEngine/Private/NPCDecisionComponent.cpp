@@ -3,6 +3,7 @@
 #include "NPCDecisionComponent.h"
 #include "NPCDialogueComponent.h"
 #include "NPCDialogueTypes.h"
+#include "NPCWeaponComponent.h"
 #include "NIRBrainSubsystem.h"
 #include "NPCDiffusionWorker.h"
 #include "NPCTransitionValidator.h"
@@ -105,6 +106,9 @@ UNPCDecisionComponent::UNPCDecisionComponent()
 
 	bHasWeapon = false;
 	bWeaponDrawn = false;
+	bReactToPlayerWeaponDraw = true;
+	WeaponReactionRadiusMeters = 6.0f;
+	WeaponReactionCooldownSec = 5.0f;
 	SafeZoneOverlapCount = 0;
 	bUseBrainSubsystem = true;
 
@@ -154,8 +158,8 @@ void UNPCDecisionComponent::TickComponent(float DeltaTime, ELevelTick TickType, 
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 
 #if !(defined(NIR_IS_MOCK_TEST) && NIR_IS_MOCK_TEST)
-	// Keep GameState.DistanceToPlayer fresh automatically (every 0.15s) so 20m panic lock and 3m dialogue gate
-	// work reliably even if Blueprint SyncWorldState timer is not wired yet.
+	// Keep GameState.DistanceToPlayer & bIsPlayerArmed fresh automatically (every 0.15s) so 20m panic lock,
+	// 3m dialogue gate, and 6m weapon-draw reaction work reliably with zero Blueprint timers.
 	AutoDistanceSyncAccumSec += DeltaTime;
 	if (AutoDistanceSyncAccumSec >= 0.15f)
 	{
@@ -170,6 +174,12 @@ void UNPCDecisionComponent::TickComponent(float DeltaTime, ELevelTick TickType, 
 					{
 						const float DistMeters = FVector::Dist(Owner->GetActorLocation(), PlayerPawn->GetActorLocation()) / 100.0f;
 						GameState.DistanceToPlayer = FMath::Clamp(DistMeters, 0.0f, 50.0f);
+
+						if (UNPCWeaponComponent* PlayerWeapon = PlayerPawn->FindComponentByClass<UNPCWeaponComponent>())
+						{
+							GameState.bIsPlayerArmed = PlayerWeapon->bWeaponDrawn;
+							EvaluatePlayerWeaponReaction(GameState.DistanceToPlayer, GameState.bIsPlayerArmed);
+						}
 					}
 				}
 			}
@@ -324,6 +334,76 @@ void UNPCDecisionComponent::SyncWorldState(float DistanceMeters, bool bPlayerArm
 	{
 		GameState.bInSafeZone = true;
 	}
+	EvaluatePlayerWeaponReaction(GameState.DistanceToPlayer, bPlayerArmed);
+}
+
+void UNPCDecisionComponent::EvaluatePlayerWeaponReaction(float DistMeters, bool bNowPlayerArmed)
+{
+	const bool bJustDrewWeapon = (!bPrevPlayerArmed && bNowPlayerArmed);
+	bPrevPlayerArmed = bNowPlayerArmed;
+
+	if (!bReactToPlayerWeaponDraw || !bJustDrewWeapon)
+	{
+		return;
+	}
+	if (DistMeters > WeaponReactionRadiusMeters || WeaponReactionCooldownRemainingSec > 0.0f)
+	{
+		return;
+	}
+	if (EmotionalState == ENPCEmotionalState::Panicked || EmotionalState == ENPCEmotionalState::Surrendered)
+	{
+		return;
+	}
+
+	WeaponReactionCooldownRemainingSec = WeaponReactionCooldownSec;
+
+	// Per-class behavioral response to seeing the Player draw a sword nearby
+	switch (CharacterClass)
+	{
+	case ENPCCharacterClass::Bandit:
+	case ENPCCharacterClass::Boss:
+		HostilityLevel = FMath::Max(HostilityLevel, 0.60f);
+		if (EmotionalState == ENPCEmotionalState::Calm)
+		{
+			SetEmotionalState(ENPCEmotionalState::Alert);
+		}
+		if (!GameState.bInSafeZone && bHasWeapon && !bWeaponDrawn)
+		{
+			bWeaponDrawn = true;
+			OnWeaponDrawRequested.Broadcast(true);
+		}
+		break;
+
+	case ENPCCharacterClass::Guard:
+		HostilityLevel = FMath::Max(HostilityLevel, 0.45f);
+		if (EmotionalState == ENPCEmotionalState::Calm)
+		{
+			SetEmotionalState(ENPCEmotionalState::Alert);
+		}
+		if (!GameState.bInSafeZone && bHasWeapon && !bWeaponDrawn)
+		{
+			bWeaponDrawn = true;
+			OnWeaponDrawRequested.Broadcast(true);
+		}
+		break;
+
+	case ENPCCharacterClass::Merchant:
+	case ENPCCharacterClass::Civilian:
+	default:
+		FearLevel = FMath::Max(FearLevel, 0.35f);
+		if (EmotionalState == ENPCEmotionalState::Calm)
+		{
+			SetEmotionalState(ENPCEmotionalState::Alert);
+		}
+		break;
+	}
+
+	UE_LOG(LogNIRDecisionEngine, Log, TEXT("NPCDecisionComponent [%s / Class=%d]: Player drew weapon at %.1fm (SafeZone=%s, NPCWeaponDrawn=%s)"),
+		*NPCName, static_cast<int32>(CharacterClass), DistMeters,
+		GameState.bInSafeZone ? TEXT("YES") : TEXT("NO"),
+		bWeaponDrawn ? TEXT("YES") : TEXT("NO"));
+
+	OnPlayerWeaponDrawnNear.Broadcast(GameState.bInSafeZone);
 }
 
 bool UNPCDecisionComponent::IsPanicLocked() const
@@ -368,6 +448,10 @@ void UNPCDecisionComponent::UpdateEmotionalDecay(float DeltaTime)
 	if (PanicBarkCooldownRemainingSec > 0.0f)
 	{
 		PanicBarkCooldownRemainingSec = FMath::Max(0.0f, PanicBarkCooldownRemainingSec - DeltaTime);
+	}
+	if (WeaponReactionCooldownRemainingSec > 0.0f)
+	{
+		WeaponReactionCooldownRemainingSec = FMath::Max(0.0f, WeaponReactionCooldownRemainingSec - DeltaTime);
 	}
 
 	if (!bEnableEmotionalInertia)
@@ -1080,6 +1164,29 @@ void UNPCDecisionComponent::RequestDecisionFromSpeech(
 			ConfidenceMargin = FMath::Max(ConfidenceMargin, 0.55f);
 			bIsNLUAlreadyDrop = false;
 			bSentimentOverridden = true;
+		}
+	}
+
+	// 2b. Peaceful topic rescue for "Кто ты?" / "Как тебя зовут?" and short call-outs ("Алло!", "Эй!")
+	if (!bSentimentOverridden &&
+		Intent != ENPCIntent::Threat &&
+		!HasDirectViolenceWords(UtteranceText))
+	{
+		if (NIRTypeHelpers::IsIdentityQuestionUtterance(UtteranceText))
+		{
+			Intent = ENPCIntent::Lore;
+			Sentiment = ENPCSentiment::Neutral;
+			NLUConfidence = FMath::Max(NLUConfidence, 0.88f);
+			ConfidenceMargin = FMath::Max(ConfidenceMargin, 0.70f);
+			bIsNLUAlreadyDrop = false;
+		}
+		else if (NIRTypeHelpers::IsAttentionCallUtterance(UtteranceText))
+		{
+			Intent = ENPCIntent::Greeting;
+			Sentiment = ENPCSentiment::Neutral;
+			NLUConfidence = FMath::Max(NLUConfidence, 0.88f);
+			ConfidenceMargin = FMath::Max(ConfidenceMargin, 0.70f);
+			bIsNLUAlreadyDrop = false;
 		}
 	}
 

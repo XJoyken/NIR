@@ -12,7 +12,11 @@
 #include "../Source/NIRDecisionEngine/Public/NPCVoiceCaptureComponent.h"
 #include "../Source/NIRDecisionEngine/Public/NPCDialogueComponent.h"
 #include "../Source/NIRDecisionEngine/Public/NPCVoiceRouterComponent.h"
+#include "../Source/NIRDecisionEngine/Public/NPCAnimationSetData.h"
 #include "../Source/NIRDecisionEngine/Public/NPCActionExecutorComponent.h"
+#include "../Source/NIRDecisionEngine/Public/NPCWeaponComponent.h"
+#include "../Source/NIRDecisionEngine/Public/NIRSafeZoneVolume.h"
+#include "../Source/NIRDecisionEngine/Public/NPCAnimInstance.h"
 
 // Include implementation files for monolithic test compilation
 #include "../Source/NIRDecisionEngine/Private/NIRWordPieceTokenizer.cpp"
@@ -22,8 +26,12 @@
 #include "../Source/NIRDecisionEngine/Private/NPCDiffusionWorker.cpp"
 #include "../Source/NIRDecisionEngine/Private/NPCVoiceCaptureComponent.cpp"
 #include "../Source/NIRDecisionEngine/Private/NPCDialogueComponent.cpp"
+#include "../Source/NIRDecisionEngine/Private/NPCDialogueBuiltInBank.cpp"
 #include "../Source/NIRDecisionEngine/Private/NPCVoiceRouterComponent.cpp"
 #include "../Source/NIRDecisionEngine/Private/NPCActionExecutorComponent.cpp"
+#include "../Source/NIRDecisionEngine/Private/NPCWeaponComponent.cpp"
+#include "../Source/NIRDecisionEngine/Private/NIRSafeZoneVolume.cpp"
+#include "../Source/NIRDecisionEngine/Private/NPCAnimInstance.cpp"
 
 
 static int g_PassedTests = 0;
@@ -1102,6 +1110,561 @@ void Test_CyrillicUnicode_And_PanicDropProtection()
 		L"Unarmed melee at 25m MUST be blocked (25m is NOT converted to 0.25m)");
 }
 
+void Test_AttentionCall_And_NPCIdentity()
+{
+	std::wcout << L"Running Test_AttentionCall_And_NPCIdentity..." << std::endl;
+
+	// 1. Attention call detection ("Алло!", "Эй ты!") vs real commands ("Эй, покажи товары!")
+	TEST_ASSERT(NIRTypeHelpers::IsAttentionCallUtterance(TEXT("Алло!")), L"Detects 'Алло!' as AttentionCall");
+	TEST_ASSERT(NIRTypeHelpers::IsAttentionCallUtterance(TEXT("Эй ты!")), L"Detects 'Эй ты!' as AttentionCall");
+	TEST_ASSERT(!NIRTypeHelpers::IsAttentionCallUtterance(TEXT("Привет!")), L"'Привет!' stays regular Greeting, not AttentionCall");
+	TEST_ASSERT(!NIRTypeHelpers::IsAttentionCallUtterance(TEXT("Эй, покажи товары!")), L"Full trade request is NOT AttentionCall");
+
+	// 2. Identity question detection ("Кто ты?", "Как тебя зовут?", "Кем ты работаешь?")
+	TEST_ASSERT(NIRTypeHelpers::IsIdentityQuestionUtterance(TEXT("Кто ты?")), L"Detects 'Кто ты?'");
+	TEST_ASSERT(NIRTypeHelpers::IsIdentityQuestionUtterance(TEXT("Как тебя зовут?")), L"Detects 'Как тебя зовут?'");
+	TEST_ASSERT(NIRTypeHelpers::IsIdentityQuestionUtterance(TEXT("Кем ты работаешь?")), L"Detects 'Кем ты работаешь?'");
+	TEST_ASSERT(NIRTypeHelpers::IsIdentityQuestionUtterance(TEXT("Расскажи о себе")), L"Detects 'Расскажи о себе'");
+
+	// 3. Plan -> SpeechEvent mapping for Attention_Call and Self_Introduction
+	FNPCPlan CallPlan;
+	CallPlan.SourceUtterance = TEXT("Алло!");
+	CallPlan.DetectedIntent = ENPCIntent::Greeting;
+	CallPlan.DetectedSentiment = ENPCSentiment::Neutral;
+	ENPCSpeechEvent MappedEvt = ENPCSpeechEvent::Idle_Bark;
+	TEST_ASSERT(UNPCDialogueComponent::MapPlanToSpeechEvent(CallPlan, true, MappedEvt) && MappedEvt == ENPCSpeechEvent::Attention_Call,
+		L"'Алло!' maps to Attention_Call even after prior greeting (no 'Здравствуй ещё раз')");
+
+	UNPCDialogueComponent CivDlg;
+	CivDlg.CharacterClass = ENPCCharacterClass::Civilian;
+	FNPCDialogueLine CallLine;
+	TEST_ASSERT(CivDlg.PickLine(ENPCSpeechEvent::Attention_Call, CallLine), L"Civilian picks Attention_Call line");
+	TEST_ASSERT(!CallLine.Text.ToString().Contains(TEXT("ещё раз")), L"Attention_Call never says 'ещё раз'");
+
+	// 4. "Кто ты?" rescues low-conf NLU (48.6%, margin 3.2%) from false DROP and outputs formatted identity
+	UNPCDecisionComponent CivDec;
+	CivDec.ApplyDefaultClassPreset(ENPCCharacterClass::Civilian);
+	CivDec.SyncWorldState(2.0f, false);
+	CivDec.RequestDecisionFromSpeech(TEXT("Кто ты?"), ENPCIntent::Other, ENPCSentiment::Neutral, 0.486f, 0.032f, true);
+	TEST_ASSERT(CivDec.CurrentPlan.bIsDrop == false, L"'Кто ты?' rescued from false DROP");
+	TEST_ASSERT(CivDec.CurrentPlan.DetectedIntent == ENPCIntent::Lore, L"'Кто ты?' mapped to Lore for DDM dialogue posture");
+	TEST_ASSERT(UNPCDialogueComponent::MapPlanToSpeechEvent(CivDec.CurrentPlan, false, MappedEvt) && MappedEvt == ENPCSpeechEvent::Self_Introduction,
+		L"'Кто ты?' plan maps to Self_Introduction event");
+
+	FNPCDialogueLine IntroLine;
+	TEST_ASSERT(CivDlg.PickLine(ENPCSpeechEvent::Self_Introduction, IntroLine), L"Civilian picks Self_Introduction line");
+	const FString CivIntroStr = IntroLine.Text.ToString();
+	TEST_ASSERT(CivIntroStr.Contains(TEXT("Томас")) && CivIntroStr.Contains(TEXT("горожанин")),
+		L"Default Civilian intro substitutes {Name}='Томас' and {Role}='обычный горожанин'");
+	TEST_ASSERT(!CivIntroStr.Contains(TEXT("{Name}")) && !CivIntroStr.Contains(TEXT("{Role}")),
+		L"No unresolved template placeholders remain in spoken line");
+
+	// 5. Custom NPC identity (any NPC in UE Editor: e.g. Blacksmith Heinrich)
+	UNPCDialogueComponent BlacksmithDlg;
+	BlacksmithDlg.CharacterClass = ENPCCharacterClass::Custom;
+	BlacksmithDlg.Identity.FirstName = FText::FromString(TEXT("Генрих"));
+	BlacksmithDlg.Identity.RoleTitle = FText::FromString(TEXT("кузнец"));
+	BlacksmithDlg.Identity.Occupation = FText::FromString(TEXT("кую мечи для стражи"));
+	FNPCDialogueLine CustomIntro;
+	TEST_ASSERT(BlacksmithDlg.PickLine(ENPCSpeechEvent::Self_Introduction, CustomIntro), L"Custom NPC picks Self_Introduction");
+	const FString CustomIntroStr = CustomIntro.Text.ToString();
+	TEST_ASSERT(CustomIntroStr.Contains(TEXT("Генрих")) && CustomIntroStr.Contains(TEXT("кузнец")) && CustomIntroStr.Contains(TEXT("кую мечи")),
+		L"Custom NPC substitutes custom FirstName, RoleTitle, and Occupation without C++ changes");
+
+	// 6. Safety priority: "Ты кто такой, я тебя убью!" MUST remain Threat, NOT Self_Introduction!
+	UNPCDecisionComponent GuardDec;
+	GuardDec.ApplyDefaultClassPreset(ENPCCharacterClass::Guard);
+	GuardDec.SyncWorldState(2.0f, false);
+	GuardDec.RequestDecisionFromSpeech(TEXT("Ты кто такой, я тебя убью!"), ENPCIntent::Other, ENPCSentiment::Aggressive, 0.70f, 0.20f);
+	TEST_ASSERT(GuardDec.CurrentPlan.DetectedIntent == ENPCIntent::Threat && GuardDec.EmotionalState == ENPCEmotionalState::Hostile,
+		L"Violent 'Ты кто такой, я тебя убью!' stays Threat & Hostile (never hijacked by Self_Introduction)");
+
+	// 7. PanicLock priority: asking "Кто ты?" while Civilian is fleeing MUST NOT stop panic!
+	CivDec.RequestDecisionFromSpeech(TEXT("Я тебя убью!"), ENPCIntent::Threat, ENPCSentiment::Aggressive, 0.96f, 0.88f);
+	TEST_ASSERT(CivDec.EmotionalState == ENPCEmotionalState::Panicked && CivDec.IsPanicLocked(), L"Civilian enters PanicLock");
+	CivDec.RequestDecisionFromSpeech(TEXT("Кто ты?"), ENPCIntent::Lore, ENPCSentiment::Neutral, 0.90f, 0.75f);
+	TEST_ASSERT(CivDec.EmotionalState == ENPCEmotionalState::Panicked, L"'Кто ты?' during PanicLock does NOT stop fleeing");
+}
+
+void Test_DialogueVariety_QuestionFlag_And_GenericMerchant()
+{
+	std::wcout << L"Running Test_DialogueVariety_QuestionFlag_And_GenericMerchant..." << std::endl;
+
+	// 1. Exhaustive 120-slot matrix: 5 classes x 8 intents x 3 sentiments
+	const ENPCCharacterClass AllClasses[5] = {
+		ENPCCharacterClass::Civilian,
+		ENPCCharacterClass::Merchant,
+		ENPCCharacterClass::Guard,
+		ENPCCharacterClass::Bandit,
+		ENPCCharacterClass::Boss
+	};
+	const ENPCIntent AllIntents[8] = {
+		ENPCIntent::Farewell,
+		ENPCIntent::Gratitude,
+		ENPCIntent::Greeting,
+		ENPCIntent::Lore,
+		ENPCIntent::Other,
+		ENPCIntent::Quest,
+		ENPCIntent::Threat,
+		ENPCIntent::Trade
+	};
+	const ENPCSentiment AllSents[3] = {
+		ENPCSentiment::Aggressive,
+		ENPCSentiment::Friendly,
+		ENPCSentiment::Neutral
+	};
+
+	int32 VerifiedMatrixSlots = 0;
+	for (ENPCCharacterClass Cls : AllClasses)
+	{
+		for (ENPCIntent Intent : AllIntents)
+		{
+			for (ENPCSentiment Sent : AllSents)
+			{
+				UNPCDialogueComponent Dlg;
+				Dlg.CharacterClass = Cls;
+				Dlg.MinSecondsBetweenLines = 0.0f;
+
+				FNPCPlan P;
+				P.DetectedIntent = Intent;
+				P.DetectedSentiment = Sent;
+				P.SourceUtterance = TEXT("тест");
+				FNPCDecisionStep S;
+				S.Action = (Intent == ENPCIntent::Threat)
+					? ((Cls == ENPCCharacterClass::Civilian || Cls == ENPCCharacterClass::Merchant)
+						? ENPCActionType::FLEE
+						: ENPCActionType::READY_WEAPON)
+					: ENPCActionType::TALK_GESTURE;
+				P.Steps.Add(S);
+
+				ENPCSpeechEvent Evt = ENPCSpeechEvent::Idle_Bark;
+				const bool bMapped = UNPCDialogueComponent::MapPlanToSpeechEvent(P, false, Evt);
+				if (!bMapped)
+				{
+					TEST_ASSERT(false, L"Matrix slot failed to map to ENPCSpeechEvent");
+					continue;
+				}
+
+				FString Lines[4];
+				bool bAllSpoken = true;
+				for (int32 CallIdx = 0; CallIdx < 4; ++CallIdx)
+				{
+					Dlg.AdvanceClock(5.0f);
+					if (!Dlg.Say(Evt, Sent))
+					{
+						bAllSpoken = false;
+						break;
+					}
+					Lines[CallIdx] = Dlg.CurrentLine.Text.ToString();
+				}
+
+				const bool bThreeUnique = bAllSpoken
+					&& !Lines[0].IsEmpty() && !Lines[1].IsEmpty() && !Lines[2].IsEmpty()
+					&& (Lines[0] != Lines[1]) && (Lines[0] != Lines[2]) && (Lines[1] != Lines[2]);
+				const bool bNoBackToBack = bAllSpoken && (Lines[3] != Lines[2]);
+
+				if (bThreeUnique && bNoBackToBack)
+				{
+					VerifiedMatrixSlots++;
+				}
+				else
+				{
+					TEST_ASSERT(false, L"Matrix slot must produce 3 unique lines + no back-to-back repeat");
+				}
+			}
+		}
+	}
+	TEST_ASSERT(VerifiedMatrixSlots == 120, L"All 120 (5 classes x 8 intents x 3 sentiments) slots have 3+ unique lines and no back-to-back repeats");
+
+	// 2. Special events also have >= 3 unique lines across all 5 classes
+	const ENPCSpeechEvent SpecialEvents[8] = {
+		ENPCSpeechEvent::Attention_Call,
+		ENPCSpeechEvent::Self_Introduction,
+		ENPCSpeechEvent::Come_Closer,
+		ENPCSpeechEvent::Incomprehension,
+		ENPCSpeechEvent::Flee_Start,
+		ENPCSpeechEvent::Flee_Refuse_Stop,
+		ENPCSpeechEvent::Call_Backup,
+		ENPCSpeechEvent::Question_Acknowledge
+	};
+	int32 VerifiedSpecialSlots = 0;
+	for (ENPCCharacterClass Cls : AllClasses)
+	{
+		for (ENPCSpeechEvent Evt : SpecialEvents)
+		{
+			UNPCDialogueComponent Dlg;
+			Dlg.CharacterClass = Cls;
+			Dlg.MinSecondsBetweenLines = 0.0f;
+			FString L[3];
+			bool bOk = true;
+			for (int32 k = 0; k < 3; ++k)
+			{
+				Dlg.AdvanceClock(5.0f);
+				if (!Dlg.Say(Evt, ENPCSentiment::Neutral)) { bOk = false; break; }
+				L[k] = Dlg.CurrentLine.Text.ToString();
+			}
+			if (bOk && (L[0] != L[1]) && (L[0] != L[2]) && (L[1] != L[2]))
+			{
+				VerifiedSpecialSlots++;
+			}
+		}
+	}
+	TEST_ASSERT(VerifiedSpecialSlots == 40, L"All 40 special event slots (5 classes x 8 events) have 3 unique lines");
+
+	// 3. Closed-question flag (bExpectsShortAnswer) vs open question guard ("Чем могу помочь?")
+	UNPCDialogueData QuestionTestData;
+	{
+		FNPCDialogueSet ClosedSet;
+		ClosedSet.Event = ENPCSpeechEvent::Greeting_First;
+		FNPCDialogueLine QClosed;
+		QClosed.Text = FText::FromString(TEXT("Ты не из здешних мест?"));
+		QClosed.bExpectsShortAnswer = true;
+		ClosedSet.Lines.Add(QClosed);
+		QuestionTestData.Sets.Add(ClosedSet);
+
+		FNPCDialogueSet OpenSet;
+		OpenSet.Event = ENPCSpeechEvent::Greeting_Repeat;
+		FNPCDialogueLine QOpen;
+		QOpen.Text = FText::FromString(TEXT("Чем могу помочь?"));
+		QOpen.bExpectsShortAnswer = false;
+		OpenSet.Lines.Add(QOpen);
+		QuestionTestData.Sets.Add(OpenSet);
+	}
+
+	UNPCDialogueComponent QDlg;
+	QDlg.CharacterClass = ENPCCharacterClass::Civilian;
+	QDlg.DialogueData = &QuestionTestData;
+	QDlg.MinSecondsBetweenLines = 0.0f;
+
+	// 3a. Closed question activates 10s awaiting window -> short "Нет." triggers Question_Acknowledge ("Понятно." / "Ясно.")
+	TEST_ASSERT(QDlg.Say(ENPCSpeechEvent::Greeting_First, ENPCSentiment::Neutral), L"Spoke closed question");
+	TEST_ASSERT(QDlg.bAwaitingShortAnswer == true, L"bExpectsShortAnswer=true activates bAwaitingShortAnswer");
+	QDlg.AdvanceClock(2.0f);
+	ENPCSpeechEvent LastSpokenEvt = ENPCSpeechEvent::Idle_Bark;
+	QDlg.OnLineSpoken.AddLambda([&](const FNPCDialogueLine&, ENPCSpeechEvent E) { LastSpokenEvt = E; });
+	TEST_ASSERT(QDlg.TryHandlePendingShortAnswer(TEXT("Нет."), ENPCIntent::Other, ENPCSentiment::Neutral, false) == true,
+		L"Short answer 'Нет.' after closed question triggers Question_Acknowledge");
+	TEST_ASSERT(LastSpokenEvt == ENPCSpeechEvent::Question_Acknowledge, L"Emitted Question_Acknowledge event");
+	TEST_ASSERT(QDlg.bAwaitingShortAnswer == false, L"Awaiting flag cleared after acknowledgment");
+
+	// 3b. Soft Tier-2 DROP answer ("Проездом.") while awaiting short answer -> also triggers Question_Acknowledge!
+	QDlg.AdvanceClock(3.0f);
+	QDlg.Say(ENPCSpeechEvent::Greeting_First, ENPCSentiment::Neutral);
+	TEST_ASSERT(QDlg.bAwaitingShortAnswer == true, L"Re-armed bAwaitingShortAnswer");
+	QDlg.AdvanceClock(2.0f);
+	LastSpokenEvt = ENPCSpeechEvent::Idle_Bark;
+	TEST_ASSERT(QDlg.TryHandlePendingShortAnswer(TEXT("Проездом."), ENPCIntent::Other, ENPCSentiment::Neutral, true) == true,
+		L"Valid Russian Tier-2 DROP 'Проездом.' acknowledged during open closed-question window");
+	TEST_ASSERT(LastSpokenEvt == ENPCSpeechEvent::Question_Acknowledge, L"Soft DROP reply emitted Question_Acknowledge");
+
+	// 3c. Explicit intents (Trade / Threat) MUST NOT be swallowed by Question_Acknowledge!
+	QDlg.AdvanceClock(3.0f);
+	QDlg.Say(ENPCSpeechEvent::Greeting_First, ENPCSentiment::Neutral);
+	TEST_ASSERT(QDlg.TryHandlePendingShortAnswer(TEXT("Покажи товары!"), ENPCIntent::Trade, ENPCSentiment::Neutral, false) == false,
+		L"Trade request is NOT swallowed by Question_Acknowledge");
+	TEST_ASSERT(QDlg.bAwaitingShortAnswer == false, L"Explicit Trade intent clears bAwaitingShortAnswer");
+
+	QDlg.AdvanceClock(3.0f);
+	QDlg.Say(ENPCSpeechEvent::Greeting_First, ENPCSentiment::Neutral);
+	TEST_ASSERT(QDlg.TryHandlePendingShortAnswer(TEXT("Я тебя убью!"), ENPCIntent::Threat, ENPCSentiment::Aggressive, false) == false,
+		L"Threat is NEVER swallowed by Question_Acknowledge");
+
+	// 3d. Open question ("Чем могу помочь?", bExpectsShortAnswer=false) MUST NOT set bAwaitingShortAnswer!
+	QDlg.AdvanceClock(3.0f);
+	TEST_ASSERT(QDlg.Say(ENPCSpeechEvent::Greeting_Repeat, ENPCSentiment::Neutral), L"Spoke open question");
+	TEST_ASSERT(QDlg.bAwaitingShortAnswer == false, L"Open question 'Чем могу помочь?' does NOT set bAwaitingShortAnswer");
+
+	// 3e. Window expires after 10s of silence
+	QDlg.AdvanceClock(3.0f);
+	QDlg.Say(ENPCSpeechEvent::Greeting_First, ENPCSentiment::Neutral);
+	QDlg.AdvanceClock(10.5f);
+	TEST_ASSERT(QDlg.bAwaitingShortAnswer == false, L"Short answer window expires after 10s");
+
+	// 4. Generic Merchant check: ZERO mentions of specific wares (клинк, желез, зель, припас, меч, брон)
+	const FNPCIdentityProfile MerchId = UNPCDialogueComponent::GetDefaultIdentityForClass(ENPCCharacterClass::Merchant);
+	const FString MerchOccLower = NIRTypeHelpers::ToLowerUnicode(MerchId.Occupation.ToString());
+	TEST_ASSERT(!MerchOccLower.Contains(TEXT("клинк")) && !MerchOccLower.Contains(TEXT("зель")) && !MerchOccLower.Contains(TEXT("припас")),
+		L"Merchant default occupation mentions no specific goods");
+
+	bool bMerchantHasConcreteGoods = false;
+	static const TCHAR* ForbiddenGoods[] = {
+		TEXT("клинк"), TEXT("желез"), TEXT("зель"), TEXT("припас"), TEXT("меч"), TEXT("брон")
+	};
+	for (int32 EvtIdx = 0; EvtIdx <= static_cast<int32>(ENPCSpeechEvent::Question_Acknowledge); ++EvtIdx)
+	{
+		UNPCDialogueComponent MerchCheck;
+		MerchCheck.CharacterClass = ENPCCharacterClass::Merchant;
+		MerchCheck.MinSecondsBetweenLines = 0.0f;
+		for (ENPCSentiment Sent : AllSents)
+		{
+			for (int32 k = 0; k < 4; ++k)
+			{
+				MerchCheck.AdvanceClock(5.0f);
+				if (MerchCheck.Say(static_cast<ENPCSpeechEvent>(EvtIdx), Sent))
+				{
+					const FString LowerLine = NIRTypeHelpers::ToLowerUnicode(MerchCheck.CurrentLine.Text.ToString());
+					for (const TCHAR* BadWord : ForbiddenGoods)
+					{
+						if (LowerLine.Contains(BadWord))
+						{
+							bMerchantHasConcreteGoods = true;
+						}
+					}
+				}
+			}
+		}
+	}
+	TEST_ASSERT(!bMerchantHasConcreteGoods, L"Merchant has ZERO hardcoded mentions of concrete items across all dialogue events");
+}
+
+void Test_Phase5_SafeZone_And_WeaponReactions()
+{
+	std::wcout << L"Running Test_Phase5_SafeZone_And_WeaponReactions..." << std::endl;
+
+	// 1. UNPCWeaponComponent state machine (Player keys 1 & 2 + SafeZone nested counter)
+	UNPCWeaponComponent PlayerWeapon;
+	TEST_ASSERT(!PlayerWeapon.bHasWeapon && !PlayerWeapon.bWeaponDrawn, L"Starts unarmed and sheathed");
+	TEST_ASSERT(PlayerWeapon.DrawWeapon() == false, L"Cannot draw weapon when !bHasWeapon");
+	TEST_ASSERT(PlayerWeapon.ToggleWeapon() == false, L"ToggleWeapon returns false when !bHasWeapon");
+
+	int32 StateBroadcasts = 0;
+	PlayerWeapon.OnWeaponStateChanged.AddLambda([&](bool, bool) { StateBroadcasts++; });
+
+	PlayerWeapon.ToggleHasWeapon(); // Key 2 -> give sword
+	TEST_ASSERT(PlayerWeapon.bHasWeapon == true && PlayerWeapon.bWeaponDrawn == false, L"ToggleHasWeapon enables weapon (holstered)");
+	TEST_ASSERT(PlayerWeapon.ToggleWeapon() == true && PlayerWeapon.bWeaponDrawn == true, L"Key 1 draws weapon");
+	TEST_ASSERT(PlayerWeapon.ToggleWeapon() == true && PlayerWeapon.bWeaponDrawn == false, L"Key 1 again sheathes weapon");
+	PlayerWeapon.DrawWeapon();
+	PlayerWeapon.ToggleHasWeapon(); // Key 2 -> remove weapon while drawn
+	TEST_ASSERT(PlayerWeapon.bHasWeapon == false && PlayerWeapon.bWeaponDrawn == false, L"Removing weapon auto-clears bWeaponDrawn");
+	TEST_ASSERT(StateBroadcasts >= 4, L"OnWeaponStateChanged fired for transitions");
+
+	// Nested SafeZone on weapon component
+	PlayerWeapon.EnterSafeZone();
+	PlayerWeapon.EnterSafeZone();
+	TEST_ASSERT(PlayerWeapon.bInSafeZone == true && PlayerWeapon.SafeZoneOverlapCount == 2, L"Nested SafeZone enter on WeaponComponent");
+	PlayerWeapon.ExitSafeZone();
+	TEST_ASSERT(PlayerWeapon.bInSafeZone == true, L"Still in SafeZone with count=1");
+	PlayerWeapon.ExitSafeZone();
+	TEST_ASSERT(PlayerWeapon.bInSafeZone == false, L"Exited SafeZone with count=0");
+
+	// 2. Per-class reactions to Player drawing a sword within 6m (inside vs outside SafeZone)
+	// 2a. Civilian outside SafeZone -> Alert + OnPlayerWeaponDrawnNear(false), does NOT draw weapon
+	UNPCDecisionComponent Civ;
+	Civ.ApplyDefaultClassPreset(ENPCCharacterClass::Civilian);
+	bool bCivReacted = false;
+	bool bCivWasSafe = true;
+	Civ.OnPlayerWeaponDrawnNear.AddLambda([&](bool bSafe) { bCivReacted = true; bCivWasSafe = bSafe; });
+	Civ.SyncWorldState(4.0f, false); // unarmed initially
+	TEST_ASSERT(!bCivReacted, L"No weapon reaction while player is unarmed");
+	Civ.SyncWorldState(4.0f, true); // player draws sword at 4m (< 6m)!
+	TEST_ASSERT(bCivReacted && !bCivWasSafe, L"Civilian reacts to player drawing sword outside SafeZone");
+	TEST_ASSERT(Civ.EmotionalState == ENPCEmotionalState::Alert && !Civ.bWeaponDrawn, L"Civilian enters Alert (remains unarmed)");
+
+	// Cooldown blocks immediate re-trigger on rapid sheath/draw
+	bCivReacted = false;
+	Civ.SyncWorldState(4.0f, false);
+	Civ.SyncWorldState(4.0f, true);
+	TEST_ASSERT(!bCivReacted, L"5s cooldown prevents weapon reaction spam");
+	Civ.UpdateEmotionalDecay(5.5f);
+	Civ.SyncWorldState(4.0f, false);
+	Civ.SyncWorldState(4.0f, true);
+	TEST_ASSERT(bCivReacted, L"Weapon reaction fires again after 5s cooldown expires");
+
+	// 2b. Bandit outside SafeZone -> Alert AND draws his own sword immediately!
+	UNPCDecisionComponent Bandit;
+	Bandit.ApplyDefaultClassPreset(ENPCCharacterClass::Bandit);
+	bool bBanditDrewOwnSword = false;
+	Bandit.OnWeaponDrawRequested.AddLambda([&](bool bDraw) { bBanditDrewOwnSword = bDraw; });
+	Bandit.SyncWorldState(3.5f, false);
+	Bandit.SyncWorldState(3.5f, true);
+	TEST_ASSERT(Bandit.bWeaponDrawn == true && bBanditDrewOwnSword == true,
+		L"Bandit outside SafeZone draws his own sword when player draws weapon nearby");
+
+	// 2c. Guard INSIDE SafeZone -> warns with SafeZone_Reminder (bSafe=true), does NOT draw lethal attack
+	UNPCDecisionComponent GuardSafe;
+	GuardSafe.ApplyDefaultClassPreset(ENPCCharacterClass::Guard);
+	GuardSafe.EnterSafeZone();
+	bool bGuardSafeNotified = false;
+	GuardSafe.OnPlayerWeaponDrawnNear.AddLambda([&](bool bSafe) { bGuardSafeNotified = bSafe; });
+	GuardSafe.SyncWorldState(3.0f, false);
+	GuardSafe.SyncWorldState(3.0f, true);
+	TEST_ASSERT(bGuardSafeNotified == true, L"Guard inside SafeZone fires OnPlayerWeaponDrawnNear(true)");
+	TEST_ASSERT(GuardSafe.bWeaponDrawn == false, L"Guard inside SafeZone warns verbally first without drawing sword");
+
+	// 2d. Player draws sword FAR away (> 6m, e.g. 9m) -> ignored!
+	UNPCDecisionComponent MerchFar;
+	MerchFar.ApplyDefaultClassPreset(ENPCCharacterClass::Merchant);
+	bool bMerchFarReacted = false;
+	MerchFar.OnPlayerWeaponDrawnNear.AddLambda([&](bool) { bMerchFarReacted = true; });
+	MerchFar.SyncWorldState(9.0f, false);
+	MerchFar.SyncWorldState(9.0f, true);
+	TEST_ASSERT(!bMerchFarReacted, L"NPC at 9m (> 6m) ignores player drawing sword");
+
+	// 3. Distinct 3-line banks for SafeZone_Reminder vs Player_Weapon_Drawn across all 5 classes
+	const ENPCCharacterClass AllClasses[5] = {
+		ENPCCharacterClass::Civilian,
+		ENPCCharacterClass::Merchant,
+		ENPCCharacterClass::Guard,
+		ENPCCharacterClass::Bandit,
+		ENPCCharacterClass::Boss
+	};
+	int32 DistinctWeaponBanks = 0;
+	for (ENPCCharacterClass Cls : AllClasses)
+	{
+		UNPCDialogueComponent Dlg;
+		Dlg.CharacterClass = Cls;
+		Dlg.MinSecondsBetweenLines = 0.0f;
+
+		FString SafeLines[3];
+		FString WildLines[3];
+		for (int32 k = 0; k < 3; ++k)
+		{
+			Dlg.AdvanceClock(5.0f);
+			Dlg.Say(ENPCSpeechEvent::SafeZone_Reminder, ENPCSentiment::Aggressive);
+			SafeLines[k] = Dlg.CurrentLine.Text.ToString();
+
+			Dlg.AdvanceClock(5.0f);
+			Dlg.Say(ENPCSpeechEvent::Player_Weapon_Drawn, ENPCSentiment::Aggressive);
+			WildLines[k] = Dlg.CurrentLine.Text.ToString();
+		}
+		const bool bSafeUnique = (SafeLines[0] != SafeLines[1]) && (SafeLines[0] != SafeLines[2]) && (SafeLines[1] != SafeLines[2]);
+		const bool bWildUnique = (WildLines[0] != WildLines[1]) && (WildLines[0] != WildLines[2]) && (WildLines[1] != WildLines[2]);
+		// Ensure SafeZone_Reminder and Player_Weapon_Drawn banks are distinct sets
+		bool bOverlap = false;
+		for (int32 a = 0; a < 3; ++a)
+			for (int32 b = 0; b < 3; ++b)
+				if (SafeLines[a] == WildLines[b]) bOverlap = true;
+
+		if (bSafeUnique && bWildUnique && !bOverlap)
+		{
+			DistinctWeaponBanks++;
+		}
+	}
+	TEST_ASSERT(DistinctWeaponBanks == 5,
+		L"All 5 classes have distinct 3-line banks for SafeZone_Reminder vs Player_Weapon_Drawn");
+}
+
+void Test_Phase6_Animations_Montages_And_AnimInstance()
+{
+	std::wcout << L"Running Test_Phase6_Animations_Montages_And_AnimInstance..." << std::endl;
+
+	// 1. UNPCAnimationSetData lookup & override priority in UNPCActionExecutorComponent
+	UAnimMontage AM_Talk; AM_Talk.DebugName = L"AM_Talk";
+	UAnimMontage AM_AttackDefault; AM_AttackDefault.DebugName = L"AM_AttackDefault";
+	UAnimMontage AM_AttackBandit; AM_AttackBandit.DebugName = L"AM_AttackBandit";
+	UAnimMontage AM_Cower; AM_Cower.DebugName = L"AM_Cower";
+
+	UNPCAnimationSetData AnimSet;
+	{
+		FNPCActionMontageEntry E1; E1.Montage = &AM_Talk; E1.PlayRate = 1.15f;
+		AnimSet.ActionMontages.Add(ENPCActionType::TALK_GESTURE, E1);
+
+		FNPCActionMontageEntry E2; E2.Montage = &AM_AttackDefault; E2.PlayRate = 5.0f; // clamped to 3.0f
+		AnimSet.ActionMontages.Add(ENPCActionType::ATTACK_PRIMARY, E2);
+
+		FNPCActionMontageEntry E3; E3.Montage = &AM_Cower; E3.PlayRate = 1.0f;
+		AnimSet.ActionMontages.Add(ENPCActionType::SURRENDER_COWER, E3);
+	}
+
+	float PlayRate = 0.0f;
+	TEST_ASSERT(AnimSet.FindMontage(ENPCActionType::TALK_GESTURE, PlayRate) == &AM_Talk && FMath::Abs(PlayRate - 1.15f) < 0.01f,
+		L"AnimationSet finds AM_Talk with PlayRate 1.15");
+	TEST_ASSERT(AnimSet.FindMontage(ENPCActionType::ATTACK_PRIMARY, PlayRate) == &AM_AttackDefault && FMath::Abs(PlayRate - 3.0f) < 0.01f,
+		L"AnimationSet clamps PlayRate to 3.0");
+	TEST_ASSERT(AnimSet.FindMontage(ENPCActionType::IDLE, PlayRate) == nullptr,
+		L"Unassigned action returns nullptr");
+
+	UNPCActionExecutorComponent Exec;
+	Exec.AnimationSet = &AnimSet;
+	Exec.ActionMontageOverrides.Add(ENPCActionType::ATTACK_PRIMARY, &AM_AttackBandit);
+
+	TEST_ASSERT(Exec.ResolveMontageForAction(ENPCActionType::ATTACK_PRIMARY, PlayRate) == &AM_AttackBandit,
+		L"ActionMontageOverrides takes priority over AnimationSet");
+	TEST_ASSERT(Exec.ResolveMontageForAction(ENPCActionType::TALK_GESTURE, PlayRate) == &AM_Talk,
+		L"Falls back cleanly to AnimationSet when no override exists");
+
+	// 2. Auto montage playback & clean interruption on FLEE / IDLE / APPROACH
+	Exec.ExecuteAction(ENPCActionType::TALK_GESTURE);
+	TEST_ASSERT(Exec.ActivePlayingMontage == &AM_Talk, L"TALK_GESTURE auto-plays AM_Talk");
+
+	Exec.ExecuteAction(ENPCActionType::SURRENDER_COWER);
+	TEST_ASSERT(Exec.ActivePlayingMontage == &AM_Cower, L"SURRENDER_COWER switches active montage to AM_Cower");
+
+	Exec.ExecuteAction(ENPCActionType::FLEE);
+	TEST_ASSERT(Exec.ActivePlayingMontage == nullptr && Exec.bIsFleeing == true,
+		L"FLEE stops lingering AM_Cower montage so NPC sprints cleanly");
+
+	// Non-panic IDLE also clears active montage
+	Exec.bIsFleeing = false;
+	Exec.ExecuteAction(ENPCActionType::TALK_GESTURE);
+	TEST_ASSERT(Exec.ActivePlayingMontage == &AM_Talk, L"Re-played AM_Talk");
+	Exec.ExecuteAction(ENPCActionType::IDLE);
+	TEST_ASSERT(Exec.ActivePlayingMontage == nullptr, L"IDLE stops active gesture montage");
+
+	Exec.ExecuteAction(ENPCActionType::TALK_GESTURE);
+	Exec.ExecuteAction(ENPCActionType::APPROACH);
+	TEST_ASSERT(Exec.ActivePlayingMontage == nullptr, L"APPROACH without dedicated montage stops stationary talk gesture");
+
+	// 3. UNPCAnimInstance Head LookAt math (clamping + rear rejection + range gate)
+	FRotator LookRot;
+	const FVector NPCEye(0.0f, 0.0f, 160.0f);
+	const FVector NPCFwd(1.0f, 0.0f, 0.0f);
+
+	// Straight ahead at 3m -> Yaw ~0, Pitch ~0
+	TEST_ASSERT(UNPCAnimInstance::ComputeClampedHeadLookAt(
+		NPCEye, NPCFwd, FVector(300.0f, 0.0f, 160.0f), 8.0f, 55.0f, 25.0f, LookRot) == true,
+		L"Head LookAt succeeds for player 3m straight ahead");
+	TEST_ASSERT(FMath::Abs(LookRot.Yaw) < 1.0f && FMath::Abs(LookRot.Pitch) < 1.0f,
+		L"Straight-ahead Head LookAt produces near-zero Yaw & Pitch");
+
+	// 30 deg to the right (+Y) and slightly higher (+50 cm) -> Yaw ~30, Pitch > 0
+	TEST_ASSERT(UNPCAnimInstance::ComputeClampedHeadLookAt(
+		NPCEye, NPCFwd, FVector(260.0f, 150.0f, 210.0f), 8.0f, 55.0f, 25.0f, LookRot) == true,
+		L"Head LookAt succeeds at 30 deg right");
+	TEST_ASSERT(LookRot.Yaw > 25.0f && LookRot.Yaw < 35.0f && LookRot.Pitch > 5.0f,
+		L"Head LookAt computes signed Yaw (~30 deg) and positive Pitch");
+
+	// Extreme 80 deg left (-Y) -> clamped to -55 deg
+	TEST_ASSERT(UNPCAnimInstance::ComputeClampedHeadLookAt(
+		NPCEye, NPCFwd, FVector(52.0f, -295.0f, 160.0f), 8.0f, 55.0f, 25.0f, LookRot) == true,
+		L"Head LookAt at 80 deg left is still inside front arc");
+	TEST_ASSERT(FMath::Abs(LookRot.Yaw - (-55.0f)) < 0.5f,
+		L"Extreme 80 deg left Yaw is safely clamped to -55 deg");
+
+	// Directly behind NPC (-X) -> rejected (zero rotation, no owl-neck!)
+	TEST_ASSERT(UNPCAnimInstance::ComputeClampedHeadLookAt(
+		NPCEye, NPCFwd, FVector(-300.0f, 0.0f, 160.0f), 8.0f, 55.0f, 25.0f, LookRot) == false,
+		L"Head LookAt rejects target directly behind NPC");
+	TEST_ASSERT(FMath::Abs(LookRot.Yaw) < 0.01f && FMath::Abs(LookRot.Pitch) < 0.01f,
+		L"Rejected rear target resets LookRot to zero");
+
+	// Too far (12m > 8m) -> rejected
+	TEST_ASSERT(UNPCAnimInstance::ComputeClampedHeadLookAt(
+		NPCEye, NPCFwd, FVector(1200.0f, 0.0f, 160.0f), 8.0f, 55.0f, 25.0f, LookRot) == false,
+		L"Head LookAt rejects target beyond MaxDistanceMeters (12m > 8m)");
+
+	// 4. UNPCAnimInstance::SyncStateFromComponents mirrors live Decision / Executor / Weapon state
+	UNPCDecisionComponent GuardDec;
+	GuardDec.ApplyDefaultClassPreset(ENPCCharacterClass::Guard);
+	GuardDec.SyncWorldState(2.5f, false);
+	GuardDec.RequestDecisionFromSpeech(TEXT("Убью тебя!"), ENPCIntent::Threat, ENPCSentiment::Aggressive, 0.96f, 0.85f);
+
+	UNPCWeaponComponent GuardWeapon;
+	GuardWeapon.SetHasWeapon(true);
+	GuardWeapon.DrawWeapon();
+
+	UNPCActionExecutorComponent GuardExec;
+	GuardExec.ExecuteAction(ENPCActionType::READY_WEAPON);
+
+	UNPCAnimInstance AnimInst;
+	AnimInst.SyncStateFromComponents(&GuardDec, &GuardExec, &GuardWeapon);
+	TEST_ASSERT(AnimInst.bIsHostile == true && AnimInst.bIsPanicked == false, L"AnimInstance syncs Hostile emotional state");
+	TEST_ASSERT(AnimInst.bWeaponDrawn == true, L"AnimInstance syncs bWeaponDrawn=true");
+	TEST_ASSERT(AnimInst.ActiveAction == ENPCActionType::READY_WEAPON && AnimInst.bIsFleeing == false,
+		L"AnimInstance syncs ActiveAction and bIsFleeing");
+}
+
 int main()
 {
 	std::wcout << L"============================================================" << std::endl;
@@ -1123,6 +1686,10 @@ int main()
 	Test_VoiceRouter_DistanceAndCone_Phase4();
 	Test_SafeZone_Weapon_Flee_And_EmotionLock_Phases5to7();
 	Test_CyrillicUnicode_And_PanicDropProtection();
+	Test_AttentionCall_And_NPCIdentity();
+	Test_DialogueVariety_QuestionFlag_And_GenericMerchant();
+	Test_Phase5_SafeZone_And_WeaponReactions();
+	Test_Phase6_Animations_Montages_And_AnimInstance();
 
 	std::wcout << L"============================================================" << std::endl;
 	std::wcout << L"TEST RESULTS: " << g_PassedTests << L" PASSED, " << g_FailedTests << L" FAILED" << std::endl;

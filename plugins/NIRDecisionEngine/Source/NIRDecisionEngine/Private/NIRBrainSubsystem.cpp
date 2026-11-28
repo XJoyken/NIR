@@ -473,6 +473,28 @@ namespace NIRNativeONNX
 			}
 		}
 
+		// 3b. Peaceful topic rescue for "Кто ты?" / "Как тебя зовут?" and short call-outs ("Алло!", "Эй!")
+		// Never overrides direct violence words or high-confidence aggressive threats!
+		if (!bSentimentOverridden &&
+			DetectedIntent != ENPCIntent::Threat &&
+			!UNPCDecisionComponent::HasDirectViolenceWords(UtteranceText))
+		{
+			if (NIRTypeHelpers::IsIdentityQuestionUtterance(UtteranceText))
+			{
+				DetectedIntent = ENPCIntent::Lore;
+				DetectedSent = ENPCSentiment::Neutral;
+				IntentProb = FMath::Max(IntentProb, 0.88f);
+				Margin = FMath::Max(Margin, 0.70f);
+			}
+			else if (NIRTypeHelpers::IsAttentionCallUtterance(UtteranceText))
+			{
+				DetectedIntent = ENPCIntent::Greeting;
+				DetectedSent = ENPCSentiment::Neutral;
+				IntentProb = FMath::Max(IntentProb, 0.88f);
+				Margin = FMath::Max(Margin, 0.70f);
+			}
+		}
+
 		if (!bSentimentOverridden && (IntentProb < DropConfThreshold || Margin < DropMarginThreshold))
 		{
 			OutPlan.bIsDrop = true;
@@ -705,6 +727,24 @@ void UNIRBrainSubsystem::ClassifySpeechLocalHeuristic(
 			OutMargin = 0.62f;
 			return;
 		}
+	}
+
+	if (NIRTypeHelpers::IsIdentityQuestionUtterance(UtteranceText))
+	{
+		OutIntent = ENPCIntent::Lore;
+		OutSentiment = ENPCSentiment::Neutral;
+		OutConfidence = 0.90f;
+		OutMargin = 0.74f;
+		return;
+	}
+
+	if (NIRTypeHelpers::IsAttentionCallUtterance(UtteranceText))
+	{
+		OutIntent = ENPCIntent::Greeting;
+		OutSentiment = ENPCSentiment::Neutral;
+		OutConfidence = 0.90f;
+		OutMargin = 0.74f;
+		return;
 	}
 
 	static const TCHAR* TradeKeywords[] = {

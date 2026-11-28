@@ -63,6 +63,10 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue")
 	FLinearColor NameplateColor = FLinearColor(0.95f, 0.85f, 0.35f, 1.0f);
 
+	/** Editable NPC identity profile used for "Кто ты?" / "Как тебя зовут?" ({Name}, {Role}, {Job}, {Bio}) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue|Identity")
+	FNPCIdentityProfile Identity;
+
 	/** Minimum seconds between low/equal-priority spoken lines (anti-spam) */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue", meta = (ClampMin = "0.0", ClampMax = "10.0"))
 	float MinSecondsBetweenLines = 1.0f;
@@ -70,6 +74,10 @@ public:
 	/** Number of recent lines per event to avoid repeating back-to-back */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue", meta = (ClampMin = "0", ClampMax = "10"))
 	int32 NoRepeatHistory = 3;
+
+	/** Seconds after a closed NPC question (bExpectsShortAnswer = true) during which a short player reply triggers Question_Acknowledge ("Понятно." / "Ясно.") */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue", meta = (ClampMin = "0.0", ClampMax = "30.0"))
+	float ShortAnswerWindowSeconds = 10.0f;
 
 	// ---- Live State ----
 
@@ -80,6 +88,10 @@ public:
 	/** True while a speech bubble should be visible */
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Dialogue")
 	bool bIsSpeaking = false;
+
+	/** True when the last spoken line had bExpectsShortAnswer = true and the short-answer window is still active */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Dialogue")
+	bool bAwaitingShortAnswer = false;
 
 	// ---- Delegates ----
 
@@ -116,6 +128,27 @@ public:
 	/** Selects a line for the given event without speaking (for preview/testing) */
 	UFUNCTION(BlueprintCallable, Category = "NIR|Dialogue")
 	bool PickLine(ENPCSpeechEvent Event, FNPCDialogueLine& OutLine, ENPCSentiment ToneContext = ENPCSentiment::Neutral);
+
+	/** Substitutes {Name}, {Role}, {Job}, and {Bio} placeholders using Identity (falling back to class defaults) */
+	UFUNCTION(BlueprintPure, Category = "NIR|Dialogue")
+	FString FormatIdentityTokens(const FString& TemplateText) const;
+
+	/** Returns default medieval Russian identity profile for a character class */
+	UFUNCTION(BlueprintPure, Category = "NIR|Dialogue")
+	static FNPCIdentityProfile GetDefaultIdentityForClass(ENPCCharacterClass InClass);
+
+	/**
+	 * Checks whether the NPC is currently awaiting a short answer to its last closed question (bExpectsShortAnswer).
+	 * If the incoming utterance is a short non-aggressive reply (Other or valid Tier-2 DROP), speaks Question_Acknowledge ("Понятно." / "Ясно.") and returns true.
+	 * Always consumes/clears the awaiting flag on any player utterance so explicit intents (Threat, Trade, etc.) work normally.
+	 */
+	UFUNCTION(BlueprintCallable, Category = "NIR|Dialogue")
+	bool TryHandlePendingShortAnswer(
+		const FString& Utterance,
+		ENPCIntent Intent,
+		ENPCSentiment Sentiment,
+		bool bIsDrop = false
+	);
 
 	/** Returns default accent color for a character class */
 	UFUNCTION(BlueprintPure, Category = "NIR|Dialogue")
@@ -157,12 +190,16 @@ private:
 	UFUNCTION()
 	void HandleAskPlayerCloser(const FString& Utterance, float DistanceMeters);
 
+	UFUNCTION()
+	void HandlePlayerWeaponDrawnNear(bool bInSafeZone);
+
 	bool GetBuiltInLinesForClass(ENPCCharacterClass InClass, ENPCSpeechEvent Event, TArray<FNPCDialogueLine>& OutLines) const;
 	bool FindDataAssetSet(ENPCSpeechEvent Event, FNPCDialogueSet& OutSet) const;
 
 	float ElapsedClockSec = 0.0f;
 	float LastLineSpokenTimeSec = -100.0f;
 	float RemainingDisplaySec = 0.0f;
+	float AwaitingShortAnswerRemainingSec = 0.0f;
 	int32 ActiveLinePriority = 0;
 	bool bHasGreetedPlayer = false;
 	bool bLastPlanWasThreat = false;

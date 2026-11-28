@@ -333,6 +333,74 @@ namespace NIRTypeHelpers
 		return false;
 	}
 
+	/**
+	 * Detects short player call-outs ("Алло!", "Эй!", "Эй ты!", "Послушай!", "Hey!")
+	 * that should elicit a brief "Да? / Что? / Слушаю?" rather than a full greeting.
+	 */
+	inline bool IsAttentionCallUtterance(const FString& UtteranceText)
+	{
+		const FString Lower = ToLowerUnicode(UtteranceText).TrimStartAndEnd();
+		FString Clean;
+		for (int32 i = 0; i < Lower.Len(); ++i)
+		{
+			const TCHAR Ch = Lower[i];
+			if (Ch == TEXT('!') || Ch == TEXT('?') || Ch == TEXT('.') || Ch == TEXT(',') || Ch == 0x2026)
+			{
+				continue;
+			}
+			Clean += Ch;
+		}
+		Clean = Clean.TrimStartAndEnd();
+		if (Clean.IsEmpty() || Clean.Len() > 22)
+		{
+			return false;
+		}
+
+		static const TCHAR* CallOuts[] = {
+			TEXT("алло"), TEXT("ало"), TEXT("эй"), TEXT("эй ты"), TEXT("эй вы"),
+			TEXT("послушай"), TEXT("послушайте"), TEXT("слушай"), TEXT("слушайте"),
+			TEXT("слышь"), TEXT("слышишь"), TEXT("извини"), TEXT("извините"),
+			TEXT("прости"), TEXT("простите"), TEXT("погоди"), TEXT("эй послушай"),
+			TEXT("hey"), TEXT("hey you"), TEXT("hey there"), TEXT("excuse me"), TEXT("listen")
+		};
+		for (const TCHAR* Word : CallOuts)
+		{
+			if (Clean == FString(Word))
+			{
+				return true;
+			}
+		}
+		return false;
+	}
+
+	/**
+	 * Detects questions asking about the NPC's identity, name, role, or occupation
+	 * ("Кто ты?", "Как тебя зовут?", "Кем ты работаешь?", "Расскажи о себе").
+	 */
+	inline bool IsIdentityQuestionUtterance(const FString& UtteranceText)
+	{
+		const FString Lower = ToLowerUnicode(UtteranceText);
+		static const TCHAR* IdentityPhrases[] = {
+			TEXT("кто ты"), TEXT("ты кто"), TEXT("кто вы"), TEXT("вы кто"),
+			TEXT("как тебя зовут"), TEXT("как вас зовут"), TEXT("как твое имя"), TEXT("как твоё имя"),
+			TEXT("твое имя"), TEXT("твоё имя"), TEXT("представься"), TEXT("представьтесь"),
+			TEXT("чем ты занимаешься"), TEXT("чем занимаешься"), TEXT("чем вы занимаетесь"),
+			TEXT("кем ты работаешь"), TEXT("кем работаешь"), TEXT("какая у тебя работа"),
+			TEXT("расскажи о себе"), TEXT("расскажите о себе"), TEXT("откуда ты"), TEXT("откуда вы"),
+			TEXT("что ты тут делаешь"), TEXT("что ты здесь делаешь"), TEXT("кто ты такой"), TEXT("кто ты такая"),
+			TEXT("who are you"), TEXT("what is your name"), TEXT("what's your name"),
+			TEXT("what do you do"), TEXT("tell me about yourself"), TEXT("where are you from")
+		};
+		for (const TCHAR* Phrase : IdentityPhrases)
+		{
+			if (Lower.Contains(Phrase))
+			{
+				return true;
+			}
+		}
+		return false;
+	}
+
 	inline ENPCIntent ParseIntent(const FString& Str)
 	{
 		const FString L = Str.ToLower().TrimStartAndEnd();

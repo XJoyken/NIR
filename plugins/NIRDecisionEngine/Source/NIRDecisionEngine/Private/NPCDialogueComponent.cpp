@@ -6,14 +6,9 @@
 
 namespace
 {
-	static FNPCDialogueLine MakeLine(const TCHAR* InText, const TCHAR* Mood = TEXT("Neutral"), float Weight = 1.0f)
+	static inline int32 MakeHistoryKey(ENPCSpeechEvent Event, ENPCSentiment ToneContext)
 	{
-		FNPCDialogueLine L;
-		L.Text = FText::FromString(FString(InText));
-		L.MoodTag = FName(Mood);
-		L.Weight = Weight;
-		L.DisplaySeconds = 0.0f;
-		return L;
+		return static_cast<int32>(Event) * 4 + static_cast<int32>(ToneContext);
 	}
 }
 
@@ -30,7 +25,9 @@ UNPCDialogueComponent::UNPCDialogueComponent()
 	NameplateColor = GetDefaultClassColor(ENPCCharacterClass::Civilian);
 	MinSecondsBetweenLines = 1.0f;
 	NoRepeatHistory = 3;
+	ShortAnswerWindowSeconds = 10.0f;
 	bIsSpeaking = false;
+	bAwaitingShortAnswer = false;
 }
 
 void UNPCDialogueComponent::BeginPlay()
@@ -54,6 +51,7 @@ void UNPCDialogueComponent::BeginPlay()
 			DecisionComponent->OnSpeechDropped.AddDynamic(this, &UNPCDialogueComponent::HandleSpeechDropped);
 			DecisionComponent->OnPanicIgnoredSpeech.AddDynamic(this, &UNPCDialogueComponent::HandlePanicIgnoredSpeech);
 			DecisionComponent->OnAskPlayerCloser.AddDynamic(this, &UNPCDialogueComponent::HandleAskPlayerCloser);
+			DecisionComponent->OnPlayerWeaponDrawnNear.AddDynamic(this, &UNPCDialogueComponent::HandlePlayerWeaponDrawnNear);
 		}
 #endif
 	}
@@ -109,6 +107,16 @@ void UNPCDialogueComponent::AdvanceClock(float DeltaTime)
 			StopSpeaking();
 		}
 	}
+
+	if (bAwaitingShortAnswer)
+	{
+		AwaitingShortAnswerRemainingSec -= DeltaTime;
+		if (AwaitingShortAnswerRemainingSec <= 0.0f)
+		{
+			bAwaitingShortAnswer = false;
+			AwaitingShortAnswerRemainingSec = 0.0f;
+		}
+	}
 }
 
 void UNPCDialogueComponent::ApplyArchetype(UNPCArchetypeData* InArchetype)
@@ -132,6 +140,95 @@ void UNPCDialogueComponent::ApplyArchetype(UNPCArchetypeData* InArchetype)
 	{
 		DialogueData = InArchetype->DialogueData;
 	}
+	if (InArchetype->Identity.HasAnyData())
+	{
+		Identity = InArchetype->Identity;
+	}
+}
+
+FNPCIdentityProfile UNPCDialogueComponent::GetDefaultIdentityForClass(ENPCCharacterClass InClass)
+{
+	FNPCIdentityProfile Profile;
+	switch (InClass)
+	{
+	case ENPCCharacterClass::Guard:
+		Profile.FirstName = FText::FromString(TEXT("Лидия"));
+		Profile.RoleTitle = FText::FromString(TEXT("стражник городской стражи"));
+		Profile.Occupation = FText::FromString(TEXT("патрулирую площадь и слежу за порядком"));
+		break;
+
+	case ENPCCharacterClass::Merchant:
+		Profile.FirstName = FText::FromString(TEXT("Вальтер"));
+		Profile.RoleTitle = FText::FromString(TEXT("местный торговец"));
+		Profile.Occupation = FText::FromString(TEXT("держу лавку и торгую на площади"));
+		break;
+
+	case ENPCCharacterClass::Bandit:
+		Profile.FirstName = FText::FromString(TEXT("Шрам"));
+		Profile.RoleTitle = FText::FromString(TEXT("вольный разбойник"));
+		Profile.Occupation = FText::FromString(TEXT("беру своё на большой дороге"));
+		break;
+
+	case ENPCCharacterClass::Boss:
+		Profile.FirstName = FText::FromString(TEXT("Барон Вольф"));
+		Profile.RoleTitle = FText::FromString(TEXT("главарь здешних мест"));
+		Profile.Occupation = FText::FromString(TEXT("держу в руках весь этот район"));
+		break;
+
+	case ENPCCharacterClass::Civilian:
+	default:
+		Profile.FirstName = FText::FromString(TEXT("Томас"));
+		Profile.RoleTitle = FText::FromString(TEXT("обычный горожанин"));
+		Profile.Occupation = FText::FromString(TEXT("живу здесь у площади и занимаюсь хозяйством"));
+		break;
+	}
+	return Profile;
+}
+
+FString UNPCDialogueComponent::FormatIdentityTokens(const FString& TemplateText) const
+{
+	if (!TemplateText.Contains(TEXT("{")))
+	{
+		return TemplateText;
+	}
+
+	const FNPCIdentityProfile Defaults = GetDefaultIdentityForClass(CharacterClass);
+
+	FString NameVal = Identity.FirstName.ToString().TrimStartAndEnd();
+	if (NameVal.IsEmpty())
+	{
+		const FString DispStr = DisplayName.ToString().TrimStartAndEnd();
+		const FString GenericClassDisp = NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, Language);
+		if (!DispStr.IsEmpty() && DispStr != GenericClassDisp)
+		{
+			NameVal = DispStr;
+		}
+		else
+		{
+			NameVal = Defaults.FirstName.ToString();
+		}
+	}
+
+	FString RoleVal = Identity.RoleTitle.ToString().TrimStartAndEnd();
+	if (RoleVal.IsEmpty())
+	{
+		RoleVal = Defaults.RoleTitle.ToString();
+	}
+
+	FString JobVal = Identity.Occupation.ToString().TrimStartAndEnd();
+	if (JobVal.IsEmpty())
+	{
+		JobVal = Defaults.Occupation.ToString();
+	}
+
+	FString BioVal = Identity.ShortBio.ToString().TrimStartAndEnd();
+
+	FString Result = TemplateText;
+	Result = Result.Replace(TEXT("{Name}"), *NameVal);
+	Result = Result.Replace(TEXT("{Role}"), *RoleVal);
+	Result = Result.Replace(TEXT("{Job}"), *JobVal);
+	Result = Result.Replace(TEXT("{Bio}"), *BioVal);
+	return Result;
 }
 
 FLinearColor UNPCDialogueComponent::GetDefaultClassColor(ENPCCharacterClass InClass)
@@ -191,7 +288,6 @@ bool UNPCDialogueComponent::MapPlanToSpeechEvent(const FNPCPlan& Plan, bool bHas
 
 	if (Plan.DetectedIntent == ENPCIntent::Threat)
 	{
-		// Threat lines are driven by the actual reaction action (FLEE vs READY_WEAPON vs WARN)
 		for (const FNPCDecisionStep& Step : Plan.Steps)
 		{
 			if (Step.Action == ENPCActionType::FLEE)
@@ -220,6 +316,22 @@ bool UNPCDialogueComponent::MapPlanToSpeechEvent(const FNPCPlan& Plan, bool bHas
 		return true;
 	}
 
+	// Semantic sub-topic detection for peaceful utterances ("Кто ты?" -> Self_Introduction, "Алло!" -> Attention_Call)
+	if (Plan.DetectedSentiment != ENPCSentiment::Aggressive && !Plan.SourceUtterance.IsEmpty())
+	{
+		if (NIRTypeHelpers::IsIdentityQuestionUtterance(Plan.SourceUtterance))
+		{
+			OutEvent = ENPCSpeechEvent::Self_Introduction;
+			return true;
+		}
+		if ((Plan.DetectedIntent == ENPCIntent::Greeting || Plan.DetectedIntent == ENPCIntent::Other) &&
+			NIRTypeHelpers::IsAttentionCallUtterance(Plan.SourceUtterance))
+		{
+			OutEvent = ENPCSpeechEvent::Attention_Call;
+			return true;
+		}
+	}
+
 	switch (Plan.DetectedIntent)
 	{
 	case ENPCIntent::Greeting:
@@ -239,6 +351,9 @@ bool UNPCDialogueComponent::MapPlanToSpeechEvent(const FNPCPlan& Plan, bool bHas
 		return true;
 	case ENPCIntent::Lore:
 		OutEvent = ENPCSpeechEvent::Lore_Answer;
+		return true;
+	case ENPCIntent::Other:
+		OutEvent = ENPCSpeechEvent::General_Reply;
 		return true;
 	default:
 		return false;
@@ -290,319 +405,6 @@ bool UNPCDialogueComponent::FindDataAssetSet(ENPCSpeechEvent Event, FNPCDialogue
 	return false;
 }
 
-bool UNPCDialogueComponent::GetBuiltInLinesForClass(ENPCCharacterClass InClass, ENPCSpeechEvent Event, TArray<FNPCDialogueLine>& OutLines) const
-{
-	OutLines.Empty();
-
-	// Distinct medieval Russian speech banks per explicit ENPCCharacterClass
-	switch (InClass)
-	{
-	case ENPCCharacterClass::Guard:
-		switch (Event)
-		{
-		case ENPCSpeechEvent::Greeting_First:
-			OutLines.Add(MakeLine(TEXT("Здравия, путник. Соблюдай порядок в городе."), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Стой спокойно. Чем могу помочь, гражданин?"), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("День добрый. Держи клинок в ножнах."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Greeting_Repeat:
-			OutLines.Add(MakeLine(TEXT("Снова ты? Надеюсь, без неприятностей."), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("Я на посту. Говори коротко."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Farewell:
-			OutLines.Add(MakeLine(TEXT("Ступай с миром, путник."), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Держись подальше от беды."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Gratitude_Reply:
-			OutLines.Add(MakeLine(TEXT("Это мой долг. Не за что."), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Служба такая. Проходи."), TEXT("Friendly")));
-			return true;
-		case ENPCSpeechEvent::Trade_Open:
-			OutLines.Add(MakeLine(TEXT("Я стражник, а не лавочник. Иди к торговцу."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Quest_Offer:
-			OutLines.Add(MakeLine(TEXT("В окрестностях шалят разбойники. Руки нам пригодятся."), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("Если ищешь работу — доложи капитану у ворот."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Lore_Answer:
-			OutLines.Add(MakeLine(TEXT("Внутри стен тихо, но за мостом нынче неспокойно."), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("Говорят, бандиты сбили шайку у старой башни."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Warn:
-			OutLines.Add(MakeLine(TEXT("Последнее предупреждение! Угомонись!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Ещё шаг — и пойдёшь в темницу!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Threat_Reaction_Aggro:
-		case ENPCSpeechEvent::Weapon_Ready:
-			OutLines.Add(MakeLine(TEXT("Именем закона — к оружию!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Ты сам напросился, нарушитель!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Сталь обнажена! Сдавайся немедленно!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Call_Backup:
-			OutLines.Add(MakeLine(TEXT("Стража! Нарушитель порядка! Сюда!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Тревога! Подкрепление к площади!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Insult_Reply:
-			OutLines.Add(MakeLine(TEXT("Следи за языком, пока не оказался в колодках."), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::SafeZone_Reminder:
-		case ENPCSpeechEvent::Player_Weapon_Drawn:
-			OutLines.Add(MakeLine(TEXT("Убери меч! В безопасной зоне оружие запрещено!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Come_Closer:
-			OutLines.Add(MakeLine(TEXT("Подойди поближе, гражданин, не кричи через всю площадь."), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("Сделай пару шагов ближе — тогда поговорим."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Incomprehension:
-			OutLines.Add(MakeLine(TEXT("Говори внятно, гражданин, не трать моё время."), TEXT("Neutral")));
-			return true;
-		default:
-			break;
-		}
-		break;
-
-	case ENPCCharacterClass::Merchant:
-		switch (Event)
-		{
-		case ENPCSpeechEvent::Greeting_First:
-			OutLines.Add(MakeLine(TEXT("Добро пожаловать, путник! Лучший товар на площади!"), TEXT("Trade")));
-			OutLines.Add(MakeLine(TEXT("Рад видеть покупателя! Что ищешь?"), TEXT("Trade")));
-			OutLines.Add(MakeLine(TEXT("Заходи, не стесняйся — цены честные!"), TEXT("Friendly")));
-			return true;
-		case ENPCSpeechEvent::Greeting_Repeat:
-			OutLines.Add(MakeLine(TEXT("А, снова ты! Решил-таки прикупить что-нибудь?"), TEXT("Trade")));
-			OutLines.Add(MakeLine(TEXT("Мой прилавок всегда открыт для звонкой монеты."), TEXT("Trade")));
-			return true;
-		case ENPCSpeechEvent::Trade_Open:
-			OutLines.Add(MakeLine(TEXT("Взгляни: стальные клинки, зелья и припасы в дорогу!"), TEXT("Trade")));
-			OutLines.Add(MakeLine(TEXT("Отборный товар, сам проверял! Показывай золото."), TEXT("Trade")));
-			OutLines.Add(MakeLine(TEXT("Для хорошего гостя найдётся и скидка."), TEXT("Trade")));
-			return true;
-		case ENPCSpeechEvent::Farewell:
-			OutLines.Add(MakeLine(TEXT("Удачной дороги! Заглядывай ещё!"), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Береги кошелёк и возвращайся с добычей!"), TEXT("Trade")));
-			return true;
-		case ENPCSpeechEvent::Gratitude_Reply:
-			OutLines.Add(MakeLine(TEXT("Всегда пожалуйста! Хорошая сделка радует обоих."), TEXT("Friendly")));
-			return true;
-		case ENPCSpeechEvent::Quest_Offer:
-			OutLines.Add(MakeLine(TEXT("Мой обоз застрял на тракте — щедро заплачу за помощь!"), TEXT("Trade")));
-			return true;
-		case ENPCSpeechEvent::Lore_Answer:
-			OutLines.Add(MakeLine(TEXT("Караваны говорят, в горах снова неспокойно."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Flee_Start:
-		case ENPCSpeechEvent::Threat_Reaction_Fear:
-			OutLines.Add(MakeLine(TEXT("Не трогай меня! Бери что хочешь, только не бей!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Помогите! Грабитель на площади!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Flee_Refuse_Stop:
-			OutLines.Add(MakeLine(TEXT("Нет! Держись от меня подальше!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Я тебе не верю! Стража!!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Call_Backup:
-			OutLines.Add(MakeLine(TEXT("Стража! На помощь! Грабят!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Стражники! Сюда, скорее!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::SafeZone_Reminder:
-		case ENPCSpeechEvent::Player_Weapon_Drawn:
-			OutLines.Add(MakeLine(TEXT("Эй, убери меч! У меня здесь мирная лавка!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Calm_Down_Cautious:
-			OutLines.Add(MakeLine(TEXT("Фух… держи руки на виду, ладно?"), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Come_Closer:
-			OutLines.Add(MakeLine(TEXT("Подходи к прилавку — издалека торговаться неудобно!"), TEXT("Trade")));
-			OutLines.Add(MakeLine(TEXT("Подойди ближе, путник, тогда покажу товар!"), TEXT("Trade")));
-			return true;
-		case ENPCSpeechEvent::Incomprehension:
-			OutLines.Add(MakeLine(TEXT("Не разбираю твоего бормотания — покупать будешь?"), TEXT("Neutral")));
-			return true;
-		default:
-			break;
-		}
-		break;
-
-	case ENPCCharacterClass::Bandit:
-		switch (Event)
-		{
-		case ENPCSpeechEvent::Greeting_First:
-			OutLines.Add(MakeLine(TEXT("Чего вылупился? Кошелёк не жмёт?"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Не туда забрёл, путник…"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Greeting_Repeat:
-			OutLines.Add(MakeLine(TEXT("Опять ты тут крутишься? Вали отсюда!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Trade_Open:
-			OutLines.Add(MakeLine(TEXT("Моя торговля простая: твоё золото — твоя жизнь."), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Warn:
-			OutLines.Add(MakeLine(TEXT("Проваливай, пока рёбра целы!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Не испытывай моё терпение!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Threat_Reaction_Aggro:
-		case ENPCSpeechEvent::Weapon_Ready:
-			OutLines.Add(MakeLine(TEXT("Хех, давно клинок не гулял! Получай!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Ну держись, сейчас я с тебя шкуру спущу!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Call_Backup:
-			OutLines.Add(MakeLine(TEXT("Эй, парни, сюда! Нашего бьют!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("Шайка, ко мне! Нарубим этого умника!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Flee_Start:
-			OutLines.Add(MakeLine(TEXT("Чёрт, нас жмут! Отходим!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Insult_Reply:
-			OutLines.Add(MakeLine(TEXT("Повтори это моему клинку в лицо!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Come_Closer:
-			OutLines.Add(MakeLine(TEXT("Чё орёшь издалека? Подойди ближе, если смелый."), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Incomprehension:
-			OutLines.Add(MakeLine(TEXT("Че ты там промямлил? Язык проглотил?"), TEXT("Neutral")));
-			return true;
-		default:
-			break;
-		}
-		break;
-
-	case ENPCCharacterClass::Boss:
-		switch (Event)
-		{
-		case ENPCSpeechEvent::Greeting_First:
-			OutLines.Add(MakeLine(TEXT("Кто пустил сюда этого бродягу? Говори зачем пришёл."), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("У тебя есть минута, чтобы заинтересовать меня."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Threat_Reaction_Aggro:
-		case ENPCSpeechEvent::Weapon_Ready:
-			OutLines.Add(MakeLine(TEXT("Ты осмелился угрожать МНЕ?! Глупец!"), TEXT("Threat")));
-			OutLines.Add(MakeLine(TEXT("За такие слова здесь платят головой."), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Call_Backup:
-			OutLines.Add(MakeLine(TEXT("Охрана! Уберите отсюда этого наглеца!"), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Warn:
-			OutLines.Add(MakeLine(TEXT("Знай своё место, пока я добрый."), TEXT("Threat")));
-			return true;
-		case ENPCSpeechEvent::Come_Closer:
-			OutLines.Add(MakeLine(TEXT("Я не перекрикиваюсь с бродягами. Подойди ближе."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Incomprehension:
-			OutLines.Add(MakeLine(TEXT("Ты что-то невнятное прохрипел. Повтори нормально."), TEXT("Neutral")));
-			return true;
-		default:
-			break;
-		}
-		break;
-
-	case ENPCCharacterClass::Civilian:
-	default:
-		switch (Event)
-		{
-		case ENPCSpeechEvent::Greeting_First:
-			OutLines.Add(MakeLine(TEXT("Добрый день, путник! Какими судьбами?"), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Приветствую! Хорошая сегодня погода."), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Здравствуй! Ты не из здешних мест?"), TEXT("Friendly")));
-			return true;
-		case ENPCSpeechEvent::Greeting_Repeat:
-			OutLines.Add(MakeLine(TEXT("О, снова привет! Что-то ещё нужно?"), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Здравствуй ещё раз."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Farewell:
-			OutLines.Add(MakeLine(TEXT("Счастливого пути!"), TEXT("Friendly")));
-			OutLines.Add(MakeLine(TEXT("Береги себя на дорогах."), TEXT("Friendly")));
-			return true;
-		case ENPCSpeechEvent::Gratitude_Reply:
-			OutLines.Add(MakeLine(TEXT("Да не за что, рад помочь!"), TEXT("Friendly")));
-			return true;
-		case ENPCSpeechEvent::Trade_Open:
-			OutLines.Add(MakeLine(TEXT("У меня нет лавки — спроси у торговца на площади."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Quest_Offer:
-			OutLines.Add(MakeLine(TEXT("Я простой житель, но стражники искали смельчаков."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Lore_Answer:
-			OutLines.Add(MakeLine(TEXT("Говорят, ночью за воротами лучше не гулять."), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("Наш город тихий, пока стража на чеку."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Flee_Start:
-			OutLines.Add(MakeLine(TEXT("А-а-а! Бежим! Спасите!!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Не трогай меня! Помогите кто-нибудь!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Пощади! Я ухожу, не бей!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Flee_Refuse_Stop:
-			OutLines.Add(MakeLine(TEXT("Нет! Не подходи ко мне!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Отстань от меня! Я тебе не верю!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Не остановлюсь! Помогите!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Threat_Reaction_Fear:
-			OutLines.Add(MakeLine(TEXT("Пожалуйста, не причиняй мне вреда!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("У меня ничего нет, клянусь!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Call_Backup:
-			OutLines.Add(MakeLine(TEXT("Стража! На помощь! Сюда!"), TEXT("Panic")));
-			OutLines.Add(MakeLine(TEXT("Кто-нибудь, позовите стражу!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Calm_Down_Cautious:
-			OutLines.Add(MakeLine(TEXT("Ладно… но не смей подходить ближе!"), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Player_Weapon_Drawn:
-			OutLines.Add(MakeLine(TEXT("Ох! Убери меч, ты меня пугаешь!"), TEXT("Panic")));
-			return true;
-		case ENPCSpeechEvent::Insult_Reply:
-			OutLines.Add(MakeLine(TEXT("Зачем так грубо? Я тебе ничего не сделал."), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Come_Closer:
-			OutLines.Add(MakeLine(TEXT("Подойди поближе, тогда поговорим!"), TEXT("Neutral")));
-			OutLines.Add(MakeLine(TEXT("Подойди ближе, издалека плохо слышно!"), TEXT("Neutral")));
-			return true;
-		case ENPCSpeechEvent::Incomprehension:
-			OutLines.Add(MakeLine(TEXT("Я тебя не понял... Ты в порядке?"), TEXT("Neutral")));
-			return true;
-		default:
-			break;
-		}
-		break;
-	}
-
-	// Shared fallback for remaining generic events
-	switch (Event)
-	{
-	case ENPCSpeechEvent::Agree:
-		OutLines.Add(MakeLine(TEXT("Договорились."), TEXT("Friendly")));
-		return true;
-	case ENPCSpeechEvent::Refuse:
-		OutLines.Add(MakeLine(TEXT("Нет. Даже не проси."), TEXT("Neutral")));
-		return true;
-	case ENPCSpeechEvent::Warn:
-		OutLines.Add(MakeLine(TEXT("Осторожнее со словами!"), TEXT("Threat")));
-		return true;
-	case ENPCSpeechEvent::Flee_Start:
-		OutLines.Add(MakeLine(TEXT("Надо убираться отсюда!"), TEXT("Panic")));
-		return true;
-	case ENPCSpeechEvent::Flee_Refuse_Stop:
-		OutLines.Add(MakeLine(TEXT("Отстань! Не подходи!"), TEXT("Panic")));
-		return true;
-	case ENPCSpeechEvent::Call_Backup:
-		OutLines.Add(MakeLine(TEXT("Стража! Сюда!"), TEXT("Panic")));
-		return true;
-	case ENPCSpeechEvent::Calm_Down_Cautious:
-		OutLines.Add(MakeLine(TEXT("Ладно… но держись на расстоянии."), TEXT("Neutral")));
-		return true;
-	case ENPCSpeechEvent::Weapon_Sheathe:
-		OutLines.Add(MakeLine(TEXT("Надеюсь, мы друг друга поняли."), TEXT("Neutral")));
-		return true;
-	case ENPCSpeechEvent::Come_Closer:
-		OutLines.Add(MakeLine(TEXT("Подойди ближе, тогда поговорим."), TEXT("Neutral")));
-		return true;
-	case ENPCSpeechEvent::Incomprehension:
-		OutLines.Add(MakeLine(*UNPCDecisionComponent::GetIncomprehensionReplyByClass(InClass, Language), TEXT("Neutral")));
-		return true;
-	default:
-		return false;
-	}
-}
-
 bool UNPCDialogueComponent::PickLine(ENPCSpeechEvent Event, FNPCDialogueLine& OutLine, ENPCSentiment ToneContext)
 {
 	TArray<FNPCDialogueLine> Candidates;
@@ -629,30 +431,53 @@ bool UNPCDialogueComponent::PickLine(ENPCSpeechEvent Event, FNPCDialogueLine& Ou
 		return false;
 	}
 
-	// 3. Tone filter (if any line explicitly specifies tone filtering)
-	TArray<FNPCDialogueLine> ToneMatched;
+	// 3. Tone filter: strictly prefer exact tone-tagged lines first, then fall back to untagged generic lines
+	TArray<FNPCDialogueLine> ExactTone;
+	TArray<FNPCDialogueLine> Untagged;
 	for (const FNPCDialogueLine& Line : Candidates)
 	{
-		if (!Line.bUseToneFilter || Line.PreferredTone == ToneContext)
+		if (Line.bUseToneFilter)
 		{
-			ToneMatched.Add(Line);
+			if (Line.PreferredTone == ToneContext)
+			{
+				ExactTone.Add(Line);
+			}
+		}
+		else
+		{
+			Untagged.Add(Line);
 		}
 	}
-	if (ToneMatched.Num() > 0)
+
+	if (ExactTone.Num() > 0)
 	{
-		Candidates = MoveTemp(ToneMatched);
+		Candidates = MoveTemp(ExactTone);
+	}
+	else if (Untagged.Num() > 0)
+	{
+		Candidates = MoveTemp(Untagged);
 	}
 
-	// 4. Exclude recently spoken lines for this event (anti-repeat)
-	const int32 EventKey = static_cast<int32>(Event);
+	// 4. Exclude recently spoken lines for this (Event, ToneContext) pair (true FIFO + no back-to-back repeat)
+	const int32 HistKey = MakeHistoryKey(Event, ToneContext);
+	FString MostRecentLine;
+	for (int32 i = HistoryEventKeys.Num() - 1; i >= 0; --i)
+	{
+		if (HistoryEventKeys[i] == HistKey)
+		{
+			MostRecentLine = HistoryLineTexts[i];
+			break;
+		}
+	}
+
 	TArray<FNPCDialogueLine> Fresh;
 	for (const FNPCDialogueLine& Line : Candidates)
 	{
-		const FString LineStr = Line.Text.ToString();
+		const FString LineStr = FormatIdentityTokens(Line.Text.ToString());
 		bool bInHistory = false;
 		for (int32 i = 0; i < HistoryEventKeys.Num(); ++i)
 		{
-			if (HistoryEventKeys[i] == EventKey && HistoryLineTexts[i] == LineStr)
+			if (HistoryEventKeys[i] == HistKey && HistoryLineTexts[i] == LineStr)
 			{
 				bInHistory = true;
 				break;
@@ -664,7 +489,22 @@ bool UNPCDialogueComponent::PickLine(ENPCSpeechEvent Event, FNPCDialogueLine& Ou
 		}
 	}
 
-	const TArray<FNPCDialogueLine>& Pool = (Fresh.Num() > 0) ? Fresh : Candidates;
+	// If all lines in the pool have been used recently, still exclude the immediately previous line to prevent back-to-back repeat!
+	TArray<FNPCDialogueLine> NotImmediateRepeat;
+	if (Fresh.Num() == 0 && Candidates.Num() > 1 && !MostRecentLine.IsEmpty())
+	{
+		for (const FNPCDialogueLine& Line : Candidates)
+		{
+			if (FormatIdentityTokens(Line.Text.ToString()) != MostRecentLine)
+			{
+				NotImmediateRepeat.Add(Line);
+			}
+		}
+	}
+
+	const TArray<FNPCDialogueLine>& Pool = (Fresh.Num() > 0)
+		? Fresh
+		: ((NotImmediateRepeat.Num() > 0) ? NotImmediateRepeat : Candidates);
 
 	// 5. Weighted random selection
 	float TotalWeight = 0.0f;
@@ -686,9 +526,11 @@ bool UNPCDialogueComponent::PickLine(ENPCSpeechEvent Event, FNPCDialogueLine& Ou
 	}
 
 	OutLine = Pool[ChosenIdx];
+	const FString FormattedText = FormatIdentityTokens(OutLine.Text.ToString());
+	OutLine.Text = FText::FromString(FormattedText);
 	if (OutLine.DisplaySeconds <= 0.0f)
 	{
-		OutLine.DisplaySeconds = ComputeAutoDisplayDuration(OutLine.Text.ToString());
+		OutLine.DisplaySeconds = ComputeAutoDisplayDuration(FormattedText);
 	}
 	return true;
 }
@@ -713,7 +555,7 @@ bool UNPCDialogueComponent::Say(ENPCSpeechEvent Event, ENPCSentiment ToneContext
 		return false;
 	}
 
-	// Per-event cooldown check (high-priority emergency events still respect short cooldown)
+	// Per-event cooldown check
 	for (int32 i = 0; i < EventCooldownKeys.Num(); ++i)
 	{
 		if (EventCooldownKeys[i] == EventKey)
@@ -732,29 +574,30 @@ bool UNPCDialogueComponent::Say(ENPCSpeechEvent Event, ENPCSentiment ToneContext
 		return false;
 	}
 
-	// Update history (keep at most NoRepeatHistory entries per event)
+	// Update FIFO anti-repeat history per (Event, ToneContext)
 	if (NoRepeatHistory > 0)
 	{
-		int32 CountForEvent = 0;
-		int32 FirstIdxForEvent = -1;
+		const int32 HistKey = MakeHistoryKey(Event, ToneContext);
+		int32 CountForKey = 0;
+		int32 OldestIdxForKey = -1;
 		for (int32 i = 0; i < HistoryEventKeys.Num(); ++i)
 		{
-			if (HistoryEventKeys[i] == EventKey)
+			if (HistoryEventKeys[i] == HistKey)
 			{
-				if (FirstIdxForEvent < 0) FirstIdxForEvent = i;
-				CountForEvent++;
+				if (OldestIdxForKey < 0)
+				{
+					OldestIdxForKey = i;
+				}
+				CountForKey++;
 			}
 		}
-		if (CountForEvent >= NoRepeatHistory && FirstIdxForEvent >= 0)
+		if (CountForKey >= NoRepeatHistory && OldestIdxForKey >= 0)
 		{
-			// Overwrite oldest entry for this event
-			HistoryLineTexts[FirstIdxForEvent] = ChosenLine.Text.ToString();
+			HistoryEventKeys.RemoveAt(OldestIdxForKey);
+			HistoryLineTexts.RemoveAt(OldestIdxForKey);
 		}
-		else
-		{
-			HistoryEventKeys.Add(EventKey);
-			HistoryLineTexts.Add(ChosenLine.Text.ToString());
-		}
+		HistoryEventKeys.Add(HistKey);
+		HistoryLineTexts.Add(ChosenLine.Text.ToString());
 	}
 
 	// Update cooldown timestamp
@@ -780,13 +623,26 @@ bool UNPCDialogueComponent::Say(ENPCSpeechEvent Event, ENPCSentiment ToneContext
 	RemainingDisplaySec = ChosenLine.DisplaySeconds;
 	ActiveLinePriority = EventPriority;
 
+	// Track whether this spoken line is a closed question expecting a brief player answer ("Да" / "Нет" / "Проездом")
+	if (ChosenLine.bExpectsShortAnswer && ShortAnswerWindowSeconds > 0.0f)
+	{
+		bAwaitingShortAnswer = true;
+		AwaitingShortAnswerRemainingSec = ShortAnswerWindowSeconds;
+	}
+	else
+	{
+		bAwaitingShortAnswer = false;
+		AwaitingShortAnswerRemainingSec = 0.0f;
+	}
+
 	if (Event == ENPCSpeechEvent::Greeting_First)
 	{
 		bHasGreetedPlayer = true;
 	}
 
-	UE_LOG(LogNIRDecisionEngine, Log, TEXT("Dialogue [%s / Class=%d]: event=%d line='%s' (%.1fs)"),
-		*DisplayName.ToString(), static_cast<int32>(CharacterClass), EventKey, *ChosenLine.Text.ToString(), RemainingDisplaySec);
+	UE_LOG(LogNIRDecisionEngine, Log, TEXT("Dialogue [%s / Class=%d]: event=%d tone=%d qFlag=%s line='%s' (%.1fs)"),
+		*DisplayName.ToString(), static_cast<int32>(CharacterClass), EventKey, static_cast<int32>(ToneContext),
+		bAwaitingShortAnswer ? TEXT("YES") : TEXT("NO"), *ChosenLine.Text.ToString(), RemainingDisplaySec);
 
 	OnLineSpoken.Broadcast(CurrentLine, Event);
 	return true;
@@ -801,6 +657,8 @@ void UNPCDialogueComponent::SayCustom(const FText& Text, float DurationSeconds, 
 
 	CurrentLine = Line;
 	bIsSpeaking = true;
+	bAwaitingShortAnswer = false;
+	AwaitingShortAnswerRemainingSec = 0.0f;
 	LastLineSpokenTimeSec = ElapsedClockSec;
 	RemainingDisplaySec = Line.DisplaySeconds;
 	ActiveLinePriority = 6;
@@ -820,6 +678,61 @@ void UNPCDialogueComponent::StopSpeaking()
 	OnLineFinished.Broadcast();
 }
 
+bool UNPCDialogueComponent::TryHandlePendingShortAnswer(
+	const FString& Utterance,
+	ENPCIntent Intent,
+	ENPCSentiment Sentiment,
+	bool bIsDrop
+)
+{
+	if (!bAwaitingShortAnswer || AwaitingShortAnswerRemainingSec <= 0.0f)
+	{
+		bAwaitingShortAnswer = false;
+		AwaitingShortAnswerRemainingSec = 0.0f;
+		return false;
+	}
+
+	// Consume the awaiting window on ANY incoming player utterance so explicit intents never get stuck
+	bAwaitingShortAnswer = false;
+	AwaitingShortAnswerRemainingSec = 0.0f;
+
+	if (DecisionComponent != nullptr &&
+		(DecisionComponent->EmotionalState == ENPCEmotionalState::Panicked ||
+		 DecisionComponent->EmotionalState == ENPCEmotionalState::Hostile ||
+		 DecisionComponent->EmotionalState == ENPCEmotionalState::Surrendered))
+	{
+		return false;
+	}
+
+	// Threats, insults, and aggressive replies always take priority over polite "Понятно."
+	if (Sentiment == ENPCSentiment::Aggressive || UNPCDecisionComponent::HasDirectViolenceWords(Utterance))
+	{
+		return false;
+	}
+
+	if (!bIsDrop)
+	{
+		// Only acknowledge generic short replies (Other + non-aggressive, not identity/call-out)
+		if (Intent != ENPCIntent::Other ||
+			NIRTypeHelpers::IsIdentityQuestionUtterance(Utterance) ||
+			NIRTypeHelpers::IsAttentionCallUtterance(Utterance))
+		{
+			return false;
+		}
+		return Say(ENPCSpeechEvent::Question_Acknowledge, Sentiment);
+	}
+
+	// Soft Tier-2 DROP rescue while a closed question is open (e.g. "Проездом.", "Никого.", "Да, я издалека."):
+	// still require real words (must pass Tier 1 Pre-Gate!)
+	FString PreGateReason;
+	if (UNPCDecisionComponent::ValidateSpeechPreGate(Utterance, PreGateReason))
+	{
+		return false;
+	}
+
+	return Say(ENPCSpeechEvent::Question_Acknowledge, ENPCSentiment::Neutral);
+}
+
 void UNPCDialogueComponent::HandlePlanGenerated(const FNPCPlan& Plan)
 {
 	if (!bAutoSpeak)
@@ -830,6 +743,14 @@ void UNPCDialogueComponent::HandlePlanGenerated(const FNPCPlan& Plan)
 	bSpokeForCurrentPlan = false;
 	bLastPlanWasThreat = (Plan.DetectedIntent == ENPCIntent::Threat)
 		|| (Plan.DetectedSentiment == ENPCSentiment::Aggressive);
+
+	// Check if player just gave a short answer to our previous closed question ("Ты не из здешних мест?" -> "Нет." -> "Ясно.")
+	if (bAwaitingShortAnswer &&
+		TryHandlePendingShortAnswer(Plan.SourceUtterance, Plan.DetectedIntent, Plan.DetectedSentiment, Plan.bIsDrop))
+	{
+		bSpokeForCurrentPlan = true;
+		return;
+	}
 
 	ENPCSpeechEvent Event;
 	if (MapPlanToSpeechEvent(Plan, bHasGreetedPlayer, Event))
@@ -865,6 +786,13 @@ void UNPCDialogueComponent::HandleSpeechDropped(const FString& Utterance, const 
 		return;
 	}
 
+	// If NPC just asked a closed question ("Ты не из здешних мест?"), accept valid Russian short replies like "Проездом." / "Никого."
+	if (bAwaitingShortAnswer &&
+		TryHandlePendingShortAnswer(Utterance, ENPCIntent::Other, ENPCSentiment::Neutral, /*bIsDrop=*/true))
+	{
+		return;
+	}
+
 	if (!Say(ENPCSpeechEvent::Incomprehension, ENPCSentiment::Neutral) && !IncomprehensionReply.IsEmpty())
 	{
 		SayCustom(FText::FromString(IncomprehensionReply), 0.0f, FName(TEXT("Neutral")));
@@ -877,6 +805,8 @@ void UNPCDialogueComponent::HandlePanicIgnoredSpeech(const FString& IgnoredUtter
 	{
 		return;
 	}
+	bAwaitingShortAnswer = false;
+	AwaitingShortAnswerRemainingSec = 0.0f;
 	Say(ENPCSpeechEvent::Flee_Refuse_Stop, ENPCSentiment::Aggressive);
 }
 
@@ -886,6 +816,22 @@ void UNPCDialogueComponent::HandleAskPlayerCloser(const FString& Utterance, floa
 	{
 		return;
 	}
+	bAwaitingShortAnswer = false;
+	AwaitingShortAnswerRemainingSec = 0.0f;
 	bSpokeForCurrentPlan = true;
 	Say(ENPCSpeechEvent::Come_Closer, ENPCSentiment::Neutral);
+}
+
+void UNPCDialogueComponent::HandlePlayerWeaponDrawnNear(bool bInSafeZone)
+{
+	if (!bAutoSpeak)
+	{
+		return;
+	}
+	bAwaitingShortAnswer = false;
+	AwaitingShortAnswerRemainingSec = 0.0f;
+	const ENPCSpeechEvent Evt = bInSafeZone
+		? ENPCSpeechEvent::SafeZone_Reminder
+		: ENPCSpeechEvent::Player_Weapon_Drawn;
+	Say(Evt, ENPCSentiment::Aggressive);
 }

@@ -8,6 +8,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include <map>
 #include <algorithm>
 #include <cwctype>
 #include <cassert>
@@ -16,6 +17,10 @@
 #include <functional>
 #include <cmath>
 
+using uint8 = unsigned char;
+using int32 = int;
+using uint32 = unsigned int;
+using TCHAR = wchar_t;
 
 enum class ESearchCase { CaseSensitive, IgnoreCase };
 enum ELevelTick { LEVELTICK_All };
@@ -65,6 +70,62 @@ struct FLinearColor
 	FLinearColor(float InR, float InG, float InB, float InA = 1.0f) : R(InR), G(InG), B(InB), A(InA) {}
 };
 
+struct FRotator
+{
+	float Pitch = 0.0f;
+	float Yaw = 0.0f;
+	float Roll = 0.0f;
+	FRotator() = default;
+	FRotator(float InPitch, float InYaw, float InRoll) : Pitch(InPitch), Yaw(InYaw), Roll(InRoll) {}
+};
+
+class UAnimMontage : public UObject
+{
+public:
+	std::wstring DebugName;
+};
+
+class UAnimInstance : public UObject
+{
+public:
+	virtual void NativeInitializeAnimation() {}
+	virtual void NativeUpdateAnimation(float) {}
+};
+
+template<typename K, typename V>
+class TMap
+{
+private:
+	std::map<K, V> Data;
+
+public:
+	void Add(const K& Key, const V& Val) { Data[Key] = Val; }
+	V* Find(const K& Key)
+	{
+		auto It = Data.find(Key);
+		return (It != Data.end()) ? &It->second : nullptr;
+	}
+	const V* Find(const K& Key) const
+	{
+		auto It = Data.find(Key);
+		return (It != Data.end()) ? &It->second : nullptr;
+	}
+	void Empty() { Data.clear(); }
+	int32 Num() const { return static_cast<int32>(Data.size()); }
+};
+
+namespace EEndPlayReason
+{
+	enum Type { Destroyed, LevelTransition, EndPlayInEditor, RemovedFromWorld, Quit };
+}
+
+template<typename T>
+struct TSubclassOf
+{
+	void* ClassPtr = nullptr;
+	explicit operator bool() const { return ClassPtr != nullptr; }
+};
+
 class AActor;
 
 class UActorComponent : public UObject
@@ -76,6 +137,7 @@ public:
 	} PrimaryComponentTick;
 
 	virtual void BeginPlay() {}
+	virtual void EndPlay(const EEndPlayReason::Type) {}
 	virtual void TickComponent(float, ELevelTick, FActorComponentTickFunction*) {}
 	AActor* GetOwner() const { return nullptr; }
 };
@@ -83,6 +145,13 @@ public:
 class AActor : public UObject
 {
 public:
+	struct FTick
+	{
+		bool bCanEverTick = false;
+	} PrimaryActorTick;
+
+	virtual void BeginPlay() {}
+
 	template<typename T>
 	T* FindComponentByClass() const { return nullptr; }
 };
@@ -157,11 +226,6 @@ public:
 #define NIRDECISIONENGINE_API
 #define FORCEINLINE inline
 #define UE_LOG(Cat, Level, Format, ...)
-
-using uint8 = unsigned char;
-using int32 = int;
-using uint32 = unsigned int;
-using TCHAR = wchar_t;
 
 #ifndef TEXT
 #define TEXT(x) L##x
@@ -238,6 +302,10 @@ public:
 	{
 		return Deg * (3.14159265358979323846f / 180.0f);
 	}
+	static inline float RadiansToDegrees(float Rad)
+	{
+		return Rad * (180.0f / 3.14159265358979323846f);
+	}
 	static inline float Cos(float Rad)
 	{
 		return std::cos(Rad);
@@ -267,6 +335,7 @@ public:
 	int32 Num() const { return static_cast<int32>(Data.size()); }
 	void SetNum(int32 NewNum) { Data.resize(NewNum); }
 	void Add(const T& Item) { Data.push_back(Item); }
+	void RemoveAt(int32 Index) { if (IsValidIndex(Index)) Data.erase(Data.begin() + Index); }
 	void Empty() { Data.clear(); }
 	bool IsValidIndex(int32 Idx) const { return Idx >= 0 && Idx < Num(); }
 
@@ -348,6 +417,21 @@ public:
 	bool Contains(const FString& SubStr) const
 	{
 		return Str.find(SubStr.Str) != std::wstring::npos;
+	}
+
+	FString Replace(const TCHAR* From, const TCHAR* To) const
+	{
+		if (!From || !*From) return *this;
+		std::wstring Res = Str;
+		std::wstring FromStr(From);
+		std::wstring ToStr(To ? To : L"");
+		size_t Pos = 0;
+		while ((Pos = Res.find(FromStr, Pos)) != std::wstring::npos)
+		{
+			Res.replace(Pos, FromStr.length(), ToStr);
+			Pos += ToStr.length();
+		}
+		return FString(std::move(Res));
 	}
 
 	bool Equals(const FString& Other, ESearchCase SearchCase = ESearchCase::CaseSensitive) const

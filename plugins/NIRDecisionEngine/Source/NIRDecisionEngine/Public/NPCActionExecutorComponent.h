@@ -5,9 +5,11 @@
 #include "CoreMinimal.h"
 #include "Components/ActorComponent.h"
 #include "NPCDecisionTypes.h"
+#include "NPCAnimationSetData.h"
 #include "NPCActionExecutorComponent.generated.h"
 
 class UNPCDecisionComponent;
+class UAnimMontage;
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnNPCPlayActionMontage, ENPCActionType, ActionToPlay);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnNPCFleeTargetSelected, FVector, TargetLocation, bool, bSucceeded);
@@ -73,10 +75,32 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Execution|Movement", meta = (ClampMin = "1.0", ClampMax = "60.0"))
 	float AttentionHoldSeconds = 10.0f;
 
+	// ---- Animation Montages (Phase 6.4 — Zero Switch-in-Blueprint needed!) ----
+
+	/** Optional shared Data Asset mapping ENPCActionType -> UAnimMontage (e.g. DA_NPC_Animations_Default) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Animation")
+	UNPCAnimationSetData* AnimationSet = nullptr;
+
+	/** Optional per-NPC montage overrides (takes priority over AnimationSet; assign Mixamo montages directly here if no Data Asset is used) */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Animation")
+	TMap<ENPCActionType, UAnimMontage*> ActionMontageOverrides;
+
+	/** Automatically play the resolved AnimMontage on the owner Character when ExecuteAction runs */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Animation")
+	bool bAutoPlayActionMontages = true;
+
+	/** Blend-out time (seconds) when stopping a montage on FLEE or IDLE */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Animation", meta = (ClampMin = "0.0", ClampMax = "2.0"))
+	float MontageBlendOutTime = 0.2f;
+
 	// ---- Live State ----
 
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Execution")
 	ENPCActionType ActiveAction = ENPCActionType::IDLE;
+
+	/** Currently playing action montage (tracked so FLEE / IDLE can interrupt it cleanly) */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Animation")
+	UAnimMontage* ActivePlayingMontage = nullptr;
 
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Execution")
 	bool bIsFleeing = false;
@@ -111,6 +135,18 @@ public:
 	/** Executes a single ENPCActionType immediately */
 	UFUNCTION(BlueprintCallable, Category = "NIR|Execution")
 	void ExecuteAction(ENPCActionType Action);
+
+	/** Resolves the montage for an action (ActionMontageOverrides takes priority over AnimationSet) */
+	UFUNCTION(BlueprintPure, Category = "NIR|Animation")
+	UAnimMontage* ResolveMontageForAction(ENPCActionType Action, float& OutPlayRate) const;
+
+	/** Plays the resolved montage for an action on the owner Character (returns true if a montage was found & played) */
+	UFUNCTION(BlueprintCallable, Category = "NIR|Animation")
+	bool PlayMontageForAction(ENPCActionType Action);
+
+	/** Smoothly stops any currently active action montage (called automatically on FLEE / IDLE) */
+	UFUNCTION(BlueprintCallable, Category = "NIR|Animation")
+	void StopActiveActionMontage();
 
 	/** Turns the NPC toward the player, saves original facing, and resets the 10s wait timer */
 	UFUNCTION(BlueprintCallable, Category = "NIR|Execution|Movement")
@@ -151,6 +187,9 @@ private:
 
 	UFUNCTION()
 	void HandleBackupAlarmRaised(FVector AlarmLocation, AActor* ThreatActor);
+
+	UFUNCTION()
+	void HandlePlayerWeaponDrawnNear(bool bInSafeZone);
 
 	AActor* ResolvePlayerActor() const;
 	void SetCharacterMovementSpeed(float NewSpeed, bool bOrientToMovement);

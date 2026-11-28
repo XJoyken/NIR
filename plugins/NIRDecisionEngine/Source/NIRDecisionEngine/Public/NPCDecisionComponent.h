@@ -15,6 +15,7 @@ DECLARE_DYNAMIC_MULTICAST_DELEGATE_ThreeParams(FOnNPCSpeechDropped, const FStrin
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnNPCEmotionalStateChanged, ENPCEmotionalState, NewState, ENPCEmotionalState, OldState);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnNPCPanicIgnoredSpeech, const FString&, IgnoredUtterance);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnNPCWeaponDrawRequested, bool, bDrawWeapon);
+DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FOnNPCPlayerWeaponDrawnNear, bool, bInSafeZone);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnNPCBackupAlarmRaised, FVector, AlarmLocation, AActor*, ThreatActor);
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_TwoParams(FOnNPCAskPlayerCloser, const FString&, Utterance, float, DistanceMeters);
 
@@ -60,6 +61,10 @@ public:
 	UPROPERTY(BlueprintAssignable, Category = "NIR|Weapon")
 	FOnNPCWeaponDrawRequested OnWeaponDrawRequested;
 
+	/** Fires when the Player draws a weapon within WeaponReactionRadiusMeters (6m) of this NPC */
+	UPROPERTY(BlueprintAssignable, Category = "NIR|Weapon")
+	FOnNPCPlayerWeaponDrawnNear OnPlayerWeaponDrawnNear;
+
 	/** Fires when this NPC executes CALL_BACKUP so nearby Guards can respond */
 	UPROPERTY(BlueprintAssignable, Category = "NIR|World")
 	FOnNPCBackupAlarmRaised OnBackupAlarmRaised;
@@ -99,6 +104,18 @@ public:
 	/** Whether this NPC's weapon is currently drawn in hand (false = holstered on belt/back) */
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|Weapon")
 	bool bWeaponDrawn = false;
+
+	/** If true, NPC automatically reacts when the Player draws a weapon within WeaponReactionRadiusMeters */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Weapon")
+	bool bReactToPlayerWeaponDraw = true;
+
+	/** Distance (meters) within which an NPC notices and reacts to the Player drawing a weapon */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Weapon", meta = (ClampMin = "1.0", ClampMax = "20.0"))
+	float WeaponReactionRadiusMeters = 6.0f;
+
+	/** Cooldown (seconds) between automatic weapon-draw reactions */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Weapon", meta = (ClampMin = "1.0", ClampMax = "30.0"))
+	float WeaponReactionCooldownSec = 5.0f;
 
 	/** Reference counter for overlapping SafeZone volumes */
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "NIR|World")
@@ -349,8 +366,13 @@ private:
 	/** Triggers side-effect delegates for weapon draw/sheathe and backup alarm on step execution */
 	void BroadcastActionSideEffects(ENPCActionType Action);
 
+	/** Evaluates automatic per-class reaction when the Player draws a weapon nearby */
+	void EvaluatePlayerWeaponReaction(float DistMeters, bool bNowPlayerArmed);
+
 	float SafeEscapeElapsedSec = 0.0f;
 	float PanicBarkCooldownRemainingSec = 0.0f;
+	float WeaponReactionCooldownRemainingSec = 0.0f;
+	bool bPrevPlayerArmed = false;
 #if !(defined(NIR_IS_MOCK_TEST) && NIR_IS_MOCK_TEST)
 	float AutoDistanceSyncAccumSec = 0.0f;
 #endif

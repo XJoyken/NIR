@@ -39,7 +39,42 @@ enum class ENPCSpeechEvent : uint8
 	Player_Weapon_Drawn = 22  UMETA(DisplayName = "Игрок достал оружие (Player_Weapon_Drawn)"),
 	SafeZone_Reminder = 23    UMETA(DisplayName = "Напоминание о безопасной зоне (SafeZone_Reminder)"),
 	Calm_Down_Cautious = 24   UMETA(DisplayName = "Осторожное успокоение (Calm_Down_Cautious)"),
-	Come_Closer = 25          UMETA(DisplayName = "Подойди ближе (Come_Closer)")
+	Come_Closer = 25          UMETA(DisplayName = "Подойди ближе (Come_Closer)"),
+	Attention_Call = 26       UMETA(DisplayName = "Оклик / «Да? Что?» (Attention_Call)"),
+	Self_Introduction = 27    UMETA(DisplayName = "Кто ты / самопредставление (Self_Introduction)"),
+	General_Reply = 28        UMETA(DisplayName = "Общий разговорный ответ (General_Reply)"),
+	Question_Acknowledge = 29 UMETA(DisplayName = "Ответ на реплику-вопрос: «Понятно / Ясно» (Question_Acknowledge)")
+};
+
+/**
+ * Editable identity profile for any NPC (works with built-in classes AND custom NPCs like blacksmiths/innkeepers).
+ * Dialogue templates automatically substitute {Name}, {Role}, {Job}, and {Bio}.
+ */
+USTRUCT(BlueprintType)
+struct FNPCIdentityProfile
+{
+	GENERATED_BODY()
+
+	/** Personal name (e.g. "Томас", "Вальтер", "Лидия", "Генрих"). Falls back to DisplayName if empty. */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Identity")
+	FText FirstName;
+
+	/** Role / class description (e.g. "обычный горожанин", "местный торговец", "кузнец") */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Identity")
+	FText RoleTitle;
+
+	/** Short occupation phrase (e.g. "живу здесь у площади", "торгую клинками и зельями") */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Identity")
+	FText Occupation;
+
+	/** Optional 1-2 sentence personal bio / origin shown when asked about self */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Identity")
+	FText ShortBio;
+
+	bool HasAnyData() const
+	{
+		return !FirstName.IsEmpty() || !RoleTitle.IsEmpty() || !Occupation.IsEmpty() || !ShortBio.IsEmpty();
+	}
 };
 
 /**
@@ -77,6 +112,14 @@ struct FNPCDialogueLine
 	/** Optional SoundCue / voice clip identifier reserved for future TTS / voiceover */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue")
 	FName SoundCueName;
+
+	/**
+	 * Set true ONLY for closed/factual NPC questions where a short player answer ("Да", "Нет", "Проездом")
+	 * naturally leads to a brief acknowledgment ("Понятно." / "Ясно.").
+	 * Keep false for open requests like "Чем могу помочь?" or "Что нужно?".
+	 */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue")
+	bool bExpectsShortAnswer = false;
 };
 
 /**
@@ -171,4 +214,8 @@ public:
 	/** Keywords players can speak to directly address this class (e.g. "стражник", "торговец") */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Archetype")
 	TArray<FString> AddressKeywords;
+
+	/** Optional identity profile (name, role, occupation, bio) for "Кто ты?" self-introductions */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Archetype")
+	FNPCIdentityProfile Identity;
 };

@@ -11,6 +11,8 @@
 #include "GameFramework/Character.h"
 #include "GameFramework/CharacterMovementComponent.h"
 #include "GameFramework/PlayerController.h"
+#include "Animation/AnimInstance.h"
+#include "Components/SkeletalMeshComponent.h"
 #include "AIController.h"
 #include "NavigationSystem.h"
 #include "Navigation/PathFollowingComponent.h"
@@ -29,7 +31,11 @@ UNPCActionExecutorComponent::UNPCActionExecutorComponent()
 	BackupAlarmRadiusMeters = 20.0f;
 	FacePlayerInterpSpeed = 360.0f;
 	AttentionHoldSeconds = 10.0f;
+	AnimationSet = nullptr;
+	bAutoPlayActionMontages = true;
+	MontageBlendOutTime = 0.2f;
 	ActiveAction = ENPCActionType::IDLE;
+	ActivePlayingMontage = nullptr;
 	bIsFleeing = false;
 	AttentionHoldRemainingSec = 0.0f;
 	bReturningToOriginalFacing = false;
@@ -53,6 +59,7 @@ void UNPCActionExecutorComponent::BeginPlay()
 		DecisionComponent->OnAskPlayerCloser.AddDynamic(this, &UNPCActionExecutorComponent::HandleAskPlayerCloser);
 		DecisionComponent->OnActionExecuted.AddDynamic(this, &UNPCActionExecutorComponent::HandleActionExecuted);
 		DecisionComponent->OnBackupAlarmRaised.AddDynamic(this, &UNPCActionExecutorComponent::HandleBackupAlarmRaised);
+		DecisionComponent->OnPlayerWeaponDrawnNear.AddDynamic(this, &UNPCActionExecutorComponent::HandlePlayerWeaponDrawnNear);
 	}
 #endif
 }
@@ -321,6 +328,81 @@ void UNPCActionExecutorComponent::UpdateAttentionHold(float DeltaTime)
 	}
 }
 
+UAnimMontage* UNPCActionExecutorComponent::ResolveMontageForAction(ENPCActionType Action, float& OutPlayRate) const
+{
+	OutPlayRate = 1.0f;
+
+	if (UAnimMontage* const* OverridePtr = ActionMontageOverrides.Find(Action))
+	{
+		if (*OverridePtr != nullptr)
+		{
+			return *OverridePtr;
+		}
+	}
+
+	if (AnimationSet != nullptr)
+	{
+		return AnimationSet->FindMontage(Action, OutPlayRate);
+	}
+
+	return nullptr;
+}
+
+bool UNPCActionExecutorComponent::PlayMontageForAction(ENPCActionType Action)
+{
+	float PlayRate = 1.0f;
+	UAnimMontage* Montage = ResolveMontageForAction(Action, PlayRate);
+	if (Montage == nullptr)
+	{
+		return false;
+	}
+
+#if !(defined(NIR_IS_MOCK_TEST) && NIR_IS_MOCK_TEST)
+	if (ACharacter* Char = Cast<ACharacter>(GetOwner()))
+	{
+		if (ActivePlayingMontage != nullptr && ActivePlayingMontage != Montage)
+		{
+			StopActiveActionMontage();
+		}
+		const float PlayedDuration = Char->PlayAnimMontage(Montage, PlayRate);
+		if (PlayedDuration > 0.0f)
+		{
+			ActivePlayingMontage = Montage;
+			return true;
+		}
+	}
+	return false;
+#else
+	ActivePlayingMontage = Montage;
+	return true;
+#endif
+}
+
+void UNPCActionExecutorComponent::StopActiveActionMontage()
+{
+	if (ActivePlayingMontage == nullptr)
+	{
+		return;
+	}
+
+#if !(defined(NIR_IS_MOCK_TEST) && NIR_IS_MOCK_TEST)
+	if (ACharacter* Char = Cast<ACharacter>(GetOwner()))
+	{
+		const float BlendOut = (AnimationSet != nullptr)
+			? FMath::Max(0.0f, AnimationSet->DefaultBlendOutTime)
+			: FMath::Max(0.0f, MontageBlendOutTime);
+		if (USkeletalMeshComponent* Mesh = Char->GetMesh())
+		{
+			if (UAnimInstance* AnimInst = Mesh->GetAnimInstance())
+			{
+				AnimInst->Montage_Stop(BlendOut, ActivePlayingMontage);
+			}
+		}
+	}
+#endif
+	ActivePlayingMontage = nullptr;
+}
+
 void UNPCActionExecutorComponent::ExecuteAction(ENPCActionType Action)
 {
 	// Guard: never let a stale REFUSE_DISMISS or IDLE interrupt an active panic-locked FLEE!
@@ -336,11 +418,17 @@ void UNPCActionExecutorComponent::ExecuteAction(ENPCActionType Action)
 	StepRemainingSec = UNPCTransitionValidator::GetActionDuration(Action);
 	bWaitingForStepAdvance = true;
 
-	// Notify BP_NPC_Base to trigger the corresponding AnimMontage
+	// Notify BP_NPC_Base listeners (optional SFX/VFX) AND auto-play assigned montage
 	OnPlayActionMontage.Broadcast(Action);
 
 	if (Action == ENPCActionType::FLEE)
 	{
+		// Always stop any lingering Talk/Cower montage before sprinting!
+		StopActiveActionMontage();
+		if (bAutoPlayActionMontages)
+		{
+			PlayMontageForAction(Action);
+		}
 		bIsFleeing = true;
 		bFacePlayerActive = false;
 		bReturningToOriginalFacing = false;
@@ -349,6 +437,20 @@ void UNPCActionExecutorComponent::ExecuteAction(ENPCActionType Action)
 		FleeRepathAccumSec = 0.0f;
 		StartFleeFromActor(ResolvePlayerActor());
 		return;
+	}
+
+	if (Action == ENPCActionType::IDLE)
+	{
+		StopActiveActionMontage();
+	}
+	else if (bAutoPlayActionMontages)
+	{
+		if (!PlayMontageForAction(Action) &&
+			(Action == ENPCActionType::APPROACH || Action == ENPCActionType::WALK_AWAY_IGNORE))
+		{
+			// Clear previous stationary gesture when starting locomotion without a dedicated montage
+			StopActiveActionMontage();
+		}
 	}
 
 	// Non-flee action
@@ -594,5 +696,19 @@ void UNPCActionExecutorComponent::HandleBackupAlarmRaised(FVector AlarmLocation,
 	if (DecisionComponent && DecisionComponent->bRespondsToBackupAlarm)
 	{
 		RespondToBackupAlarm(AlarmLocation, ThreatActor);
+	}
+}
+
+void UNPCActionExecutorComponent::HandlePlayerWeaponDrawnNear(bool bInSafeZone)
+{
+	if (!bAutoExecutePlan || bIsFleeing)
+	{
+		return;
+	}
+	NotifyAddressedByPlayer();
+	if (DecisionComponent != nullptr && !bInSafeZone && !DecisionComponent->bHasWeapon)
+	{
+		// Unarmed Civilian / Merchant outside SafeZone steps back slightly when the Player draws a sword
+		ExecuteAction(ENPCActionType::STEP_BACK);
 	}
 }

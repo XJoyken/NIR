@@ -266,7 +266,7 @@
           <div class="drop-npc-quote" id="drop-npc-quote">«...»</div>
         </div>
         <div class="drop-thresholds-hint" id="drop-thresholds-hint">
-          Критерии допуска Tier 2: Уверенность P(top1) ≥ 80.0% и Отрыв (P₁ - P₂) ≥ 55.0%
+          Критерии допуска Tier 2: Уверенность P(top1) ≥ 75.0% и Отрыв (P₁ - P₂) ≥ 45.0% (или Aggressive ≥ 75.0%)
         </div>
       </div>
     </div>
@@ -283,6 +283,16 @@
         <div>Язык: <span id="badge-lang" class="pill-badge" style="background: rgba(255,255,255,0.05); color:#fff;">—</span></div>
         <div style="font-size: 13px; color: var(--text-muted);">Margin: <strong id="val-margin" style="color:#fff;">—</strong></div>
       </div>
+
+      <!-- Defense Live Demo Pipeline Inspector (Input -> Normalization -> Tokens/IDs/Mask -> Probabilities) -->
+      <details id="pipeline-inspector" style="margin-top: 12px; background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 8px; padding: 10px 14px; font-size: 12.5px;">
+        <summary style="cursor: pointer; font-weight: 600; color: #93c5fd; user-select: none;">
+          🔍 Pipeline Inspector (Normalization → WordPiece Tokens → input_ids → attention_mask → Top-3 Probs)
+        </summary>
+        <div id="pipeline-trace-body" style="margin-top: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; line-height: 1.55; color: #e2e8f0; word-break: break-word;">
+          Waiting for inference...
+        </div>
+      </details>
     </div>
 
     <!-- DDM 4-Step Trajectory Block -->

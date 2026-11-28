@@ -13,6 +13,8 @@ import os
 import sys
 import time
 import json
+import random
+import platform
 import argparse
 from pathlib import Path
 from typing import Dict, Any, Tuple, Optional
@@ -65,10 +67,17 @@ def train_diffuser(
     hidden_dim: int = 64,
     n_blocks: int = 3,
     total_timesteps: int = 100,
+    seed: int = 42,
     device: Optional[str] = None,
 ) -> Dict[str, Any]:
     if device is None:
         device = "cuda" if torch.cuda.is_available() else "mps" if (hasattr(torch.backends, "mps") and torch.backends.mps.is_available()) else "cpu"
+
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
 
     MODEL_VERSIONS_DIR.mkdir(parents=True, exist_ok=True)
     checkpoint_path = MODEL_VERSIONS_DIR / "nir_diffuser_v1.pt"
@@ -86,6 +95,8 @@ def train_diffuser(
         hidden_dim=hidden_dim,
         n_blocks=n_blocks,
     ).to(device)
+    total_params = int(sum(p.numel() for p in net.parameters()))
+    trainable_params = int(sum(p.numel() for p in net.parameters() if p.requires_grad))
 
     # Diffusion schedules
     _, _, alphas_cumprod = make_beta_schedule(total_timesteps)
@@ -122,6 +133,7 @@ def train_diffuser(
     print(f"Untrained Initial Loss: {initial_loss:.6f}\n")
 
     best_val_loss = float("inf")
+    best_epoch = 1
     history = []
     t_start = time.time()
 
@@ -129,6 +141,7 @@ def train_diffuser(
         t_ep = time.time()
         net.train()
         train_loss = 0.0
+        current_lr = float(optimizer.param_groups[0]["lr"])
 
         for cond, tau0 in tr_loader:
             cond = cond.to(device)
@@ -189,24 +202,29 @@ def train_diffuser(
 
         history.append({
             "epoch": epoch + 1,
-            "train_loss": avg_train_loss,
-            "val_loss": avg_val_loss,
-            "time_sec": round(dt, 1),
+            "train_loss": round(avg_train_loss, 6),
+            "val_loss": round(avg_val_loss, 6),
+            "lr": round(current_lr, 8),
+            "time_sec": round(dt, 2),
         })
 
         if avg_val_loss < best_val_loss:
             best_val_loss = avg_val_loss
+            best_epoch = epoch + 1
             torch.save(net.state_dict(), checkpoint_path)
 
     total_time = time.time() - t_start
     loss_reduction = initial_loss / max(1e-8, best_val_loss)
 
     print(f"\nTraining completed in {total_time:.1f}s.")
-    print(f"Initial Train Loss: {initial_loss:.6f} -> Best Val Loss: {best_val_loss:.6f}")
+    print(f"Initial Train Loss: {initial_loss:.6f} -> Best Val Loss: {best_val_loss:.6f} (epoch {best_epoch})")
     print(f"Loss Reduction Factor: {loss_reduction:.2f}x (Target: >= 8.0x)")
     assert loss_reduction >= 8.0, f"Loss reduction {loss_reduction:.2f}x below target 8.0x"
 
-    # Save metadata
+    gpu_name = torch.cuda.get_device_name(0) if (device == "cuda" and torch.cuda.is_available()) else None
+    checkpoint_size_mb = round(checkpoint_path.stat().st_size / (1024 * 1024), 4)
+
+    # Save metadata (backward-compatible + full convergence history for defense plots)
     meta = {
         "model_type": "decision_diffuser",
         "action_dim": NUM_ACTIONS,
@@ -216,10 +234,28 @@ def train_diffuser(
         "n_blocks": n_blocks,
         "total_timesteps": total_timesteps,
         "cond_dropout": cond_dropout,
-        "best_val_loss": best_val_loss,
+        "seed": seed,
+        "epochs": epochs,
+        "batch_size": batch_size,
+        "lr": lr,
+        "train_samples": int(len(tr_loader.dataset)),
+        "val_samples": int(len(va_loader.dataset)),
+        "total_params": total_params,
+        "trainable_params": trainable_params,
+        "checkpoint_size_mb": checkpoint_size_mb,
+        "initial_loss": round(initial_loss, 6),
+        "best_epoch": best_epoch,
+        "best_val_loss": round(best_val_loss, 6),
         "loss_reduction": round(loss_reduction, 2),
         "total_time_sec": round(total_time, 1),
         "checkpoint_file": str(checkpoint_path.name),
+        "hardware": {
+            "device": device,
+            "gpu_name": gpu_name,
+            "platform": platform.platform(),
+            "torch_version": torch.__version__,
+        },
+        "history": history,
     }
     with open(meta_path, "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2)
@@ -234,6 +270,7 @@ def main():
     parser.add_argument("--epochs", type=int, default=20, help="Number of epochs (default: 20)")
     parser.add_argument("--batch-size", type=int, default=256, help="Batch size (default: 256)")
     parser.add_argument("--lr", type=float, default=1e-3, help="Learning rate (default: 1e-3)")
+    parser.add_argument("--seed", type=int, default=42, help="Random seed (default: 42)")
     parser.add_argument("--device", default=None, help="Device ('cuda', 'mps' or 'cpu')")
     args = parser.parse_args()
 
@@ -241,6 +278,7 @@ def main():
         epochs=args.epochs,
         batch_size=args.batch_size,
         lr=args.lr,
+        seed=args.seed,
         device=args.device,
     )
 

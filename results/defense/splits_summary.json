@@ -1,0 +1,357 @@
+{
+  "experiment_name": "nir_nlu_v5_defense",
+  "seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "train_balancing": {
+    "other_downsample_rate": 0.28,
+    "adversarial_oversample_factor": 3,
+    "voice_colloquial_oversample_factor": 4,
+    "apply_to_val_test": false
+  },
+  "raw_corpus_counts": {
+    "gold_ds_raw": 103494,
+    "adversarial_raw": 995,
+    "voice_colloquial_raw": 600,
+    "merged_valid_rows": 105089
+  },
+  "languages": {
+    "ru": {
+      "text_column": "russian",
+      "rows_before_dedup": 105089,
+      "exact_duplicates_removed": 2179,
+      "rows_after_exact_dedup": 102910,
+      "unique_alnum_groups": 101549,
+      "train_unique_before_balancing": {
+        "rows": 72037,
+        "intent": {
+          "farewell": 3532,
+          "gratitude": 2443,
+          "greeting": 1474,
+          "lore": 3470,
+          "other": 54399,
+          "quest": 2996,
+          "threat": 2054,
+          "trade": 1669
+        },
+        "sentiment": {
+          "aggressive": 11329,
+          "friendly": 8046,
+          "neutral": 52662
+        },
+        "source": {
+          "adversarial": 693,
+          "gold_ds": 70929,
+          "voice_colloquial": 415
+        }
+      },
+      "train_balanced": {
+        "rows": 59550,
+        "intent": {
+          "farewell": 4171,
+          "gratitude": 2487,
+          "greeting": 1681,
+          "lore": 3780,
+          "other": 40154,
+          "quest": 3039,
+          "threat": 2502,
+          "trade": 1736
+        },
+        "sentiment": {
+          "aggressive": 10067,
+          "friendly": 7849,
+          "neutral": 41634
+        },
+        "source": {
+          "adversarial": 2079,
+          "gold_ds": 55811,
+          "voice_colloquial": 1660
+        }
+      },
+      "val": {
+        "rows": 15232,
+        "intent": {
+          "farewell": 721,
+          "gratitude": 513,
+          "greeting": 300,
+          "lore": 742,
+          "other": 11536,
+          "quest": 641,
+          "threat": 424,
+          "trade": 355
+        },
+        "sentiment": {
+          "aggressive": 2374,
+          "friendly": 1680,
+          "neutral": 11178
+        },
+        "source": {
+          "adversarial": 108,
+          "gold_ds": 15076,
+          "voice_colloquial": 48
+        }
+      },
+      "test": {
+        "rows": 15233,
+        "intent": {
+          "farewell": 721,
+          "gratitude": 513,
+          "greeting": 300,
+          "lore": 743,
+          "other": 11538,
+          "quest": 640,
+          "threat": 423,
+          "trade": 355
+        },
+        "sentiment": {
+          "aggressive": 2371,
+          "friendly": 1679,
+          "neutral": 11183
+        },
+        "source": {
+          "adversarial": 113,
+          "gold_ds": 15083,
+          "voice_colloquial": 37
+        }
+      },
+      "leakage_audit": {
+        "train_val_exact_raw_overlap": 0,
+        "train_test_exact_raw_overlap": 0,
+        "val_test_exact_raw_overlap": 0,
+        "train_val_exact_norm_overlap": 0,
+        "train_test_exact_norm_overlap": 0,
+        "val_test_exact_norm_overlap": 0,
+        "train_val_alnum_overlap": 0,
+        "train_test_alnum_overlap": 0,
+        "val_test_alnum_overlap": 0,
+        "near_duplicate_train_vs_val": {
+          "threshold_cosine": 0.95,
+          "evaluated_samples": 2000,
+          "near_duplicate_count": 36,
+          "near_duplicate_rate_pct": 1.8
+        },
+        "near_duplicate_train_vs_test": {
+          "threshold_cosine": 0.95,
+          "evaluated_samples": 2000,
+          "near_duplicate_count": 20,
+          "near_duplicate_rate_pct": 1.0
+        }
+      },
+      "files": {
+        "train": {
+          "path": "data/splits/nlu_ru_train.csv",
+          "sha256": "5bdbe31014fae6d5ee30090bbb3a1e035d549a326c737f7aaa842ffe524ccbda"
+        },
+        "val": {
+          "path": "data/splits/nlu_ru_val.csv",
+          "sha256": "c25fa68039132edcedade0a2aee79dbb2e5df4c87bfeebe6186eb3579cfe3af8"
+        },
+        "test": {
+          "path": "data/splits/nlu_ru_test.csv",
+          "sha256": "b686d5077d2828d8b651448bb847678c6c523565c07ad35b2493fc504d3ecdbd"
+        }
+      }
+    },
+    "en": {
+      "text_column": "english",
+      "rows_before_dedup": 105089,
+      "exact_duplicates_removed": 266,
+      "rows_after_exact_dedup": 104823,
+      "unique_alnum_groups": 103226,
+      "train_unique_before_balancing": {
+        "rows": 73380,
+        "intent": {
+          "farewell": 3681,
+          "gratitude": 2482,
+          "greeting": 1536,
+          "lore": 3555,
+          "other": 55277,
+          "quest": 3055,
+          "threat": 2082,
+          "trade": 1712
+        },
+        "sentiment": {
+          "aggressive": 11466,
+          "friendly": 8185,
+          "neutral": 53729
+        },
+        "source": {
+          "adversarial": 699,
+          "gold_ds": 72266,
+          "voice_colloquial": 415
+        }
+      },
+      "train_balanced": {
+        "rows": 60660,
+        "intent": {
+          "farewell": 4296,
+          "gratitude": 2528,
+          "greeting": 1766,
+          "lore": 3861,
+          "other": 40796,
+          "quest": 3094,
+          "threat": 2532,
+          "trade": 1787
+        },
+        "sentiment": {
+          "aggressive": 10055,
+          "friendly": 7982,
+          "neutral": 42623
+        },
+        "source": {
+          "adversarial": 2097,
+          "gold_ds": 56903,
+          "voice_colloquial": 1660
+        }
+      },
+      "val": {
+        "rows": 15484,
+        "intent": {
+          "farewell": 749,
+          "gratitude": 522,
+          "greeting": 309,
+          "lore": 760,
+          "other": 11702,
+          "quest": 650,
+          "threat": 429,
+          "trade": 363
+        },
+        "sentiment": {
+          "aggressive": 2393,
+          "friendly": 1701,
+          "neutral": 11390
+        },
+        "source": {
+          "adversarial": 112,
+          "gold_ds": 15334,
+          "voice_colloquial": 38
+        }
+      },
+      "test": {
+        "rows": 15484,
+        "intent": {
+          "farewell": 749,
+          "gratitude": 520,
+          "greeting": 309,
+          "lore": 760,
+          "other": 11703,
+          "quest": 651,
+          "threat": 428,
+          "trade": 364
+        },
+        "sentiment": {
+          "aggressive": 2390,
+          "friendly": 1699,
+          "neutral": 11395
+        },
+        "source": {
+          "adversarial": 115,
+          "gold_ds": 15327,
+          "voice_colloquial": 42
+        }
+      },
+      "leakage_audit": {
+        "train_val_exact_raw_overlap": 0,
+        "train_test_exact_raw_overlap": 0,
+        "val_test_exact_raw_overlap": 0,
+        "train_val_exact_norm_overlap": 0,
+        "train_test_exact_norm_overlap": 0,
+        "val_test_exact_norm_overlap": 0,
+        "train_val_alnum_overlap": 0,
+        "train_test_alnum_overlap": 0,
+        "val_test_alnum_overlap": 0,
+        "near_duplicate_train_vs_val": {
+          "threshold_cosine": 0.95,
+          "evaluated_samples": 2000,
+          "near_duplicate_count": 25,
+          "near_duplicate_rate_pct": 1.25
+        },
+        "near_duplicate_train_vs_test": {
+          "threshold_cosine": 0.95,
+          "evaluated_samples": 2000,
+          "near_duplicate_count": 17,
+          "near_duplicate_rate_pct": 0.85
+        }
+      },
+      "files": {
+        "train": {
+          "path": "data/splits/nlu_en_train.csv",
+          "sha256": "ad981a4de019c6b4f2a61f130d8e8ca96fc146e5911b826d2783b17b974eb6f6"
+        },
+        "val": {
+          "path": "data/splits/nlu_en_val.csv",
+          "sha256": "ab0d71a688244e75fa5e17b17ca9b1a9717f793a32a9813301061706825307a7"
+        },
+        "test": {
+          "path": "data/splits/nlu_en_test.csv",
+          "sha256": "a0444d5c5c6a9fd7fb27c731ff104e1c6bfacb4b47af34777b7195b9412f245a"
+        }
+      }
+    }
+  },
+  "external_holdout": {
+    "source_file": "fine-tuning/model/test_clean.csv",
+    "raw_rows": 1000,
+    "rows_after_removing_drop_none": 686,
+    "languages": {
+      "ru": {
+        "overlap_with_train_removed": 9,
+        "clean_rows": 676,
+        "distribution": {
+          "rows": 676,
+          "intent": {
+            "farewell": 30,
+            "gratitude": 13,
+            "greeting": 17,
+            "lore": 26,
+            "other": 516,
+            "quest": 34,
+            "threat": 27,
+            "trade": 13
+          },
+          "sentiment": {
+            "aggressive": 133,
+            "friendly": 86,
+            "neutral": 457
+          },
+          "source": {
+            "external_test_clean": 676
+          }
+        },
+        "path": "data/splits/external_holdout_ru.csv",
+        "sha256": "7ee643bfecffec10da3304e7cfaf99022358d5788eb50a3efab81fb25d31a8ca"
+      },
+      "en": {
+        "overlap_with_train_removed": 6,
+        "clean_rows": 680,
+        "distribution": {
+          "rows": 680,
+          "intent": {
+            "farewell": 32,
+            "gratitude": 13,
+            "greeting": 18,
+            "lore": 27,
+            "other": 515,
+            "quest": 35,
+            "threat": 27,
+            "trade": 13
+          },
+          "sentiment": {
+            "aggressive": 133,
+            "friendly": 87,
+            "neutral": 460
+          },
+          "source": {
+            "external_test_clean": 680
+          }
+        },
+        "path": "data/splits/external_holdout_en.csv",
+        "sha256": "f7edb4bec9addbdc33ada237dbb3df6f919a22150409a288355b7766f012ef32"
+      }
+    }
+  },
+  "reproduce_command": "python code/prepare_defense_splits.py --config configs/nlu_v5_defense.json"
+}

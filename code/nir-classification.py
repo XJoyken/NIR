@@ -27,6 +27,7 @@ Usage:
 
 import sys
 import re
+import time
 import argparse
 from pathlib import Path
 from typing import List, Dict, Tuple, Optional, Any
@@ -87,14 +88,24 @@ def predict_phrase(
     """
     tok_type = getattr(model, "_tokenizer_type", "word")
     tok_obj = getattr(model, "_tokenizer_obj", None)
+    max_length = int(getattr(model, "_max_length", 64) or 64)
+    normalized_text = str(phrase).strip()
+    raw_tokens: List[str] = []
+    attn_mask: List[int] = []
 
+    t_start = time.perf_counter()
     model.eval()
     if tok_type == "transformer" and tok_obj is not None:
         phrase_str = str(phrase)
+        try:
+            if getattr(tok_obj, "normalizer", None) is not None:
+                normalized_text = tok_obj.normalizer.normalize_str(phrase_str)
+        except Exception:
+            normalized_text = phrase_str.strip().lower()
         enc = tok_obj.encode(phrase_str)
-        token_ids = enc.ids if enc.ids else [getattr(model, "_unk_token_id", 100)]
-        attn_mask = enc.attention_mask if enc.attention_mask else [1] * len(token_ids)
-        raw_tokens = enc.tokens if enc.tokens else ["[UNK]"]
+        token_ids = list(enc.ids) if enc.ids else [getattr(model, "_unk_token_id", 100)]
+        attn_mask = list(enc.attention_mask) if enc.attention_mask else [1] * len(token_ids)
+        raw_tokens = list(enc.tokens) if enc.tokens else ["[UNK]"]
         offsets = getattr(enc, "offsets", None) or [(0, 0)] * len(raw_tokens)
         unk_id = getattr(model, "_unk_token_id", 100)
         special_set = {"[CLS]", "[SEP]", "[PAD]", "<s>", "</s>", "<pad>"}
@@ -114,13 +125,16 @@ def predict_phrase(
     elif tok_type == "bpe" and tok_obj is not None:
         clean_words = re.findall(r"\w+", str(phrase).lower())
         clean_text = " ".join(clean_words)
+        normalized_text = clean_text
         if clean_text:
             enc = tok_obj.encode(clean_text)
-            tokens = enc.tokens if enc.tokens else ["<unk>"]
-            token_ids = enc.ids if enc.ids else [1]
+            tokens = list(enc.tokens) if enc.tokens else ["<unk>"]
+            token_ids = list(enc.ids) if enc.ids else [1]
         else:
             tokens = ["<unk>"]
             token_ids = [1]
+        raw_tokens = list(tokens)
+        attn_mask = [1] * len(token_ids)
         oov_tokens = [t for t, tid in zip(tokens, token_ids) if tid == 1]
 
         x = torch.tensor([token_ids], dtype=torch.long)
@@ -134,11 +148,14 @@ def predict_phrase(
             sent_probs = F.softmax(sent_logits, dim=-1)[0].cpu()
     else:
         tokens = tokenize(phrase)
+        normalized_text = " ".join(tokens)
         if not tokens:
             tokens = ["<unk>"]
 
         oov_tokens = [w for w in tokens if w not in vocab]
         token_ids = [vocab.get(w, 1) for w in tokens]  # 1 is <unk>
+        raw_tokens = list(tokens)
+        attn_mask = [1] * len(token_ids)
 
         x = torch.tensor([token_ids], dtype=torch.long)
         lengths = torch.tensor([len(token_ids)], dtype=torch.long)
@@ -153,6 +170,7 @@ def predict_phrase(
             intent_probs = F.softmax(intent_logits, dim=-1)[0].cpu()
             sent_probs = F.softmax(sent_logits, dim=-1)[0].cpu()
 
+    latency_ms = (time.perf_counter() - t_start) * 1000.0
 
     # Top predictions
     k_intent = min(top_k, len(intent_probs))
@@ -169,21 +187,55 @@ def predict_phrase(
         for i, idx in enumerate(top_s_idx)
     ]
 
+    intent_margin = (top_intents[0][1] - top_intents[1][1]) if len(top_intents) > 1 else 1.0
+    top1_i, top1_p = top_intents[0]
+    top1_s, top1_sp = top_sentiments[0]
+    sent_override = (top1_s == "aggressive" and top1_sp >= 0.75 and (top1_i in ("other", "threat") or top1_p >= 0.40))
+    tier2_pass = (top1_p >= 0.75 and intent_margin >= 0.45) or sent_override
+    gate_status = "VALID (Sentiment-Aware Override)" if (sent_override and not (top1_p >= 0.75 and intent_margin >= 0.45)) else ("VALID" if tier2_pass else "DROP (Low Confidence/Margin)")
+
     return {
         "phrase": phrase,
+        "normalized_text": normalized_text,
         "tokens": tokens,
+        "raw_tokens": raw_tokens,
+        "token_ids": token_ids,
+        "attention_mask": attn_mask,
+        "seq_len": len(token_ids),
+        "max_length": max_length,
         "oov_tokens": oov_tokens,
         "intent": top_intents[0][0],
         "intent_prob": top_intents[0][1],
+        "intent_margin": intent_margin,
         "top_intents": top_intents,
         "sentiment": top_sentiments[0][0],
         "sentiment_prob": top_sentiments[0][1],
         "top_sentiments": top_sentiments,
+        "gate_status": gate_status,
+        "latency_ms": round(latency_ms, 2),
     }
 
 
-def format_prediction_result(result: Dict[str, Any]) -> str:
-    """Formats prediction output into human-readable string."""
+def format_prediction_result(result: Dict[str, Any], explain: bool = False) -> str:
+    """Formats prediction output into human-readable string (with optional Section 2.6 inspection trace)."""
+    if explain:
+        lines = [
+            f"[1] Raw Input        : \"{result['phrase']}\"",
+            f"[2] Normalized Text  : \"{result.get('normalized_text', result['phrase'])}\"",
+            f"[3] WordPiece Tokens : {result.get('raw_tokens', result['tokens'])} (len={result.get('seq_len', len(result['tokens']))}/{result.get('max_length', 64)})",
+            f"[4] input_ids        : {result.get('token_ids', [])}",
+            f"[5] attention_mask   : {result.get('attention_mask', [])}",
+            f"[6] Intent (Top-3)   : " + " | ".join(f"{name} ({p*100:.1f}%)" for name, p in result["top_intents"]),
+            f"    -> Selected      : {result['intent']} (conf={result['intent_prob']*100:.1f}%, margin={result.get('intent_margin', 0.0)*100:.1f}%)",
+            f"[7] Sentiment (Top-3): " + " | ".join(f"{name} ({p*100:.1f}%)" for name, p in result["top_sentiments"]),
+            f"    -> Selected      : {result['sentiment']} (conf={result['sentiment_prob']*100:.1f}%)",
+            f"[8] Tier-2 Gate      : {result.get('gate_status', 'VALID')}",
+            f"[9] Latency          : {result.get('latency_ms', 0.0):.2f} ms",
+        ]
+        if result["oov_tokens"]:
+            lines.append(f"    OOV Tokens (<unk>): {result['oov_tokens']}")
+        return "\n".join(lines)
+
     lines = [
         f"Phrase: \"{result['phrase']}\"",
         f"  Intent    : {result['intent']:<12s} ({result['intent_prob']*100:5.1f}%)",
@@ -203,6 +255,7 @@ def run_interactive_repl(
     lang: str,
     device: str,
     top_k: int = 3,
+    explain: bool = False,
 ):
     """Runs interactive console loop for testing phrases with in-REPL version & language switching."""
     vocab = meta["vocab"]
@@ -211,6 +264,7 @@ def run_interactive_repl(
     id2intent = {i: n for n, i in intent2id.items()}
     id2sent = {i: n for n, i in sent2id.items()}
     active_lang = lang.lower()
+    explain_mode = bool(explain)
 
     print("\n" + "=" * 65)
     print("NIR Dialogue Classification - Interactive Testing Console")
@@ -221,14 +275,16 @@ def run_interactive_repl(
     print(f"  Intent Classes  : {len(intent2id)} ({', '.join(sorted(intent2id.keys()))})")
     print(f"  Sentiment Head  : {len(sent2id)} ({', '.join(sorted(sent2id.keys()))})")
     print(f"  Inference Device: {device}")
+    print(f"  Explain Mode    : {'ON (tokens/IDs/mask/gate)' if explain_mode else 'OFF'}")
     print("-" * 65)
     print("Commands:")
     print("  Type any dialogue phrase and press Enter to classify.")
-    print("  :v <num>     - Switch model version (e.g. ':v 1', ':v 2')")
-    print("  :lang <ru|en>- Switch language model (e.g. ':lang en', ':l ru')")
-    print("  :list        - Show installed model versions and language support")
-    print("  :info        - Show active model details")
-    print("  'q' or 'exit'- Exit console")
+    print("  :v <num>        - Switch model version (e.g. ':v 1', ':v 2')")
+    print("  :lang <ru|en>   - Switch language model (e.g. ':lang en', ':l ru')")
+    print("  :explain [on|off] - Toggle tokenization/IDs/mask inspection mode")
+    print("  :list           - Show installed model versions and language support")
+    print("  :info           - Show active model details")
+    print("  'q' or 'exit'   - Exit console")
     print("=" * 65 + "\n")
 
     while True:
@@ -346,11 +402,23 @@ def run_interactive_repl(
                 print(f"[ERROR] Could not switch language: {err}\n")
             continue
 
+        # In-REPL command: toggle explain / inspection mode
+        if phrase.lower().startswith(":explain"):
+            parts = phrase.lower().split()
+            if len(parts) == 1:
+                explain_mode = not explain_mode
+            elif parts[1] in ("on", "1", "true", "yes"):
+                explain_mode = True
+            elif parts[1] in ("off", "0", "false", "no"):
+                explain_mode = False
+            print(f"[INFO] Pipeline inspection mode (--explain): {'ON' if explain_mode else 'OFF'}\n")
+            continue
+
         try:
             res = predict_phrase(phrase, model, vocab, id2intent, id2sent, device, top_k)
-            print("-" * 50)
-            print(format_prediction_result(res))
-            print("-" * 50 + "\n")
+            print("-" * 65)
+            print(format_prediction_result(res, explain=explain_mode))
+            print("-" * 65 + "\n")
         except Exception as e:
             print(f"[ERROR] Inference failed: {e}\n")
 
@@ -362,6 +430,7 @@ def run_demo(
     lang: str,
     device: str,
     top_k: int = 3,
+    explain: bool = False,
 ):
     """Runs prediction on representative demo phrases for the chosen language."""
     vocab = meta["vocab"]
@@ -400,8 +469,8 @@ def run_demo(
 
     for p in phrases:
         res = predict_phrase(p, model, vocab, id2intent, id2sent, device, top_k)
-        print(format_prediction_result(res))
-        print("-" * 50)
+        print(format_prediction_result(res, explain=explain))
+        print("-" * 65)
 
 
 def main():
@@ -450,6 +519,11 @@ def main():
         "--list-versions",
         action="store_true",
         help="List all available model versions and exit.",
+    )
+    parser.add_argument(
+        "--explain",
+        action="store_true",
+        help="Show full NLP pipeline inspection trace (normalized text, WordPiece tokens, input_ids, attention_mask, margin, gate, latency).",
     )
     parser.add_argument(
         "--device",
@@ -532,16 +606,16 @@ def main():
     print(f"[INFO] Loaded model version: {ver_name} ({lang.upper()}) on {device}")
 
     if args.demo:
-        run_demo(model, meta, ver_name, lang, device, top_k=args.top_k)
+        run_demo(model, meta, ver_name, lang, device, top_k=args.top_k, explain=args.explain)
     elif phrase is not None:
         id2intent = {i: n for n, i in meta["intent2id"].items()}
         id2sent = {i: n for n, i in meta["sent2id"].items()}
         res = predict_phrase(
             phrase, model, meta["vocab"], id2intent, id2sent, device, top_k=args.top_k
         )
-        print(format_prediction_result(res))
+        print(format_prediction_result(res, explain=args.explain))
     else:
-        run_interactive_repl(model, meta, ver_name, lang, device, top_k=args.top_k)
+        run_interactive_repl(model, meta, ver_name, lang, device, top_k=args.top_k, explain=args.explain)
 
 
 if __name__ == "__main__":

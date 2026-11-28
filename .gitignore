@@ -33,7 +33,11 @@ models/
 *.pt
 *.pth
 *.pkl
-*.pkl
 *.onnx
 *.onnx.data
 *.bin
+
+# Compiled test binaries & reproducible generated splits / local backups
+*.exe
+data/splits/
+code/model-versions/v5_backup_pre_defense/

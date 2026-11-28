@@ -528,11 +528,22 @@ class NIRDecisionPipeline:
         unk_id = meta.get("unk_token_id", 0)
 
         t0 = time.perf_counter()
+        try:
+            normalized_text = (
+                tok.normalizer.normalize_str(text)
+                if getattr(tok, "normalizer", None) is not None
+                else text.strip().lower()
+            )
+        except Exception:
+            normalized_text = text.strip().lower()
         enc = tok.encode(text)
-        ids = enc.ids if enc.ids else [unk_id]
+        ids = list(enc.ids) if enc.ids else [unk_id]
+        raw_tokens = list(enc.tokens) if enc.tokens else ["[UNK]"]
         if len(ids) > max_len:
             ids = ids[:max_len]
+            raw_tokens = raw_tokens[:max_len]
         mask = [1] * len(ids)
+        oov_tokens = [t for t, tid in zip(raw_tokens, ids) if tid == unk_id]
 
         ort_inputs = {
             "input_ids": np.array([ids], dtype=np.int64),
@@ -567,6 +578,20 @@ class NIRDecisionPipeline:
             "sent_probs": {id2sent[i]: float(sent_probs[i]) for i in range(len(sent_probs))},
             "confidence_margin": round(confidence_margin, 4),
             "latency_ms": latency_ms,
+            "pipeline_trace": {
+                "raw_text": text,
+                "normalized_text": normalized_text,
+                "backbone": meta.get("hf_model_name", "unknown"),
+                "pooling": meta.get("pooling", "cls"),
+                "tokens": raw_tokens,
+                "input_ids": ids,
+                "attention_mask": mask,
+                "seq_len": len(ids),
+                "max_length": max_len,
+                "oov_tokens": oov_tokens,
+                "nlu_latency_ms": round(latency_ms, 3),
+                "tier1_pregate_passed": True,
+            },
         }
 
     def evaluate_drop(self, text: str, nlu_raw: Dict[str, Any]) -> Tuple[bool, str, Dict[str, Any]]:
@@ -742,6 +767,21 @@ class NIRDecisionPipeline:
                 "is_drop": True,
                 "status_label": t1_reason,
                 "latency_ms": 0.05,
+                "pipeline_trace": {
+                    "raw_text": clean_text,
+                    "normalized_text": clean_text.lower(),
+                    "backbone": "Tier-1 Technical Pre-Gate (bypassed neural inference)",
+                    "pooling": "n/a",
+                    "tokens": [],
+                    "input_ids": [],
+                    "attention_mask": [],
+                    "seq_len": 0,
+                    "max_length": 64,
+                    "oov_tokens": [],
+                    "nlu_latency_ms": 0.05,
+                    "tier1_pregate_passed": False,
+                    "tier1_reason": t1_reason,
+                },
             }
 
         raw_nlu = self.predict_nlu_raw(clean_text, lang=lang)
@@ -785,6 +825,7 @@ class NIRDecisionPipeline:
                 "is_fallback": True,
                 "is_drop": True,
                 "status_label": nlu_res["status_label"],
+                "pipeline_trace": nlu_res.get("pipeline_trace"),
                 "steps": fallback_steps,
                 "raw_actions": [s["action_name"] for s in fallback_steps],
                 "timings_ms": {
@@ -847,6 +888,7 @@ class NIRDecisionPipeline:
             "is_fallback": is_fallback,
             "is_drop": False,
             "status_label": nlu_res["status_label"],
+            "pipeline_trace": nlu_res.get("pipeline_trace"),
             "steps": steps,
             "raw_actions": [a.name for a in raw_actions],
             "timings_ms": {

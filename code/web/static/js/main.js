@@ -376,6 +376,34 @@
       dropBadge.textContent = `✅ VALID • Уверенность: ${intentConf}% • Отрыв: ${marginPct}%`;
     }
 
+    // 3. Pipeline Inspector Trace (Sec. 2.6 Live Demo)
+    const traceEl = document.getElementById("pipeline-trace-body");
+    if (traceEl && data.pipeline_trace) {
+      const tr = data.pipeline_trace;
+      const topIntents = Object.entries(nlu.intent_probs || {})
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 3)
+        .map(([k, v]) => `${k} (${(v * 100).toFixed(1)}%)`)
+        .join(" | ") || "—";
+      const topSents = Object.entries(nlu.sent_probs || {})
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 3)
+        .map(([k, v]) => `${k} (${(v * 100).toFixed(1)}%)`)
+        .join(" | ") || "—";
+      const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      traceEl.innerHTML = `
+        <div><span style="color:#94a3b8;">[1] Raw Input:</span> ${esc(tr.raw_text)}</div>
+        <div><span style="color:#94a3b8;">[2] Normalized:</span> ${esc(tr.normalized_text)}</div>
+        <div><span style="color:#94a3b8;">[3] Backbone / Pooling:</span> ${esc(tr.backbone)} (${esc(tr.pooling)})</div>
+        <div><span style="color:#94a3b8;">[4] Tokens (${tr.seq_len}/${tr.max_length}):</span> ${esc(JSON.stringify(tr.tokens || []))}</div>
+        <div><span style="color:#94a3b8;">[5] input_ids:</span> ${esc(JSON.stringify(tr.input_ids || []))}</div>
+        <div><span style="color:#94a3b8;">[6] attention_mask:</span> ${esc(JSON.stringify(tr.attention_mask || []))}</div>
+        <div><span style="color:#94a3b8;">[7] Top-3 Intents:</span> ${esc(topIntents)}</div>
+        <div><span style="color:#94a3b8;">[8] Top-3 Sentiments:</span> ${esc(topSents)}</div>
+        <div><span style="color:#94a3b8;">[9] Gate / Latency:</span> ${esc(nlu.status_label || (isDrop ? "DROP" : "VALID"))} • ${tr.nlu_latency_ms} ms</div>
+      `;
+    }
+
     // 4. Trajectory Steps
     const grid = document.getElementById("trajectory-grid");
     grid.innerHTML = "";

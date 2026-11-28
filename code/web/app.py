@@ -319,7 +319,7 @@ async def predict_decision(req: DecisionRequest):
     clean_utterance = req.utterance.strip()
     if not clean_utterance:
         raise HTTPException(
-            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+            status_code=getattr(status, "HTTP_422_UNPROCESSABLE_CONTENT", 422),
             detail="Реплика игрока не может быть пустой (Utterance cannot be empty)",
         )
 
@@ -383,6 +383,21 @@ async def predict_decision(req: DecisionRequest):
                 "ddm_latency": 0.0,
                 "total_latency": 0.05,
             },
+            "pipeline_trace": {
+                "raw_text": clean_utterance,
+                "normalized_text": clean_utterance.lower(),
+                "backbone": "Tier-1 Technical Pre-Gate (bypassed neural inference)",
+                "pooling": "n/a",
+                "tokens": [],
+                "input_ids": [],
+                "attention_mask": [],
+                "seq_len": 0,
+                "max_length": 64,
+                "oov_tokens": [],
+                "nlu_latency_ms": 0.05,
+                "tier1_pregate_passed": False,
+                "tier1_reason": t1_reason,
+            },
             "is_fallback": True,
         }
 
@@ -433,6 +448,7 @@ async def predict_decision(req: DecisionRequest):
         "npc_reply": npc_reply,
         "trajectory": trajectory,
         "timings_ms": decision["timings_ms"],
+        "pipeline_trace": decision.get("pipeline_trace"),
         "is_fallback": decision["is_fallback"],
     }
 

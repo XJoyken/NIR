@@ -1,0 +1,220 @@
+{
+  "experiment_name": "nir_nlu_v5_defense",
+  "version": "v5",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "primary_seed": 42,
+  "checkpoint_selection_rule": "0.65 * val_intent_macro_f1 + 0.35 * val_sent_macro_f1",
+  "languages": {
+    "ru": {
+      "backbone": "cointegrated/rubert-tiny2",
+      "runs": [
+        {
+          "seed": 42,
+          "is_primary": true,
+          "best_epoch": 5,
+          "early_stopped_epoch": null,
+          "train_time_sec": 67.4,
+          "peak_memory_mb": 989.2,
+          "val_intent_macro_f1": 0.8577,
+          "val_sent_macro_f1": 0.8315,
+          "val_intent_acc": 0.9292,
+          "val_sent_acc": 0.8881,
+          "val_loss": 0.22131,
+          "test_intent_macro_f1": 0.857,
+          "test_sent_macro_f1": 0.8337,
+          "test_intent_acc": 0.9275,
+          "test_sent_acc": 0.8904,
+          "test_loss": 0.21931
+        },
+        {
+          "seed": 123,
+          "is_primary": false,
+          "best_epoch": 6,
+          "early_stopped_epoch": null,
+          "train_time_sec": 67.2,
+          "peak_memory_mb": 989.2,
+          "val_intent_macro_f1": 0.8634,
+          "val_sent_macro_f1": 0.8352,
+          "val_intent_acc": 0.9328,
+          "val_sent_acc": 0.8922,
+          "val_loss": 0.22344,
+          "test_intent_macro_f1": 0.8581,
+          "test_sent_macro_f1": 0.8353,
+          "test_intent_acc": 0.9289,
+          "test_sent_acc": 0.8933,
+          "test_loss": 0.22171
+        },
+        {
+          "seed": 2026,
+          "is_primary": false,
+          "best_epoch": 5,
+          "early_stopped_epoch": null,
+          "train_time_sec": 67.7,
+          "peak_memory_mb": 989.2,
+          "val_intent_macro_f1": 0.8617,
+          "val_sent_macro_f1": 0.8351,
+          "val_intent_acc": 0.9317,
+          "val_sent_acc": 0.8931,
+          "val_loss": 0.2188,
+          "test_intent_macro_f1": 0.8549,
+          "test_sent_macro_f1": 0.8391,
+          "test_intent_acc": 0.9274,
+          "test_sent_acc": 0.8972,
+          "test_loss": 0.2199
+        }
+      ],
+      "aggregate": {
+        "test_intent_macro_f1": {
+          "mean": 0.8567,
+          "std": 0.0016,
+          "min": 0.8549,
+          "max": 0.8581
+        },
+        "test_sent_macro_f1": {
+          "mean": 0.836,
+          "std": 0.0028,
+          "min": 0.8337,
+          "max": 0.8391
+        },
+        "test_intent_acc": {
+          "mean": 0.9279,
+          "std": 0.0008,
+          "min": 0.9274,
+          "max": 0.9289
+        },
+        "test_sent_acc": {
+          "mean": 0.8936,
+          "std": 0.0034,
+          "min": 0.8904,
+          "max": 0.8972
+        },
+        "val_intent_macro_f1": {
+          "mean": 0.8609,
+          "std": 0.0029,
+          "min": 0.8577,
+          "max": 0.8634
+        },
+        "val_sent_macro_f1": {
+          "mean": 0.8339,
+          "std": 0.0021,
+          "min": 0.8315,
+          "max": 0.8352
+        },
+        "train_time_sec": {
+          "mean": 67.4333,
+          "std": 0.2517,
+          "min": 67.2,
+          "max": 67.7
+        }
+      }
+    },
+    "en": {
+      "backbone": "sentence-transformers/all-MiniLM-L6-v2",
+      "runs": [
+        {
+          "seed": 42,
+          "is_primary": true,
+          "best_epoch": 6,
+          "early_stopped_epoch": null,
+          "train_time_sec": 89.2,
+          "peak_memory_mb": 1233.26,
+          "val_intent_macro_f1": 0.9161,
+          "val_sent_macro_f1": 0.892,
+          "val_intent_acc": 0.96,
+          "val_sent_acc": 0.9295,
+          "val_loss": 0.14536,
+          "test_intent_macro_f1": 0.9285,
+          "test_sent_macro_f1": 0.8957,
+          "test_intent_acc": 0.9628,
+          "test_sent_acc": 0.9324,
+          "test_loss": 0.13385
+        },
+        {
+          "seed": 123,
+          "is_primary": false,
+          "best_epoch": 6,
+          "early_stopped_epoch": null,
+          "train_time_sec": 89.2,
+          "peak_memory_mb": 1236.49,
+          "val_intent_macro_f1": 0.9156,
+          "val_sent_macro_f1": 0.887,
+          "val_intent_acc": 0.9592,
+          "val_sent_acc": 0.9264,
+          "val_loss": 0.1476,
+          "test_intent_macro_f1": 0.9257,
+          "test_sent_macro_f1": 0.8965,
+          "test_intent_acc": 0.962,
+          "test_sent_acc": 0.9324,
+          "test_loss": 0.13626
+        },
+        {
+          "seed": 2026,
+          "is_primary": false,
+          "best_epoch": 6,
+          "early_stopped_epoch": null,
+          "train_time_sec": 89.0,
+          "peak_memory_mb": 1236.93,
+          "val_intent_macro_f1": 0.9178,
+          "val_sent_macro_f1": 0.8887,
+          "val_intent_acc": 0.9608,
+          "val_sent_acc": 0.9278,
+          "val_loss": 0.14723,
+          "test_intent_macro_f1": 0.9314,
+          "test_sent_macro_f1": 0.8955,
+          "test_intent_acc": 0.9647,
+          "test_sent_acc": 0.9326,
+          "test_loss": 0.13779
+        }
+      ],
+      "aggregate": {
+        "test_intent_macro_f1": {
+          "mean": 0.9285,
+          "std": 0.0029,
+          "min": 0.9257,
+          "max": 0.9314
+        },
+        "test_sent_macro_f1": {
+          "mean": 0.8959,
+          "std": 0.0005,
+          "min": 0.8955,
+          "max": 0.8965
+        },
+        "test_intent_acc": {
+          "mean": 0.9632,
+          "std": 0.0014,
+          "min": 0.962,
+          "max": 0.9647
+        },
+        "test_sent_acc": {
+          "mean": 0.9325,
+          "std": 0.0001,
+          "min": 0.9324,
+          "max": 0.9326
+        },
+        "val_intent_macro_f1": {
+          "mean": 0.9165,
+          "std": 0.0012,
+          "min": 0.9156,
+          "max": 0.9178
+        },
+        "val_sent_macro_f1": {
+          "mean": 0.8892,
+          "std": 0.0025,
+          "min": 0.887,
+          "max": 0.892
+        },
+        "train_time_sec": {
+          "mean": 89.1333,
+          "std": 0.1155,
+          "min": 89.0,
+          "max": 89.2
+        }
+      }
+    }
+  },
+  "total_wall_time_sec": 668.5
+}

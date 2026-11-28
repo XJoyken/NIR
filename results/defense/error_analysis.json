@@ -1,0 +1,770 @@
+{
+  "experiment_name": "nir_nlu_v5_defense",
+  "evaluated_model": "transformer_v5_int8_onnx",
+  "languages": {
+    "ru": {
+      "lang": "ru",
+      "test_samples": 15233,
+      "total_intent_errors": 1082,
+      "intent_error_rate_pct": 7.1,
+      "total_sentiment_errors": 1657,
+      "sentiment_error_rate_pct": 10.88,
+      "top_confused_intent_pairs": [
+        {
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "count": 220,
+          "share_of_errors_pct": 20.33
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "lore",
+          "count": 119,
+          "share_of_errors_pct": 11.0
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "threat",
+          "count": 113,
+          "share_of_errors_pct": 10.44
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "trade",
+          "count": 76,
+          "share_of_errors_pct": 7.02
+        },
+        {
+          "true_intent": "farewell",
+          "pred_intent": "other",
+          "count": 74,
+          "share_of_errors_pct": 6.84
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "quest",
+          "count": 72,
+          "share_of_errors_pct": 6.65
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "greeting",
+          "count": 62,
+          "share_of_errors_pct": 5.73
+        },
+        {
+          "true_intent": "quest",
+          "pred_intent": "other",
+          "count": 57,
+          "share_of_errors_pct": 5.27
+        }
+      ],
+      "top_confused_sentiment_pairs": [
+        {
+          "true_sentiment": "neutral",
+          "pred_sentiment": "aggressive",
+          "count": 603,
+          "share_of_errors_pct": 36.39
+        },
+        {
+          "true_sentiment": "aggressive",
+          "pred_sentiment": "neutral",
+          "count": 345,
+          "share_of_errors_pct": 20.82
+        },
+        {
+          "true_sentiment": "neutral",
+          "pred_sentiment": "friendly",
+          "count": 316,
+          "share_of_errors_pct": 19.07
+        },
+        {
+          "true_sentiment": "friendly",
+          "pred_sentiment": "neutral",
+          "count": 241,
+          "share_of_errors_pct": 14.54
+        },
+        {
+          "true_sentiment": "friendly",
+          "pred_sentiment": "aggressive",
+          "count": 105,
+          "share_of_errors_pct": 6.34
+        }
+      ],
+      "source_breakdown": {
+        "adversarial": {
+          "count": 113,
+          "intent_acc": 0.9381,
+          "sent_acc": 0.9204
+        },
+        "gold_ds": {
+          "count": 15083,
+          "intent_acc": 0.9289,
+          "sent_acc": 0.8911
+        },
+        "voice_colloquial": {
+          "count": 37,
+          "intent_acc": 0.9189,
+          "sent_acc": 0.8649
+        }
+      },
+      "error_examples": [
+        {
+          "text": "Привет, Баг. У меня тут материал из «Компэки плаза». Брейнданс.",
+          "source": "gold_ds",
+          "true_intent": "quest",
+          "pred_intent": "greeting",
+          "intent_conf": 0.9859,
+          "intent_margin": 0.981,
+          "true_sent": "neutral",
+          "pred_sent": "friendly",
+          "sent_conf": 0.6947,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Да, уверена.",
+          "source": "gold_ds",
+          "true_intent": "gratitude",
+          "pred_intent": "other",
+          "intent_conf": 0.974,
+          "intent_margin": 0.9634,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9133,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Хм... А это уже без разницы. Нашим жизням – гроша цена.",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "trade",
+          "intent_conf": 0.9722,
+          "intent_margin": 0.9526,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9437,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Мне и одной тени хватает.",
+          "source": "gold_ds",
+          "true_intent": "gratitude",
+          "pred_intent": "other",
+          "intent_conf": 0.9688,
+          "intent_margin": 0.9499,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8763,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Как хорошо видеть своего.",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "greeting",
+          "intent_conf": 0.9674,
+          "intent_margin": 0.9393,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.8343,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Да я тебя вообще не знаю.",
+          "source": "gold_ds",
+          "true_intent": "greeting",
+          "pred_intent": "other",
+          "intent_conf": 0.9621,
+          "intent_margin": 0.9412,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.7288,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Хорошо, что у вас нашелся вожак.",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "quest",
+          "intent_conf": 0.9606,
+          "intent_margin": 0.9355,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.6257,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Тебе-то откуда знать, привиделись или нет?",
+          "source": "gold_ds",
+          "true_intent": "lore",
+          "pred_intent": "other",
+          "intent_conf": 0.9606,
+          "intent_margin": 0.9444,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.5901,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Прости, пока нет. Приходи позже.",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.9559,
+          "intent_margin": 0.9133,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.6062,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Дело наше делаю, что же еще?",
+          "source": "gold_ds",
+          "true_intent": "quest",
+          "pred_intent": "other",
+          "intent_conf": 0.9557,
+          "intent_margin": 0.92,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.7438,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Выпроваживаю, это верно, а вот «спасибо» еще заслужить надо. Так что ступай и радуйся, что мы по-хорошему расходимся.",
+          "source": "gold_ds",
+          "true_intent": "farewell",
+          "pred_intent": "gratitude",
+          "intent_conf": 0.9552,
+          "intent_margin": 0.9224,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.9037,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Меня на это не купишь.",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "trade",
+          "intent_conf": 0.9543,
+          "intent_margin": 0.9102,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9568,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Пока ничего.",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.598,
+          "intent_margin": 0.1998,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8812,
+          "error_category": "caught_by_tier2_drop_gate"
+        },
+        {
+          "text": "Не беги, всё равно не уйдёшь!",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "threat",
+          "intent_conf": 0.4997,
+          "intent_margin": 0.0621,
+          "true_sent": "aggressive",
+          "pred_sent": "aggressive",
+          "sent_conf": 0.7527,
+          "error_category": "caught_by_tier2_drop_gate"
+        },
+        {
+          "text": "Иди ко мне",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.7331,
+          "intent_margin": 0.4853,
+          "true_sent": "neutral",
+          "pred_sent": "aggressive",
+          "sent_conf": 0.5192,
+          "error_category": "caught_by_tier2_drop_gate"
+        }
+      ],
+      "correct_examples": [
+        {
+          "text": "До встречи",
+          "source": "voice_colloquial",
+          "true_intent": "farewell",
+          "pred_intent": "farewell",
+          "intent_conf": 0.9516,
+          "intent_margin": 0.9197,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.8477
+        },
+        {
+          "text": "От души спасибо",
+          "source": "voice_colloquial",
+          "true_intent": "gratitude",
+          "pred_intent": "gratitude",
+          "intent_conf": 0.9603,
+          "intent_margin": 0.9292,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.9495
+        },
+        {
+          "text": "Здравствуй, стражник",
+          "source": "voice_colloquial",
+          "true_intent": "greeting",
+          "pred_intent": "greeting",
+          "intent_conf": 0.9827,
+          "intent_margin": 0.9743,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.9724
+        },
+        {
+          "text": "Слушай, мы едва не утонули, пока переправлялись через реку.",
+          "source": "adversarial",
+          "true_intent": "lore",
+          "pred_intent": "lore",
+          "intent_conf": 0.5628,
+          "intent_margin": 0.2046,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8684
+        },
+        {
+          "text": "Пока нет.",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "other",
+          "intent_conf": 0.6623,
+          "intent_margin": 0.3326,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9252
+        },
+        {
+          "text": "И что делать, когда я их найду?",
+          "source": "gold_ds",
+          "true_intent": "quest",
+          "pred_intent": "quest",
+          "intent_conf": 0.8944,
+          "intent_margin": 0.8087,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9555
+        },
+        {
+          "text": "Догоню — костей не соберёшь!",
+          "source": "voice_colloquial",
+          "true_intent": "threat",
+          "pred_intent": "threat",
+          "intent_conf": 0.837,
+          "intent_margin": 0.6848,
+          "true_sent": "aggressive",
+          "pred_sent": "aggressive",
+          "sent_conf": 0.7415
+        },
+        {
+          "text": "Есть зелья на продажу?",
+          "source": "voice_colloquial",
+          "true_intent": "trade",
+          "pred_intent": "trade",
+          "intent_conf": 0.939,
+          "intent_margin": 0.902,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9593
+        }
+      ]
+    },
+    "en": {
+      "lang": "en",
+      "test_samples": 15484,
+      "total_intent_errors": 602,
+      "intent_error_rate_pct": 3.89,
+      "total_sentiment_errors": 1085,
+      "sentiment_error_rate_pct": 7.01,
+      "top_confused_intent_pairs": [
+        {
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "count": 143,
+          "share_of_errors_pct": 23.75
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "quest",
+          "count": 83,
+          "share_of_errors_pct": 13.79
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "lore",
+          "count": 47,
+          "share_of_errors_pct": 7.81
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "threat",
+          "count": 41,
+          "share_of_errors_pct": 6.81
+        },
+        {
+          "true_intent": "farewell",
+          "pred_intent": "other",
+          "count": 37,
+          "share_of_errors_pct": 6.15
+        },
+        {
+          "true_intent": "lore",
+          "pred_intent": "other",
+          "count": 27,
+          "share_of_errors_pct": 4.49
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "trade",
+          "count": 26,
+          "share_of_errors_pct": 4.32
+        },
+        {
+          "true_intent": "other",
+          "pred_intent": "greeting",
+          "count": 25,
+          "share_of_errors_pct": 4.15
+        }
+      ],
+      "top_confused_sentiment_pairs": [
+        {
+          "true_sentiment": "neutral",
+          "pred_sentiment": "aggressive",
+          "count": 307,
+          "share_of_errors_pct": 28.29
+        },
+        {
+          "true_sentiment": "aggressive",
+          "pred_sentiment": "neutral",
+          "count": 272,
+          "share_of_errors_pct": 25.07
+        },
+        {
+          "true_sentiment": "neutral",
+          "pred_sentiment": "friendly",
+          "count": 222,
+          "share_of_errors_pct": 20.46
+        },
+        {
+          "true_sentiment": "friendly",
+          "pred_sentiment": "neutral",
+          "count": 186,
+          "share_of_errors_pct": 17.14
+        },
+        {
+          "true_sentiment": "friendly",
+          "pred_sentiment": "aggressive",
+          "count": 62,
+          "share_of_errors_pct": 5.71
+        }
+      ],
+      "source_breakdown": {
+        "adversarial": {
+          "count": 115,
+          "intent_acc": 0.9217,
+          "sent_acc": 0.9217
+        },
+        "gold_ds": {
+          "count": 15327,
+          "intent_acc": 0.9618,
+          "sent_acc": 0.9299
+        },
+        "voice_colloquial": {
+          "count": 42,
+          "intent_acc": 0.8333,
+          "sent_acc": 0.9524
+        }
+      },
+      "error_examples": [
+        {
+          "text": "What'll it be? Gonna buy a new toy today?",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "trade",
+          "intent_conf": 0.9871,
+          "intent_margin": 0.9783,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9127,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Well then, where did Jakey get to?",
+          "source": "gold_ds",
+          "true_intent": "quest",
+          "pred_intent": "lore",
+          "intent_conf": 0.9848,
+          "intent_margin": 0.9778,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.993,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Everything cool with Us Cracks?",
+          "source": "gold_ds",
+          "true_intent": "greeting",
+          "pred_intent": "other",
+          "intent_conf": 0.9805,
+          "intent_margin": 0.9712,
+          "true_sent": "friendly",
+          "pred_sent": "neutral",
+          "sent_conf": 0.6048,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Do you have the relic?",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "quest",
+          "intent_conf": 0.9792,
+          "intent_margin": 0.9634,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9907,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Are the dice players here? Just point them out to me.",
+          "source": "gold_ds",
+          "true_intent": "lore",
+          "pred_intent": "other",
+          "intent_conf": 0.9749,
+          "intent_margin": 0.965,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8162,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Listen, we are bored to death guarding these gates every single day.",
+          "source": "adversarial",
+          "true_intent": "lore",
+          "pred_intent": "other",
+          "intent_conf": 0.9708,
+          "intent_margin": 0.9476,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9352,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "I sent my husband with the money, the five groschen I owed, and one on top as a thank you.",
+          "source": "gold_ds",
+          "true_intent": "quest",
+          "pred_intent": "gratitude",
+          "intent_conf": 0.9684,
+          "intent_margin": 0.9488,
+          "true_sent": "neutral",
+          "pred_sent": "friendly",
+          "sent_conf": 0.596,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "You were supposed to bring reinforcements! Where the hell are they?",
+          "source": "gold_ds",
+          "true_intent": "quest",
+          "pred_intent": "other",
+          "intent_conf": 0.9684,
+          "intent_margin": 0.9457,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.6177,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "You can help me out at the forge from time to time, what do you say?",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "quest",
+          "intent_conf": 0.9669,
+          "intent_margin": 0.9411,
+          "true_sent": "friendly",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8081,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Off with you then. I'll sit here for a while and wash it all down properly with some beer.",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.9669,
+          "intent_margin": 0.9344,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8551,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "Take it all off, this is a robbery",
+          "source": "voice_colloquial",
+          "true_intent": "threat",
+          "pred_intent": "other",
+          "intent_conf": 0.9658,
+          "intent_margin": 0.9362,
+          "true_sent": "aggressive",
+          "pred_sent": "aggressive",
+          "sent_conf": 0.8772,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "I'm sorry, I don't. Come see me again later.",
+          "source": "gold_ds",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.9646,
+          "intent_margin": 0.9309,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.8961,
+          "error_category": "high_conf_confusion"
+        },
+        {
+          "text": "I will think about it for now.",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.5385,
+          "intent_margin": 0.0797,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9835,
+          "error_category": "caught_by_tier2_drop_gate"
+        },
+        {
+          "text": "Quiet for now.",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.568,
+          "intent_margin": 0.1401,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9743,
+          "error_category": "caught_by_tier2_drop_gate"
+        },
+        {
+          "text": "Stay here until I call.",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "farewell",
+          "intent_conf": 0.6342,
+          "intent_margin": 0.2721,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8644,
+          "error_category": "caught_by_tier2_drop_gate"
+        }
+      ],
+      "correct_examples": [
+        {
+          "text": "Alright then, see you",
+          "source": "voice_colloquial",
+          "true_intent": "farewell",
+          "pred_intent": "farewell",
+          "intent_conf": 0.9822,
+          "intent_margin": 0.9696,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.8468
+        },
+        {
+          "text": "thanksss for the help, pal!",
+          "source": "adversarial",
+          "true_intent": "gratitude",
+          "pred_intent": "gratitude",
+          "intent_conf": 0.9903,
+          "intent_margin": 0.9842,
+          "true_sent": "friendly",
+          "pred_sent": "friendly",
+          "sent_conf": 0.9847
+        },
+        {
+          "text": "helo, got a min?",
+          "source": "adversarial",
+          "true_intent": "greeting",
+          "pred_intent": "greeting",
+          "intent_conf": 0.9086,
+          "intent_margin": 0.8291,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8847
+        },
+        {
+          "text": "Listen, we nearly drowned while crossing the flooded river.",
+          "source": "adversarial",
+          "true_intent": "lore",
+          "pred_intent": "lore",
+          "intent_conf": 0.9115,
+          "intent_margin": 0.83,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9718
+        },
+        {
+          "text": "Not yet.",
+          "source": "voice_colloquial",
+          "true_intent": "other",
+          "pred_intent": "other",
+          "intent_conf": 0.9331,
+          "intent_margin": 0.8853,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.9876
+        },
+        {
+          "text": "you could choke on dust in this mine, please be careful",
+          "source": "adversarial",
+          "true_intent": "quest",
+          "pred_intent": "quest",
+          "intent_conf": 0.8815,
+          "intent_margin": 0.8369,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.6173
+        },
+        {
+          "text": "Where are you running bastard? I'll catch up and beat you!",
+          "source": "voice_colloquial",
+          "true_intent": "threat",
+          "pred_intent": "threat",
+          "intent_conf": 0.945,
+          "intent_margin": 0.8916,
+          "true_sent": "aggressive",
+          "pred_sent": "aggressive",
+          "sent_conf": 0.9927
+        },
+        {
+          "text": "Buy my goods",
+          "source": "voice_colloquial",
+          "true_intent": "trade",
+          "pred_intent": "trade",
+          "intent_conf": 0.9921,
+          "intent_margin": 0.9885,
+          "true_sent": "neutral",
+          "pred_sent": "neutral",
+          "sent_conf": 0.8869
+        }
+      ]
+    }
+  },
+  "metric_limitations": [
+    "Macro-F1 and Accuracy treat every input as in-domain and do not directly measure out-of-distribution (OOD) rejection of keyboard gibberish or ASR hallucinations; hence we pair NLU with a 2-tier Pre-Gate + Confidence/Margin DROP gate and report selective accuracy vs. coverage.",
+    "Single-utterance classification metrics ignore multi-turn dialogue state (e.g., an NPC already in panic or mid-trade); downstream temporal coherence is handled by the Decision Diffuser Model (DDM) and emotional inertia layer.",
+    "Static text test sets do not capture real-world Whisper ASR transcription artifacts (missing punctuation, homophone substitutions, background noise); we mitigate this with dedicated colloquial voice test suites (verify_nlu_voice_cases.py) and 5-stage Whisper anti-hallucination filtering.",
+    "Compound multi-intent utterances (e.g., 'Hello, show me your wares') carry a single gold label in the dataset, creating irreducible label ambiguity between primary intent classes."
+  ]
+}

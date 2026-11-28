@@ -142,16 +142,16 @@
       },
       "files": {
         "train": {
-          "path": "data/splits/nlu_ru_train.csv",
-          "sha256": "5bdbe31014fae6d5ee30090bbb3a1e035d549a326c737f7aaa842ffe524ccbda"
+          "path": "data\\splits\\nlu_ru_train.csv",
+          "sha256": "f7273aa0542b8761b9fed06bc468aaa80f135ecd72b6cae5806575a0752d8841"
         },
         "val": {
-          "path": "data/splits/nlu_ru_val.csv",
-          "sha256": "c25fa68039132edcedade0a2aee79dbb2e5df4c87bfeebe6186eb3579cfe3af8"
+          "path": "data\\splits\\nlu_ru_val.csv",
+          "sha256": "3f5002590b66cab8c26f94b54609805999e57f88aa11b02c16d04020af4c03e7"
         },
         "test": {
-          "path": "data/splits/nlu_ru_test.csv",
-          "sha256": "b686d5077d2828d8b651448bb847678c6c523565c07ad35b2493fc504d3ecdbd"
+          "path": "data\\splits\\nlu_ru_test.csv",
+          "sha256": "1d69dd008378ab9120aecccca88615dba8cf2bb83d1e226e39655c9f667baedc"
         }
       }
     },
@@ -278,16 +278,16 @@
       },
       "files": {
         "train": {
-          "path": "data/splits/nlu_en_train.csv",
-          "sha256": "ad981a4de019c6b4f2a61f130d8e8ca96fc146e5911b826d2783b17b974eb6f6"
+          "path": "data\\splits\\nlu_en_train.csv",
+          "sha256": "4ea4c4570ce6ed30a82bba56a0e1ed12129468878b4752edc683cdf60bbc2c17"
         },
         "val": {
-          "path": "data/splits/nlu_en_val.csv",
-          "sha256": "ab0d71a688244e75fa5e17b17ca9b1a9717f793a32a9813301061706825307a7"
+          "path": "data\\splits\\nlu_en_val.csv",
+          "sha256": "cffe15492c3cb07c11a42aa409b8c7809d9c41133ac1bf5e9b1e623cee0d9436"
         },
         "test": {
-          "path": "data/splits/nlu_en_test.csv",
-          "sha256": "a0444d5c5c6a9fd7fb27c731ff104e1c6bfacb4b47af34777b7195b9412f245a"
+          "path": "data\\splits\\nlu_en_test.csv",
+          "sha256": "76bf8af7373b861784ac88aacc5ac99c710b947c54bd70b298815c522ee0c0c9"
         }
       }
     }
@@ -321,8 +321,8 @@
             "external_test_clean": 676
           }
         },
-        "path": "data/splits/external_holdout_ru.csv",
-        "sha256": "7ee643bfecffec10da3304e7cfaf99022358d5788eb50a3efab81fb25d31a8ca"
+        "path": "data\\splits\\external_holdout_ru.csv",
+        "sha256": "23c6f938345b42c8921684f5839b11eb836e4e8a52b47ea25703ab316724f803"
       },
       "en": {
         "overlap_with_train_removed": 6,
@@ -348,8 +348,8 @@
             "external_test_clean": 680
           }
         },
-        "path": "data/splits/external_holdout_en.csv",
-        "sha256": "f7edb4bec9addbdc33ada237dbb3df6f919a22150409a288355b7766f012ef32"
+        "path": "data\\splits\\external_holdout_en.csv",
+        "sha256": "efab0f9ff3a90ac30160746fe24ac591db62fec8fcf5a80df2f47fff0b9eeefe"
       }
     }
   },

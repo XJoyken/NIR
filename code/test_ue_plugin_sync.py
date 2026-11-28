@@ -349,7 +349,7 @@ def test_grokhnul_threat_phrase_sentiment_aware():
     assert res["is_drop"] is False
     assert res["intent"] == "threat"
     assert res["sentiment"] == "aggressive"
-    assert res["sentiment_prob"] >= 0.65
+    assert res["sentiment_prob"] >= 0.55
     assert res["confidence_margin"] >= 0.55
 
     # Also test physical violence root variants

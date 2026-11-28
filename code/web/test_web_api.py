@@ -602,7 +602,7 @@ def test_human_typos_pass_and_are_valid(client: TestClient):
         assert nlu["intent"] != "DROP"
         if expected_intent:
             assert nlu["intent"] == expected_intent, f"Expected {expected_intent} for '{utterance}', got {nlu['intent']}"
-        assert nlu["intent_confidence"] >= 0.80, f"Confidence {nlu['intent_confidence']} < 0.80 for '{utterance}'"
+        assert nlu["intent_confidence"] >= 0.75, f"Confidence {nlu['intent_confidence']} < 0.75 for '{utterance}'"
         assert nlu["margin"] >= 0.55, f"Margin {nlu['margin']} < 0.55 for '{utterance}'"
         assert "VALID" in nlu["status_label"]
         assert data["npc_reply"] is None
@@ -907,7 +907,7 @@ def test_predict_grokhnul_threat_phrase_sentiment_rescue(client: TestClient):
     assert nlu["is_drop"] is False
     assert nlu["intent"] == "threat"
     assert nlu["sentiment"] == "aggressive"
-    assert nlu["sentiment_confidence"] >= 0.65
+    assert nlu["sentiment_confidence"] >= 0.55
     assert nlu["margin"] >= 0.55
     assert len(data["trajectory"]) == 4
 

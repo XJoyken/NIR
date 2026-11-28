@@ -660,7 +660,10 @@ class NIRDecisionPipeline:
         p_threat = intent_probs.get("threat", 0.0)
         p_other = intent_probs.get("other", 0.0)
 
-        is_other_threat_conflict = (p_other + p_threat >= 0.85) and (agg_prob >= 0.65)
+        is_other_threat_conflict = (
+            (p_other + p_threat >= 0.85 and agg_prob >= 0.65)
+            or (has_direct_violence_words(clean_text) and p_other + p_threat >= 0.80 and agg_prob >= 0.55)
+        )
 
         if agg_prob >= 0.75 or is_other_threat_conflict:
             has_violence = has_direct_violence_words(clean_text)

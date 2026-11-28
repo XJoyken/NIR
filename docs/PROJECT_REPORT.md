@@ -153,9 +153,9 @@ All 5 models are evaluated strictly on the same untouched Held-Out Test split (`
 | **Transformer v5 INT8 ONNX** | **0.8594** `[0.8501, 0.8682]` | **92.90%** | **0.8347** | **89.12%** | **0.9920** | **0.9309** | 0.0673 | **0.594** | 1,188 | **27.99** |
 
 **Key Takeaways:**
-- On **EN**, our 6-layer `all-MiniLM-L6-v2` surpasses TF-IDF+LogReg by **`+9.07 pp` Intent Macro-F1** (`+8.67 pp` Sent F1) and strong calibrated LinearSVC by **`+5.07 pp` Intent Macro-F1** (`+6.07 pp` Sent F1), with completely non-overlapping 95% CIs.
-- On **RU**, the ultra-compact 3-layer `rubert-tiny2` INT8 ONNX outperforms TF-IDF+LogReg by **`+3.60 pp` Intent F1** and **`+3.03 pp` Sent F1**, and surpasses heavy `40.94 MB` LinearSVC in Intent Macro-F1 (`0.8594` vs `0.8546`), Sentiment Macro-F1 (**`+1.54 pp`**), ROC-AUC (`0.9920` vs `0.9878`), and PR-AUC (**`+1.96 pp`**), while running **`8.17×` faster (`0.59 ms` vs `4.85 ms` p50)** and using **`1.46×` less memory (`27.99 MB` vs `40.94 MB`)**.
-- **INT8 Quantization:** Yields `~4.0×` model compression and `3.0–3.5×` single-utterance CPU speedup with **`99.21%` (RU)** and **`98.15%` (EN)** prediction agreement against FP32.
+- On **EN**, our 6-layer `all-MiniLM-L6-v2` decisively surpasses TF-IDF+LogReg by **`+9.07 pp` Intent Macro-F1** (`+8.67 pp` Sent F1) and strong calibrated LinearSVC by **`+5.07 pp` Intent Macro-F1** (`+6.07 pp` Sent F1) in FP32 (`+8.63 pp` / `+4.63 pp` in INT8), with completely non-overlapping 95% CIs.
+- On **RU**, the ultra-compact 3-layer `rubert-tiny2` INT8 ONNX beats TF-IDF+LogReg by **`+3.60 pp` Intent F1** and **`+3.03 pp` Sent F1** (non-overlapping CIs). Against the heavy `40.94 MB` calibrated LinearSVC, Intent Macro-F1 is **statistically comparable** with overlapping 95% CIs (`0.8594 [0.8501, 0.8682]` vs `0.8546 [0.8456, 0.8634]`), and LinearSVC retains higher RU Intent Accuracy (`93.34%` vs `92.90%`), lower ECE (`0.0272` vs `0.0673`), and higher F1 on 4 lexically anchored classes (`greeting`, `threat`, `farewell`, `other`). However, `rubert-tiny2` INT8 delivers clear gains on **Sentiment Macro-F1 (`+1.54 pp`)**, **PR-AUC (`+1.96 pp`)**, **ROC-AUC (`0.9920` vs `0.9878`)**, and semantic classes (`lore`, `quest`), while running **`8.17×` faster (`0.59 ms` vs `4.85 ms` p50)** and using **`32%` less memory (`27.99 MB` vs `40.94 MB`)**.
+- **INT8 Quantization & Threading Note:** Dynamic INT8 quantization yields `~4.0×` model compression and `3.0–3.5×` single-utterance (`batch=1`) CPU speedup with **`99.21%` (RU)** and **`98.15%` (EN)** prediction agreement against FP32. Note on the `CPU Thr (s/s)` column and Figure 10: in `code/evaluate_defense.py`, ONNX Runtime INT8 is intentionally pinned to **`intra_op_num_threads = 1`** to match Unreal Engine 5's single-thread real-time frame budget, whereas PyTorch FP32 runs with default multi-threading (`16` CPU threads on the Windows benchmark host)—which explains why 1-thread ONNX INT8 dominates real-time `batch=1` latency (`0.59–1.78 ms`) while showing lower `batch=64` bulk throughput than 16-thread PyTorch.
 
 ![Baseline Comparison](../results/plots/04_baseline_comparison.png)
 
@@ -175,6 +175,15 @@ All 5 models are evaluated strictly on the same untouched Held-Out Test split (`
 | `threat` | 423 | 0.7456 | 0.8936 | **0.8129** | 0.9199 | 428 | 0.8937 | 0.9229 | **0.9080** | 0.9648 |
 | `greeting` | 300 | 0.7848 | 0.8267 | **0.8052** | 0.8901 | 309 | 0.8800 | 0.9256 | **0.9022** | 0.9633 |
 | `farewell` | 721 | 0.7222 | 0.8724 | **0.7902** | 0.8845 | 749 | 0.8183 | 0.9319 | **0.8714** | 0.9487 |
+
+#### Per-Class Sentiment Results (`Transformer v5 INT8 ONNX`, Held-Out Test)
+
+| Sentiment Class | RU Support | RU Prec | RU Rec | RU F1 | RU PR-AUC | EN Support | EN Prec | EN Rec | EN F1 | EN PR-AUC |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `neutral` | 11,183 | 0.9460 | 0.9178 | **0.9317** | 0.9813 | 11,395 | 0.9596 | 0.9536 | **0.9566** | 0.9916 |
+| `friendly` | 1,679 | 0.7860 | 0.7939 | **0.7899** | 0.8653 | 1,699 | 0.8490 | 0.8540 | **0.8515** | 0.9259 |
+| `aggressive` | 2,371 | 0.7365 | 0.8347 | **0.7825** | 0.8671 | 2,390 | 0.8494 | 0.8711 | **0.8602** | 0.9325 |
+| **Macro Avg** | **15,233** | **0.8228** | **0.8488** | **0.8347** | **0.9046** | **15,484** | **0.8860** | **0.8929** | **0.8894** | **0.9500** |
 
 Notice how class-weighted Focal Loss drives **high recall (`87–96%`) on every rare gameplay class** (`threat`, `trade`, `lore`, `quest`) at a modest precision trade-off against `other`—preferable in game AI where missing a player's threat or trade request breaks immersion more than a cautious NPC reaction.
 
@@ -204,7 +213,7 @@ Evaluating zero-overlap rows from the independent strictly human-audited `test_c
 **Diagnostic Explanation:** This ~25–30 pp drop relative to our clean internal Test split is **not overfitting** (validation and test losses match closely: `0.2213` vs. `0.2193` RU; `0.1454` vs. `0.1339` EN), nor data leakage (0.00% verified). Rather, it exposes **silver-to-gold annotation shift**: `gold-ds.csv` was originally annotated by an XLM-RoBERTa teacher + Cleanlab rules, whereas `test_clean.csv` contains strictly human-curated labels where figurative RPG metaphors and edge-case `farewell`/`threat`/`lore` boundaries differ systematically. Reporting this transparently identifies human relabeling of boundary strata as the single highest-leverage avenue for future accuracy gains.
 
 ### 7.5 Downstream DDM Evaluation
-Retrained deterministically (`seed = 42`, 20 epochs, `43.7 s` on RTX 3080), `TrajectoryDiffusionNet` achieves **`28.89×` MSE loss reduction** (`1.1615 → 0.0402`, best at Epoch 18). Across `10,000` validation scenarios (`cfg_scale = 1.5`, 6-step DDIM):
+Retrained deterministically (`seed = 42`, 20 epochs, `43.7 s` on RTX 3080), `TrajectoryDiffusionNet` achieves **`28.89×` MSE loss reduction** (`1.1615 → 0.0402`, best at Epoch 18). Note that unlike NLU (which uses a strict 3-way Train/Val/Held-Out Test split), the downstream synthetic DDM trajectory benchmark (`data/ddm/trajectories_val.npz`) currently evaluates across its `10,000`-scenario validation split (`cfg_scale = 1.5`, 6-step DDIM):
 - **Action Validity Rate (AVR):** **`100.00%`** (`0` unarmed weapon violations, `0` coward offensive attacks, `0` friendly-safe-zone attacks)
 - **Condition Adherence:** **`0.9335`** (`93.35%`) | **Smoothness:** `0.1859` (reflecting deliberate multi-stage tactical escalation, e.g., `LOOK → READY_WEAPON → WARN → ATTACK`)
 - **INT8 ONNX CPU Latency:** **`2.957 ms` p50** (`3.064 ms` p95), footprint **`0.569 MB`**.
@@ -256,6 +265,6 @@ From [results/defense/error_analysis.json](../results/defense/error_analysis.jso
 We delivered a methodologically rigorous, leak-free, real-time bilingual NPC intelligence pipeline that satisfies both strict academic NLP standards and hard game-engine engineering budgets:
 - **0.00% cross-split leakage** verified across `15,233` RU and `15,484` EN Held-Out Test utterances.
 - **Strong empirical gains over classical baselines:** **`0.9241` EN** and **`0.8594` RU** Intent Macro-F1 in **INT8 ONNX** (`0.59–1.78 ms` p50 CPU, `21.9–28.0 MB`), verified across 3 random seeds (`std ≤ 0.0029`) and 1,000-sample 95% Bootstrap CIs.
-- **Full end-to-end integration:** Coupled with a `2.96 ms` DDM planner (`100%` AVR), CLI `--explain` inspector, FastAPI Web Sandbox, and native offline C++ Unreal Engine 5.8 plugin (`344/344` C++ mock + `61/61` Python tests passing).
+- **Full end-to-end integration:** Coupled with a `2.96 ms` DDM planner (`100%` AVR on synthetic val scenarios), CLI `--explain` inspector, FastAPI Web Sandbox, and native offline C++ Unreal Engine 5.8 plugin (`344/344` C++ mock + `61/61` core non-ASR Python tests passing).
 
 **Future Work:** (1) Multi-label intent formulation to resolve compound utterances cleanly; (2) temperature scaling to reduce RU ECE (`0.067 → < 0.025`); (3) active-learning human audit of top margin-uncertain boundary pairs to close the silver-to-gold external holdout gap.

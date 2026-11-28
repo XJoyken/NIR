@@ -126,6 +126,7 @@ Launch locally: `uvicorn code.web.app:app --host 127.0.0.1 --port 8000`
 
 Binary checkpoints (`*.pt`, `*.pkl`, `*.onnx`, `*.bin`) are intentionally `.gitignore`d to keep the git history lightweight and clean:
 - **Hosting:** Hugging Face Hub — `XJoyken/nir-classification-models`
+- **Benchmark Threading Note:** In `code/evaluate_defense.py`, ONNX Runtime INT8 sessions are pinned to `intra_op_num_threads = 1, inter_op_num_threads = 1` to match Unreal Engine 5's real-time single-utterance CPU frame budget, whereas PyTorch FP32 CPU benchmarks use PyTorch's default multi-threading (`16` threads on the Windows host). Consequently, 1-thread ONNX INT8 achieves `3.0–3.5×` lower `batch=1` latency (`0.59–1.78 ms`) while 16-thread PyTorch achieves higher `batch=64` bulk throughput.
 - **Automated Download:** `python code/download_weights.py --version v5`
 - **ONNX Tensor Contract (100% shared between Python & UE 5.8 C++):**
   - NLU Inputs: `input_ids` (`int64[batch, seq_len]`), `attention_mask` (`int64[batch, seq_len]`)

@@ -115,11 +115,11 @@
   - **Transformer v5 FP32 / INT8:** **`0.9285` / `0.9241`** Int F1 (**`+4.6–5.1 pp`** over LinearSVC, **`+8.6–9.1 pp`** over LogReg), **`0.9968` ROC-AUC**, **`0.9735` PR-AUC**.
 - **RU Held-Out Test (`n = 15,233`):**
   - TF-IDF+LogReg: `0.8234` Int F1 (`0.8044` Sent F1)
-  - TF-IDF+LinearSVC: `0.8546` Int F1 (`0.8193` Sent F1, `4.85 ms`, `40.9 MB`)
-  - **Transformer v5 INT8:** **`0.8594`** Int F1, **`0.8347`** Sent F1 (**`+1.54 pp`**), **`0.9309`** PR-AUC (**`+1.96 pp`**), **`8.17×` faster (`0.59 ms`)** & **`1.46×` smaller (`28 MB`)** than LinearSVC.
+  - TF-IDF+LinearSVC: `0.8546` `[0.8456, 0.8634]` Int F1 (`93.34%` Acc, `0.8193` Sent F1, `4.85 ms`, `40.9 MB`)
+  - **Transformer v5 INT8:** **`0.8594`** `[0.8501, 0.8682]` Int F1 (comparable CI to LinearSVC; **`+3.60 pp`** over LogReg), **`0.8347`** Sent F1 (**`+1.54 pp`**), **`0.9309`** PR-AUC (**`+1.96 pp`**), **`8.17×` faster (`0.59 ms`)** & **`32%` smaller (`28 MB`)** than LinearSVC.
 
 > **Speaker Notes (~125 words):**  
-> "Here is our apples-to-apples benchmark on the untouched held-out test sets with 1,000-resample 95% bootstrap confidence intervals. On English, our Transformer reaches 0.9285 Intent Macro-F1 in FP32 and 0.9241 in INT8 — beating TF-IDF Logistic Regression by nearly 9 points and calibrated LinearSVC by over 5 points, with non-overlapping confidence intervals and 0.974 PR-AUC. On Russian, our ultra-compact 3-layer RuBERT-tiny2 INT8 outperforms Logistic Regression by 3.6 points and beats the heavy 41-megabyte LinearSVC across Intent F1, Sentiment F1, ROC-AUC, and PR-AUC — while running 8 times faster at 0.59 milliseconds and taking 32% less RAM. Per-class bars on the right show strong 87–96% recall on rare gameplay classes."
+> "Here is our apples-to-apples benchmark on the untouched held-out test sets with 1,000-resample 95% bootstrap confidence intervals. On English, our Transformer reaches 0.9285 Intent Macro-F1 in FP32 and 0.9241 in INT8 — beating TF-IDF Logistic Regression by nearly 9 points and calibrated LinearSVC by over 5 points, with non-overlapping confidence intervals and 0.974 PR-AUC. On Russian, our ultra-compact 3-layer RuBERT-tiny2 INT8 beats Logistic Regression by 3.6 points and matches the heavy 41-megabyte LinearSVC within overlapping confidence intervals on Intent F1 — LinearSVC still edges it on accuracy and 4 lexical classes, while our Transformer wins on Sentiment F1 by 1.54 points, PR-AUC by 1.96 points, and semantic lore/quest classes, running 8.2 times faster at 0.59 milliseconds with 32% less RAM."
 
 ---
 
@@ -129,7 +129,7 @@
 **Bullets:**
 - **RU (`rubert-tiny2`):** `111.6 MB → 28.0 MB` (**`3.99×` smaller**), p50 CPU `2.10 ms → 0.59 ms` (**`3.53×` faster**), **`99.21%` FP32–INT8 agreement**.
 - **EN (`MiniLM-L6`):** `87.0 MB → 21.9 MB` (**`3.97×` smaller**), p50 CPU `5.36 ms → 1.78 ms` (**`3.02×` faster**), **`98.15%` FP32–INT8 agreement**.
-- **Parity Verified:** FP32 PyTorch ↔ ONNX max logit diff `≤ 1e-4` before quantization.
+- **Parity & Threading Note:** FP32 PyTorch ↔ ONNX max logit diff `≤ 1e-4` before quantization. ONNX INT8 is pinned to **`1` CPU thread** (UE5 real-time frame budget), explaining why `batch=1` latency is `3–3.5×` faster while `batch=64` bulk throughput is lower than 16-thread PyTorch.
 - **Total In-Game Budget (UE 5.8):** Single `UGameInstanceSubsystem` shared across all NPCs (~31 MB RAM, `< 5 ms` total NLU + DDM per utterance, 0 HTTP overhead).
 
 > **Speaker Notes (~100 words):**  
@@ -189,7 +189,7 @@
 **Bullets:**
 - **Rigorous Methodology:** Eliminated legacy leakage (`0.00%` verified across 70/15/15 splits), 5-model apples-to-apples benchmark, 95% Bootstrap CIs, 3-seed stability, honest external holdout audit.
 - **Strong Real-Time Results:** `0.9241` EN / `0.8594` RU Intent Macro-F1 in **INT8 ONNX** (`0.59–1.78 ms` CPU, `22–28 MB`), `98.2–98.6%` selective accuracy with Tier-2 gate, `100%` DDM AVR.
-- **Production Engineering:** Full CLI, FastAPI + Whisper ASR, and native offline C++ Unreal Engine 5.8 plugin (`344/344` C++ + `61/61` Python tests passing).
+- **Production Engineering:** Full CLI, FastAPI + Whisper ASR, and native offline C++ Unreal Engine 5.8 plugin (`344/344` C++ + `61/61` core non-ASR Python tests passing).
 - **Future Work:** Multi-label intents for compound utterances, temperature scaling for RU ECE, and active-learning human relabeling.
 - **Thank you — Questions?**
 

@@ -391,26 +391,32 @@ def plot_10_efficiency_fp32_vs_int8(bench: Dict[str, Any], out_dir: Path) -> Opt
     int8_mb = [bench["languages"][l]["models"]["transformer_v5_int8_onnx"]["efficiency"]["model_size_mb"] for l in langs]
 
     panels = [
-        (axes[0], fp32_p50, int8_p50, "Single-Utterance CPU Latency (p50, ms)", "Latency (ms) — Lower is Better", ".2f"),
-        (axes[1], fp32_thr, int8_thr, "CPU Batch Throughput (samples/sec)", "Samples / sec — Higher is Better", ".0f"),
-        (axes[2], fp32_mb, int8_mb, "Model Artifact Size (MB)", "Size (MB) — Lower is Better", ".1f"),
+        (axes[0], fp32_p50, int8_p50, "Single-Utterance CPU Latency (p50, ms)", "Latency (ms) — Lower is Better", ".2f", "PyTorch FP32 (multi-thr)", "ONNX INT8 (1 thread)"),
+        (axes[1], fp32_thr, int8_thr, "Batch-64 Throughput (16-thr PT vs 1-thr ORT)", "Samples / sec — Higher is Better", ".0f", "PyTorch FP32 (16 threads)", "ONNX INT8 (1 thread, UE5)"),
+        (axes[2], fp32_mb, int8_mb, "Model Artifact Size (MB)", "Size (MB) — Lower is Better", ".1f", "PyTorch FP32", "ONNX Runtime INT8"),
     ]
 
-    for ax, v_fp32, v_int8, title, ylabel, fmt in panels:
-        b1 = ax.bar(x - w / 2, v_fp32, w, color=PALETTE[1], label="PyTorch FP32")
-        b2 = ax.bar(x + w / 2, v_int8, w, color=PALETTE[2], label="ONNX Runtime INT8")
+    for ax, v_fp32, v_int8, title, ylabel, fmt, lbl_fp32, lbl_int8 in panels:
+        b1 = ax.bar(x - w / 2, v_fp32, w, color=PALETTE[1], label=lbl_fp32)
+        b2 = ax.bar(x + w / 2, v_int8, w, color=PALETTE[2], label=lbl_int8)
         for bar, v in zip(b1, v_fp32):
             ax.text(bar.get_x() + bar.get_width() / 2.0, v * 1.02, format(v, fmt), ha="center", va="bottom", fontsize=9)
         for bar, v in zip(b2, v_int8):
             ax.text(bar.get_x() + bar.get_width() / 2.0, v * 1.02, format(v, fmt), ha="center", va="bottom", fontsize=9, fontweight="bold")
-        ax.set_title(title)
+        ax.set_title(title, fontsize=11)
         ax.set_ylabel(ylabel)
         ax.set_xticks(x)
         ax.set_xticklabels(lang_labels)
-        ax.set_ylim(0, max(v_fp32 + v_int8) * 1.2)
-        ax.legend(loc="upper right", fontsize=8.5)
+        ax.set_ylim(0, max(v_fp32 + v_int8) * 1.24)
+        ax.legend(loc="upper right", fontsize=8.2)
 
-    fig.suptitle("Production Deployment Efficiency: PyTorch FP32 vs. Dynamic INT8 ONNX", fontsize=13.5, fontweight="bold", y=1.02)
+    fig.suptitle(
+        "Production Deployment Efficiency: PyTorch FP32 vs. Dynamic INT8 ONNX\n"
+        "(Note: ONNX INT8 pinned to 1 CPU thread to match UE5 frame-budget; PyTorch uses default 16 CPU threads)",
+        fontsize=12.5,
+        fontweight="bold",
+        y=1.04,
+    )
     plt.tight_layout()
     out_path = out_dir / "10_efficiency_fp32_vs_int8.png"
     fig.savefig(out_path)
@@ -500,9 +506,13 @@ def plot_12_ddm_convergence(ddm_res: Optional[Dict[str, Any]], ddm_meta: Optiona
         ]
         bars = ax.bar(metrics_names, metrics_vals, width=0.5, color=[PALETTE[2], PALETTE[0], PALETTE[3]])
         for bar, v in zip(bars, metrics_vals):
-            ax.text(bar.get_x() + bar.get_width() / 2.0, v + 1.5, f"{v:.2f}%", ha="center", va="bottom", fontsize=10, fontweight="bold")
+            # Place Condition Adherence label slightly below bar top so it never collides with the 98% AVR target line
+            if 90.0 <= v < 98.0:
+                ax.text(bar.get_x() + bar.get_width() / 2.0, v - 3.5, f"{v:.2f}%", ha="center", va="top", fontsize=10, fontweight="bold", color="white")
+            else:
+                ax.text(bar.get_x() + bar.get_width() / 2.0, v + 2.0, f"{v:.2f}%", ha="center", va="bottom", fontsize=10, fontweight="bold")
         ax.axhline(98.0, color="#c0392b", linestyle="--", linewidth=1.3, label="AVR Target (>= 98%)")
-        ax.set_ylim(0, 110)
+        ax.set_ylim(0, 113)
         ax.set_ylabel("Score (%)")
         lat_p50 = (ddm_res or {}).get("onnx_int8_latency_cpu", {}).get("p50_ms")
         lat_txt = f" | ONNX INT8 p50: {lat_p50:.2f} ms" if lat_p50 is not None else ""

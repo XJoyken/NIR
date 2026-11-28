@@ -47,7 +47,8 @@ All models are trained strictly on the deduplicated **Train (70%)** split, tuned
 - **Multi-Seed Stability (3 seeds: `42, 123, 2026` on RTX 3080):**
   - **EN:** Intent Macro-F1 **`0.9285 ± 0.0029`**, Intent Acc **`96.32% ± 0.14%`**, Sentiment Macro-F1 **`0.8959 ± 0.0005`**.
   - **RU:** Intent Macro-F1 **`0.8567 ± 0.0016`**, Intent Acc **`92.79% ± 0.08%`**, Sentiment Macro-F1 **`0.8360 ± 0.0028`**.
-- **INT8 Quantization Efficiency:** `3.99×` smaller & `3.53×` faster on RU (`0.59 ms` p50, `99.21%` FP32-INT8 agreement); `3.97×` smaller & `3.02×` faster on EN (`1.78 ms` p50, `98.15%` agreement).
+- **Baseline Takeaway:** On **EN**, Transformer v5 decisively beats every baseline (`+4.6–5.1 pp` over LinearSVC, `+8.6–9.1 pp` over LogReg, non-overlapping 95% CIs). On **RU**, 3-layer `rubert-tiny2` INT8 beats LogReg by `+3.60 pp` and matches LinearSVC within overlapping 95% CIs on Intent Macro-F1 (`0.8594` vs `0.8546`) while winning on **Sentiment Macro-F1 (`+1.54 pp`)**, **PR-AUC (`+1.96 pp`)**, **`8.17×` faster latency (`0.59 ms` vs `4.85 ms`)**, and **`32%` smaller size (`28.0 MB` vs `40.9 MB`)**.
+- **INT8 Quantization Efficiency:** `3.99×` smaller & `3.53×` faster single-utterance CPU latency on RU (`0.59 ms` p50, `99.21%` FP32-INT8 agreement); `3.97×` smaller & `3.02×` faster on EN (`1.78 ms` p50, `98.15%` agreement). *(ONNX Runtime INT8 is pinned to 1 CPU thread to match UE5 frame budgets.)*
 - **Tier-2 Confidence/Margin Gate (`θ_conf = 0.75, θ_margin = 0.45`):** Raises selective Intent Accuracy to **`98.55%`** (EN, `91.99%` coverage) and **`98.16%`** (RU, `80.37%` coverage).
 - **Downstream DDM (`115,984` params, `0.569 MB` INT8 ONNX):** `28.89×` denoising MSE loss reduction (`1.1615 → 0.0402`), **`100.00%` Action Validity Rate** (`0` violations / `10,000` val trajectories), **`93.35%` Condition Adherence**, **`2.96 ms` p50 CPU latency**.
 
@@ -120,13 +121,16 @@ python code/generate_defense_plots.py
 ### Verification & Regression Tests
 
 ```bash
-# Python unit, pre-gate, adversarial stress, DDM, and Web API suites
-pytest code/test_pregate_and_audit.py code/test_adversarial_stress.py code/test_ue_plugin_sync.py code/ddm/test_constants.py code/ddm/test_diffuser_forward.py code/web/test_web_api.py
+# Core Python unit, pre-gate, adversarial stress, DDM, and Web API suites (61/61 tests)
+pytest code/test_pregate_and_audit.py code/test_adversarial_stress.py code/test_ue_plugin_sync.py code/ddm/test_constants.py code/ddm/test_diffuser_forward.py code/web/test_web_api.py -k "not asr and not transcribe"
 
-# Colloquial Russian voice smoke tests on INT8 ONNX
+# Optional: Local whisper.cpp ASR Web API tests (11 tests; requires local GGML Whisper model & native Metal/CPU runtime)
+pytest code/web/test_web_api.py -k "asr or transcribe"
+
+# Colloquial Russian voice diagnostic smoke cases on INT8 ONNX (21/25 strict pass; 4 safely dropped by Tier-2 gate)
 python code/verify_nlu_voice_cases.py
 
-# Unreal Engine 5.8 C++ plugin offline mock tests (344 tests)
+# Unreal Engine 5.8 C++ plugin offline mock tests (344/344 tests)
 clang++ -std=c++17 \
   -Iplugins/NIRDecisionEngine/Tests -Iplugins/NIRDecisionEngine/Tests/Include \
   -Iplugins/NIRDecisionEngine/Source/NIRDecisionEngine/Public \
@@ -144,6 +148,7 @@ clang++ -std=c++17 \
 | [docs/TECHNICAL_DOCS.md](docs/TECHNICAL_DOCS.md) | System architecture (Mermaid), model/tokenizer specs, configs, reproducibility, FastAPI & UE5 C++ deployment guide |
 | [docs/DATASET_CARD.md](docs/DATASET_CARD.md) | Dataset provenance, licensing, 8+3 taxonomy, noise cleaning, split distributions, and 0.00% leakage proof |
 | [docs/PRESENTATION_SLIDES.md](docs/PRESENTATION_SLIDES.md) | 12-slide 10-minute defense deck outline with per-slide timing, figure mapping, and speaker notes |
+| [docs/SLIDES_GENERATION_BRIEF.md](docs/SLIDES_GENERATION_BRIEF.md) | Complete self-contained AI presentation generator brief (all slide content, verified tables, visual layout specs, and exact image manifest) |
 | [docs/DEFENSE_QA_GUIDE.md](docs/DEFENSE_QA_GUIDE.md) | Comprehensive Q&A preparation guide mapped to exact files and line numbers |
 | [configs/nlu_v5_defense.json](configs/nlu_v5_defense.json) | Canonical experiment configuration (hyperparameters, seeds, split ratios, thresholds) |
 | [results/defense/](results/defense/) | Verified JSON artifacts (`splits_summary.json`, `multiseed_results.json`, `benchmark_results.json`, `error_analysis.json`, `ddm_results.json`) |

@@ -1665,6 +1665,104 @@ void Test_Phase6_Animations_Montages_And_AnimInstance()
 		L"AnimInstance syncs ActiveAction and bIsFleeing");
 }
 
+void Test_EnglishDialogueBank_And_AutoLanguage()
+{
+	std::wcout << L"Running Test_EnglishDialogueBank_And_AutoLanguage..." << std::endl;
+
+	auto HasAnyCyrillic = [](const FString& Str) -> bool {
+		for (int32 i = 0; i < Str.Len(); ++i)
+		{
+			if (Str[i] >= 0x0400 && Str[i] <= 0x04FF)
+			{
+				return true;
+			}
+		}
+		return false;
+	};
+
+	// 1. All 5 classes x key events produce pure English (0 Cyrillic characters) when Language == "en"
+	const ENPCCharacterClass Classes[] = {
+		ENPCCharacterClass::Guard,
+		ENPCCharacterClass::Merchant,
+		ENPCCharacterClass::Bandit,
+		ENPCCharacterClass::Boss,
+		ENPCCharacterClass::Civilian
+	};
+	const ENPCSpeechEvent Events[] = {
+		ENPCSpeechEvent::Greeting_First,
+		ENPCSpeechEvent::Farewell,
+		ENPCSpeechEvent::Gratitude_Reply,
+		ENPCSpeechEvent::Trade_Open,
+		ENPCSpeechEvent::Quest_Offer,
+		ENPCSpeechEvent::Lore_Answer,
+		ENPCSpeechEvent::Warn,
+		ENPCSpeechEvent::Threat_Reaction_Fear,
+		ENPCSpeechEvent::Threat_Reaction_Aggro,
+		ENPCSpeechEvent::Call_Backup,
+		ENPCSpeechEvent::Player_Weapon_Drawn,
+		ENPCSpeechEvent::SafeZone_Reminder,
+		ENPCSpeechEvent::Flee_Start,
+		ENPCSpeechEvent::Attention_Call,
+		ENPCSpeechEvent::Self_Introduction,
+		ENPCSpeechEvent::General_Reply,
+		ENPCSpeechEvent::Incomprehension,
+		ENPCSpeechEvent::Question_Acknowledge
+	};
+
+	bool bAllEnglishClean = true;
+	for (ENPCCharacterClass Cls : Classes)
+	{
+		UNPCDialogueComponent Dlg;
+		Dlg.CharacterClass = Cls;
+		Dlg.Language = TEXT("en");
+		Dlg.DisplayName = FText::FromString(NIRTypeHelpers::CharacterClassToDisplayName(Cls, TEXT("en")));
+		Dlg.MinSecondsBetweenLines = 0.0f;
+
+		for (ENPCSpeechEvent Evt : Events)
+		{
+			FNPCDialogueLine Line;
+			if (!Dlg.PickLine(Evt, Line, ENPCSentiment::Neutral) || Line.Text.IsEmpty() || HasAnyCyrillic(Line.Text.ToString()))
+			{
+				bAllEnglishClean = false;
+			}
+		}
+	}
+	TEST_ASSERT(bAllEnglishClean, L"All 5 classes x 18 events produce non-empty pure English lines (0 Cyrillic)");
+
+	// 2. Self_Introduction substitutes English identity names (Walter for Merchant, Lydia for Guard)
+	UNPCDialogueComponent MerchDlg;
+	MerchDlg.CharacterClass = ENPCCharacterClass::Merchant;
+	MerchDlg.Language = TEXT("en");
+	MerchDlg.DisplayName = FText::FromString(TEXT("Merchant"));
+	FNPCDialogueLine MerchIntro;
+	TEST_ASSERT(MerchDlg.PickLine(ENPCSpeechEvent::Self_Introduction, MerchIntro, ENPCSentiment::Friendly),
+		L"Merchant picks English Self_Introduction");
+	TEST_ASSERT(MerchIntro.Text.ToString().Contains(TEXT("Walter")) && !HasAnyCyrillic(MerchIntro.Text.ToString()),
+		L"English Merchant intro contains 'Walter' and zero Cyrillic");
+
+	// 3. Auto-language switching: default RU NPC spoken to in English switches Language, DisplayName & reply to EN!
+	UNPCDecisionComponent GuardDec;
+	GuardDec.ApplyDefaultClassPreset(ENPCCharacterClass::Guard);
+	UNPCDialogueComponent GuardDlg;
+	GuardDlg.SyncFromDecisionComponent(&GuardDec);
+	TEST_ASSERT(GuardDlg.Language == TEXT("ru"), L"Guard starts in RU by default");
+
+	GuardDlg.UpdateLanguageFromUtterance(TEXT("Hello guard, how are you?"));
+	TEST_ASSERT(GuardDlg.Language == TEXT("en"), L"English player utterance auto-switches Dialogue Language to 'en'");
+	TEST_ASSERT(GuardDlg.DisplayName.ToString() == TEXT("Guard"), L"Generic Russian DisplayName auto-updates to 'Guard'");
+	TEST_ASSERT(GuardDec.PreferredLanguage == TEXT("en"), L"Sibling DecisionComponent PreferredLanguage auto-syncs to 'en'");
+
+	FNPCDialogueLine EnGreet;
+	TEST_ASSERT(GuardDlg.PickLine(ENPCSpeechEvent::Greeting_First, EnGreet, ENPCSentiment::Friendly),
+		L"Guard picks English greeting after auto-switch");
+	TEST_ASSERT(!HasAnyCyrillic(EnGreet.Text.ToString()), L"Auto-switched Guard greeting has zero Cyrillic");
+
+	// 4. Switching back to Russian when player speaks Russian
+	GuardDlg.UpdateLanguageFromUtterance(TEXT("Привет, стражник!"));
+	TEST_ASSERT(GuardDlg.Language == TEXT("ru"), L"Russian player utterance switches Dialogue Language back to 'ru'");
+	TEST_ASSERT(GuardDec.PreferredLanguage == TEXT("ru"), L"Sibling DecisionComponent PreferredLanguage switches back to 'ru'");
+}
+
 int main()
 {
 	std::wcout << L"============================================================" << std::endl;
@@ -1690,6 +1788,7 @@ int main()
 	Test_DialogueVariety_QuestionFlag_And_GenericMerchant();
 	Test_Phase5_SafeZone_And_WeaponReactions();
 	Test_Phase6_Animations_Montages_And_AnimInstance();
+	Test_EnglishDialogueBank_And_AutoLanguage();
 
 	std::wcout << L"============================================================" << std::endl;
 	std::wcout << L"TEST RESULTS: " << g_PassedTests << L" PASSED, " << g_FailedTests << L" FAILED" << std::endl;

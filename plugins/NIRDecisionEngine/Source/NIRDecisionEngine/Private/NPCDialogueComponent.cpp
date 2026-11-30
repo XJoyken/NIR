@@ -21,6 +21,7 @@ UNPCDialogueComponent::UNPCDialogueComponent()
 	bAutoSpeak = true;
 	bUseBuiltInClassLines = true;
 	Language = TEXT("ru");
+	bAutoMatchPlayerLanguage = true;
 	DisplayName = FText::FromString(TEXT("Горожанин"));
 	NameplateColor = GetDefaultClassColor(ENPCCharacterClass::Civilian);
 	MinSecondsBetweenLines = 1.0f;
@@ -148,7 +149,52 @@ void UNPCDialogueComponent::ApplyArchetype(UNPCArchetypeData* InArchetype)
 
 FNPCIdentityProfile UNPCDialogueComponent::GetDefaultIdentityForClass(ENPCCharacterClass InClass)
 {
+	return GetDefaultIdentityForClassLocalized(InClass, TEXT("ru"));
+}
+
+FNPCIdentityProfile UNPCDialogueComponent::GetDefaultIdentityForClassLocalized(ENPCCharacterClass InClass, const FString& InLanguage)
+{
 	FNPCIdentityProfile Profile;
+	const bool bIsEn = InLanguage.Equals(TEXT("en"), ESearchCase::IgnoreCase);
+
+	if (bIsEn)
+	{
+		switch (InClass)
+		{
+		case ENPCCharacterClass::Guard:
+			Profile.FirstName = FText::FromString(TEXT("Lydia"));
+			Profile.RoleTitle = FText::FromString(TEXT("city watch guard"));
+			Profile.Occupation = FText::FromString(TEXT("patrol the square and keep the peace"));
+			break;
+
+		case ENPCCharacterClass::Merchant:
+			Profile.FirstName = FText::FromString(TEXT("Walter"));
+			Profile.RoleTitle = FText::FromString(TEXT("local merchant"));
+			Profile.Occupation = FText::FromString(TEXT("run a stall and trade wares on the square"));
+			break;
+
+		case ENPCCharacterClass::Bandit:
+			Profile.FirstName = FText::FromString(TEXT("Scar"));
+			Profile.RoleTitle = FText::FromString(TEXT("free highwayman"));
+			Profile.Occupation = FText::FromString(TEXT("take what I want on the open road"));
+			break;
+
+		case ENPCCharacterClass::Boss:
+			Profile.FirstName = FText::FromString(TEXT("Baron Wolf"));
+			Profile.RoleTitle = FText::FromString(TEXT("lord of these streets"));
+			Profile.Occupation = FText::FromString(TEXT("keep this whole district in my grip"));
+			break;
+
+		case ENPCCharacterClass::Civilian:
+		default:
+			Profile.FirstName = FText::FromString(TEXT("Thomas"));
+			Profile.RoleTitle = FText::FromString(TEXT("ordinary townsfolk"));
+			Profile.Occupation = FText::FromString(TEXT("live by the square and tend to my chores"));
+			break;
+		}
+		return Profile;
+	}
+
 	switch (InClass)
 	{
 	case ENPCCharacterClass::Guard:
@@ -185,6 +231,67 @@ FNPCIdentityProfile UNPCDialogueComponent::GetDefaultIdentityForClass(ENPCCharac
 	return Profile;
 }
 
+void UNPCDialogueComponent::UpdateLanguageFromUtterance(const FString& Utterance)
+{
+	if (!bAutoMatchPlayerLanguage || Utterance.IsEmpty())
+	{
+		return;
+	}
+
+	int32 Cyrillic = 0;
+	int32 Latin = 0;
+	for (int32 i = 0; i < Utterance.Len(); ++i)
+	{
+		const TCHAR Ch = Utterance[i];
+		if (Ch >= 0x0400 && Ch <= 0x04FF)
+		{
+			Cyrillic++;
+		}
+		else if ((Ch >= TEXT('a') && Ch <= TEXT('z')) || (Ch >= TEXT('A') && Ch <= TEXT('Z')))
+		{
+			Latin++;
+		}
+	}
+
+	FString TargetLang;
+	if (Cyrillic == 0 && Latin > 0)
+	{
+		TargetLang = TEXT("en");
+	}
+	else if (Cyrillic > 0)
+	{
+		TargetLang = TEXT("ru");
+	}
+	else
+	{
+		return;
+	}
+
+	if (Language.Equals(TargetLang, ESearchCase::IgnoreCase))
+	{
+		return;
+	}
+
+	const FString OldGenericRu = NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, TEXT("ru"));
+	const FString OldGenericEn = NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, TEXT("en"));
+	const FString CurDisp = DisplayName.ToString().TrimStartAndEnd();
+	if (CurDisp.IsEmpty() || CurDisp == OldGenericRu || CurDisp == OldGenericEn)
+	{
+		DisplayName = FText::FromString(NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, TargetLang));
+	}
+
+	Language = TargetLang;
+
+	if (DecisionComponent != nullptr)
+	{
+		DecisionComponent->PreferredLanguage = TargetLang;
+		if (DecisionComponent->NPCName.IsEmpty() || DecisionComponent->NPCName == OldGenericRu || DecisionComponent->NPCName == OldGenericEn)
+		{
+			DecisionComponent->NPCName = NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, TargetLang);
+		}
+	}
+}
+
 FString UNPCDialogueComponent::FormatIdentityTokens(const FString& TemplateText) const
 {
 	if (!TemplateText.Contains(TEXT("{")))
@@ -192,14 +299,15 @@ FString UNPCDialogueComponent::FormatIdentityTokens(const FString& TemplateText)
 		return TemplateText;
 	}
 
-	const FNPCIdentityProfile Defaults = GetDefaultIdentityForClass(CharacterClass);
+	const FNPCIdentityProfile Defaults = GetDefaultIdentityForClassLocalized(CharacterClass, Language);
 
 	FString NameVal = Identity.FirstName.ToString().TrimStartAndEnd();
 	if (NameVal.IsEmpty())
 	{
 		const FString DispStr = DisplayName.ToString().TrimStartAndEnd();
-		const FString GenericClassDisp = NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, Language);
-		if (!DispStr.IsEmpty() && DispStr != GenericClassDisp)
+		const FString GenericClassDispRu = NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, TEXT("ru"));
+		const FString GenericClassDispEn = NIRTypeHelpers::CharacterClassToDisplayName(CharacterClass, TEXT("en"));
+		if (!DispStr.IsEmpty() && DispStr != GenericClassDispRu && DispStr != GenericClassDispEn)
 		{
 			NameVal = DispStr;
 		}
@@ -740,6 +848,8 @@ void UNPCDialogueComponent::HandlePlanGenerated(const FNPCPlan& Plan)
 		return;
 	}
 
+	UpdateLanguageFromUtterance(Plan.SourceUtterance);
+
 	bSpokeForCurrentPlan = false;
 	bLastPlanWasThreat = (Plan.DetectedIntent == ENPCIntent::Threat)
 		|| (Plan.DetectedSentiment == ENPCSentiment::Aggressive);
@@ -786,7 +896,9 @@ void UNPCDialogueComponent::HandleSpeechDropped(const FString& Utterance, const 
 		return;
 	}
 
-	// If NPC just asked a closed question ("Ты не из здешних мест?"), accept valid Russian short replies like "Проездом." / "Никого."
+	UpdateLanguageFromUtterance(Utterance);
+
+	// If NPC just asked a closed question ("Ты не из здешних мест?"), accept valid short replies like "Проездом." / "Just passing through."
 	if (bAwaitingShortAnswer &&
 		TryHandlePendingShortAnswer(Utterance, ENPCIntent::Other, ENPCSentiment::Neutral, /*bIsDrop=*/true))
 	{
@@ -805,6 +917,7 @@ void UNPCDialogueComponent::HandlePanicIgnoredSpeech(const FString& IgnoredUtter
 	{
 		return;
 	}
+	UpdateLanguageFromUtterance(IgnoredUtterance);
 	bAwaitingShortAnswer = false;
 	AwaitingShortAnswerRemainingSec = 0.0f;
 	Say(ENPCSpeechEvent::Flee_Refuse_Stop, ENPCSentiment::Aggressive);
@@ -816,6 +929,7 @@ void UNPCDialogueComponent::HandleAskPlayerCloser(const FString& Utterance, floa
 	{
 		return;
 	}
+	UpdateLanguageFromUtterance(Utterance);
 	bAwaitingShortAnswer = false;
 	AwaitingShortAnswerRemainingSec = 0.0f;
 	bSpokeForCurrentPlan = true;

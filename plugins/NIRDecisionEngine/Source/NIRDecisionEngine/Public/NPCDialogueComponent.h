@@ -55,6 +55,10 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue")
 	FString Language = TEXT("ru");
 
+	/** Automatically switch NPC speech language & generic nameplate to match the player's spoken/typed language ("en" vs "ru") */
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue")
+	bool bAutoMatchPlayerLanguage = true;
+
 	/** Display name shown in the speech bubble header */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "NIR|Dialogue")
 	FText DisplayName;
@@ -136,6 +140,14 @@ public:
 	/** Returns default medieval Russian identity profile for a character class */
 	UFUNCTION(BlueprintPure, Category = "NIR|Dialogue")
 	static FNPCIdentityProfile GetDefaultIdentityForClass(ENPCCharacterClass InClass);
+
+	/** Returns default medieval identity profile for a character class in the specified language ("ru" or "en") */
+	UFUNCTION(BlueprintPure, Category = "NIR|Dialogue")
+	static FNPCIdentityProfile GetDefaultIdentityForClassLocalized(ENPCCharacterClass InClass, const FString& InLanguage);
+
+	/** Automatically updates Language (and generic DisplayName) from a player utterance when bAutoMatchPlayerLanguage is true */
+	UFUNCTION(BlueprintCallable, Category = "NIR|Dialogue")
+	void UpdateLanguageFromUtterance(const FString& Utterance);
 
 	/**
 	 * Checks whether the NPC is currently awaiting a short answer to its last closed question (bExpectsShortAnswer).

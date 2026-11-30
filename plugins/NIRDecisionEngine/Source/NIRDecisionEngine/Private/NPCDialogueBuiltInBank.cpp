@@ -38,6 +38,689 @@ namespace
 		L.DisplaySeconds = 0.0f;
 		return L;
 	}
+
+	static bool FillEnglishBuiltInLinesForClass(
+		ENPCCharacterClass InClass,
+		ENPCSpeechEvent Event,
+		TArray<FNPCDialogueLine>& OutLines)
+	{
+		switch (InClass)
+		{
+		// =========================================================================
+		// GUARD (English)
+		// =========================================================================
+		case ENPCCharacterClass::Guard:
+			switch (Event)
+			{
+			case ENPCSpeechEvent::Greeting_First:
+				OutLines.Add(MakeToneLine(TEXT("Hail, traveler! First time within our walls?"), ENPCSentiment::Friendly, TEXT("Friendly"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Good day! Always glad to see a law-abiding guest."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Welcome, traveler. You are safe beneath the watch."), ENPCSentiment::Friendly, TEXT("Friendly")));
+
+				OutLines.Add(MakeToneLine(TEXT("Stand steady. How can I help you, citizen?"), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Good day. Keep your steel sheathed."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Halt. Are you here on business or just passing through?"), ENPCSentiment::Neutral, TEXT("Neutral"), /*bExpectsShortAnswer=*/true));
+
+				OutLines.Add(MakeToneLine(TEXT("Watch your tone, citizen. I am on duty, not in a tavern."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				OutLines.Add(MakeToneLine(TEXT("Don't start with insolence, or you'll regret it."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				OutLines.Add(MakeToneLine(TEXT("Mind your manners while my patience still holds."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Greeting_Repeat:
+				OutLines.Add(MakeToneLine(TEXT("Hail again, traveler. All quiet on your end?"), ENPCSentiment::Friendly, TEXT("Friendly"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Good to see you again. Need something?"), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Yes, citizen? Speak up."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Back again? Make it quick, I have a post to keep."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Still prowling around with that attitude? Move along."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Farewell:
+				OutLines.Add(MakeToneLine(TEXT("Safe travels! Stay out of trouble."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("May the roads treat you kindly, traveler."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Move along, citizen. Keep the peace."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Very well. Keep to the main streets."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Get out of my sight before I arrest you."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Gratitude_Reply:
+				OutLines.Add(MakeToneLine(TEXT("Just doing my duty. Stay safe out there."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("No thanks needed—the watch protects all citizens."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Part of the job. Carry on."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Save the flattery and obey the law."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Trade_Open:
+			case ENPCSpeechEvent::Trade_Refuse:
+				OutLines.Add(MakeToneLine(TEXT("I'm a guard, not a peddler—try the merchant stalls over yonder."), ENPCSentiment::Friendly, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("No trading on duty. Take your coin to the market."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Try bribing a watchman again and you'll see the dungeon."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Quest_Offer:
+				OutLines.Add(MakeToneLine(TEXT("If you seek honest work, bandits have been spotted past the east gate."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("The captain pays silver for clearing highwaymen outside the walls."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("We don't hire hotheads. Prove you can follow orders first."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Lore_Answer:
+				OutLines.Add(MakeToneLine(TEXT("These walls have stood for three centuries—safe inside, harsh beyond."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("The town square is a strict peace zone. No drawn steel allowed."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Ask fewer questions and keep moving."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Warn:
+				OutLines.Add(MakeLine(TEXT("Step back right now! Final warning!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("One more move like that and I draw steel!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Hold it right there, or you answer to the watch!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Threat_Reaction_Fear:
+			case ENPCSpeechEvent::Threat_Reaction_Aggro:
+				OutLines.Add(MakeLine(TEXT("You dare threaten the city watch?! Stand and fight!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("By the Crown—drop your weapon or bleed!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("That's a grave mistake! Guards—to me!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Call_Backup:
+				OutLines.Add(MakeLine(TEXT("To arms! Reinforcements to the square!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Guards! Armed troublemaker here!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Insult_Reply:
+				OutLines.Add(MakeLine(TEXT("Insulting the watch is a crime—watch your tongue!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Say that again and you spend the night in irons."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Weapon_Ready:
+				OutLines.Add(MakeLine(TEXT("Steel drawn! Stand down immediately!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Drop it now, or I cut you down!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Weapon_Sheathe:
+				OutLines.Add(MakeLine(TEXT("Wise choice. Keeping my eye on you."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Blade sheathed. Don't test me again."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Player_Weapon_Drawn:
+				OutLines.Add(MakeLine(TEXT("Sheathe that blade immediately, citizen!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Put away your weapon before I take it from you!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Drawn steel in my presence? Drop it now!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::SafeZone_Reminder:
+				OutLines.Add(MakeLine(TEXT("No weapons in the safe zone! Sheathe it right now!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Violence is forbidden in the square—put that blade away!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Flee_Start:
+			case ENPCSpeechEvent::Flee_Refuse_Stop:
+				OutLines.Add(MakeLine(TEXT("Falling back to regroup! Sound the alarm!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("I need backup—holding the line!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Calm_Down_Cautious:
+				OutLines.Add(MakeLine(TEXT("Easy now... keep your hands where I can see them."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Alright, lower your voice. No sudden moves."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Come_Closer:
+				OutLines.Add(MakeLine(TEXT("Step closer so I can hear you, citizen."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Don't shout from across the square—come here."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Attention_Call:
+				OutLines.Add(MakeToneLine(TEXT("Yes, citizen? I'm listening."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Speak up—what is it?"), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("What do you want? Make it quick."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Self_Introduction:
+				OutLines.Add(MakeToneLine(TEXT("I am {Name}, {Role}. I {Job}."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("{Name}, {Role} on duty. I {Job}."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("I'm the watch—{Name}. That's all you need to know."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::General_Reply:
+				OutLines.Add(MakeToneLine(TEXT("Everything is in order here. Anything else?"), ENPCSentiment::Friendly, TEXT("Friendly"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Understood. Keep the peace and move along."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Don't waste the watch's time."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Incomprehension:
+				OutLines.Add(MakeLine(TEXT("Speak clearly, citizen! I didn't catch that."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("What was that? Repeat yourself clearly."), TEXT("Neutral")));
+				return true;
+
+			default:
+				break;
+			}
+			break;
+
+		// =========================================================================
+		// MERCHANT (English)
+		// =========================================================================
+		case ENPCCharacterClass::Merchant:
+			switch (Event)
+			{
+			case ENPCSpeechEvent::Greeting_First:
+				OutLines.Add(MakeToneLine(TEXT("Welcome, friend! Looking for fine blades or potions today?"), ENPCSentiment::Friendly, TEXT("Trade"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Ah, a customer! Step right up and see my wares!"), ENPCSentiment::Friendly, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Good day, traveler. Care to browse my stock?"), ENPCSentiment::Neutral, TEXT("Trade"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Greetings. Gold speaks loudest at my stall."), ENPCSentiment::Neutral, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Easy there! If you're here to buy, lower your voice."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Greeting_Repeat:
+				OutLines.Add(MakeToneLine(TEXT("Back for more bargains, friend?"), ENPCSentiment::Friendly, TEXT("Trade"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Welcome back! What catches your eye?"), ENPCSentiment::Neutral, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Again? Buy something or stop scaring my customers."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Farewell:
+				OutLines.Add(MakeToneLine(TEXT("Come back anytime! May your purse stay heavy!"), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Safe journeys! Remember my stall when you need supplies."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Yes, yes, go on—don't linger here!"), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Gratitude_Reply:
+				OutLines.Add(MakeToneLine(TEXT("A pleasure doing business with you!"), ENPCSentiment::Friendly, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Fair coin, fair goods—always happy to help."), ENPCSentiment::Neutral, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Good. Now keep your temper in check next time."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Trade_Open:
+				OutLines.Add(MakeToneLine(TEXT("Take a look! Finest steel, healing draughts, and rare trinkets!"), ENPCSentiment::Friendly, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Everything on the counter is for sale—fair prices for honest coin!"), ENPCSentiment::Friendly, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Here is my stock. Name what you want to buy or sell."), ENPCSentiment::Neutral, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Fine, look quick—and no haggling with threats!"), ENPCSentiment::Aggressive, TEXT("Trade")));
+				return true;
+
+			case ENPCSpeechEvent::Trade_Refuse:
+				OutLines.Add(MakeLine(TEXT("Sorry, my stall is closed to troublemakers!"), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("No deal—come back when you've calmed down."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Quest_Offer:
+				OutLines.Add(MakeToneLine(TEXT("A caravan went missing on the north road—bring back my crates and I'll pay handsomely!"), ENPCSentiment::Friendly, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("If you need coin, clear the bandits hurting trade outside the gates."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("I have no work for someone with that temper."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Lore_Answer:
+				OutLines.Add(MakeToneLine(TEXT("Word from the caravans says the roads are getting rougher every week."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Trade thrives here thanks to the city watch keeping the square safe."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("I sell goods, not gossip—especially not to rude folk."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Warn:
+				OutLines.Add(MakeLine(TEXT("Hey! Keep your hands off my wares!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Back off! The guards are ten paces away!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Threat_Reaction_Fear:
+				OutLines.Add(MakeLine(TEXT("Please, don't hurt me! Take the coin, just leave me alive!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Mercy! I'm only a merchant—guards, help!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Threat_Reaction_Aggro:
+				OutLines.Add(MakeLine(TEXT("Guards! Robbery at my stall!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("You won't rob me in broad daylight—help!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Call_Backup:
+				OutLines.Add(MakeLine(TEXT("Guards! Help! A thief is attacking me!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Watchmen! Over here, quick!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Insult_Reply:
+				OutLines.Add(MakeLine(TEXT("How rude! Take your business elsewhere!"), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Mind your manners, or my prices just doubled!"), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Player_Weapon_Drawn:
+				OutLines.Add(MakeLine(TEXT("Whoa! Put that sword away before you ruin my stall!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Please, sheathe your blade—I'm just a merchant!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::SafeZone_Reminder:
+				OutLines.Add(MakeLine(TEXT("Hey, this is a safe market square! Put that weapon away!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("No blades in the market—the guards will have your head!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Flee_Start:
+				OutLines.Add(MakeLine(TEXT("Guards! Save me! He's mad!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Forget the stall—I'm getting out of here!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Flee_Refuse_Stop:
+				OutLines.Add(MakeLine(TEXT("Stay away from me! Guards!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("I'm not stopping—leave me alone!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Calm_Down_Cautious:
+				OutLines.Add(MakeLine(TEXT("Alright, alright... just keep your hands visible."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Come_Closer:
+				OutLines.Add(MakeLine(TEXT("Step closer to the stall—I can't hear you from over there!"), TEXT("Trade")));
+				return true;
+
+			case ENPCSpeechEvent::Attention_Call:
+				OutLines.Add(MakeToneLine(TEXT("Yes, friend? Looking to buy something?"), ENPCSentiment::Friendly, TEXT("Trade"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Yes? What can I get for you?"), ENPCSentiment::Neutral, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("What is it? No trouble at my stall!"), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Self_Introduction:
+				OutLines.Add(MakeToneLine(TEXT("I'm {Name}, {Role}! I {Job}."), ENPCSentiment::Friendly, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Name's {Name}, {Role}. I {Job}."), ENPCSentiment::Neutral, TEXT("Trade")));
+				OutLines.Add(MakeToneLine(TEXT("Just {Name}, a simple merchant. No trouble, please."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::General_Reply:
+				OutLines.Add(MakeToneLine(TEXT("Interesting! Care to browse my goods while we chat?"), ENPCSentiment::Friendly, TEXT("Trade"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Right you are. Let me know if you need supplies."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Easy now—I don't want any trouble."), ENPCSentiment::Aggressive, TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Incomprehension:
+				OutLines.Add(MakeLine(TEXT("Sorry, friend—what was that? Care to repeat?"), TEXT("Trade")));
+				OutLines.Add(MakeLine(TEXT("Didn't quite catch that over the market noise."), TEXT("Neutral")));
+				return true;
+
+			default:
+				break;
+			}
+			break;
+
+		// =========================================================================
+		// BANDIT (English)
+		// =========================================================================
+		case ENPCCharacterClass::Bandit:
+			switch (Event)
+			{
+			case ENPCSpeechEvent::Greeting_First:
+				OutLines.Add(MakeToneLine(TEXT("Heh, well met—got any loose coin in that pouch?"), ENPCSentiment::Friendly, TEXT("Neutral"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Look who wandered over. What do you want?"), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("You've got nerve talking to me like that. Want a scar?"), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Greeting_Repeat:
+				OutLines.Add(MakeToneLine(TEXT("Back again? Speak quick."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Keep pushing me and you'll lose your teeth."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Farewell:
+				OutLines.Add(MakeToneLine(TEXT("Yeah, get lost. Watch your back in the alleys."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Run along before I change my mind about your purse."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Gratitude_Reply:
+				OutLines.Add(MakeLine(TEXT("Don't thank me—pay me next time."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Heh. Gratitude doesn't buy ale."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Trade_Open:
+			case ENPCSpeechEvent::Trade_Refuse:
+				OutLines.Add(MakeLine(TEXT("I don't run a shop—I just take what I like."), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Got gold? Hand it over, or go bother a merchant."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Quest_Offer:
+				OutLines.Add(MakeLine(TEXT("Looking for dirty work? Ask Baron Wolf, not me."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("My only job is emptying fat purses."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Lore_Answer:
+				OutLines.Add(MakeLine(TEXT("The guards own the square, we own the dark alleys."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Keep your nose out of our business and you'll live longer."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Warn:
+				OutLines.Add(MakeLine(TEXT("Back off before I gut you!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Take one more step and taste steel!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Threat_Reaction_Fear:
+				OutLines.Add(MakeLine(TEXT("Whoa, easy! Not worth dying over!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Threat_Reaction_Aggro:
+				OutLines.Add(MakeLine(TEXT("Oh, you want a fight?! Come and get it!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Wrong guy to threaten—draw your steel!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Call_Backup:
+				OutLines.Add(MakeLine(TEXT("Boys! Over here, we've got a live one!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Insult_Reply:
+				OutLines.Add(MakeLine(TEXT("Say that to my blade, loudmouth!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("I'll carve that grin right off your face!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Weapon_Ready:
+				OutLines.Add(MakeLine(TEXT("Steel's out—let's see what you've got!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Weapon_Sheathe:
+				OutLines.Add(MakeLine(TEXT("Hmph. Lucky for you."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Player_Weapon_Drawn:
+				OutLines.Add(MakeLine(TEXT("Oh, waving a blade at me? Let's dance!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Put that away unless you plan to bleed for it!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::SafeZone_Reminder:
+				OutLines.Add(MakeLine(TEXT("Tch... guards are watching this square. Step outside and try that!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Flee_Start:
+			case ENPCSpeechEvent::Flee_Refuse_Stop:
+				OutLines.Add(MakeLine(TEXT("Forget this—I'm out!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Too hot here—catch me if you can!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Calm_Down_Cautious:
+				OutLines.Add(MakeLine(TEXT("Alright, keep your distance."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Come_Closer:
+				OutLines.Add(MakeLine(TEXT("Come closer and say that to my face."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Attention_Call:
+				OutLines.Add(MakeLine(TEXT("Yeah? What do you want?"), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Spit it out, stranger."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Self_Introduction:
+				OutLines.Add(MakeLine(TEXT("They call me {Name}, {Role}. I {Job}."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("{Name}. Remember it if we meet outside the walls."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::General_Reply:
+				OutLines.Add(MakeLine(TEXT("Yeah, whatever. Keep moving."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Not my problem, stranger."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Incomprehension:
+				OutLines.Add(MakeLine(TEXT("What are you mumbling about? Speak straight!"), TEXT("Neutral")));
+				return true;
+
+			default:
+				break;
+			}
+			break;
+
+		// =========================================================================
+		// BOSS (English)
+		// =========================================================================
+		case ENPCCharacterClass::Boss:
+			switch (Event)
+			{
+			case ENPCSpeechEvent::Greeting_First:
+				OutLines.Add(MakeToneLine(TEXT("Approach, traveler. Do you know whose ground you stand on?"), ENPCSentiment::Friendly, TEXT("Neutral"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Speak. My time is worth more than your coin."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Bold—or foolish—to address me with that tone."), ENPCSentiment::Aggressive, TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Greeting_Repeat:
+				OutLines.Add(MakeLine(TEXT("You return. State your business."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Do not test my patience twice."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Farewell:
+				OutLines.Add(MakeLine(TEXT("Dismissed. Remember who rules these streets."), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Go—before I decide you've outlived your usefulness."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Gratitude_Reply:
+				OutLines.Add(MakeLine(TEXT("Respect is expected. Remember your debt."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Trade_Open:
+			case ENPCSpeechEvent::Trade_Refuse:
+				OutLines.Add(MakeLine(TEXT("I deal in power, not trinkets. Speak to the merchants."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Quest_Offer:
+				OutLines.Add(MakeLine(TEXT("Prove your worth—bring me word from the gate watch, and you'll be rewarded."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Lore_Answer:
+				OutLines.Add(MakeLine(TEXT("Nothing moves in this district without my leave."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Warn:
+				OutLines.Add(MakeLine(TEXT("One more word and I end this myself."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Threat_Reaction_Fear:
+			case ENPCSpeechEvent::Threat_Reaction_Aggro:
+				OutLines.Add(MakeLine(TEXT("You dare threaten me?! Kneel or die!"), TEXT("Threat")));
+				OutLines.Add(MakeLine(TEXT("Fool! You have no idea who you just challenged!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Call_Backup:
+				OutLines.Add(MakeLine(TEXT("Men! Cut this insolent whelp down!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Insult_Reply:
+				OutLines.Add(MakeLine(TEXT("Such insolence costs blood in my district."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Weapon_Ready:
+				OutLines.Add(MakeLine(TEXT("Let us settle this with steel."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Weapon_Sheathe:
+				OutLines.Add(MakeLine(TEXT("A wise retreat."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Player_Weapon_Drawn:
+				OutLines.Add(MakeLine(TEXT("Drawing steel before me? Bold—and fatal."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::SafeZone_Reminder:
+				OutLines.Add(MakeLine(TEXT("Sheathe that toy. I will not spill blood under the watch's eyes."), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Flee_Start:
+			case ENPCSpeechEvent::Flee_Refuse_Stop:
+				OutLines.Add(MakeLine(TEXT("A tactical withdrawal—this is not over!"), TEXT("Threat")));
+				return true;
+
+			case ENPCSpeechEvent::Calm_Down_Cautious:
+				OutLines.Add(MakeLine(TEXT("Better. Keep a civil tongue."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Come_Closer:
+				OutLines.Add(MakeLine(TEXT("Step forward when you address me."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Attention_Call:
+				OutLines.Add(MakeLine(TEXT("You have my attention. Speak wisely."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Self_Introduction:
+				OutLines.Add(MakeLine(TEXT("I am {Name}, {Role}. I {Job}."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::General_Reply:
+				OutLines.Add(MakeLine(TEXT("Noted. Have you anything of actual value to say?"), TEXT("Neutral"), /*bExpectsShortAnswer=*/true));
+				return true;
+
+			case ENPCSpeechEvent::Incomprehension:
+				OutLines.Add(MakeLine(TEXT("Speak plainly, or waste someone else's time."), TEXT("Neutral")));
+				return true;
+
+			default:
+				break;
+			}
+			break;
+
+		// =========================================================================
+		// CIVILIAN / CUSTOM (English)
+		// =========================================================================
+		case ENPCCharacterClass::Civilian:
+		case ENPCCharacterClass::Custom:
+		default:
+			switch (Event)
+			{
+			case ENPCSpeechEvent::Greeting_First:
+				OutLines.Add(MakeToneLine(TEXT("Hello there! Are you new in town?"), ENPCSentiment::Friendly, TEXT("Friendly"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Good day, traveler! Lovely weather on the square."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Greetings! Always nice to meet a friendly face."), ENPCSentiment::Friendly, TEXT("Friendly")));
+
+				OutLines.Add(MakeToneLine(TEXT("Hello. Can I help you with something?"), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Good day. Just passing through?"), ENPCSentiment::Neutral, TEXT("Neutral"), /*bExpectsShortAnswer=*/true));
+
+				OutLines.Add(MakeToneLine(TEXT("Oh—please, I don't want any trouble!"), ENPCSentiment::Aggressive, TEXT("Panic")));
+				OutLines.Add(MakeToneLine(TEXT("Hey, why are you yelling at me?!"), ENPCSentiment::Aggressive, TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Greeting_Repeat:
+				OutLines.Add(MakeToneLine(TEXT("Hello again! Everything going alright?"), ENPCSentiment::Friendly, TEXT("Friendly"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Oh, it's you again. Need something?"), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Please leave me in peace!"), ENPCSentiment::Aggressive, TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Farewell:
+				OutLines.Add(MakeToneLine(TEXT("Farewell! Safe roads to you!"), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Goodbye, take care!"), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Yes, please just go!"), ENPCSentiment::Aggressive, TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Gratitude_Reply:
+				OutLines.Add(MakeToneLine(TEXT("You're very welcome! Happy to help."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("No trouble at all!"), ENPCSentiment::Neutral, TEXT("Friendly")));
+				return true;
+
+			case ENPCSpeechEvent::Trade_Open:
+			case ENPCSpeechEvent::Trade_Refuse:
+				OutLines.Add(MakeLine(TEXT("Oh, I have nothing to sell—try the merchant over on the square!"), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("I'm just a townsfolk, not a trader. Walter runs the stall nearby."), TEXT("Friendly")));
+				return true;
+
+			case ENPCSpeechEvent::Quest_Offer:
+				OutLines.Add(MakeLine(TEXT("I'm no adventurer, but the guards were asking for help with bandits!"), TEXT("Friendly")));
+				OutLines.Add(MakeLine(TEXT("If you're looking for work, talk to the city watch or the merchant."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Lore_Answer:
+				OutLines.Add(MakeLine(TEXT("Our town is quiet inside the walls, though folks whisper about bandits on the east road."), TEXT("Friendly")));
+				OutLines.Add(MakeLine(TEXT("The square is a safe haven—the guards watch it day and night."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Warn:
+				OutLines.Add(MakeLine(TEXT("Stay back! Don't come any closer!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Please, leave me alone—I'll call the guards!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Threat_Reaction_Fear:
+			case ENPCSpeechEvent::Threat_Reaction_Aggro:
+				OutLines.Add(MakeLine(TEXT("Mercy! Please don't hurt me—I have nothing!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Help! Guards! Someone save me!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Call_Backup:
+				OutLines.Add(MakeLine(TEXT("Guards! Help! Somebody help me!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Insult_Reply:
+				OutLines.Add(MakeLine(TEXT("Why would you say something so cruel?!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Leave me alone, I've done nothing to you!"), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Player_Weapon_Drawn:
+				OutLines.Add(MakeLine(TEXT("Aah! Put that weapon away! Please don't hurt me!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Guards! They've got a blade drawn!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::SafeZone_Reminder:
+				OutLines.Add(MakeLine(TEXT("Please put that away—weapons aren't allowed in the square!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Flee_Start:
+				OutLines.Add(MakeLine(TEXT("Help! Run! Someone call the guards!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Stay away from me! I'm running!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Flee_Refuse_Stop:
+				OutLines.Add(MakeLine(TEXT("No! Stay back—leave me alone!"), TEXT("Panic")));
+				OutLines.Add(MakeLine(TEXT("Don't follow me! Guards!"), TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Calm_Down_Cautious:
+				OutLines.Add(MakeLine(TEXT("Phew... alright, you scared me for a moment."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Come_Closer:
+				OutLines.Add(MakeLine(TEXT("Could you step a bit closer? I can barely hear you."), TEXT("Neutral")));
+				return true;
+
+			case ENPCSpeechEvent::Attention_Call:
+				OutLines.Add(MakeToneLine(TEXT("Yes? Did you need something?"), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Hm? Are you talking to me?"), ENPCSentiment::Neutral, TEXT("Neutral"), /*bExpectsShortAnswer=*/true));
+				OutLines.Add(MakeToneLine(TEXT("Y-yes?! Please don't shout!"), ENPCSentiment::Aggressive, TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Self_Introduction:
+				OutLines.Add(MakeToneLine(TEXT("I'm {Name}, just {Role}. I {Job}."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("My name is {Name}. I'm {Role} and I {Job}."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("I'm {Name}, just a simple citizen—please don't hurt me!"), ENPCSentiment::Aggressive, TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::General_Reply:
+				OutLines.Add(MakeToneLine(TEXT("That's nice to hear! Enjoy your stay in town."), ENPCSentiment::Friendly, TEXT("Friendly")));
+				OutLines.Add(MakeToneLine(TEXT("Oh, I see. Quiet day around here."), ENPCSentiment::Neutral, TEXT("Neutral")));
+				OutLines.Add(MakeToneLine(TEXT("Please, I don't want any trouble!"), ENPCSentiment::Aggressive, TEXT("Panic")));
+				return true;
+
+			case ENPCSpeechEvent::Incomprehension:
+				OutLines.Add(MakeLine(TEXT("I didn't understand you... are you alright?"), TEXT("Neutral")));
+				OutLines.Add(MakeLine(TEXT("Sorry, I didn't catch that. Could you repeat?"), TEXT("Neutral")));
+				return true;
+
+			default:
+				break;
+			}
+			break;
+		}
+
+		// Shared English fallback for generic events
+		switch (Event)
+		{
+		case ENPCSpeechEvent::Agree:
+			OutLines.Add(MakeLine(TEXT("Agreed."), TEXT("Friendly")));
+			OutLines.Add(MakeLine(TEXT("You have a deal."), TEXT("Friendly")));
+			OutLines.Add(MakeLine(TEXT("Very well, let's do it."), TEXT("Friendly")));
+			return true;
+		case ENPCSpeechEvent::Refuse:
+			OutLines.Add(MakeLine(TEXT("No. Don't even ask."), TEXT("Neutral")));
+			OutLines.Add(MakeLine(TEXT("Not happening."), TEXT("Neutral")));
+			OutLines.Add(MakeLine(TEXT("I refuse."), TEXT("Neutral")));
+			return true;
+		case ENPCSpeechEvent::Idle_Bark:
+			OutLines.Add(MakeLine(TEXT("Quiet day today…"), TEXT("Neutral")));
+			OutLines.Add(MakeLine(TEXT("Wonder what the evening will bring."), TEXT("Neutral")));
+			OutLines.Add(MakeLine(TEXT("Could use a short rest."), TEXT("Neutral")));
+			return true;
+		case ENPCSpeechEvent::Player_Left:
+			OutLines.Add(MakeLine(TEXT("Well, alright then…"), TEXT("Neutral")));
+			OutLines.Add(MakeLine(TEXT("Strange traveler."), TEXT("Neutral")));
+			return true;
+		case ENPCSpeechEvent::Question_Acknowledge:
+			OutLines.Add(MakeLine(TEXT("I see."), TEXT("Neutral")));
+			OutLines.Add(MakeLine(TEXT("Understood."), TEXT("Neutral")));
+			OutLines.Add(MakeLine(TEXT("Fair enough."), TEXT("Neutral")));
+			return true;
+		default:
+			return false;
+		}
+	}
 }
 
 bool UNPCDialogueComponent::GetBuiltInLinesForClass(
@@ -47,6 +730,11 @@ bool UNPCDialogueComponent::GetBuiltInLinesForClass(
 ) const
 {
 	OutLines.Empty();
+
+	if (Language.Equals(TEXT("en"), ESearchCase::IgnoreCase))
+	{
+		return FillEnglishBuiltInLinesForClass(InClass, Event, OutLines);
+	}
 
 	switch (InClass)
 	{
